@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-28T22:10:07Z",
- "synced": "2026-11-28T22:10:02Z",
+ "generated": "2026-11-28T23:40:11Z",
+ "synced": "2026-11-28T23:40:02Z",
  "totals": {
-  "plays": 125703,
+  "plays": 125704,
   "hours": 8546.8,
-  "artists": 702,
-  "albums": 1533,
+  "artists": 703,
+  "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Run Away With Me",
+   "artist": "Carly Rae Jepsen",
+   "album": "Run Away With Me",
+   "year": 2026,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c71457c1e2936377027b4fb6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c71457c1e2936377027b4fb6",
+   "url": "https://open.spotify.com/track/6uIKIVwiGB6duZ0rVGYDee",
+   "album_url": "https://open.spotify.com/album/4VzabwrRyW9Fyc2cLkw9DG",
+   "played_at": "2026-11-28T23:38:56.123Z"
+  },
   {
    "name": "Jackson",
    "artist": "Joaquin Phoenix, Reese Witherspoon",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1CM1wOqD2AIjt2MWd31LV2",
    "album_url": "https://open.spotify.com/album/4jd6oC0It60c1J3GpXCv6M",
    "played_at": "2026-11-27T19:05:15.917Z"
-  },
-  {
-   "name": "Dust to Dust - Live from Auditorio Nacional, CDMX",
-   "artist": "The Warning",
-   "album": "Live from Auditorio Nacional, CDMX",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
-   "url": "https://open.spotify.com/track/29bo4fFz8nbwHJdBipUslj",
-   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-   "played_at": "2026-11-27T19:00:52.642Z"
   }
  ],
  "top_artists": [
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18769,
+   "plays": 18770,
    "covers": [
     {
      "name": "ERROR",
