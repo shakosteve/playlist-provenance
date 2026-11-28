@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-28T17:10:06Z",
- "synced": "2026-11-28T17:10:01Z",
+ "generated": "2026-11-28T18:40:08Z",
+ "synced": "2026-11-28T18:40:01Z",
  "totals": {
-  "plays": 125702,
-  "hours": 8546.7,
+  "plays": 125703,
+  "hours": 8546.8,
   "artists": 702,
   "albums": 1533,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Jackson",
+   "artist": "Joaquin Phoenix, Reese Witherspoon",
+   "album": "Walk The Line (Original Motion Picture Soundtrack)",
+   "year": 2005,
+   "image": "https://i.scdn.co/image/ab67616d00001e020ff166bfd4a462cc7f4068a6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730ff166bfd4a462cc7f4068a6",
+   "url": "https://open.spotify.com/track/2QiHR2oLg8Eqj1QgBvUnUM",
+   "album_url": "https://open.spotify.com/album/6ICcWbsZxt5fVG02IbZuZg",
+   "played_at": "2026-11-28T18:27:12.142Z"
+  },
   {
    "name": "The Rising",
    "artist": "Nancy Wilson",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/29bo4fFz8nbwHJdBipUslj",
    "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
    "played_at": "2026-11-27T19:00:52.642Z"
-  },
-  {
-   "name": "Goodbye Yellow Brick Road - Remastered 2014",
-   "artist": "Elton John",
-   "album": "Goodbye Yellow Brick Road (Remastered)",
-   "year": 1973,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f72f1e38e9bd48f18a17ed9b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f72f1e38e9bd48f18a17ed9b",
-   "url": "https://open.spotify.com/track/4IRHwIZHzlHT1FQpRa5RdE",
-   "album_url": "https://open.spotify.com/album/5WupqgR68HfuHt3BMJtgun",
-   "played_at": "2026-11-27T18:56:39.576Z"
   }
  ],
  "top_artists": [
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12048,
+   "plays": 12049,
    "covers": [
     {
      "name": "Material Girl",
@@ -1231,7 +1231,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2730ff166bfd4a462cc7f4068a6",
      "url": "https://open.spotify.com/track/7bh6o0jqTn2Bh0M7vHln6f",
      "album_url": "https://open.spotify.com/album/6ICcWbsZxt5fVG02IbZuZg",
-     "plays": 886
+     "plays": 887
     },
     {
      "name": "My Immortal",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Rings of Power Season 3: Episodes 5 & 6 - WHOSE FAULT IS IT?",
+   "show": "An Unexpected Podcast: Talkin' Tolkien",
+   "show_uri": "spotify:show:6FPTndfWLnXeXsc64HGGa5",
+   "release_date": "2026-11-28",
+   "duration_ms": 6928457,
+   "image": "https://i.scdn.co/image/ab67656300005f1f715c639fca6165b4a5b6a8cd",
+   "first_seen": "2026-11-28T18:40:02Z",
+   "progress_ms": 685848,
+   "last_seen": "2026-11-28T18:40:02Z",
+   "url": "https://open.spotify.com/episode/6S8SAqVLVEuc58kqmuwSpC",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f886dd25a83ead6abeffe92b0"
+  },
+  {
    "name": "Why JD Vance’s 2028 Light Is Dimming, with Trey Walker",
    "show": "The Powers That Be: Daily",
    "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
@@ -1632,19 +1645,6 @@ window.LISTENING = {
    "progress_ms": 3190667,
    "last_seen": "2026-11-27T13:10:02Z",
    "url": "https://open.spotify.com/episode/0oGHTz5t5KecgXJiyxvpVy",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
-  },
-  {
-   "name": "NVIDIA in the White House",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-11-24",
-   "duration_ms": 3272672,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
-   "first_seen": "2026-11-27T02:10:02Z",
-   "progress_ms": 3166641,
-   "last_seen": "2026-11-27T05:40:02Z",
-   "url": "https://open.spotify.com/episode/25DQbnfGVs1dc63btt3MXP",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
   }
  ],
