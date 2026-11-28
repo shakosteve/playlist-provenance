@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-28T15:10:07Z",
- "synced": "2026-11-28T15:10:01Z",
+ "generated": "2026-11-28T15:40:07Z",
+ "synced": "2026-11-28T15:40:01Z",
  "totals": {
-  "plays": 125688,
-  "hours": 8545.6,
+  "plays": 125693,
+  "hours": 8546.0,
   "artists": 702,
   "albums": 1533,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Tall Cool One - 2006 Remaster",
+   "artist": "Robert Plant",
+   "album": "Now and Zen",
+   "year": 2007,
+   "image": "https://i.scdn.co/image/ab67616d00001e02237101c710f6d7155dbf6c0f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273237101c710f6d7155dbf6c0f",
+   "url": "https://open.spotify.com/track/6vejDalRlBqPrr7s3iwi9U",
+   "album_url": "https://open.spotify.com/album/7MwPi2NpS2OoZ8K1h5tmXV",
+   "played_at": "2026-11-28T15:30:51.565Z"
+  },
+  {
+   "name": "Somebody To Love",
+   "artist": "Queen",
+   "album": "A Day At The Races (Deluxe Edition)",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e023aa2d125c28475c322ac831e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733aa2d125c28475c322ac831e",
+   "url": "https://open.spotify.com/track/18OMrZoyyZuVy06FttIFhq",
+   "album_url": "https://open.spotify.com/album/32wu2qeQwVA6D8z1nWk68Q",
+   "played_at": "2026-11-28T15:26:12.473Z"
+  },
+  {
+   "name": "Still Got This Thing",
+   "artist": "Alannah Myles",
+   "album": "Alannah Myles",
+   "year": 1989,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c45bb46127a23d1beeead273",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c45bb46127a23d1beeead273",
+   "url": "https://open.spotify.com/track/1ogO2Wj9qEMMjo7UDejvsh",
+   "album_url": "https://open.spotify.com/album/552joC0kVpcbJm7LFLqGDm",
+   "played_at": "2026-11-28T15:21:15.086Z"
+  },
+  {
+   "name": "Fly Like An Eagle",
+   "artist": "Steve Miller Band",
+   "album": "Fly Like An Eagle",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e022fc23e78e87d793054bba090",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732fc23e78e87d793054bba090",
+   "url": "https://open.spotify.com/track/3e0FzZjTXOUtiJGSClOBrI",
+   "album_url": "https://open.spotify.com/album/0fjJOLqG3v7vXRYhz2wxPC",
+   "played_at": "2026-11-28T15:16:37.333Z"
+  },
+  {
+   "name": "Take It Easy - 2013 Remaster",
+   "artist": "Eagles",
+   "album": "Eagles (2013 Remaster)",
+   "year": 1972,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c13acd642ba9f6f5f127aa1b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c13acd642ba9f6f5f127aa1b",
+   "url": "https://open.spotify.com/track/4yugZvBYaoREkJKtbG08Qr",
+   "album_url": "https://open.spotify.com/album/51B7LbLWgYLKBVSpkan8Z7",
+   "played_at": "2026-11-28T15:11:54.176Z"
+  },
   {
    "name": "True Colors",
    "artist": "Cyndi Lauper",
@@ -482,61 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2WPLFvAldG0GG6Ad3Xa0TO",
    "album_url": "https://open.spotify.com/album/6D9I7GZsqc3pwDg3DFrtjs",
    "played_at": "2026-11-27T16:06:16.438Z"
-  },
-  {
-   "name": "Love's Been A Little Bit Hard On Me",
-   "artist": "Juice Newton",
-   "album": "Juice Newton's Greatest Hits",
-   "year": 1988,
-   "image": "https://i.scdn.co/image/ab67616d00001e0299a6a7a4b4fe71d5362d16b7",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27399a6a7a4b4fe71d5362d16b7",
-   "url": "https://open.spotify.com/track/37zpChlZkoFuScXLoiu0WE",
-   "album_url": "https://open.spotify.com/album/0fSvQOkU8rRgcsW6MerdVw",
-   "played_at": "2026-11-27T16:04:08.218Z"
-  },
-  {
-   "name": "Osiris",
-   "artist": "Jaded Truth",
-   "album": "Rx",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d11211ad6e388a9a028ff55d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d11211ad6e388a9a028ff55d",
-   "url": "https://open.spotify.com/track/2kAXSlmHGIG94NXb8SE4kJ",
-   "album_url": "https://open.spotify.com/album/2F7EGYPCs7N20FZbVeaUR7",
-   "played_at": "2026-11-27T16:00:52.027Z"
-  },
-  {
-   "name": "Africa",
-   "artist": "TOTO",
-   "album": "Toto IV",
-   "year": 1982,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ebd6d20c0082524244ef83df",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd6d20c0082524244ef83df",
-   "url": "https://open.spotify.com/track/2374M0fQpWi3dLnB54qaLX",
-   "album_url": "https://open.spotify.com/album/62U7xIHcID94o20Of5ea4D",
-   "played_at": "2026-11-27T15:55:13.798Z"
-  },
-  {
-   "name": "Graceland",
-   "artist": "Paul Simon",
-   "album": "Graceland (25th Anniversary Deluxe Edition)",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e5855edffddef46b7feff49b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e5855edffddef46b7feff49b",
-   "url": "https://open.spotify.com/track/51KKQAgYFoJHgVIuJWHdHb",
-   "album_url": "https://open.spotify.com/album/6WgGWYw6XXQyLTsWt7tXky",
-   "played_at": "2026-11-27T15:50:18.172Z"
-  },
-  {
-   "name": "Bring It on Home - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Led Zeppelin II (Remaster)",
-   "year": 1969,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f396ea414b735ef23e2ed1a9",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f396ea414b735ef23e2ed1a9",
-   "url": "https://open.spotify.com/track/1rxD34LAtkafrMUHqHIV76",
-   "album_url": "https://open.spotify.com/album/58MQ0PLijVHePUonQlK76Y",
-   "played_at": "2026-11-27T15:45:26.430Z"
   }
  ],
  "top_artists": [
@@ -578,7 +578,7 @@ window.LISTENING = {
   },
   {
    "name": "Steve Miller Band",
-   "plays": 1968,
+   "plays": 1969,
    "url": "https://open.spotify.com/artist/6QtGlUje9TIkLrgPZrESuk",
    "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780"
   },
@@ -590,7 +590,7 @@ window.LISTENING = {
   },
   {
    "name": "Queen",
-   "plays": 1925,
+   "plays": 1926,
    "url": "https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d",
    "image": "https://i.scdn.co/image/ab67616d00001e0207744e2ed983efa3e6620a47"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28804,
+   "plays": 28807,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1004,7 +1004,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273c13acd642ba9f6f5f127aa1b",
      "url": "https://open.spotify.com/track/4yugZvBYaoREkJKtbG08Qr",
      "album_url": "https://open.spotify.com/album/51B7LbLWgYLKBVSpkan8Z7",
-     "plays": 505
+     "plays": 506
     },
     {
      "name": "Sweet Emotion",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33062,
+   "plays": 33063,
    "covers": [
     {
      "name": "Back In Black",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12047,
+   "plays": 12048,
    "covers": [
     {
      "name": "Material Girl",
@@ -1264,7 +1264,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273237101c710f6d7155dbf6c0f",
      "url": "https://open.spotify.com/track/6vejDalRlBqPrr7s3iwi9U",
      "album_url": "https://open.spotify.com/album/7MwPi2NpS2OoZ8K1h5tmXV",
-     "plays": 258
+     "plays": 259
     },
     {
      "name": "Don't Know Why",
