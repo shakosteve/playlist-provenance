@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-28T15:40:07Z",
- "synced": "2026-11-28T15:40:01Z",
+ "generated": "2026-11-28T16:10:08Z",
+ "synced": "2026-11-28T16:10:01Z",
  "totals": {
-  "plays": 125693,
-  "hours": 8546.0,
+  "plays": 125695,
+  "hours": 8546.1,
   "artists": 702,
   "albums": 1533,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Fast Car",
+   "artist": "Tracy Chapman",
+   "album": "Tracy Chapman",
+   "year": 1988,
+   "image": "https://i.scdn.co/image/ab67616d00001e0290b8a540137ee2a718a369f9",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27390b8a540137ee2a718a369f9",
+   "url": "https://open.spotify.com/track/2M9ro2krNb7nr7HSprkEgo",
+   "album_url": "https://open.spotify.com/album/6hmmX5UP4rIvOpGSaPerV8",
+   "played_at": "2026-11-28T16:09:14.105Z"
+  },
+  {
+   "name": "Funky Cold Medina",
+   "artist": "Tone-Loc",
+   "album": "Loc-ed After Dark",
+   "year": 1989,
+   "image": "https://i.scdn.co/image/ab67616d00001e027d02bf7ee36c4c913636a4f3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2737d02bf7ee36c4c913636a4f3",
+   "url": "https://open.spotify.com/track/5YIF6HSOtHN9HdcE5IPzMe",
+   "album_url": "https://open.spotify.com/album/6xE6A0Vwd2LmopR6Mn8UFG",
+   "played_at": "2026-11-28T16:04:16.826Z"
+  },
   {
    "name": "Tall Cool One - 2006 Remaster",
    "artist": "Robert Plant",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3QxKpdTB8ZSFn8MGeCCpsQ",
    "album_url": "https://open.spotify.com/album/180jTzor4W2MQ9HW5h5Fh4",
    "played_at": "2026-11-27T18:25:09.322Z"
-  },
-  {
-   "name": "Behind My Eyes 2.0",
-   "artist": "Jackie Evancho",
-   "album": "Behind My Eyes 2.0",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e02bac53c6df98b2b94d6cd6107",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273bac53c6df98b2b94d6cd6107",
-   "url": "https://open.spotify.com/track/2CFumA2qK7AtKxVlMrxZsC",
-   "album_url": "https://open.spotify.com/album/3ITUwSkekIyElh1KCdxGKe",
-   "played_at": "2026-11-27T16:09:15.624Z"
-  },
-  {
-   "name": "Little Martha",
-   "artist": "Allman Brothers Band",
-   "album": "Eat A Peach",
-   "year": 1972,
-   "image": "https://i.scdn.co/image/ab67616d00001e024bc9f9e91d7562e4b08493f5",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734bc9f9e91d7562e4b08493f5",
-   "url": "https://open.spotify.com/track/2WPLFvAldG0GG6Ad3Xa0TO",
-   "album_url": "https://open.spotify.com/album/6D9I7GZsqc3pwDg3DFrtjs",
-   "played_at": "2026-11-27T16:06:16.438Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33063,
+   "plays": 33065,
    "covers": [
     {
      "name": "Back In Black",
