@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-28T14:40:06Z",
- "synced": "2026-11-28T14:40:01Z",
+ "generated": "2026-11-28T15:10:07Z",
+ "synced": "2026-11-28T15:10:01Z",
  "totals": {
-  "plays": 125687,
+  "plays": 125688,
   "hours": 8545.6,
   "artists": 702,
   "albums": 1533,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "True Colors",
+   "artist": "Cyndi Lauper",
+   "album": "True Colors",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e02edbbd1e4dde99597ce850c54",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273edbbd1e4dde99597ce850c54",
+   "url": "https://open.spotify.com/track/2A6yzRGMgSQCUapR2ptm6A",
+   "album_url": "https://open.spotify.com/album/31TRqoVBTQi0lzlPLtvINn",
+   "played_at": "2026-11-28T15:08:22.060Z"
+  },
   {
    "name": "Turning Back the Time",
    "artist": "Foreigner",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1rxD34LAtkafrMUHqHIV76",
    "album_url": "https://open.spotify.com/album/58MQ0PLijVHePUonQlK76Y",
    "played_at": "2026-11-27T15:45:26.430Z"
-  },
-  {
-   "name": "Shake That",
-   "artist": "BAND-MAID",
-   "album": "New Beginning",
-   "year": 2015,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c9d078b963bf1205f26eb90b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c9d078b963bf1205f26eb90b",
-   "url": "https://open.spotify.com/track/4UlybsnjfVNPtn6rdliNUB",
-   "album_url": "https://open.spotify.com/album/3fGJG29oqHwWqqyV5UGUQa",
-   "played_at": "2026-11-27T14:58:33.347Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33061,
+   "plays": 33062,
    "covers": [
     {
      "name": "Back In Black",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "180. Rings of Power is COPYING Peter Jackson : Rings of Power – Season 3, Episode 5",
+   "show": "Exploring Tolkien",
+   "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
+   "release_date": "2026-11-27",
+   "duration_ms": 2846328,
+   "image": "https://i.scdn.co/image/ab67656300005f1f34b09c7d49b9e8fe15a7ac76",
+   "first_seen": "2026-11-27T23:40:02Z",
+   "progress_ms": 2846328,
+   "last_seen": "2026-11-28T15:10:03Z",
+   "url": "https://open.spotify.com/episode/3yVDw1x3kR0laiHvPOnKVP",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
+  },
+  {
    "name": "Zelensky: Being friends with Putin is like being friends with Hitler",
    "show": "Ukraine: The Latest",
    "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
@@ -1499,8 +1512,8 @@ window.LISTENING = {
    "duration_ms": 2854060,
    "image": "https://i.scdn.co/image/ab67656300005f1fa9672581c9f4b7bd823ea13b",
    "first_seen": "2026-11-28T14:40:02Z",
-   "progress_ms": 1441438,
-   "last_seen": "2026-11-28T14:40:02Z",
+   "progress_ms": 2613960,
+   "last_seen": "2026-11-28T15:10:02Z",
    "url": "https://open.spotify.com/episode/32RIYPf0fwV95eckXt9Fyj",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   },
@@ -1516,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-11-28T14:10:02Z",
    "url": "https://open.spotify.com/episode/5jhxX89rhfAmbbu1DEylWA",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
-  },
-  {
-   "name": "180. Rings of Power is COPYING Peter Jackson : Rings of Power – Season 3, Episode 5",
-   "show": "Exploring Tolkien",
-   "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
-   "release_date": "2026-11-27",
-   "duration_ms": 2846328,
-   "image": "https://i.scdn.co/image/ab67656300005f1f34b09c7d49b9e8fe15a7ac76",
-   "first_seen": "2026-11-27T23:40:02Z",
-   "progress_ms": 1912751,
-   "last_seen": "2026-11-28T12:40:02Z",
-   "url": "https://open.spotify.com/episode/3yVDw1x3kR0laiHvPOnKVP",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
   },
   {
    "name": "#2114 - The Marlon Humphrey Situation Is CRAZY! | Part 2",
