@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-28T16:10:08Z",
- "synced": "2026-11-28T16:10:01Z",
+ "generated": "2026-11-28T16:40:09Z",
+ "synced": "2026-11-28T16:40:02Z",
  "totals": {
-  "plays": 125695,
-  "hours": 8546.1,
+  "plays": 125701,
+  "hours": 8546.6,
   "artists": 702,
   "albums": 1533,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Something About You",
+   "artist": "Boston",
+   "album": "Boston",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e028c1fadcc997a65384f34d694",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
+   "url": "https://open.spotify.com/track/1KxNmUInjFsoDFrLaTtpLZ",
+   "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
+   "played_at": "2026-11-28T16:39:28.889Z"
+  },
+  {
+   "name": "The One",
+   "artist": "The Warning",
+   "album": "Queen of the Murder Scene",
+   "year": 2018,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e0871bbaad013df7b7e56c2a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
+   "url": "https://open.spotify.com/track/62w3LeX5YDzqztqQK2Wel5",
+   "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
+   "played_at": "2026-11-28T16:35:40.413Z"
+  },
+  {
+   "name": "American Woman - 2024 Remaster",
+   "artist": "The Guess Who",
+   "album": "American Woman (2024 Remaster)",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e0266997bea96acd48cb2ed15e6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27366997bea96acd48cb2ed15e6",
+   "url": "https://open.spotify.com/track/4GoldMP2p0yYNSsvHasZgo",
+   "album_url": "https://open.spotify.com/album/3AHpOJBIj8eUBbEUmTxsGQ",
+   "played_at": "2026-11-28T16:31:21.512Z"
+  },
+  {
+   "name": "Aqualung",
+   "artist": "Jethro Tull",
+   "album": "Aqualung (Special Edition)",
+   "year": 1971,
+   "image": "https://i.scdn.co/image/ab67616d00001e028bc3269ba09264dcf9a5b924",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738bc3269ba09264dcf9a5b924",
+   "url": "https://open.spotify.com/track/5UuikgHTxSRFRnC0zXx10i",
+   "album_url": "https://open.spotify.com/album/0NGM3Ftwjw0dLNpAowmz3x",
+   "played_at": "2026-11-28T16:26:12.503Z"
+  },
+  {
+   "name": "Good Traveler",
+   "artist": "Saving Escape",
+   "album": "Good Traveler",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e024b786fec5eb9124b289cc587",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734b786fec5eb9124b289cc587",
+   "url": "https://open.spotify.com/track/13Xm7eVN59gjVTUaIN3O59",
+   "album_url": "https://open.spotify.com/album/68yAqNSfaFPL1ZkcJhsTgG",
+   "played_at": "2026-11-28T16:19:35.694Z"
+  },
+  {
+   "name": "I'd Do Anything For Love (But I Won't Do That) - Single Edit",
+   "artist": "Meat Loaf",
+   "album": "Bat Out Of Hell II: Back Into Hell",
+   "year": 1993,
+   "image": "https://i.scdn.co/image/ab67616d00001e02577bafd70c666aac2e72f69d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273577bafd70c666aac2e72f69d",
+   "url": "https://open.spotify.com/track/391CwgcBxvUHmEKda2b5In",
+   "album_url": "https://open.spotify.com/album/2frbTcZJoMRuAbeXpuOx0Z",
+   "played_at": "2026-11-28T16:14:31.119Z"
+  },
   {
    "name": "Fast Car",
    "artist": "Tracy Chapman",
@@ -471,78 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0AcgKF7kbSoCkh3n7vlHwK",
    "album_url": "https://open.spotify.com/album/3Us57CjssWnHjTUIXBuIeH",
    "played_at": "2026-11-27T18:53:26.201Z"
-  },
-  {
-   "name": "Never",
-   "artist": "Heart",
-   "album": "Heart",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e02aac099da610b063763c63117",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273aac099da610b063763c63117",
-   "url": "https://open.spotify.com/track/4yEMyaB6PGBpQvac2yD9wZ",
-   "album_url": "https://open.spotify.com/album/0zM8rTVzPoT7SD4ZMds430",
-   "played_at": "2026-11-27T18:48:45.036Z"
-  },
-  {
-   "name": "ERROR",
-   "artist": "The Warning",
-   "album": "ERROR",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e0209fe21cd518d989e0c31224d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
-   "url": "https://open.spotify.com/track/5On0z2PZjPf5x7eB2afLEf",
-   "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-   "played_at": "2026-11-27T18:44:37.954Z"
-  },
-  {
-   "name": "Opposites Attract",
-   "artist": "Paula Abdul",
-   "album": "Forever Your Girl",
-   "year": 1988,
-   "image": "https://i.scdn.co/image/ab67616d00001e02cb3cea7439a97660b3aedb8c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273cb3cea7439a97660b3aedb8c",
-   "url": "https://open.spotify.com/track/7z38bideBRvGAgjXe2SECm",
-   "album_url": "https://open.spotify.com/album/7zduRJgS6v79QmNUhKGozu",
-   "played_at": "2026-11-27T18:40:39.941Z"
-  },
-  {
-   "name": "Whole Lotta Love - Live",
-   "artist": "Jimmy Page, The Black Crowes",
-   "album": "Live at the Greek",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fa6e624fbe4dbca748770195",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fa6e624fbe4dbca748770195",
-   "url": "https://open.spotify.com/track/1NpILLKnL2kQYwb6bCtiPe",
-   "album_url": "https://open.spotify.com/album/27DJov9N9ian0RrcMO1Iak",
-   "played_at": "2026-11-27T18:36:14.001Z"
-  },
-  {
-   "name": "Band On The Run - 2010 Remaster",
-   "artist": "Paul McCartney, Wings",
-   "album": "Band On The Run",
-   "year": 1973,
-   "image": "https://i.scdn.co/image/ab67616d00001e02be7a3a1e2d663eea2918e5a3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273be7a3a1e2d663eea2918e5a3",
-   "url": "https://open.spotify.com/track/1H4idkmruFoJBg1DvUv2tY",
-   "album_url": "https://open.spotify.com/album/257oomaawruFknt5wYCPDh",
-   "played_at": "2026-11-27T18:30:22.968Z"
-  },
-  {
-   "name": "Crazy",
-   "artist": "Aerosmith",
-   "album": "Get A Grip",
-   "year": 1993,
-   "image": "https://i.scdn.co/image/ab67616d00001e0291b246743456e285a20a46ed",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27391b246743456e285a20a46ed",
-   "url": "https://open.spotify.com/track/3QxKpdTB8ZSFn8MGeCCpsQ",
-   "album_url": "https://open.spotify.com/album/180jTzor4W2MQ9HW5h5Fh4",
-   "played_at": "2026-11-27T18:25:09.322Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10744,
+   "plays": 10745,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -596,7 +596,7 @@ window.LISTENING = {
   },
   {
    "name": "Saving Escape",
-   "plays": 1688,
+   "plays": 1689,
    "url": "https://open.spotify.com/artist/2VfhnjHV7e3M499VPa1w71",
    "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13"
   }
@@ -622,7 +622,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
    "url": "https://open.spotify.com/track/3byoK5Yi2YT9Gcc4xS8qKE",
    "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-   "plays": 1908
+   "plays": 1909
   },
   {
    "name": "Back In Black",
@@ -677,7 +677,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
    "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
    "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-   "plays": 1113
+   "plays": 1114
   },
   {
    "name": "Leroy",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28807,
+   "plays": 28810,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -938,7 +938,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
      "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
      "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-     "plays": 1113
+     "plays": 1114
     },
     {
      "name": "Barracuda",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9784,
+   "plays": 9785,
    "covers": [
     {
      "name": "Amazing",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15848,
+   "plays": 15849,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1325,7 +1325,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
      "url": "https://open.spotify.com/track/3byoK5Yi2YT9Gcc4xS8qKE",
      "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-     "plays": 1908
+     "plays": 1909
     },
     {
      "name": "Rhyme or Reason",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18767,
+   "plays": 18768,
    "covers": [
     {
      "name": "ERROR",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Why JD Vance’s 2028 Light Is Dimming, with Trey Walker",
+   "show": "The Powers That Be: Daily",
+   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
+   "release_date": "2026-11-28",
+   "duration_ms": 2007170,
+   "image": "https://i.scdn.co/image/ab67656300005f1f8d397fd06840b314b7bf6a7a",
+   "first_seen": "2026-11-28T14:10:02Z",
+   "progress_ms": 803598,
+   "last_seen": "2026-11-28T16:40:03Z",
+   "url": "https://open.spotify.com/episode/5jhxX89rhfAmbbu1DEylWA",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
+  },
+  {
    "name": "180. Rings of Power is COPYING Peter Jackson : Rings of Power – Season 3, Episode 5",
    "show": "Exploring Tolkien",
    "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
@@ -1516,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-11-28T15:10:02Z",
    "url": "https://open.spotify.com/episode/32RIYPf0fwV95eckXt9Fyj",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "Why JD Vance’s 2028 Light Is Dimming, with Trey Walker",
-   "show": "The Powers That Be: Daily",
-   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
-   "release_date": "2026-11-28",
-   "duration_ms": 2007170,
-   "image": "https://i.scdn.co/image/ab67656300005f1f8d397fd06840b314b7bf6a7a",
-   "first_seen": "2026-11-28T14:10:02Z",
-   "progress_ms": 481839,
-   "last_seen": "2026-11-28T14:10:02Z",
-   "url": "https://open.spotify.com/episode/5jhxX89rhfAmbbu1DEylWA",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
   },
   {
    "name": "#2114 - The Marlon Humphrey Situation Is CRAZY! | Part 2",
