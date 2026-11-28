@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-28T16:40:09Z",
- "synced": "2026-11-28T16:40:02Z",
+ "generated": "2026-11-28T17:10:06Z",
+ "synced": "2026-11-28T17:10:01Z",
  "totals": {
-  "plays": 125701,
-  "hours": 8546.6,
+  "plays": 125702,
+  "hours": 8546.7,
   "artists": 702,
   "albums": 1533,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "The Rising",
+   "artist": "Nancy Wilson",
+   "album": "You and Me",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e024ae88005fe5fd668a790ecd9",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734ae88005fe5fd668a790ecd9",
+   "url": "https://open.spotify.com/track/4tO5HLhqVekDZW1Vei8YP0",
+   "album_url": "https://open.spotify.com/album/6MJVXfxXFzYp9kvSaPtEsY",
+   "played_at": "2026-11-28T16:44:40.787Z"
+  },
   {
    "name": "Something About You",
    "artist": "Boston",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4IRHwIZHzlHT1FQpRa5RdE",
    "album_url": "https://open.spotify.com/album/5WupqgR68HfuHt3BMJtgun",
    "played_at": "2026-11-27T18:56:39.576Z"
-  },
-  {
-   "name": "Dirty Diana - 2012 Remaster",
-   "artist": "Michael Jackson",
-   "album": "Bad (Remastered)",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e02eb2087dcd1eb61f833bdedff",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273eb2087dcd1eb61f833bdedff",
-   "url": "https://open.spotify.com/track/0AcgKF7kbSoCkh3n7vlHwK",
-   "album_url": "https://open.spotify.com/album/3Us57CjssWnHjTUIXBuIeH",
-   "played_at": "2026-11-27T18:53:26.201Z"
   }
  ],
  "top_artists": [
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18768,
+   "plays": 18769,
    "covers": [
     {
      "name": "ERROR",
