@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-28T13:40:09Z",
- "synced": "2026-11-28T13:40:02Z",
+ "generated": "2026-11-28T14:10:08Z",
+ "synced": "2026-11-28T14:10:02Z",
  "totals": {
   "plays": 125687,
   "hours": 8545.6,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Why JD Vance’s 2028 Light Is Dimming, with Trey Walker",
+   "show": "The Powers That Be: Daily",
+   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
+   "release_date": "2026-11-28",
+   "duration_ms": 2007170,
+   "image": "https://i.scdn.co/image/ab67656300005f1f8d397fd06840b314b7bf6a7a",
+   "first_seen": "2026-11-28T14:10:02Z",
+   "progress_ms": 481839,
+   "last_seen": "2026-11-28T14:10:02Z",
+   "url": "https://open.spotify.com/episode/5jhxX89rhfAmbbu1DEylWA",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
+  },
+  {
    "name": "180. Rings of Power is COPYING Peter Jackson : Rings of Power – Season 3, Episode 5",
    "show": "Exploring Tolkien",
    "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-11-26T20:40:02Z",
    "url": "https://open.spotify.com/episode/0xdVIlPAszhVXRjkdDZmbv",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "Yakov Smirnoff on the HARSH Reality of Growing Up in the Soviet Union",
-   "show": "Adam Carolla Show",
-   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
-   "release_date": "2026-11-26",
-   "duration_ms": 6343079,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
-   "first_seen": "2026-11-26T14:10:02Z",
-   "progress_ms": 6420506,
-   "last_seen": "2026-11-26T16:40:03Z",
-   "url": "https://open.spotify.com/episode/0kRD8v7htKlDwbYMXXuEqf",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   }
  ],
  "top_shows": [
