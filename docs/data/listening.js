@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-28T14:10:08Z",
- "synced": "2026-11-28T14:10:02Z",
+ "generated": "2026-11-28T14:40:06Z",
+ "synced": "2026-11-28T14:40:01Z",
  "totals": {
   "plays": 125687,
   "hours": 8545.6,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Zelensky: Being friends with Putin is like being friends with Hitler",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-11-27",
+   "duration_ms": 2854060,
+   "image": "https://i.scdn.co/image/ab67656300005f1fa9672581c9f4b7bd823ea13b",
+   "first_seen": "2026-11-28T14:40:02Z",
+   "progress_ms": 1441438,
+   "last_seen": "2026-11-28T14:40:02Z",
+   "url": "https://open.spotify.com/episode/32RIYPf0fwV95eckXt9Fyj",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
    "name": "Why JD Vance’s 2028 Light Is Dimming, with Trey Walker",
    "show": "The Powers That Be: Daily",
    "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-11-27T05:40:02Z",
    "url": "https://open.spotify.com/episode/25DQbnfGVs1dc63btt3MXP",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
-  },
-  {
-   "name": "Russia losing 'unsustainable' 93 soldiers every hour",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-11-26",
-   "duration_ms": 2998360,
-   "image": "https://i.scdn.co/image/ab67656300005f1fca4446712774d99fdcdac07e",
-   "first_seen": "2026-11-26T20:10:02Z",
-   "progress_ms": 1260471,
-   "last_seen": "2026-11-26T20:40:02Z",
-   "url": "https://open.spotify.com/episode/0xdVIlPAszhVXRjkdDZmbv",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   }
  ],
  "top_shows": [
