@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-29T16:40:08Z",
- "synced": "2026-11-29T16:40:01Z",
+ "generated": "2026-11-29T18:10:07Z",
+ "synced": "2026-11-29T18:10:01Z",
  "totals": {
   "plays": 125704,
   "hours": 8546.8,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Huang Out, Huang Back In",
+   "show": "Getting Hammered®",
+   "show_uri": "spotify:show:53vma6orvxtnzLmO5P8yLQ",
+   "release_date": "2026-11-25",
+   "duration_ms": 3571577,
+   "image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8",
+   "first_seen": "2026-11-25T13:40:02Z",
+   "progress_ms": 3541543,
+   "last_seen": "2026-11-29T18:10:02Z",
+   "url": "https://open.spotify.com/episode/4ZOJ9NMxjAAqHSUbwR9Lpt",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8"
+  },
+  {
+   "name": "Grab Your Pager for the Apocalypse Field Party",
+   "show": "Getting Hammered®",
+   "show_uri": "spotify:show:53vma6orvxtnzLmO5P8yLQ",
+   "release_date": "2026-11-18",
+   "duration_ms": 3743172,
+   "image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8",
+   "first_seen": "2026-11-29T04:10:02Z",
+   "progress_ms": 3743172,
+   "last_seen": "2026-11-29T18:10:02Z",
+   "url": "https://open.spotify.com/episode/0Q9P9pwepzh2xqhxKcIT7a",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8"
+  },
+  {
    "name": "In Moscow's Shadows 273: When A Kleptocracy Starts Eating Its Own",
    "show": "In Moscow's Shadows",
    "show_uri": "spotify:show:1NKCazxYstY6o8vhpGQSjF",
@@ -1503,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-11-29T16:40:02Z",
    "url": "https://open.spotify.com/episode/2BFk99EHaGKmoCyvZMdIFv",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c"
-  },
-  {
-   "name": "Grab Your Pager for the Apocalypse Field Party",
-   "show": "Getting Hammered®",
-   "show_uri": "spotify:show:53vma6orvxtnzLmO5P8yLQ",
-   "release_date": "2026-11-18",
-   "duration_ms": 3743172,
-   "image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8",
-   "first_seen": "2026-11-29T04:10:02Z",
-   "progress_ms": 3664892,
-   "last_seen": "2026-11-29T15:40:02Z",
-   "url": "https://open.spotify.com/episode/0Q9P9pwepzh2xqhxKcIT7a",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8"
   },
   {
    "name": "Are You Ready For Self-Driving Cars?",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-11-28T03:40:03Z",
    "url": "https://open.spotify.com/episode/0oJpcp8C1WKbtyZrf3KZAS",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
-  },
-  {
-   "name": "American History Under Attack? | Happy Hour with Brian Kilmeade",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-11-27",
-   "duration_ms": 1013098,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe79be43ebdfcd42b4453b0e3",
-   "first_seen": "2026-11-27T22:40:02Z",
-   "progress_ms": 982344,
-   "last_seen": "2026-11-27T22:40:02Z",
-   "url": "https://open.spotify.com/episode/5kcJR7B1o4269D6c4RV9tc",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
   }
  ],
  "top_shows": [
