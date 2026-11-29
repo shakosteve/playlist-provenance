@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-29T23:10:06Z",
- "synced": "2026-11-29T23:10:01Z",
+ "generated": "2026-11-29T23:40:08Z",
+ "synced": "2026-11-29T23:40:01Z",
  "totals": {
-  "plays": 125722,
+  "plays": 125723,
   "hours": 8548.1,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Little Martha",
+   "artist": "Allman Brothers Band",
+   "album": "Eat A Peach",
+   "year": 1972,
+   "image": "https://i.scdn.co/image/ab67616d00001e024bc9f9e91d7562e4b08493f5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734bc9f9e91d7562e4b08493f5",
+   "url": "https://open.spotify.com/track/2WPLFvAldG0GG6Ad3Xa0TO",
+   "album_url": "https://open.spotify.com/album/6D9I7GZsqc3pwDg3DFrtjs",
+   "played_at": "2026-11-29T23:11:12.141Z"
+  },
   {
    "name": "Thrill",
    "artist": "BAND-MAID",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6XcoiOYiNbIxzpt8WRxq8Z",
    "album_url": "https://open.spotify.com/album/6hh5ax5BomINXGoi4q7FDP",
    "played_at": "2026-11-27T21:34:48.041Z"
-  },
-  {
-   "name": "Kickstart My Heart",
-   "artist": "Mötley Crüe",
-   "album": "Dr. Feelgood",
-   "year": 1989,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fc30908354ee3be55dc6feb2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fc30908354ee3be55dc6feb2",
-   "url": "https://open.spotify.com/track/4Yqy0GpeDEXLibWJCZyQew",
-   "album_url": "https://open.spotify.com/album/4MDYr65P5RQb6VHt80T3o8",
-   "played_at": "2026-11-27T21:19:55.302Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28811,
+   "plays": 28812,
    "covers": [
     {
      "name": "More Than a Feeling",
