@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-29T01:10:07Z",
- "synced": "2026-11-29T01:10:02Z",
+ "generated": "2026-11-29T01:40:08Z",
+ "synced": "2026-11-29T01:40:02Z",
  "totals": {
   "plays": 125704,
   "hours": 8546.8,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": " The Changing Face of America",
+   "show": "Amanpour",
+   "show_uri": "spotify:show:3sLR8M7JchYmhWuf8QtlyO",
+   "release_date": "2026-11-28",
+   "duration_ms": 2227690,
+   "image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6",
+   "first_seen": "2026-11-29T00:10:02Z",
+   "progress_ms": 1531144,
+   "last_seen": "2026-11-29T01:40:03Z",
+   "url": "https://open.spotify.com/episode/0by7BTnErZi100yaD0lTAg",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6"
+  },
+  {
+   "name": "Are You Ready For Self-Driving Cars?",
+   "show": "The Middle with Jeremy Hobson",
+   "show_uri": "spotify:show:5l5B4IoLnVHnFMLmGSar2f",
+   "release_date": "2026-11-26",
+   "duration_ms": 2991566,
+   "image": "https://i.scdn.co/image/ab67656300005f1fdd5be3c6418d0bb6b6a909d2",
+   "first_seen": "2026-11-29T01:40:02Z",
+   "progress_ms": 1390552,
+   "last_seen": "2026-11-29T01:40:02Z",
+   "url": "https://open.spotify.com/episode/1QdYIzzLJDpqJ93gY36KOz",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
+  },
+  {
    "name": "Putin’s Yalta 2.0 Fantasy",
    "show": "The Powers That Be: Daily",
    "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
@@ -1503,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-11-29T01:10:02Z",
    "url": "https://open.spotify.com/episode/2zXknSfKMlS9a7yUb0QdrM",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
-  },
-  {
-   "name": " The Changing Face of America",
-   "show": "Amanpour",
-   "show_uri": "spotify:show:3sLR8M7JchYmhWuf8QtlyO",
-   "release_date": "2026-11-28",
-   "duration_ms": 2227690,
-   "image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6",
-   "first_seen": "2026-11-29T00:10:02Z",
-   "progress_ms": 1530863,
-   "last_seen": "2026-11-29T00:10:02Z",
-   "url": "https://open.spotify.com/episode/0by7BTnErZi100yaD0lTAg",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6"
   },
   {
    "name": "Rings of Power Season 3: Episodes 5 & 6 - WHOSE FAULT IS IT?",
@@ -1632,19 +1645,6 @@ window.LISTENING = {
    "progress_ms": 3210320,
    "last_seen": "2026-11-27T16:40:02Z",
    "url": "https://open.spotify.com/episode/3rC5ffsoS9qp7Nk0Q68CX4",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
-  },
-  {
-   "name": "Isabella Weber's Vision for an Affordability Agenda",
-   "show": "Odd Lots",
-   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
-   "release_date": "2026-11-27",
-   "duration_ms": 2823000,
-   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
-   "first_seen": "2026-11-27T14:40:02Z",
-   "progress_ms": 667630,
-   "last_seen": "2026-11-27T16:40:02Z",
-   "url": "https://open.spotify.com/episode/2T4uQ6juP0heoMHwdBd7Gh",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
   }
  ],
