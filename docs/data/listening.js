@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-29T22:40:08Z",
- "synced": "2026-11-29T22:40:01Z",
+ "generated": "2026-11-29T23:10:06Z",
+ "synced": "2026-11-29T23:10:01Z",
  "totals": {
-  "plays": 125719,
-  "hours": 8547.9,
+  "plays": 125722,
+  "hours": 8548.1,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Thrill",
+   "artist": "BAND-MAID",
+   "album": "New Beginning",
+   "year": 2015,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c9d078b963bf1205f26eb90b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c9d078b963bf1205f26eb90b",
+   "url": "https://open.spotify.com/track/7wBVGv4ZncSobd8fCu0WM1",
+   "album_url": "https://open.spotify.com/album/3fGJG29oqHwWqqyV5UGUQa",
+   "played_at": "2026-11-29T23:09:03.939Z"
+  },
+  {
+   "name": "Fly To The Angels",
+   "artist": "Slaughter",
+   "album": "Mass Slaughter: The Best Of Slaughter",
+   "year": 1995,
+   "image": "https://i.scdn.co/image/ab67616d00001e0240b90f1a11cfc3f4ec22610f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27340b90f1a11cfc3f4ec22610f",
+   "url": "https://open.spotify.com/track/1KkKFxAOb4kDpWH8IeLa7A",
+   "album_url": "https://open.spotify.com/album/3eefJebHQxT81kCOMr41l4",
+   "played_at": "2026-11-29T23:04:57.495Z"
+  },
+  {
+   "name": "Glitch",
+   "artist": "Freeze the Fall",
+   "album": "Glitch",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e02309c17ed3cfd2645414d755d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273309c17ed3cfd2645414d755d",
+   "url": "https://open.spotify.com/track/7nVvFUMdzAzxok6QO4I6B5",
+   "album_url": "https://open.spotify.com/album/4Uinxyppo7XgR1VyMYxMSV",
+   "played_at": "2026-11-29T22:42:26.150Z"
+  },
   {
    "name": "Umai",
    "artist": "Shireen",
@@ -504,39 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4Yqy0GpeDEXLibWJCZyQew",
    "album_url": "https://open.spotify.com/album/4MDYr65P5RQb6VHt80T3o8",
    "played_at": "2026-11-27T21:19:55.302Z"
-  },
-  {
-   "name": "Owner of a Lonely Heart",
-   "artist": "Yes",
-   "album": "90125 (Deluxe Version)",
-   "year": 1983,
-   "image": "https://i.scdn.co/image/ab67616d00001e022527c93491d39fe7e95b95ac",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732527c93491d39fe7e95b95ac",
-   "url": "https://open.spotify.com/track/0GTK6TesV108Jj5D3MHsYb",
-   "album_url": "https://open.spotify.com/album/6nNlTIiFd3J06W0rJiiwlz",
-   "played_at": "2026-11-27T21:15:12.157Z"
-  },
-  {
-   "name": "Light My Fire",
-   "artist": "The Doors",
-   "album": "The Doors",
-   "year": 1967,
-   "image": "https://i.scdn.co/image/ab67616d00001e0200d037dd3dfb578da4692088",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27300d037dd3dfb578da4692088",
-   "url": "https://open.spotify.com/track/5uvosCdMlFdTXhoazkTI5R",
-   "album_url": "https://open.spotify.com/album/1jWmEhn3ggaL6isoyLfwBn",
-   "played_at": "2026-11-27T21:10:43.173Z"
-  },
-  {
-   "name": "Fortunate Son",
-   "artist": "Creedence Clearwater Revival",
-   "album": "Willy And The Poor Boys (Expanded Edition)",
-   "year": 1969,
-   "image": "https://i.scdn.co/image/ab67616d00001e029f39192f9f8ca1c90847b3e5",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2739f39192f9f8ca1c90847b3e5",
-   "url": "https://open.spotify.com/track/4BP3uh0hFLFRb5cjsgLqDh",
-   "album_url": "https://open.spotify.com/album/31q47gQszFt0CddSyMksgO",
-   "played_at": "2026-11-27T21:03:32.935Z"
   }
  ],
  "top_artists": [
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9786,
+   "plays": 9787,
    "covers": [
     {
      "name": "Amazing",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15852,
+   "plays": 15853,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18775,
+   "plays": 18776,
    "covers": [
     {
      "name": "ERROR",
