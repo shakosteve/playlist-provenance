@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-29T21:40:07Z",
- "synced": "2026-11-29T21:40:01Z",
+ "generated": "2026-11-29T22:40:08Z",
+ "synced": "2026-11-29T22:40:01Z",
  "totals": {
-  "plays": 125717,
-  "hours": 8547.7,
+  "plays": 125719,
+  "hours": 8547.9,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Umai",
+   "artist": "Shireen",
+   "album": "Matriarch",
+   "year": 2017,
+   "image": "https://i.scdn.co/image/ab67616d00001e022855aaa0eefc3e6586a46d5f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732855aaa0eefc3e6586a46d5f",
+   "url": "https://open.spotify.com/track/3C821qtpWKmA0acEYMjXLQ",
+   "album_url": "https://open.spotify.com/album/4ENwBjtTvOOWfl0hrbVAyD",
+   "played_at": "2026-11-29T22:39:05.064Z"
+  },
   {
    "name": "Qué Más Quieres",
    "artist": "The Warning",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4BP3uh0hFLFRb5cjsgLqDh",
    "album_url": "https://open.spotify.com/album/31q47gQszFt0CddSyMksgO",
    "played_at": "2026-11-27T21:03:32.935Z"
-  },
-  {
-   "name": "Nobody's Fault but Mine - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Presence (Remaster)",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e0227f6c518a8e36d45b5e7d95e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27327f6c518a8e36d45b5e7d95e",
-   "url": "https://open.spotify.com/track/6unmtLYQ2LQ1Cg4IdAiU9g",
-   "album_url": "https://open.spotify.com/album/3uhD8hNpb0m3iIZ18RHH5u",
-   "played_at": "2026-11-27T21:01:11.629Z"
   }
  ],
  "top_artists": [
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15850,
+   "plays": 15852,
    "covers": [
     {
      "name": "XXI Century Blood",
