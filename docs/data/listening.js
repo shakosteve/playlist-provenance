@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-29T18:10:07Z",
- "synced": "2026-11-29T18:10:01Z",
+ "generated": "2026-11-29T19:10:07Z",
+ "synced": "2026-11-29T19:10:02Z",
  "totals": {
   "plays": 125704,
   "hours": 8546.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "In Moscow's Shadows 273: When A Kleptocracy Starts Eating Its Own",
+   "show": "In Moscow's Shadows",
+   "show_uri": "spotify:show:1NKCazxYstY6o8vhpGQSjF",
+   "release_date": "2026-11-29",
+   "duration_ms": 3138591,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c",
+   "first_seen": "2026-11-29T16:10:02Z",
+   "progress_ms": 3108031,
+   "last_seen": "2026-11-29T19:10:03Z",
+   "url": "https://open.spotify.com/episode/2BFk99EHaGKmoCyvZMdIFv",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c"
+  },
+  {
    "name": "Huang Out, Huang Back In",
    "show": "Getting Hammered®",
    "show_uri": "spotify:show:53vma6orvxtnzLmO5P8yLQ",
@@ -1516,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-11-29T18:10:02Z",
    "url": "https://open.spotify.com/episode/0Q9P9pwepzh2xqhxKcIT7a",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8"
-  },
-  {
-   "name": "In Moscow's Shadows 273: When A Kleptocracy Starts Eating Its Own",
-   "show": "In Moscow's Shadows",
-   "show_uri": "spotify:show:1NKCazxYstY6o8vhpGQSjF",
-   "release_date": "2026-11-29",
-   "duration_ms": 3138591,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c",
-   "first_seen": "2026-11-29T16:10:02Z",
-   "progress_ms": 2885452,
-   "last_seen": "2026-11-29T16:40:02Z",
-   "url": "https://open.spotify.com/episode/2BFk99EHaGKmoCyvZMdIFv",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c"
   },
   {
    "name": "Are You Ready For Self-Driving Cars?",
