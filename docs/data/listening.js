@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-29T03:40:07Z",
- "synced": "2026-11-29T03:40:01Z",
+ "generated": "2026-11-29T04:10:08Z",
+ "synced": "2026-11-29T04:10:01Z",
  "totals": {
   "plays": 125704,
   "hours": 8546.8,
@@ -1499,10 +1499,23 @@ window.LISTENING = {
    "duration_ms": 2991566,
    "image": "https://i.scdn.co/image/ab67656300005f1fdd5be3c6418d0bb6b6a909d2",
    "first_seen": "2026-11-29T01:40:02Z",
-   "progress_ms": 2806686,
-   "last_seen": "2026-11-29T02:10:02Z",
+   "progress_ms": 2823503,
+   "last_seen": "2026-11-29T04:10:03Z",
    "url": "https://open.spotify.com/episode/1QdYIzzLJDpqJ93gY36KOz",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
+  },
+  {
+   "name": "Grab Your Pager for the Apocalypse Field Party",
+   "show": "Getting Hammered®",
+   "show_uri": "spotify:show:53vma6orvxtnzLmO5P8yLQ",
+   "release_date": "2026-11-18",
+   "duration_ms": 3743172,
+   "image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8",
+   "first_seen": "2026-11-29T04:10:02Z",
+   "progress_ms": 71839,
+   "last_seen": "2026-11-29T04:10:02Z",
+   "url": "https://open.spotify.com/episode/0Q9P9pwepzh2xqhxKcIT7a",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8"
   },
   {
    "name": " The Changing Face of America",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-11-27T17:40:02Z",
    "url": "https://open.spotify.com/episode/5roAlqOhiYhMEixH17lrHX",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f3d63c8a3f5c8f7b8b0c1443b"
-  },
-  {
-   "name": "Marc Levinson on How UPS Created Modern Logistics",
-   "show": "Odd Lots",
-   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
-   "release_date": "2026-11-26",
-   "duration_ms": 2990001,
-   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
-   "first_seen": "2026-11-27T13:10:02Z",
-   "progress_ms": 3210320,
-   "last_seen": "2026-11-27T16:40:02Z",
-   "url": "https://open.spotify.com/episode/3rC5ffsoS9qp7Nk0Q68CX4",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
   }
  ],
  "top_shows": [
