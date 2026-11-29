@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-28T23:40:11Z",
- "synced": "2026-11-28T23:40:02Z",
+ "generated": "2026-11-29T00:10:09Z",
+ "synced": "2026-11-29T00:10:01Z",
  "totals": {
   "plays": 125704,
   "hours": 8546.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": " The Changing Face of America",
+   "show": "Amanpour",
+   "show_uri": "spotify:show:3sLR8M7JchYmhWuf8QtlyO",
+   "release_date": "2026-11-28",
+   "duration_ms": 2227690,
+   "image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6",
+   "first_seen": "2026-11-29T00:10:02Z",
+   "progress_ms": 1530863,
+   "last_seen": "2026-11-29T00:10:02Z",
+   "url": "https://open.spotify.com/episode/0by7BTnErZi100yaD0lTAg",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6"
+  },
+  {
    "name": "Rings of Power Season 3: Episodes 5 & 6 - WHOSE FAULT IS IT?",
    "show": "An Unexpected Podcast: Talkin' Tolkien",
    "show_uri": "spotify:show:6FPTndfWLnXeXsc64HGGa5",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-11-27T15:40:02Z",
    "url": "https://open.spotify.com/episode/6bfX7hW7hioCKw6FeGws41",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "The Detonation of Bomb Chemicals in Iowa",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-11-25",
-   "duration_ms": 3241142,
-   "image": "https://i.scdn.co/image/ab67656300005f1fb7a0b1a52e935c303a3995d0",
-   "first_seen": "2026-11-27T03:40:02Z",
-   "progress_ms": 3190667,
-   "last_seen": "2026-11-27T13:10:02Z",
-   "url": "https://open.spotify.com/episode/0oGHTz5t5KecgXJiyxvpVy",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
   }
  ],
  "top_shows": [
