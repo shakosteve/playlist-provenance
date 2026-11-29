@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-29T01:40:08Z",
- "synced": "2026-11-29T01:40:02Z",
+ "generated": "2026-11-29T02:10:08Z",
+ "synced": "2026-11-29T02:10:01Z",
  "totals": {
   "plays": 125704,
   "hours": 8546.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Are You Ready For Self-Driving Cars?",
+   "show": "The Middle with Jeremy Hobson",
+   "show_uri": "spotify:show:5l5B4IoLnVHnFMLmGSar2f",
+   "release_date": "2026-11-26",
+   "duration_ms": 2991566,
+   "image": "https://i.scdn.co/image/ab67656300005f1fdd5be3c6418d0bb6b6a909d2",
+   "first_seen": "2026-11-29T01:40:02Z",
+   "progress_ms": 2806686,
+   "last_seen": "2026-11-29T02:10:02Z",
+   "url": "https://open.spotify.com/episode/1QdYIzzLJDpqJ93gY36KOz",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
+  },
+  {
    "name": " The Changing Face of America",
    "show": "Amanpour",
    "show_uri": "spotify:show:3sLR8M7JchYmhWuf8QtlyO",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-11-29T01:40:03Z",
    "url": "https://open.spotify.com/episode/0by7BTnErZi100yaD0lTAg",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6"
-  },
-  {
-   "name": "Are You Ready For Self-Driving Cars?",
-   "show": "The Middle with Jeremy Hobson",
-   "show_uri": "spotify:show:5l5B4IoLnVHnFMLmGSar2f",
-   "release_date": "2026-11-26",
-   "duration_ms": 2991566,
-   "image": "https://i.scdn.co/image/ab67656300005f1fdd5be3c6418d0bb6b6a909d2",
-   "first_seen": "2026-11-29T01:40:02Z",
-   "progress_ms": 1390552,
-   "last_seen": "2026-11-29T01:40:02Z",
-   "url": "https://open.spotify.com/episode/1QdYIzzLJDpqJ93gY36KOz",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
   },
   {
    "name": "Putin’s Yalta 2.0 Fantasy",
