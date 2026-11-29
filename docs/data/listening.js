@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-29T20:40:06Z",
- "synced": "2026-11-29T20:40:01Z",
+ "generated": "2026-11-29T21:10:07Z",
+ "synced": "2026-11-29T21:10:01Z",
  "totals": {
-  "plays": 125709,
-  "hours": 8547.2,
+  "plays": 125715,
+  "hours": 8547.6,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "End of You",
+   "artist": "Poppy, Amy Lee, Courtney LaPlante",
+   "album": "End of You",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e02460c53e36b10048efc49e76c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273460c53e36b10048efc49e76c",
+   "url": "https://open.spotify.com/track/0PsFsv5xUyX06ZhIEtFkeA",
+   "album_url": "https://open.spotify.com/album/7heJiiZpgQXmqVIoz2Fra1",
+   "played_at": "2026-11-29T21:08:51.568Z"
+  },
+  {
+   "name": "Shattered Heart",
+   "artist": "The Warning",
+   "album": "XXI Century Blood",
+   "year": 2017,
+   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
+   "url": "https://open.spotify.com/track/1AASMBle7o3xOuFYciTgIj",
+   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
+   "played_at": "2026-11-29T20:59:22.168Z"
+  },
+  {
+   "name": "Shoot to Thrill",
+   "artist": "AC/DC",
+   "album": "Back In Black",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
+   "url": "https://open.spotify.com/track/0C80GCp0mMuBzLf3EAXqxv",
+   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
+   "played_at": "2026-11-29T20:54:09.421Z"
+  },
+  {
+   "name": "Burnout",
+   "artist": "The Warning",
+   "album": "Burnout",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e029c02073e690dee5c4b07b047",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2739c02073e690dee5c4b07b047",
+   "url": "https://open.spotify.com/track/3m1XjVSdOzGGedI15JgsMa",
+   "album_url": "https://open.spotify.com/album/5Bjbfx9AELAXq13zH6CsV0",
+   "played_at": "2026-11-29T20:48:50.836Z"
+  },
+  {
+   "name": "White Rabbit",
+   "artist": "Jefferson Airplane",
+   "album": "Surrealistic Pillow",
+   "year": 1967,
+   "image": "https://i.scdn.co/image/ab67616d00001e026a74089537c2dbd548c4a95e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736a74089537c2dbd548c4a95e",
+   "url": "https://open.spotify.com/track/4vpeKl0vMGdAXpZiQB2Dtd",
+   "album_url": "https://open.spotify.com/album/6lPb7Eoon6QPbscWbMsk6a",
+   "played_at": "2026-11-29T20:45:25.240Z"
+  },
+  {
+   "name": "The Next Time I Fall (with Amy Grant)",
+   "artist": "Peter Cetera, Amy Grant",
+   "album": "Solitude / Solitaire",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e029cd3665c5518c19b9ba36676",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2739cd3665c5518c19b9ba36676",
+   "url": "https://open.spotify.com/track/7zSDDsIlks515d0tZGM64x",
+   "album_url": "https://open.spotify.com/album/1O2sEdKLsSHROEyYgUQmnb",
+   "played_at": "2026-11-29T20:42:54.130Z"
+  },
   {
    "name": "Jailbreak",
    "artist": "AC/DC",
@@ -471,84 +537,18 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5XeT9fYCeg1jYithrEni7v",
    "album_url": "https://open.spotify.com/album/033cvSPAuSU5ArRfIgQSDU",
    "played_at": "2026-11-27T20:43:08.310Z"
-  },
-  {
-   "name": "Jet Airliner - Live",
-   "artist": "Steve Miller Band",
-   "album": "Live! Breaking Ground August 3, 1977",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02bb8183e59cd224aa51e51b0f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273bb8183e59cd224aa51e51b0f",
-   "url": "https://open.spotify.com/track/6aCk36AO37oOz6lY5KGBpv",
-   "album_url": "https://open.spotify.com/album/1GYpibjfj4EFsTsTI1DDjh",
-   "played_at": "2026-11-27T20:10:47.155Z"
-  },
-  {
-   "name": "Holy Diver",
-   "artist": "Dio",
-   "album": "Holy Diver",
-   "year": 1983,
-   "image": "https://i.scdn.co/image/ab67616d00001e022457ab409ae106f8ae1dff89",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732457ab409ae106f8ae1dff89",
-   "url": "https://open.spotify.com/track/57fqmDaokbxZ3TaB0jp39q",
-   "album_url": "https://open.spotify.com/album/2ivNJLSx8Rbvnsvcn01Yt3",
-   "played_at": "2026-11-27T20:05:31.196Z"
-  },
-  {
-   "name": "A Beautiful Life",
-   "artist": "Dorothy",
-   "album": "Gifts From The Holy Ghost",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e021aa1b81fbee5a40d6fb4c8c2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa1b81fbee5a40d6fb4c8c2",
-   "url": "https://open.spotify.com/track/7jabc4dRHaNUBl7SDE881N",
-   "album_url": "https://open.spotify.com/album/258YZ2TUzI1SJBU626eYFc",
-   "played_at": "2026-11-27T19:56:44.220Z"
-  },
-  {
-   "name": "Linger - Remastered 2026",
-   "artist": "The Cranberries",
-   "album": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)",
-   "year": 1993,
-   "image": "https://i.scdn.co/image/ab67616d00001e02753dbf92830094154a21b193",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273753dbf92830094154a21b193",
-   "url": "https://open.spotify.com/track/1WYrTfvKjQYaYfVziGG1ET",
-   "album_url": "https://open.spotify.com/album/4xIcI1EC3MoCNZWkhMjShN",
-   "played_at": "2026-11-27T19:49:18.211Z"
-  },
-  {
-   "name": "Just a Gigolo / I Ain't Got Nobody - 45 Version",
-   "artist": "David Lee Roth",
-   "album": "Just a Gigolo/I Ain't Got Nobody (45 Version) / Just a Gigolo/I Ain't Got Nobody [Remix]",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e021015021b32117f9df269539c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731015021b32117f9df269539c",
-   "url": "https://open.spotify.com/track/0QcIphdyZIVgFvW7ijEiPX",
-   "album_url": "https://open.spotify.com/album/46LRDmqWRZ3kiPcZ1LuvSc",
-   "played_at": "2026-11-27T19:44:42.931Z"
-  },
-  {
-   "name": "Ugh",
-   "artist": "The Warning",
-   "album": "Queen of the Murder Scene",
-   "year": 2018,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e0871bbaad013df7b7e56c2a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
-   "url": "https://open.spotify.com/track/6LZj44LIoPChkWVxqjobso",
-   "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-   "played_at": "2026-11-27T19:40:21.822Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10745,
+   "plays": 10747,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
   {
    "name": "AC/DC",
-   "plays": 4006,
+   "plays": 4007,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -611,7 +611,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
    "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
    "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "plays": 3503
+   "plays": 3504
   },
   {
    "name": "Dust to Dust",
@@ -633,7 +633,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
    "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
    "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "plays": 1585
+   "plays": 1586
   },
   {
    "name": "Material Girl",
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7097,
+   "plays": 7098,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -877,7 +877,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2736a74089537c2dbd548c4a95e",
      "url": "https://open.spotify.com/track/4vpeKl0vMGdAXpZiQB2Dtd",
      "album_url": "https://open.spotify.com/album/6lPb7Eoon6QPbscWbMsk6a",
-     "plays": 420
+     "plays": 421
     },
     {
      "name": "My Generation - Mono Version",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33066,
+   "plays": 33068,
    "covers": [
     {
      "name": "Back In Black",
@@ -1032,7 +1032,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
      "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
      "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-     "plays": 1585
+     "plays": 1586
     },
     {
      "name": "Rocket - Remastered 2017",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15849,
+   "plays": 15850,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1314,7 +1314,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
      "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
      "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-     "plays": 3503
+     "plays": 3504
     },
     {
      "name": "Dust to Dust",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18772,
+   "plays": 18774,
    "covers": [
     {
      "name": "ERROR",
