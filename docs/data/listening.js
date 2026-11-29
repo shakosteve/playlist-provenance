@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-29T21:10:07Z",
- "synced": "2026-11-29T21:10:01Z",
+ "generated": "2026-11-29T21:40:07Z",
+ "synced": "2026-11-29T21:40:01Z",
  "totals": {
-  "plays": 125715,
-  "hours": 8547.6,
+  "plays": 125717,
+  "hours": 8547.7,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Qué Más Quieres",
+   "artist": "The Warning",
+   "album": "Hell You Call A Dream / Qué Más Quieres",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e021de072325338eb79a68f30f5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731de072325338eb79a68f30f5",
+   "url": "https://open.spotify.com/track/41hP8Zj09hdeQywGGIcXxA",
+   "album_url": "https://open.spotify.com/album/0tkvYVQovNWfCE5tf1Viir",
+   "played_at": "2026-11-29T21:15:02.656Z"
+  },
+  {
+   "name": "Ohio",
+   "artist": "Crosby, Stills, Nash & Young",
+   "album": "So Far",
+   "year": 1974,
+   "image": "https://i.scdn.co/image/ab67616d00001e026ae632b15daa8ac05ed90f28",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736ae632b15daa8ac05ed90f28",
+   "url": "https://open.spotify.com/track/0ToHhkK4qtwEyKOxhQpMbJ",
+   "album_url": "https://open.spotify.com/album/5C1NUv7hNWS6n0GBtLetKM",
+   "played_at": "2026-11-29T21:11:55.841Z"
+  },
   {
    "name": "End of You",
    "artist": "Poppy, Amy Lee, Courtney LaPlante",
@@ -515,34 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6unmtLYQ2LQ1Cg4IdAiU9g",
    "album_url": "https://open.spotify.com/album/3uhD8hNpb0m3iIZ18RHH5u",
    "played_at": "2026-11-27T21:01:11.629Z"
-  },
-  {
-   "name": "Automatic Sun - Live from Auditorio Nacional, CDMX",
-   "artist": "The Warning",
-   "album": "Qué Más Quieres / Sharks / Automatic Sun (Live from Auditorio Nacional, CDMX)",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e6d30343fb059f0b62c38fb3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e6d30343fb059f0b62c38fb3",
-   "url": "https://open.spotify.com/track/52Rhi563GFryRxSuxdBtyy",
-   "album_url": "https://open.spotify.com/album/4YKEYnqb55Gw4g8uMHMKSo",
-   "played_at": "2026-11-27T20:54:43.120Z"
-  },
-  {
-   "name": "Bed of Nails",
-   "artist": "Alice Cooper",
-   "album": "Trash",
-   "year": 1989,
-   "image": "https://i.scdn.co/image/ab67616d00001e0234b292a289c635532da02671",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27334b292a289c635532da02671",
-   "url": "https://open.spotify.com/track/5XeT9fYCeg1jYithrEni7v",
-   "album_url": "https://open.spotify.com/album/033cvSPAuSU5ArRfIgQSDU",
-   "played_at": "2026-11-27T20:43:08.310Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10747,
+   "plays": 10748,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28810,
+   "plays": 28811,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18774,
+   "plays": 18775,
    "covers": [
     {
      "name": "ERROR",
