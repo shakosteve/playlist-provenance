@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-29T04:10:08Z",
- "synced": "2026-11-29T04:10:01Z",
+ "generated": "2026-11-29T05:40:06Z",
+ "synced": "2026-11-29T05:40:02Z",
  "totals": {
   "plays": 125704,
   "hours": 8546.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Grab Your Pager for the Apocalypse Field Party",
+   "show": "Getting Hammered®",
+   "show_uri": "spotify:show:53vma6orvxtnzLmO5P8yLQ",
+   "release_date": "2026-11-18",
+   "duration_ms": 3743172,
+   "image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8",
+   "first_seen": "2026-11-29T04:10:02Z",
+   "progress_ms": 530125,
+   "last_seen": "2026-11-29T05:40:02Z",
+   "url": "https://open.spotify.com/episode/0Q9P9pwepzh2xqhxKcIT7a",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8"
+  },
+  {
    "name": "Are You Ready For Self-Driving Cars?",
    "show": "The Middle with Jeremy Hobson",
    "show_uri": "spotify:show:5l5B4IoLnVHnFMLmGSar2f",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-11-29T04:10:03Z",
    "url": "https://open.spotify.com/episode/1QdYIzzLJDpqJ93gY36KOz",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
-  },
-  {
-   "name": "Grab Your Pager for the Apocalypse Field Party",
-   "show": "Getting Hammered®",
-   "show_uri": "spotify:show:53vma6orvxtnzLmO5P8yLQ",
-   "release_date": "2026-11-18",
-   "duration_ms": 3743172,
-   "image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8",
-   "first_seen": "2026-11-29T04:10:02Z",
-   "progress_ms": 71839,
-   "last_seen": "2026-11-29T04:10:02Z",
-   "url": "https://open.spotify.com/episode/0Q9P9pwepzh2xqhxKcIT7a",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8"
   },
   {
    "name": " The Changing Face of America",
