@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-29T00:10:09Z",
- "synced": "2026-11-29T00:10:01Z",
+ "generated": "2026-11-29T01:10:07Z",
+ "synced": "2026-11-29T01:10:02Z",
  "totals": {
   "plays": 125704,
   "hours": 8546.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Putin’s Yalta 2.0 Fantasy",
+   "show": "The Powers That Be: Daily",
+   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
+   "release_date": "2026-11-25",
+   "duration_ms": 1167882,
+   "image": "https://i.scdn.co/image/ab67656300005f1f36f39d45bf295cbf58d41331",
+   "first_seen": "2026-11-29T01:10:02Z",
+   "progress_ms": 1167882,
+   "last_seen": "2026-11-29T01:10:02Z",
+   "url": "https://open.spotify.com/episode/2zXknSfKMlS9a7yUb0QdrM",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
+  },
+  {
    "name": " The Changing Face of America",
    "show": "Amanpour",
    "show_uri": "spotify:show:3sLR8M7JchYmhWuf8QtlyO",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-11-27T16:40:02Z",
    "url": "https://open.spotify.com/episode/2T4uQ6juP0heoMHwdBd7Gh",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
-  },
-  {
-   "name": "A Coming Democratic Push for Medicare for All",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-11-26",
-   "duration_ms": 1879458,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2026-11-27T15:10:02Z",
-   "progress_ms": 1879458,
-   "last_seen": "2026-11-27T15:40:02Z",
-   "url": "https://open.spotify.com/episode/6bfX7hW7hioCKw6FeGws41",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   }
  ],
  "top_shows": [
