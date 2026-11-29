@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-29T19:10:07Z",
- "synced": "2026-11-29T19:10:02Z",
+ "generated": "2026-11-29T20:40:06Z",
+ "synced": "2026-11-29T20:40:01Z",
  "totals": {
-  "plays": 125704,
-  "hours": 8546.8,
+  "plays": 125709,
+  "hours": 8547.2,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Jailbreak",
+   "artist": "AC/DC",
+   "album": "'74 Jailbreak",
+   "year": 1984,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b3e1f355a5c8a2ad3b1aae48",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b3e1f355a5c8a2ad3b1aae48",
+   "url": "https://open.spotify.com/track/5UKeFkVeUfvP6S43I8s9mt",
+   "album_url": "https://open.spotify.com/album/7kkopGL8qBX9KNQu88tH2y",
+   "played_at": "2026-11-29T20:39:07.455Z"
+  },
+  {
+   "name": "Magic Carpet Ride",
+   "artist": "Steppenwolf",
+   "album": "The Second",
+   "year": 1968,
+   "image": "https://i.scdn.co/image/ab67616d00001e02626d1849afa1bc27a8743dfe",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273626d1849afa1bc27a8743dfe",
+   "url": "https://open.spotify.com/track/4c4jJJoaiY21t2TyRZgdWS",
+   "album_url": "https://open.spotify.com/album/2Y5GORWYwVAZ8msuEuh5FN",
+   "played_at": "2026-11-29T20:34:26.026Z"
+  },
+  {
+   "name": "So Easy (To Fall In Love)",
+   "artist": "Olivia Dean",
+   "album": "The Art of Loving",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2739a336bfb6d40bbd90a507417",
+   "url": "https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397",
+   "album_url": "https://open.spotify.com/album/0l8zYqoUeBYg47Gmevq9HZ",
+   "played_at": "2026-11-29T20:29:52.936Z"
+  },
+  {
+   "name": "Love In An Elevator - Single Version",
+   "artist": "Aerosmith",
+   "album": "Big Ones",
+   "year": 1994,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d5fdfcb083cb825348505a93",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fdfcb083cb825348505a93",
+   "url": "https://open.spotify.com/track/1l6DV8qhmCdgOKLSAFzPOe",
+   "album_url": "https://open.spotify.com/album/2uT123xlHuqvz14JR0KQSs",
+   "played_at": "2026-11-29T20:27:03.410Z"
+  },
+  {
+   "name": "Want Ya",
+   "artist": "The Rumours",
+   "album": "Want Ya",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e0265d468ea8dd8e6cc7ff76afe",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27365d468ea8dd8e6cc7ff76afe",
+   "url": "https://open.spotify.com/track/7eW6bHr98JJ2oy49XD8CDn",
+   "album_url": "https://open.spotify.com/album/6yiC6ufrAdO5uh4X2U7d2q",
+   "played_at": "2026-11-29T20:21:41.113Z"
+  },
   {
    "name": "Run Away With Me",
    "artist": "Carly Rae Jepsen",
@@ -482,61 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6LZj44LIoPChkWVxqjobso",
    "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
    "played_at": "2026-11-27T19:40:21.822Z"
-  },
-  {
-   "name": "It's a Long Way to the Top (If You Wanna Rock 'N' Roll)",
-   "artist": "AC/DC",
-   "album": "High Voltage",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e028c7f355d649e0a3cfcf6fc39",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c7f355d649e0a3cfcf6fc39",
-   "url": "https://open.spotify.com/track/7nemcVsXVFZF01iqpIIo2Y",
-   "album_url": "https://open.spotify.com/album/19AUoKWRAaQYrggVvdQnqq",
-   "played_at": "2026-11-27T19:35:59.114Z"
-  },
-  {
-   "name": "Shooting Star - 2015 Remaster",
-   "artist": "Bad Company",
-   "album": "Straight Shooter (Remastered)",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e47e0a32972df08dd91ef674",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e47e0a32972df08dd91ef674",
-   "url": "https://open.spotify.com/track/642U3n2uOkip6RIbLcUCwp",
-   "album_url": "https://open.spotify.com/album/7357FQavIXJYY4p1VYQd1Z",
-   "played_at": "2026-11-27T19:24:51.053Z"
-  },
-  {
-   "name": "Keep Your Hands to Yourself",
-   "artist": "The Georgia Satellites",
-   "album": "Georgia Satellites",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e026c63e782b91ba2fe04f40fe6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736c63e782b91ba2fe04f40fe6",
-   "url": "https://open.spotify.com/track/5tORtBzHUAnNrIw5Ql3kHZ",
-   "album_url": "https://open.spotify.com/album/0obHqsEpkaCWGWGjxcdXel",
-   "played_at": "2026-11-27T19:12:53.678Z"
-  },
-  {
-   "name": "Good Times Bad Times - 1993 Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Led Zeppelin",
-   "year": 1969,
-   "image": "https://i.scdn.co/image/ab67616d00001e026f2f499c1df1f210c9b34b32",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736f2f499c1df1f210c9b34b32",
-   "url": "https://open.spotify.com/track/0QwZfbw26QeUoIy82Z2jYp",
-   "album_url": "https://open.spotify.com/album/3ycjBixZf7S3WpC5WZhhUK",
-   "played_at": "2026-11-27T19:09:28.106Z"
-  },
-  {
-   "name": "Solsbury Hill",
-   "artist": "Peter Gabriel",
-   "album": "Peter Gabriel 1: Car (Remastered Version)",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e0258f54aa9cab1beffa7b806c1",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27358f54aa9cab1beffa7b806c1",
-   "url": "https://open.spotify.com/track/1CM1wOqD2AIjt2MWd31LV2",
-   "album_url": "https://open.spotify.com/album/4jd6oC0It60c1J3GpXCv6M",
-   "played_at": "2026-11-27T19:05:15.917Z"
   }
  ],
  "top_artists": [
@@ -548,13 +548,13 @@ window.LISTENING = {
   },
   {
    "name": "AC/DC",
-   "plays": 4005,
+   "plays": 4006,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
   {
    "name": "Aerosmith",
-   "plays": 2607,
+   "plays": 2608,
    "url": "https://open.spotify.com/artist/7Ey4PD4MYsKc5I2dolUwbH",
    "image": "https://i.scdn.co/image/ab67616d00001e02587b26d49596162397b29ec8"
   },
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7096,
+   "plays": 7097,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33065,
+   "plays": 33066,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9785,
+   "plays": 9786,
    "covers": [
     {
      "name": "Amazing",
@@ -1148,7 +1148,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fdfcb083cb825348505a93",
      "url": "https://open.spotify.com/track/5fMwvrqujbQjUxcNPcYrUF",
      "album_url": "https://open.spotify.com/album/2uT123xlHuqvz14JR0KQSs",
-     "plays": 501
+     "plays": 502
     },
     {
      "name": "Uncle Tom's Cabin",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18770,
+   "plays": 18772,
    "covers": [
     {
      "name": "ERROR",
