@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-29T15:40:06Z",
- "synced": "2026-11-29T15:40:01Z",
+ "generated": "2026-11-29T16:10:08Z",
+ "synced": "2026-11-29T16:10:01Z",
  "totals": {
   "plays": 125704,
   "hours": 8546.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "In Moscow's Shadows 273: When A Kleptocracy Starts Eating Its Own",
+   "show": "In Moscow's Shadows",
+   "show_uri": "spotify:show:1NKCazxYstY6o8vhpGQSjF",
+   "release_date": "2026-11-29",
+   "duration_ms": 3138591,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c",
+   "first_seen": "2026-11-29T16:10:02Z",
+   "progress_ms": 1085401,
+   "last_seen": "2026-11-29T16:10:02Z",
+   "url": "https://open.spotify.com/episode/2BFk99EHaGKmoCyvZMdIFv",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c"
+  },
+  {
    "name": "Grab Your Pager for the Apocalypse Field Party",
    "show": "Getting Hammered®",
    "show_uri": "spotify:show:53vma6orvxtnzLmO5P8yLQ",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-11-27T22:40:02Z",
    "url": "https://open.spotify.com/episode/5kcJR7B1o4269D6c4RV9tc",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "Left in the lurch: Spain’s general election",
-   "show": "Economist Podcasts",
-   "show_uri": "spotify:show:2ZFDmgDS2Z6xccP51s1zFQ",
-   "release_date": "2026-11-26",
-   "duration_ms": 1051010,
-   "image": "https://i.scdn.co/image/ab67656300005f1f87ec8e63c663647ac12d6301",
-   "first_seen": "2026-11-26T13:40:02Z",
-   "progress_ms": 90110,
-   "last_seen": "2026-11-27T17:40:02Z",
-   "url": "https://open.spotify.com/episode/5roAlqOhiYhMEixH17lrHX",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f3d63c8a3f5c8f7b8b0c1443b"
   }
  ],
  "top_shows": [
