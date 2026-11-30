@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-30T14:40:08Z",
- "synced": "2026-11-30T14:40:01Z",
+ "generated": "2026-11-30T15:10:08Z",
+ "synced": "2026-11-30T15:10:01Z",
  "totals": {
-  "plays": 125733,
-  "hours": 8548.8,
+  "plays": 125739,
+  "hours": 8549.3,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "La Grange - 2019 Remaster",
+   "artist": "ZZ Top",
+   "album": "Goin' 50",
+   "year": 2019,
+   "image": "https://i.scdn.co/image/ab67616d00001e0266f8b13d81aa47dc66a51c58",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27366f8b13d81aa47dc66a51c58",
+   "url": "https://open.spotify.com/track/1MVqP6dzp0EZ2T4TpAxWnS",
+   "album_url": "https://open.spotify.com/album/3iCffsNF6mYOY87PWhhqcp",
+   "played_at": "2026-11-30T15:05:11.381Z"
+  },
+  {
+   "name": "Crazy On You",
+   "artist": "Heart",
+   "album": "Dreamboat Annie",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e028e8c08ca2feb999bb84f05e6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738e8c08ca2feb999bb84f05e6",
+   "url": "https://open.spotify.com/track/5zH710lFSLtkHbMkslLDjR",
+   "album_url": "https://open.spotify.com/album/2N0AgtWbCmVoNUl2GN1opH",
+   "played_at": "2026-11-30T15:01:18.285Z"
+  },
+  {
+   "name": "Whole Lotta Rosie",
+   "artist": "AC/DC",
+   "album": "Let There Be Rock",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ff9064748ad3e70d76a55c66",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff9064748ad3e70d76a55c66",
+   "url": "https://open.spotify.com/track/4wYq5wugZDzQiMZQYG4wVB",
+   "album_url": "https://open.spotify.com/album/3JwFNl80WWeXPiKEjIFbqa",
+   "played_at": "2026-11-30T14:56:24.277Z"
+  },
+  {
+   "name": "Every Little Thing She Does Is Magic",
+   "artist": "The Police",
+   "album": "Ghost In The Machine (Remastered 2003)",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b7879980ef2ea7ac1cc29316",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b7879980ef2ea7ac1cc29316",
+   "url": "https://open.spotify.com/track/44aTAUBF0g6sMkMNE8I5kd",
+   "album_url": "https://open.spotify.com/album/5jkwdY6jS1Hzi8epr6HW7h",
+   "played_at": "2026-11-30T14:50:59.173Z"
+  },
+  {
+   "name": "Limelight",
+   "artist": "Rush",
+   "album": "Moving Pictures (2011 Remaster)",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e0272833c1ae3343cbfb4617073",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27372833c1ae3343cbfb4617073",
+   "url": "https://open.spotify.com/track/0K6yUnIKNsFtfIpTgGtcHm",
+   "album_url": "https://open.spotify.com/album/2xg7iIKoSqaDNpDbJnyCjY",
+   "played_at": "2026-11-30T14:46:38.218Z"
+  },
+  {
+   "name": "Time for Me to Fly",
+   "artist": "REO Speedwagon",
+   "album": "You Can Tune a Piano, But You Can't Tuna Fish",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e0240c8a6ff21a1d52575185f38",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27340c8a6ff21a1d52575185f38",
+   "url": "https://open.spotify.com/track/0cO7JEo8deKuQMWpDyjenY",
+   "album_url": "https://open.spotify.com/album/3w0BIqN0uMoOT2l2ppKuXx",
+   "played_at": "2026-11-30T14:42:17.772Z"
+  },
   {
    "name": "Don't Stop Believin' (2022 Remaster)",
    "artist": "Journey",
@@ -471,72 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1ogO2Wj9qEMMjo7UDejvsh",
    "album_url": "https://open.spotify.com/album/552joC0kVpcbJm7LFLqGDm",
    "played_at": "2026-11-28T15:21:15.086Z"
-  },
-  {
-   "name": "Fly Like An Eagle",
-   "artist": "Steve Miller Band",
-   "album": "Fly Like An Eagle",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e022fc23e78e87d793054bba090",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732fc23e78e87d793054bba090",
-   "url": "https://open.spotify.com/track/3e0FzZjTXOUtiJGSClOBrI",
-   "album_url": "https://open.spotify.com/album/0fjJOLqG3v7vXRYhz2wxPC",
-   "played_at": "2026-11-28T15:16:37.333Z"
-  },
-  {
-   "name": "Take It Easy - 2013 Remaster",
-   "artist": "Eagles",
-   "album": "Eagles (2013 Remaster)",
-   "year": 1972,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c13acd642ba9f6f5f127aa1b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c13acd642ba9f6f5f127aa1b",
-   "url": "https://open.spotify.com/track/4yugZvBYaoREkJKtbG08Qr",
-   "album_url": "https://open.spotify.com/album/51B7LbLWgYLKBVSpkan8Z7",
-   "played_at": "2026-11-28T15:11:54.176Z"
-  },
-  {
-   "name": "True Colors",
-   "artist": "Cyndi Lauper",
-   "album": "True Colors",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e02edbbd1e4dde99597ce850c54",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273edbbd1e4dde99597ce850c54",
-   "url": "https://open.spotify.com/track/2A6yzRGMgSQCUapR2ptm6A",
-   "album_url": "https://open.spotify.com/album/31TRqoVBTQi0lzlPLtvINn",
-   "played_at": "2026-11-28T15:08:22.060Z"
-  },
-  {
-   "name": "Turning Back the Time",
-   "artist": "Foreigner",
-   "album": "Turning Back the Time",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e026d2fda7a23fa14e019a60b46",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736d2fda7a23fa14e019a60b46",
-   "url": "https://open.spotify.com/track/0OULlj9KLRXrQCIpF6Y2MB",
-   "album_url": "https://open.spotify.com/album/0OJ57wFQe0A7cGS1RrHyVv",
-   "played_at": "2026-11-28T12:34:53.334Z"
-  },
-  {
-   "name": "The Grand Illusion",
-   "artist": "Styx",
-   "album": "The Grand Illusion",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e0288f0f719259b0dec23a7c367",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27388f0f719259b0dec23a7c367",
-   "url": "https://open.spotify.com/track/0FFdCFGfmtqVaHTBYXybkx",
-   "album_url": "https://open.spotify.com/album/6MFIBPVrZjHjP0pPkVF3IU",
-   "played_at": "2026-11-28T12:30:59.236Z"
-  },
-  {
-   "name": "50 Ways to Leave Your Lover",
-   "artist": "Paul Simon",
-   "album": "Still Crazy After All These Years",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f081c7a1a21fb8f983a9d3cb",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f081c7a1a21fb8f983a9d3cb",
-   "url": "https://open.spotify.com/track/6Qb7gtV6Q4MnUjSbkFcopl",
-   "album_url": "https://open.spotify.com/album/4A366gjTrYQwmRtkTezF2W",
-   "played_at": "2026-11-28T12:26:21.598Z"
   }
  ],
  "top_artists": [
@@ -548,7 +548,7 @@ window.LISTENING = {
   },
   {
    "name": "AC/DC",
-   "plays": 4008,
+   "plays": 4009,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -584,7 +584,7 @@ window.LISTENING = {
   },
   {
    "name": "Heart",
-   "plays": 1937,
+   "plays": 1938,
    "url": "https://open.spotify.com/artist/34jw2BbxjoYalTp8cJFCPv",
    "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28813,
+   "plays": 28816,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -971,7 +971,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2738e8c08ca2feb999bb84f05e6",
      "url": "https://open.spotify.com/track/5zH710lFSLtkHbMkslLDjR",
      "album_url": "https://open.spotify.com/album/2N0AgtWbCmVoNUl2GN1opH",
-     "plays": 710
+     "plays": 711
     },
     {
      "name": "Stairway to Heaven - Remaster",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33073,
+   "plays": 33075,
    "covers": [
     {
      "name": "Back In Black",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15853,
+   "plays": 15854,
    "covers": [
     {
      "name": "XXI Century Blood",
