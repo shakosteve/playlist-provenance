@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-30T01:10:08Z",
- "synced": "2026-11-30T01:10:02Z",
+ "generated": "2026-11-30T01:40:07Z",
+ "synced": "2026-11-30T01:40:01Z",
  "totals": {
   "plays": 125724,
   "hours": 8548.3,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Rings of Power Season 3: Episodes 7 & 8 - SOLO RANT & LORE DIVE",
+   "show": "An Unexpected Podcast: Talkin' Tolkien",
+   "show_uri": "spotify:show:6FPTndfWLnXeXsc64HGGa5",
+   "release_date": "2026-11-29",
+   "duration_ms": 4418324,
+   "image": "https://i.scdn.co/image/ab67656300005f1f8d654213f635bb3e70fe4f14",
+   "first_seen": "2026-11-30T00:40:02Z",
+   "progress_ms": 3935084,
+   "last_seen": "2026-11-30T01:40:02Z",
+   "url": "https://open.spotify.com/episode/4kxZ9wFyZ3PDkAGJNmf3wk",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f886dd25a83ead6abeffe92b0"
+  },
+  {
    "name": "Can the West Make Amends for Slavery Without Paying Reparations? [Archive]",
    "show": "Intelligence Squared",
    "show_uri": "spotify:show:7gnNY9Fy8QSRbjXZ00A9jW",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-11-30T01:10:03Z",
    "url": "https://open.spotify.com/episode/37VDgsPrdvmeO7txKU5exp",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f4b328600f6be4cce175cc6b9"
-  },
-  {
-   "name": "Rings of Power Season 3: Episodes 7 & 8 - SOLO RANT & LORE DIVE",
-   "show": "An Unexpected Podcast: Talkin' Tolkien",
-   "show_uri": "spotify:show:6FPTndfWLnXeXsc64HGGa5",
-   "release_date": "2026-11-29",
-   "duration_ms": 4418324,
-   "image": "https://i.scdn.co/image/ab67656300005f1f8d654213f635bb3e70fe4f14",
-   "first_seen": "2026-11-30T00:40:02Z",
-   "progress_ms": 2135225,
-   "last_seen": "2026-11-30T01:10:02Z",
-   "url": "https://open.spotify.com/episode/4kxZ9wFyZ3PDkAGJNmf3wk",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f886dd25a83ead6abeffe92b0"
   },
   {
    "name": "In Moscow's Shadows 273: When A Kleptocracy Starts Eating Its Own",
