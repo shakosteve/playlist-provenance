@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-30T13:10:07Z",
- "synced": "2026-11-30T13:10:01Z",
+ "generated": "2026-11-30T14:10:07Z",
+ "synced": "2026-11-30T14:10:02Z",
  "totals": {
-  "plays": 125724,
+  "plays": 125725,
   "hours": 8548.3,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Pain on a Chain",
+   "artist": "Speed of Light",
+   "album": "Pain on a Chain",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e02bd490c93ab6b22836881027a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273bd490c93ab6b22836881027a",
+   "url": "https://open.spotify.com/track/2J3Om9weznMixCXGaM9lCm",
+   "album_url": "https://open.spotify.com/album/665P8jG1v3RyOv0qK9Zidu",
+   "played_at": "2026-11-30T14:07:08.369Z"
+  },
   {
    "name": "Kashmir",
    "artist": "Lez Zeppelin",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3eJyXwiYepWvEDKABhm7lL",
    "album_url": "https://open.spotify.com/album/019nA7vSKz0dD5yRKYRpbM",
    "played_at": "2026-11-27T21:42:01.166Z"
-  },
-  {
-   "name": "Fly By Night",
-   "artist": "Rush",
-   "album": "Fly By Night",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e0211079bb97e1f95d1a917ce0b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27311079bb97e1f95d1a917ce0b",
-   "url": "https://open.spotify.com/track/54TaGh2JKs1pO9daXNXI5q",
-   "album_url": "https://open.spotify.com/album/3ZtICWkqezf0bBTUwY1Khe",
-   "played_at": "2026-11-27T21:38:10.660Z"
   }
  ],
  "top_artists": [
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18776,
+   "plays": 18777,
    "covers": [
     {
      "name": "ERROR",
