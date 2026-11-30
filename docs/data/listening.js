@@ -1,15 +1,103 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-30T14:10:07Z",
- "synced": "2026-11-30T14:10:02Z",
+ "generated": "2026-11-30T14:40:08Z",
+ "synced": "2026-11-30T14:40:01Z",
  "totals": {
-  "plays": 125725,
-  "hours": 8548.3,
+  "plays": 125733,
+  "hours": 8548.8,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Don't Stop Believin' (2022 Remaster)",
+   "artist": "Journey",
+   "album": "Escape (2022 Remaster)",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e0223290120a609a65e14cfe018",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27323290120a609a65e14cfe018",
+   "url": "https://open.spotify.com/track/5RKQ5NdjSh2QzD4MaunT91",
+   "album_url": "https://open.spotify.com/album/4guAwaniEAEQSW0NCpo4gm",
+   "played_at": "2026-11-30T14:38:35.885Z"
+  },
+  {
+   "name": "You Shook Me All Night Long",
+   "artist": "AC/DC",
+   "album": "Back In Black",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
+   "url": "https://open.spotify.com/track/2SiXAy7TuUkycRVbbWDEpo",
+   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
+   "played_at": "2026-11-30T14:34:25.875Z"
+  },
+  {
+   "name": "2120 South Michigan Avenue - Long Version",
+   "artist": "The Rolling Stones",
+   "album": "12 X 5",
+   "year": 1964,
+   "image": "https://i.scdn.co/image/ab67616d00001e029d6ee4590d050ec9563daa92",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2739d6ee4590d050ec9563daa92",
+   "url": "https://open.spotify.com/track/4KoBKbnRh4BywqvY5VPkts",
+   "album_url": "https://open.spotify.com/album/2Hnje5QVKaPVNuGJ5yHC7Z",
+   "played_at": "2026-11-30T14:30:54.953Z"
+  },
+  {
+   "name": "Barracuda",
+   "artist": "Heart",
+   "album": "Little Queen",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
+   "url": "https://open.spotify.com/track/4KfSdst7rW39C0sfhArdrz",
+   "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
+   "played_at": "2026-11-30T14:27:16.076Z"
+  },
+  {
+   "name": "Shake Me",
+   "artist": "Cinderella",
+   "album": "Night Songs",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e028e591199defaa8a0fcfca286",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738e591199defaa8a0fcfca286",
+   "url": "https://open.spotify.com/track/1Qjpl8Kav6rrO92ZuG0OK8",
+   "album_url": "https://open.spotify.com/album/6Af1uU7Di8q9oHyXpgvrmY",
+   "played_at": "2026-11-30T14:22:54.186Z"
+  },
+  {
+   "name": "Graceland",
+   "artist": "Paul Simon",
+   "album": "Graceland (25th Anniversary Deluxe Edition)",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e5855edffddef46b7feff49b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e5855edffddef46b7feff49b",
+   "url": "https://open.spotify.com/track/51KKQAgYFoJHgVIuJWHdHb",
+   "album_url": "https://open.spotify.com/album/6WgGWYw6XXQyLTsWt7tXky",
+   "played_at": "2026-11-30T14:19:11.172Z"
+  },
+  {
+   "name": "Jack & Diane",
+   "artist": "John Mellencamp",
+   "album": "American Fool",
+   "year": 1982,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b1945b44ce8868740f132f8e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b1945b44ce8868740f132f8e",
+   "url": "https://open.spotify.com/track/43btz2xjMKpcmjkuRsvxyg",
+   "album_url": "https://open.spotify.com/album/4gouGcdQn9OvjX42xnWrF0",
+   "played_at": "2026-11-30T14:14:19.484Z"
+  },
+  {
+   "name": "Ain't No Rest for the Wicked",
+   "artist": "Cage The Elephant",
+   "album": "Cage The Elephant (Expanded Edition)",
+   "year": 2009,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e4800c920780ac18d4ab6730",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e4800c920780ac18d4ab6730",
+   "url": "https://open.spotify.com/track/3Pzh926pXggbMe2ZpXyMV7",
+   "album_url": "https://open.spotify.com/album/7H814Cg8HV0qpoMheYbhNn",
+   "played_at": "2026-11-30T14:10:04.374Z"
+  },
   {
    "name": "Pain on a Chain",
    "artist": "Speed of Light",
@@ -449,94 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6Qb7gtV6Q4MnUjSbkFcopl",
    "album_url": "https://open.spotify.com/album/4A366gjTrYQwmRtkTezF2W",
    "played_at": "2026-11-28T12:26:21.598Z"
-  },
-  {
-   "name": "Fast Car",
-   "artist": "Luke Combs",
-   "album": "Gettin' Old",
-   "year": 2023,
-   "image": "https://i.scdn.co/image/ab67616d00001e024f279906df8721c0534c0245",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734f279906df8721c0534c0245",
-   "url": "https://open.spotify.com/track/1Lo0QY9cvc8sUB2vnIOxDT",
-   "album_url": "https://open.spotify.com/album/5Uly85dJHHDfHQCsyUQ8gw",
-   "played_at": "2026-11-28T12:22:42.538Z"
-  },
-  {
-   "name": "3AM",
-   "artist": "Matchbox Twenty",
-   "album": "Yourself or Someone Like You",
-   "year": 1996,
-   "image": "https://i.scdn.co/image/ab67616d00001e0211585490475c991f8c83bca7",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27311585490475c991f8c83bca7",
-   "url": "https://open.spotify.com/track/5vYA1mW9g2Coh1HUFUSmlb",
-   "album_url": "https://open.spotify.com/album/4vUXTcKz7tXxrNl84meN6i",
-   "played_at": "2026-11-28T12:18:16.736Z"
-  },
-  {
-   "name": "Legendary",
-   "artist": "Bon Jovi",
-   "album": "Legendary",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e02609d2eccae6c68757f77d376",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273609d2eccae6c68757f77d376",
-   "url": "https://open.spotify.com/track/0NJKX45ZZnGWyDcEnoH7C5",
-   "album_url": "https://open.spotify.com/album/4Qp0INJYYCPCOnUpOREZnb",
-   "played_at": "2026-11-28T12:14:30.287Z"
-  },
-  {
-   "name": "Smooth (feat. Rob Thomas)",
-   "artist": "Santana, Rob Thomas",
-   "album": "Supernatural (Remastered)",
-   "year": 1999,
-   "image": "https://i.scdn.co/image/ab67616d00001e0247eb3ea5a92904c19e102e54",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27347eb3ea5a92904c19e102e54",
-   "url": "https://open.spotify.com/track/0n2SEXB2qoRQg171q7XqeW",
-   "album_url": "https://open.spotify.com/album/10aiDpdFGyfCFEcqpx6XTq",
-   "played_at": "2026-11-27T22:01:10.271Z"
-  },
-  {
-   "name": "The Tide Is High - Remastered 2001",
-   "artist": "Blondie",
-   "album": "Greatest Hits",
-   "year": 2002,
-   "image": "https://i.scdn.co/image/ab67616d00001e022847f04f9de392e290b5a0be",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732847f04f9de392e290b5a0be",
-   "url": "https://open.spotify.com/track/6UYVDYeTRGYULthAwMIpYB",
-   "album_url": "https://open.spotify.com/album/4pIYJsJ8GkYWM1rvqy45ug",
-   "played_at": "2026-11-27T21:56:14.763Z"
-  },
-  {
-   "name": "Baker Street",
-   "artist": "Gerry Rafferty",
-   "album": "City to City",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e02dc60cf9a010f86354e6735dd",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273dc60cf9a010f86354e6735dd",
-   "url": "https://open.spotify.com/track/5gOd6zDC8vhlYjqbQdJVWP",
-   "album_url": "https://open.spotify.com/album/35yZZTWeSrszSKjRlFETwf",
-   "played_at": "2026-11-27T21:51:30.280Z"
-  },
-  {
-   "name": "Cherry Pie",
-   "artist": "Warrant",
-   "album": "Cherry Pie",
-   "year": 1990,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ca00891c544ffcab44bf7a34",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ca00891c544ffcab44bf7a34",
-   "url": "https://open.spotify.com/track/7LygtNjQ65PSdzVjUnHXQb",
-   "album_url": "https://open.spotify.com/album/4LgsHyufRmmcB1HIqTES19",
-   "played_at": "2026-11-27T21:45:22.685Z"
-  },
-  {
-   "name": "If I Had a Heart",
-   "artist": "Fever Ray",
-   "album": "Fever Ray",
-   "year": 2009,
-   "image": "https://i.scdn.co/image/ab67616d00001e02707831d5303efb3caa6c723e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273707831d5303efb3caa6c723e",
-   "url": "https://open.spotify.com/track/3eJyXwiYepWvEDKABhm7lL",
-   "album_url": "https://open.spotify.com/album/019nA7vSKz0dD5yRKYRpbM",
-   "played_at": "2026-11-27T21:42:01.166Z"
   }
  ],
  "top_artists": [
@@ -548,7 +548,7 @@ window.LISTENING = {
   },
   {
    "name": "AC/DC",
-   "plays": 4007,
+   "plays": 4008,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -584,7 +584,7 @@ window.LISTENING = {
   },
   {
    "name": "Heart",
-   "plays": 1936,
+   "plays": 1937,
    "url": "https://open.spotify.com/artist/34jw2BbxjoYalTp8cJFCPv",
    "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0"
   },
@@ -633,7 +633,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
    "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
    "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "plays": 1586
+   "plays": 1587
   },
   {
    "name": "Material Girl",
@@ -721,7 +721,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
    "url": "https://open.spotify.com/track/4KfSdst7rW39C0sfhArdrz",
    "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
-   "plays": 914
+   "plays": 915
   },
   {
    "name": "My Kinda Lover - Remastered 2010",
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7098,
+   "plays": 7099,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28812,
+   "plays": 28813,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -949,7 +949,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
      "url": "https://open.spotify.com/track/4KfSdst7rW39C0sfhArdrz",
      "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
-     "plays": 914
+     "plays": 915
     },
     {
      "name": "Iron Man - 2012 - Remaster",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33068,
+   "plays": 33073,
    "covers": [
     {
      "name": "Back In Black",
@@ -1032,7 +1032,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
      "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
      "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-     "plays": 1586
+     "plays": 1587
     },
     {
      "name": "Rocket - Remastered 2017",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12050,
+   "plays": 12051,
    "covers": [
     {
      "name": "Material Girl",
@@ -1492,19 +1492,6 @@ window.LISTENING = {
  ],
  "episodes": [
   {
-   "name": "The Jensen Huang scandal is a global security emergency",
-   "show": "This Is Not A Drill with Gavin Esler",
-   "show_uri": "spotify:show:6804XxgEpwWDuxwONETitC",
-   "release_date": "2026-11-26",
-   "duration_ms": 1552561,
-   "image": "https://i.scdn.co/image/ab67656300005f1f1fd94abb5950b41334e64ad8",
-   "first_seen": "2026-11-30T13:10:02Z",
-   "progress_ms": 476531,
-   "last_seen": "2026-11-30T13:10:02Z",
-   "url": "https://open.spotify.com/episode/3nz7JdkhxsRP8EdwrlBB7u",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f21b71d53153954213fb9b458"
-  },
-  {
    "name": "The new age of hacking – Who’s targeting who?",
    "show": "This Is Not A Drill with Gavin Esler",
    "show_uri": "spotify:show:6804XxgEpwWDuxwONETitC",
@@ -1512,9 +1499,22 @@ window.LISTENING = {
    "duration_ms": 1984574,
    "image": "https://i.scdn.co/image/ab67656300005f1fbde8919c1f29a785dd96b473",
    "first_seen": "2026-11-30T04:40:02Z",
-   "progress_ms": 1052076,
-   "last_seen": "2026-11-30T12:40:02Z",
+   "progress_ms": 1984574,
+   "last_seen": "2026-11-30T14:40:03Z",
    "url": "https://open.spotify.com/episode/7JYPDYZKuM0xaRDwH2g9QM",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f21b71d53153954213fb9b458"
+  },
+  {
+   "name": "The Jensen Huang scandal is a global security emergency",
+   "show": "This Is Not A Drill with Gavin Esler",
+   "show_uri": "spotify:show:6804XxgEpwWDuxwONETitC",
+   "release_date": "2026-11-26",
+   "duration_ms": 1552561,
+   "image": "https://i.scdn.co/image/ab67656300005f1f1fd94abb5950b41334e64ad8",
+   "first_seen": "2026-11-30T13:10:02Z",
+   "progress_ms": 1552561,
+   "last_seen": "2026-11-30T14:40:03Z",
+   "url": "https://open.spotify.com/episode/3nz7JdkhxsRP8EdwrlBB7u",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f21b71d53153954213fb9b458"
   },
   {
