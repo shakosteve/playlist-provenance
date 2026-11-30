@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-30T12:40:09Z",
- "synced": "2026-11-30T12:40:02Z",
+ "generated": "2026-11-30T13:10:07Z",
+ "synced": "2026-11-30T13:10:01Z",
  "totals": {
   "plays": 125724,
   "hours": 8548.3,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "The Jensen Huang scandal is a global security emergency",
+   "show": "This Is Not A Drill with Gavin Esler",
+   "show_uri": "spotify:show:6804XxgEpwWDuxwONETitC",
+   "release_date": "2026-11-26",
+   "duration_ms": 1552561,
+   "image": "https://i.scdn.co/image/ab67656300005f1f1fd94abb5950b41334e64ad8",
+   "first_seen": "2026-11-30T13:10:02Z",
+   "progress_ms": 476531,
+   "last_seen": "2026-11-30T13:10:02Z",
+   "url": "https://open.spotify.com/episode/3nz7JdkhxsRP8EdwrlBB7u",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f21b71d53153954213fb9b458"
+  },
+  {
    "name": "The new age of hacking – Who’s targeting who?",
    "show": "This Is Not A Drill with Gavin Esler",
    "show_uri": "spotify:show:6804XxgEpwWDuxwONETitC",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-11-29T01:10:02Z",
    "url": "https://open.spotify.com/episode/2zXknSfKMlS9a7yUb0QdrM",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
-  },
-  {
-   "name": "Rings of Power Season 3: Episodes 5 & 6 - WHOSE FAULT IS IT?",
-   "show": "An Unexpected Podcast: Talkin' Tolkien",
-   "show_uri": "spotify:show:6FPTndfWLnXeXsc64HGGa5",
-   "release_date": "2026-11-28",
-   "duration_ms": 6928457,
-   "image": "https://i.scdn.co/image/ab67656300005f1f715c639fca6165b4a5b6a8cd",
-   "first_seen": "2026-11-28T18:40:02Z",
-   "progress_ms": 7115358,
-   "last_seen": "2026-11-28T21:10:02Z",
-   "url": "https://open.spotify.com/episode/6S8SAqVLVEuc58kqmuwSpC",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f886dd25a83ead6abeffe92b0"
   }
  ],
  "top_shows": [
