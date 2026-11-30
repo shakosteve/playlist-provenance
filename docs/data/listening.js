@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-30T01:40:07Z",
- "synced": "2026-11-30T01:40:01Z",
+ "generated": "2026-11-30T02:40:07Z",
+ "synced": "2026-11-30T02:40:01Z",
  "totals": {
   "plays": 125724,
   "hours": 8548.3,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "What Robert Pattinson As James Bond Says About Hollywood",
+   "show": "The Town with Matthew Belloni",
+   "show_uri": "spotify:show:4uXizLZjslhw7nyDPocta2",
+   "release_date": "2026-11-17",
+   "duration_ms": 2065045,
+   "image": "https://i.scdn.co/image/ab67656300005f1fdf9302e7d9cd089e767ed68d",
+   "first_seen": "2026-11-30T02:40:02Z",
+   "progress_ms": 209677,
+   "last_seen": "2026-11-30T02:40:02Z",
+   "url": "https://open.spotify.com/episode/3LDIYpAaDfeh88IFj5hyxH",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fdd3837a132fb0b313263e65e"
+  },
+  {
    "name": "Rings of Power Season 3: Episodes 7 & 8 - SOLO RANT & LORE DIVE",
    "show": "An Unexpected Podcast: Talkin' Tolkien",
    "show_uri": "spotify:show:6FPTndfWLnXeXsc64HGGa5",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-11-28T15:10:03Z",
    "url": "https://open.spotify.com/episode/3yVDw1x3kR0laiHvPOnKVP",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
-  },
-  {
-   "name": "Zelensky: Being friends with Putin is like being friends with Hitler",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-11-27",
-   "duration_ms": 2854060,
-   "image": "https://i.scdn.co/image/ab67656300005f1fa9672581c9f4b7bd823ea13b",
-   "first_seen": "2026-11-28T14:40:02Z",
-   "progress_ms": 2613960,
-   "last_seen": "2026-11-28T15:10:02Z",
-   "url": "https://open.spotify.com/episode/32RIYPf0fwV95eckXt9Fyj",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   }
  ],
  "top_shows": [
