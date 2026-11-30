@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-30T15:10:08Z",
- "synced": "2026-11-30T15:10:01Z",
+ "generated": "2026-11-30T15:40:08Z",
+ "synced": "2026-11-30T15:40:01Z",
  "totals": {
-  "plays": 125739,
-  "hours": 8549.3,
+  "plays": 125746,
+  "hours": 8549.8,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Fabienk",
+   "artist": "Angine de Poitrine",
+   "album": "Vol.II",
+   "year": 2026,
+   "image": "https://i.scdn.co/image/ab67616d00001e024821b77fd92093513d7634b5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734821b77fd92093513d7634b5",
+   "url": "https://open.spotify.com/track/1KVkzkmFBx4A8bCma6ruKA",
+   "album_url": "https://open.spotify.com/album/3FqqIeynZXFBcyLS9FlWMo",
+   "played_at": "2026-11-30T15:39:14.262Z"
+  },
+  {
+   "name": "Double Vision",
+   "artist": "Foreigner",
+   "album": "Double Vision (Expanded)",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e025627aa0842d6287bbb223cbf",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735627aa0842d6287bbb223cbf",
+   "url": "https://open.spotify.com/track/0fsj3HxzBHev6EJ7OLFE3r",
+   "album_url": "https://open.spotify.com/album/6lu6DYE0eHHp1gd3QGUYhu",
+   "played_at": "2026-11-30T15:32:42.473Z"
+  },
+  {
+   "name": "Juke Box Hero",
+   "artist": "Foreigner",
+   "album": "4 (Expanded)",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e023cd67ccf241ae843f6da62f3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733cd67ccf241ae843f6da62f3",
+   "url": "https://open.spotify.com/track/00qOE7OjRl0BpYiCiweZB2",
+   "album_url": "https://open.spotify.com/album/2Pw51hAGvWpTA3AYl2WVuu",
+   "played_at": "2026-11-30T15:28:57.374Z"
+  },
+  {
+   "name": "Six Feet Deep - Live from Auditorio Nacional, CDMX",
+   "artist": "The Warning",
+   "album": "Live from Auditorio Nacional, CDMX",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
+   "url": "https://open.spotify.com/track/54SyANvduVctJjUQAsQiGM",
+   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
+   "played_at": "2026-11-30T15:24:37.075Z"
+  },
+  {
+   "name": "Light My Fire",
+   "artist": "The Doors",
+   "album": "The Doors",
+   "year": 1967,
+   "image": "https://i.scdn.co/image/ab67616d00001e0200d037dd3dfb578da4692088",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27300d037dd3dfb578da4692088",
+   "url": "https://open.spotify.com/track/5uvosCdMlFdTXhoazkTI5R",
+   "album_url": "https://open.spotify.com/album/1jWmEhn3ggaL6isoyLfwBn",
+   "played_at": "2026-11-30T15:21:34.682Z"
+  },
+  {
+   "name": "Take The Money And Run",
+   "artist": "Steve Miller Band",
+   "album": "Fly Like An Eagle",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e022fc23e78e87d793054bba090",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732fc23e78e87d793054bba090",
+   "url": "https://open.spotify.com/track/1ZhrREyOOeFV6TxDOyiPwu",
+   "album_url": "https://open.spotify.com/album/0fjJOLqG3v7vXRYhz2wxPC",
+   "played_at": "2026-11-30T15:14:24.483Z"
+  },
+  {
+   "name": "Lyin' Eyes - 2013 Remaster",
+   "artist": "Eagles",
+   "album": "One of These Nights (2013 Remaster)",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e025d0a8e54aba5181c79593b94",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735d0a8e54aba5181c79593b94",
+   "url": "https://open.spotify.com/track/5lQKRR3MdJLtAwNBiT8Cq0",
+   "album_url": "https://open.spotify.com/album/0F77QekrNe8vVAjU2sepja",
+   "played_at": "2026-11-30T15:11:33.807Z"
+  },
   {
    "name": "La Grange - 2019 Remaster",
    "artist": "ZZ Top",
@@ -460,89 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5UuikgHTxSRFRnC0zXx10i",
    "album_url": "https://open.spotify.com/album/0NGM3Ftwjw0dLNpAowmz3x",
    "played_at": "2026-11-28T16:26:12.503Z"
-  },
-  {
-   "name": "Good Traveler",
-   "artist": "Saving Escape",
-   "album": "Good Traveler",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e024b786fec5eb9124b289cc587",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734b786fec5eb9124b289cc587",
-   "url": "https://open.spotify.com/track/13Xm7eVN59gjVTUaIN3O59",
-   "album_url": "https://open.spotify.com/album/68yAqNSfaFPL1ZkcJhsTgG",
-   "played_at": "2026-11-28T16:19:35.694Z"
-  },
-  {
-   "name": "I'd Do Anything For Love (But I Won't Do That) - Single Edit",
-   "artist": "Meat Loaf",
-   "album": "Bat Out Of Hell II: Back Into Hell",
-   "year": 1993,
-   "image": "https://i.scdn.co/image/ab67616d00001e02577bafd70c666aac2e72f69d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273577bafd70c666aac2e72f69d",
-   "url": "https://open.spotify.com/track/391CwgcBxvUHmEKda2b5In",
-   "album_url": "https://open.spotify.com/album/2frbTcZJoMRuAbeXpuOx0Z",
-   "played_at": "2026-11-28T16:14:31.119Z"
-  },
-  {
-   "name": "Fast Car",
-   "artist": "Tracy Chapman",
-   "album": "Tracy Chapman",
-   "year": 1988,
-   "image": "https://i.scdn.co/image/ab67616d00001e0290b8a540137ee2a718a369f9",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27390b8a540137ee2a718a369f9",
-   "url": "https://open.spotify.com/track/2M9ro2krNb7nr7HSprkEgo",
-   "album_url": "https://open.spotify.com/album/6hmmX5UP4rIvOpGSaPerV8",
-   "played_at": "2026-11-28T16:09:14.105Z"
-  },
-  {
-   "name": "Funky Cold Medina",
-   "artist": "Tone-Loc",
-   "album": "Loc-ed After Dark",
-   "year": 1989,
-   "image": "https://i.scdn.co/image/ab67616d00001e027d02bf7ee36c4c913636a4f3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2737d02bf7ee36c4c913636a4f3",
-   "url": "https://open.spotify.com/track/5YIF6HSOtHN9HdcE5IPzMe",
-   "album_url": "https://open.spotify.com/album/6xE6A0Vwd2LmopR6Mn8UFG",
-   "played_at": "2026-11-28T16:04:16.826Z"
-  },
-  {
-   "name": "Tall Cool One - 2006 Remaster",
-   "artist": "Robert Plant",
-   "album": "Now and Zen",
-   "year": 2007,
-   "image": "https://i.scdn.co/image/ab67616d00001e02237101c710f6d7155dbf6c0f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273237101c710f6d7155dbf6c0f",
-   "url": "https://open.spotify.com/track/6vejDalRlBqPrr7s3iwi9U",
-   "album_url": "https://open.spotify.com/album/7MwPi2NpS2OoZ8K1h5tmXV",
-   "played_at": "2026-11-28T15:30:51.565Z"
-  },
-  {
-   "name": "Somebody To Love",
-   "artist": "Queen",
-   "album": "A Day At The Races (Deluxe Edition)",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e023aa2d125c28475c322ac831e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733aa2d125c28475c322ac831e",
-   "url": "https://open.spotify.com/track/18OMrZoyyZuVy06FttIFhq",
-   "album_url": "https://open.spotify.com/album/32wu2qeQwVA6D8z1nWk68Q",
-   "played_at": "2026-11-28T15:26:12.473Z"
-  },
-  {
-   "name": "Still Got This Thing",
-   "artist": "Alannah Myles",
-   "album": "Alannah Myles",
-   "year": 1989,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c45bb46127a23d1beeead273",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c45bb46127a23d1beeead273",
-   "url": "https://open.spotify.com/track/1ogO2Wj9qEMMjo7UDejvsh",
-   "album_url": "https://open.spotify.com/album/552joC0kVpcbJm7LFLqGDm",
-   "played_at": "2026-11-28T15:21:15.086Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10748,
+   "plays": 10749,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -578,7 +578,7 @@ window.LISTENING = {
   },
   {
    "name": "Steve Miller Band",
-   "plays": 1969,
+   "plays": 1970,
    "url": "https://open.spotify.com/artist/6QtGlUje9TIkLrgPZrESuk",
    "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780"
   },
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7099,
+   "plays": 7100,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28816,
+   "plays": 28819,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33075,
+   "plays": 33076,
    "covers": [
     {
      "name": "Back In Black",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18777,
+   "plays": 18779,
    "covers": [
     {
      "name": "ERROR",
@@ -1441,7 +1441,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
      "url": "https://open.spotify.com/track/3zgbw0cxkS1DQ36O5hGydt",
      "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-     "plays": 495
+     "plays": 496
     },
     {
      "name": "Shot In The Dark",
