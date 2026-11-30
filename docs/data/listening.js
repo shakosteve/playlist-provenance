@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-30T18:10:08Z",
- "synced": "2026-11-30T18:10:01Z",
+ "generated": "2026-11-30T18:40:08Z",
+ "synced": "2026-11-30T18:40:01Z",
  "totals": {
   "plays": 125751,
   "hours": 8550.2,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Michael Lewis on DOGE, Elon Musk, and the Rebels Who Resisted",
+   "show": "The Middle with Jeremy Hobson",
+   "show_uri": "spotify:show:5l5B4IoLnVHnFMLmGSar2f",
+   "release_date": "2026-11-30",
+   "duration_ms": 1610057,
+   "image": "https://i.scdn.co/image/ab67656300005f1f1cc0c0deccccaa2f44b6e0c7",
+   "first_seen": "2026-11-30T18:40:02Z",
+   "progress_ms": 1264121,
+   "last_seen": "2026-11-30T18:40:02Z",
+   "url": "https://open.spotify.com/episode/5lg7hPbrmV4XheqwvzpFUM",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
+  },
+  {
    "name": "Ukrainian strike takes out elite Russian drone base in occupied Zaporizhzhia",
    "show": "Ukraine: The Latest",
    "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-11-29T04:10:03Z",
    "url": "https://open.spotify.com/episode/1QdYIzzLJDpqJ93gY36KOz",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
-  },
-  {
-   "name": " The Changing Face of America",
-   "show": "Amanpour",
-   "show_uri": "spotify:show:3sLR8M7JchYmhWuf8QtlyO",
-   "release_date": "2026-11-28",
-   "duration_ms": 2227690,
-   "image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6",
-   "first_seen": "2026-11-29T00:10:02Z",
-   "progress_ms": 1531144,
-   "last_seen": "2026-11-29T01:40:03Z",
-   "url": "https://open.spotify.com/episode/0by7BTnErZi100yaD0lTAg",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6"
   }
  ],
  "top_shows": [
