@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-29T23:40:08Z",
- "synced": "2026-11-29T23:40:01Z",
+ "generated": "2026-11-30T00:40:08Z",
+ "synced": "2026-11-30T00:40:01Z",
  "totals": {
-  "plays": 125723,
-  "hours": 8548.1,
+  "plays": 125724,
+  "hours": 8548.3,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Kashmir",
+   "artist": "Lez Zeppelin",
+   "album": "Lez Zeppelin",
+   "year": 2007,
+   "image": "https://i.scdn.co/image/ab67616d00001e024cd0de706733b5d8adb2fc3c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734cd0de706733b5d8adb2fc3c",
+   "url": "https://open.spotify.com/track/2oXhx1rlq7onrInYYC8IDO",
+   "album_url": "https://open.spotify.com/album/5ol7zB4NfApisnuFDXoecx",
+   "played_at": "2026-11-29T23:53:06.423Z"
+  },
   {
    "name": "Little Martha",
    "artist": "Allman Brothers Band",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/54TaGh2JKs1pO9daXNXI5q",
    "album_url": "https://open.spotify.com/album/3ZtICWkqezf0bBTUwY1Khe",
    "played_at": "2026-11-27T21:38:10.660Z"
-  },
-  {
-   "name": "Du hast",
-   "artist": "Rammstein",
-   "album": "Sehnsucht (Remastered 2023)",
-   "year": 1997,
-   "image": "https://i.scdn.co/image/ab67616d00001e02030cda12ffbebd6561c1c0f0",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273030cda12ffbebd6561c1c0f0",
-   "url": "https://open.spotify.com/track/6XcoiOYiNbIxzpt8WRxq8Z",
-   "album_url": "https://open.spotify.com/album/6hh5ax5BomINXGoi4q7FDP",
-   "played_at": "2026-11-27T21:34:48.041Z"
   }
  ],
  "top_artists": [
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12049,
+   "plays": 12050,
    "covers": [
     {
      "name": "Material Girl",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Rings of Power Season 3: Episodes 7 & 8 - SOLO RANT & LORE DIVE",
+   "show": "An Unexpected Podcast: Talkin' Tolkien",
+   "show_uri": "spotify:show:6FPTndfWLnXeXsc64HGGa5",
+   "release_date": "2026-11-29",
+   "duration_ms": 4418324,
+   "image": "https://i.scdn.co/image/ab67656300005f1f8d654213f635bb3e70fe4f14",
+   "first_seen": "2026-11-30T00:40:02Z",
+   "progress_ms": 462657,
+   "last_seen": "2026-11-30T00:40:02Z",
+   "url": "https://open.spotify.com/episode/4kxZ9wFyZ3PDkAGJNmf3wk",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f886dd25a83ead6abeffe92b0"
+  },
+  {
    "name": "In Moscow's Shadows 273: When A Kleptocracy Starts Eating Its Own",
    "show": "In Moscow's Shadows",
    "show_uri": "spotify:show:1NKCazxYstY6o8vhpGQSjF",
@@ -1632,19 +1645,6 @@ window.LISTENING = {
    "progress_ms": 3159904,
    "last_seen": "2026-11-28T06:10:03Z",
    "url": "https://open.spotify.com/episode/3jOD0nBdjBWVt24K0r8Bmz",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
-  },
-  {
-   "name": "#2114 - Don Lemon EMBARRASSES Himself on Piers Morgan | Part 1",
-   "show": "The Adam and Dr. Drew Show",
-   "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
-   "release_date": "2026-11-25",
-   "duration_ms": 3063667,
-   "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
-   "first_seen": "2026-11-26T16:40:02Z",
-   "progress_ms": 3311598,
-   "last_seen": "2026-11-28T03:40:03Z",
-   "url": "https://open.spotify.com/episode/0oJpcp8C1WKbtyZrf3KZAS",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
   }
  ],
