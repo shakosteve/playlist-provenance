@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-30T04:40:08Z",
- "synced": "2026-11-30T04:40:01Z",
+ "generated": "2026-11-30T05:10:08Z",
+ "synced": "2026-11-30T05:10:01Z",
  "totals": {
   "plays": 125724,
   "hours": 8548.3,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "What Robert Pattinson As James Bond Says About Hollywood",
+   "show": "The Town with Matthew Belloni",
+   "show_uri": "spotify:show:4uXizLZjslhw7nyDPocta2",
+   "release_date": "2026-11-17",
+   "duration_ms": 2065045,
+   "image": "https://i.scdn.co/image/ab67656300005f1fdf9302e7d9cd089e767ed68d",
+   "first_seen": "2026-11-30T02:40:02Z",
+   "progress_ms": 2065045,
+   "last_seen": "2026-11-30T05:10:02Z",
+   "url": "https://open.spotify.com/episode/3LDIYpAaDfeh88IFj5hyxH",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fdd3837a132fb0b313263e65e"
+  },
+  {
    "name": "Minnesota Now: Nov. 25, 2026",
    "show": "Minnesota Now",
    "show_uri": "spotify:show:61oEbjIMX0lVNvf0MyrEX8",
@@ -1529,19 +1542,6 @@ window.LISTENING = {
    "last_seen": "2026-11-30T03:10:02Z",
    "url": "https://open.spotify.com/episode/4kxZ9wFyZ3PDkAGJNmf3wk",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f886dd25a83ead6abeffe92b0"
-  },
-  {
-   "name": "What Robert Pattinson As James Bond Says About Hollywood",
-   "show": "The Town with Matthew Belloni",
-   "show_uri": "spotify:show:4uXizLZjslhw7nyDPocta2",
-   "release_date": "2026-11-17",
-   "duration_ms": 2065045,
-   "image": "https://i.scdn.co/image/ab67656300005f1fdf9302e7d9cd089e767ed68d",
-   "first_seen": "2026-11-30T02:40:02Z",
-   "progress_ms": 2008485,
-   "last_seen": "2026-11-30T03:10:02Z",
-   "url": "https://open.spotify.com/episode/3LDIYpAaDfeh88IFj5hyxH",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fdd3837a132fb0b313263e65e"
   },
   {
    "name": "Can the West Make Amends for Slavery Without Paying Reparations? [Archive]",
