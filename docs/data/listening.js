@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-30T03:10:08Z",
- "synced": "2026-11-30T03:10:01Z",
+ "generated": "2026-11-30T04:40:08Z",
+ "synced": "2026-11-30T04:40:01Z",
  "totals": {
   "plays": 125724,
   "hours": 8548.3,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Minnesota Now: Nov. 25, 2026",
+   "show": "Minnesota Now",
+   "show_uri": "spotify:show:61oEbjIMX0lVNvf0MyrEX8",
+   "release_date": "2026-11-25",
+   "duration_ms": 3264940,
+   "image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343",
+   "first_seen": "2026-11-30T04:40:03Z",
+   "progress_ms": 991763,
+   "last_seen": "2026-11-30T04:40:03Z",
+   "url": "https://open.spotify.com/episode/3Pod91k7dCmf4SQUziDZZT",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
+  },
+  {
+   "name": "The new age of hacking – Who’s targeting who?",
+   "show": "This Is Not A Drill with Gavin Esler",
+   "show_uri": "spotify:show:6804XxgEpwWDuxwONETitC",
+   "release_date": "2026-11-19",
+   "duration_ms": 1984574,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbde8919c1f29a785dd96b473",
+   "first_seen": "2026-11-30T04:40:02Z",
+   "progress_ms": 1021360,
+   "last_seen": "2026-11-30T04:40:02Z",
+   "url": "https://open.spotify.com/episode/7JYPDYZKuM0xaRDwH2g9QM",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f21b71d53153954213fb9b458"
+  },
+  {
    "name": "Rings of Power Season 3: Episodes 7 & 8 - SOLO RANT & LORE DIVE",
    "show": "An Unexpected Podcast: Talkin' Tolkien",
    "show_uri": "spotify:show:6FPTndfWLnXeXsc64HGGa5",
@@ -1620,32 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-11-28T21:10:02Z",
    "url": "https://open.spotify.com/episode/6S8SAqVLVEuc58kqmuwSpC",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f886dd25a83ead6abeffe92b0"
-  },
-  {
-   "name": "Why JD Vance’s 2028 Light Is Dimming, with Trey Walker",
-   "show": "The Powers That Be: Daily",
-   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
-   "release_date": "2026-11-28",
-   "duration_ms": 2007170,
-   "image": "https://i.scdn.co/image/ab67656300005f1f8d397fd06840b314b7bf6a7a",
-   "first_seen": "2026-11-28T14:10:02Z",
-   "progress_ms": 803598,
-   "last_seen": "2026-11-28T16:40:03Z",
-   "url": "https://open.spotify.com/episode/5jhxX89rhfAmbbu1DEylWA",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
-  },
-  {
-   "name": "180. Rings of Power is COPYING Peter Jackson : Rings of Power – Season 3, Episode 5",
-   "show": "Exploring Tolkien",
-   "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
-   "release_date": "2026-11-27",
-   "duration_ms": 2846328,
-   "image": "https://i.scdn.co/image/ab67656300005f1f34b09c7d49b9e8fe15a7ac76",
-   "first_seen": "2026-11-27T23:40:02Z",
-   "progress_ms": 2846328,
-   "last_seen": "2026-11-28T15:10:03Z",
-   "url": "https://open.spotify.com/episode/3yVDw1x3kR0laiHvPOnKVP",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
   }
  ],
  "top_shows": [
