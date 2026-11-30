@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-30T22:10:08Z",
- "synced": "2026-11-30T22:10:01Z",
+ "generated": "2026-11-30T23:10:11Z",
+ "synced": "2026-11-30T23:10:01Z",
  "totals": {
-  "plays": 125770,
+  "plays": 125771,
   "hours": 8551.6,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Mainstreet",
+   "artist": "Bob Seger",
+   "album": "Night Moves",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e02676a8230a422123e8012557e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273676a8230a422123e8012557e",
+   "url": "https://open.spotify.com/track/0XVR94voJPToKX1XoOw0ot",
+   "album_url": "https://open.spotify.com/album/5QkOpsZupEPLq186YOrBNe",
+   "played_at": "2026-11-30T20:42:42.693Z"
+  },
   {
    "name": "Werewolves of London",
    "artist": "Warren Zevon",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2oXhx1rlq7onrInYYC8IDO",
    "album_url": "https://open.spotify.com/album/5ol7zB4NfApisnuFDXoecx",
    "played_at": "2026-11-29T23:53:06.423Z"
-  },
-  {
-   "name": "Little Martha",
-   "artist": "Allman Brothers Band",
-   "album": "Eat A Peach",
-   "year": 1972,
-   "image": "https://i.scdn.co/image/ab67616d00001e024bc9f9e91d7562e4b08493f5",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734bc9f9e91d7562e4b08493f5",
-   "url": "https://open.spotify.com/track/2WPLFvAldG0GG6Ad3Xa0TO",
-   "album_url": "https://open.spotify.com/album/6D9I7GZsqc3pwDg3DFrtjs",
-   "played_at": "2026-11-29T23:11:12.141Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28824,
+   "plays": 28825,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Making Spirits Bright with Straight No Chaser!",
+   "show": "Adam Carolla Show",
+   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
+   "release_date": "2026-11-30",
+   "duration_ms": 6259879,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
+   "first_seen": "2026-11-30T23:10:02Z",
+   "progress_ms": 215139,
+   "last_seen": "2026-11-30T23:10:02Z",
+   "url": "https://open.spotify.com/episode/1N7FDszJeflsNtu7axxijj",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
+  },
+  {
    "name": "Michael Lewis on DOGE, Elon Musk, and the Rebels Who Resisted",
    "show": "The Middle with Jeremy Hobson",
    "show_uri": "spotify:show:5l5B4IoLnVHnFMLmGSar2f",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-11-29T18:10:02Z",
    "url": "https://open.spotify.com/episode/0Q9P9pwepzh2xqhxKcIT7a",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8"
-  },
-  {
-   "name": "Are You Ready For Self-Driving Cars?",
-   "show": "The Middle with Jeremy Hobson",
-   "show_uri": "spotify:show:5l5B4IoLnVHnFMLmGSar2f",
-   "release_date": "2026-11-26",
-   "duration_ms": 2991566,
-   "image": "https://i.scdn.co/image/ab67656300005f1fdd5be3c6418d0bb6b6a909d2",
-   "first_seen": "2026-11-29T01:40:02Z",
-   "progress_ms": 2823503,
-   "last_seen": "2026-11-29T04:10:03Z",
-   "url": "https://open.spotify.com/episode/1QdYIzzLJDpqJ93gY36KOz",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
   }
  ],
  "top_shows": [
