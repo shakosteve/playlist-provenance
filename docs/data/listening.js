@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-30T16:10:08Z",
- "synced": "2026-11-30T16:10:01Z",
+ "generated": "2026-11-30T17:40:08Z",
+ "synced": "2026-11-30T17:40:01Z",
  "totals": {
   "plays": 125751,
   "hours": 8550.2,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Ukrainian strike takes out elite Russian drone base in occupied Zaporizhzhia",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-11-30",
+   "duration_ms": 3015601,
+   "image": "https://i.scdn.co/image/ab67656300005f1f31a64c2e71c810288bdb7833",
+   "first_seen": "2026-11-30T17:40:02Z",
+   "progress_ms": 38531,
+   "last_seen": "2026-11-30T17:40:02Z",
+   "url": "https://open.spotify.com/episode/65aKcKuK6OtvOCJomgSp85",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
    "name": "The new age of hacking – Who’s targeting who?",
    "show": "This Is Not A Drill with Gavin Esler",
    "show_uri": "spotify:show:6804XxgEpwWDuxwONETitC",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-11-29T01:40:03Z",
    "url": "https://open.spotify.com/episode/0by7BTnErZi100yaD0lTAg",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6"
-  },
-  {
-   "name": "Putin’s Yalta 2.0 Fantasy",
-   "show": "The Powers That Be: Daily",
-   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
-   "release_date": "2026-11-25",
-   "duration_ms": 1167882,
-   "image": "https://i.scdn.co/image/ab67656300005f1f36f39d45bf295cbf58d41331",
-   "first_seen": "2026-11-29T01:10:02Z",
-   "progress_ms": 1167882,
-   "last_seen": "2026-11-29T01:10:02Z",
-   "url": "https://open.spotify.com/episode/2zXknSfKMlS9a7yUb0QdrM",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
   }
  ],
  "top_shows": [
