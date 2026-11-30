@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-30T11:40:07Z",
- "synced": "2026-11-30T11:40:02Z",
+ "generated": "2026-11-30T12:40:09Z",
+ "synced": "2026-11-30T12:40:02Z",
  "totals": {
   "plays": 125724,
   "hours": 8548.3,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "The new age of hacking – Who’s targeting who?",
+   "show": "This Is Not A Drill with Gavin Esler",
+   "show_uri": "spotify:show:6804XxgEpwWDuxwONETitC",
+   "release_date": "2026-11-19",
+   "duration_ms": 1984574,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbde8919c1f29a785dd96b473",
+   "first_seen": "2026-11-30T04:40:02Z",
+   "progress_ms": 1052076,
+   "last_seen": "2026-11-30T12:40:02Z",
+   "url": "https://open.spotify.com/episode/7JYPDYZKuM0xaRDwH2g9QM",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f21b71d53153954213fb9b458"
+  },
+  {
    "name": "What Robert Pattinson As James Bond Says About Hollywood",
    "show": "The Town with Matthew Belloni",
    "show_uri": "spotify:show:4uXizLZjslhw7nyDPocta2",
@@ -1516,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-11-30T04:40:03Z",
    "url": "https://open.spotify.com/episode/3Pod91k7dCmf4SQUziDZZT",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
-  },
-  {
-   "name": "The new age of hacking – Who’s targeting who?",
-   "show": "This Is Not A Drill with Gavin Esler",
-   "show_uri": "spotify:show:6804XxgEpwWDuxwONETitC",
-   "release_date": "2026-11-19",
-   "duration_ms": 1984574,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbde8919c1f29a785dd96b473",
-   "first_seen": "2026-11-30T04:40:02Z",
-   "progress_ms": 1021360,
-   "last_seen": "2026-11-30T04:40:02Z",
-   "url": "https://open.spotify.com/episode/7JYPDYZKuM0xaRDwH2g9QM",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f21b71d53153954213fb9b458"
   },
   {
    "name": "Rings of Power Season 3: Episodes 7 & 8 - SOLO RANT & LORE DIVE",
