@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-30T15:40:08Z",
- "synced": "2026-11-30T15:40:01Z",
+ "generated": "2026-11-30T16:10:08Z",
+ "synced": "2026-11-30T16:10:01Z",
  "totals": {
-  "plays": 125746,
-  "hours": 8549.8,
+  "plays": 125751,
+  "hours": 8550.2,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Big Time - 2012 Remaster",
+   "artist": "Peter Gabriel",
+   "album": "So (25th Anniversary Deluxe Edition)",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e0255ca4eeb9d2b6d51d04f19eb",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27355ca4eeb9d2b6d51d04f19eb",
+   "url": "https://open.spotify.com/track/6IuOHB4yZcU935GKqT1K6I",
+   "album_url": "https://open.spotify.com/album/1vJ8rCzq6BJtKGz9Yf6oT3",
+   "played_at": "2026-11-30T15:59:32.011Z"
+  },
+  {
+   "name": "Suicide Blonde",
+   "artist": "INXS",
+   "album": "X",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e02232a7dbebc9249b8c2fc1b4c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273232a7dbebc9249b8c2fc1b4c",
+   "url": "https://open.spotify.com/track/3DPyS3odFIWQ3E2IFqHEdG",
+   "album_url": "https://open.spotify.com/album/688l8IJXR4cmgGj0Ekl0DR",
+   "played_at": "2026-11-30T15:55:02.480Z"
+  },
+  {
+   "name": "In The Dark - Remastered 2010",
+   "artist": "Billy Squier",
+   "album": "Don't Say No (Remastered 2010)",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e02f4822f8034e697410a14a297",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273f4822f8034e697410a14a297",
+   "url": "https://open.spotify.com/track/2dgjjOdz8qnGXLos9xbNNV",
+   "album_url": "https://open.spotify.com/album/6TwlLNU5Zd9qGuNgSLeWPt",
+   "played_at": "2026-11-30T15:51:09.869Z"
+  },
+  {
+   "name": "Queen Of Hearts",
+   "artist": "Juice Newton",
+   "album": "Juice",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e02662ce40b359cf7f6990fbee8",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273662ce40b359cf7f6990fbee8",
+   "url": "https://open.spotify.com/track/6R6ib5FgDYlG0rPA9c5DVv",
+   "album_url": "https://open.spotify.com/album/13TOuCZy3QU2Tt1llKPUqc",
+   "played_at": "2026-11-30T15:46:59.378Z"
+  },
+  {
+   "name": "The One",
+   "artist": "The Warning",
+   "album": "Queen of the Murder Scene",
+   "year": 2018,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e0871bbaad013df7b7e56c2a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
+   "url": "https://open.spotify.com/track/62w3LeX5YDzqztqQK2Wel5",
+   "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
+   "played_at": "2026-11-30T15:43:32.977Z"
+  },
   {
    "name": "Fabienk",
    "artist": "Angine de Poitrine",
@@ -482,67 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2QiHR2oLg8Eqj1QgBvUnUM",
    "album_url": "https://open.spotify.com/album/6ICcWbsZxt5fVG02IbZuZg",
    "played_at": "2026-11-28T18:27:12.142Z"
-  },
-  {
-   "name": "The Rising",
-   "artist": "Nancy Wilson",
-   "album": "You and Me",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e024ae88005fe5fd668a790ecd9",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734ae88005fe5fd668a790ecd9",
-   "url": "https://open.spotify.com/track/4tO5HLhqVekDZW1Vei8YP0",
-   "album_url": "https://open.spotify.com/album/6MJVXfxXFzYp9kvSaPtEsY",
-   "played_at": "2026-11-28T16:44:40.787Z"
-  },
-  {
-   "name": "Something About You",
-   "artist": "Boston",
-   "album": "Boston",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e028c1fadcc997a65384f34d694",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
-   "url": "https://open.spotify.com/track/1KxNmUInjFsoDFrLaTtpLZ",
-   "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-   "played_at": "2026-11-28T16:39:28.889Z"
-  },
-  {
-   "name": "The One",
-   "artist": "The Warning",
-   "album": "Queen of the Murder Scene",
-   "year": 2018,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e0871bbaad013df7b7e56c2a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
-   "url": "https://open.spotify.com/track/62w3LeX5YDzqztqQK2Wel5",
-   "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-   "played_at": "2026-11-28T16:35:40.413Z"
-  },
-  {
-   "name": "American Woman - 2024 Remaster",
-   "artist": "The Guess Who",
-   "album": "American Woman (2024 Remaster)",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e0266997bea96acd48cb2ed15e6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27366997bea96acd48cb2ed15e6",
-   "url": "https://open.spotify.com/track/4GoldMP2p0yYNSsvHasZgo",
-   "album_url": "https://open.spotify.com/album/3AHpOJBIj8eUBbEUmTxsGQ",
-   "played_at": "2026-11-28T16:31:21.512Z"
-  },
-  {
-   "name": "Aqualung",
-   "artist": "Jethro Tull",
-   "album": "Aqualung (Special Edition)",
-   "year": 1971,
-   "image": "https://i.scdn.co/image/ab67616d00001e028bc3269ba09264dcf9a5b924",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738bc3269ba09264dcf9a5b924",
-   "url": "https://open.spotify.com/track/5UuikgHTxSRFRnC0zXx10i",
-   "album_url": "https://open.spotify.com/album/0NGM3Ftwjw0dLNpAowmz3x",
-   "played_at": "2026-11-28T16:26:12.503Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10749,
+   "plays": 10750,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -622,7 +622,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
    "url": "https://open.spotify.com/track/3byoK5Yi2YT9Gcc4xS8qKE",
    "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-   "plays": 1909
+   "plays": 1910
   },
   {
    "name": "Back In Black",
@@ -732,7 +732,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273f4822f8034e697410a14a297",
    "url": "https://open.spotify.com/track/6g14FUj5zU9FDRwBi963vS",
    "album_url": "https://open.spotify.com/album/6TwlLNU5Zd9qGuNgSLeWPt",
-   "plays": 889
+   "plays": 890
   }
  ],
  "decades": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33076,
+   "plays": 33079,
    "covers": [
     {
      "name": "Back In Black",
@@ -1054,7 +1054,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273f4822f8034e697410a14a297",
      "url": "https://open.spotify.com/track/6g14FUj5zU9FDRwBi963vS",
      "album_url": "https://open.spotify.com/album/6TwlLNU5Zd9qGuNgSLeWPt",
-     "plays": 889
+     "plays": 890
     },
     {
      "name": "Manic Monday",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9787,
+   "plays": 9788,
    "covers": [
     {
      "name": "Amazing",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15854,
+   "plays": 15855,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1325,7 +1325,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
      "url": "https://open.spotify.com/track/3byoK5Yi2YT9Gcc4xS8qKE",
      "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-     "plays": 1909
+     "plays": 1910
     },
     {
      "name": "Rhyme or Reason",
