@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-30T00:40:08Z",
- "synced": "2026-11-30T00:40:01Z",
+ "generated": "2026-11-30T01:10:08Z",
+ "synced": "2026-11-30T01:10:02Z",
  "totals": {
   "plays": 125724,
   "hours": 8548.3,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Can the West Make Amends for Slavery Without Paying Reparations? [Archive]",
+   "show": "Intelligence Squared",
+   "show_uri": "spotify:show:7gnNY9Fy8QSRbjXZ00A9jW",
+   "release_date": "2026-11-29",
+   "duration_ms": 3878112,
+   "image": "https://i.scdn.co/image/ab67656300005f1ff0d729d183b40e8de855aabd",
+   "first_seen": "2026-11-30T01:10:03Z",
+   "progress_ms": 687475,
+   "last_seen": "2026-11-30T01:10:03Z",
+   "url": "https://open.spotify.com/episode/37VDgsPrdvmeO7txKU5exp",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f4b328600f6be4cce175cc6b9"
+  },
+  {
    "name": "Rings of Power Season 3: Episodes 7 & 8 - SOLO RANT & LORE DIVE",
    "show": "An Unexpected Podcast: Talkin' Tolkien",
    "show_uri": "spotify:show:6FPTndfWLnXeXsc64HGGa5",
@@ -1499,8 +1512,8 @@ window.LISTENING = {
    "duration_ms": 4418324,
    "image": "https://i.scdn.co/image/ab67656300005f1f8d654213f635bb3e70fe4f14",
    "first_seen": "2026-11-30T00:40:02Z",
-   "progress_ms": 462657,
-   "last_seen": "2026-11-30T00:40:02Z",
+   "progress_ms": 2135225,
+   "last_seen": "2026-11-30T01:10:02Z",
    "url": "https://open.spotify.com/episode/4kxZ9wFyZ3PDkAGJNmf3wk",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f886dd25a83ead6abeffe92b0"
   },
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-11-28T15:10:02Z",
    "url": "https://open.spotify.com/episode/32RIYPf0fwV95eckXt9Fyj",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "#2114 - The Marlon Humphrey Situation Is CRAZY! | Part 2",
-   "show": "The Adam and Dr. Drew Show",
-   "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
-   "release_date": "2026-11-27",
-   "duration_ms": 3002357,
-   "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
-   "first_seen": "2026-11-28T03:40:02Z",
-   "progress_ms": 3159904,
-   "last_seen": "2026-11-28T06:10:03Z",
-   "url": "https://open.spotify.com/episode/3jOD0nBdjBWVt24K0r8Bmz",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
   }
  ],
  "top_shows": [
