@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-30T19:40:08Z",
- "synced": "2026-11-30T19:40:01Z",
+ "generated": "2026-11-30T20:10:08Z",
+ "synced": "2026-11-30T20:10:01Z",
  "totals": {
-  "plays": 125758,
-  "hours": 8550.7,
+  "plays": 125764,
+  "hours": 8551.2,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Billie Jean",
+   "artist": "Michael Jackson",
+   "album": "Thriller 25 Super Deluxe Edition",
+   "year": 2008,
+   "image": "https://i.scdn.co/image/ab67616d00001e024121faee8df82c526cbab2be",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734121faee8df82c526cbab2be",
+   "url": "https://open.spotify.com/track/5ChkMS8OtdzJeqyybCc9R5",
+   "album_url": "https://open.spotify.com/album/1C2h7mLntPSeVYciMRTF4a",
+   "played_at": "2026-11-30T20:07:57.390Z"
+  },
+  {
+   "name": "Kerosene",
+   "artist": "The Warning",
+   "album": "Kerosene",
+   "year": 2026,
+   "image": "https://i.scdn.co/image/ab67616d00001e026bc799c6c712870ffe1d1546",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736bc799c6c712870ffe1d1546",
+   "url": "https://open.spotify.com/track/2xixXiLYi3FsNF0m9vEV2G",
+   "album_url": "https://open.spotify.com/album/65GiY2SnJWKtFIGyFDKSDm",
+   "played_at": "2026-11-30T20:03:03.036Z"
+  },
+  {
+   "name": "Hot Blooded",
+   "artist": "Foreigner",
+   "album": "Double Vision (Expanded)",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e025627aa0842d6287bbb223cbf",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735627aa0842d6287bbb223cbf",
+   "url": "https://open.spotify.com/track/6xMHglHoafdDFGXS6qfwSH",
+   "album_url": "https://open.spotify.com/album/6lu6DYE0eHHp1gd3QGUYhu",
+   "played_at": "2026-11-30T19:59:36.560Z"
+  },
+  {
+   "name": "The Wizard - 2014 Remaster",
+   "artist": "Black Sabbath",
+   "album": "Black Sabbath (2014 Remaster)",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e02975ae67d8fb422586b8e2f83",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273975ae67d8fb422586b8e2f83",
+   "url": "https://open.spotify.com/track/6sjTzevtstOxOMsFsypsEm",
+   "album_url": "https://open.spotify.com/album/4ZLy3U2q17Yjw7jkjXPJQj",
+   "played_at": "2026-11-30T19:55:07.454Z"
+  },
+  {
+   "name": "Coming Home",
+   "artist": "Eskobar",
+   "album": "Coming Home",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e023f78eb9dd0c9d9890a7f3305",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733f78eb9dd0c9d9890a7f3305",
+   "url": "https://open.spotify.com/track/1m3xdSBER0Vcv68BWW4vmn",
+   "album_url": "https://open.spotify.com/album/1fUNSjW6MG9QlPNDus7TQ7",
+   "played_at": "2026-11-30T19:50:44.137Z"
+  },
+  {
+   "name": "Hotel California - 2013 Remaster",
+   "artist": "Eagles",
+   "album": "Hotel California (2013 Remaster)",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e024637341b9f507521afa9a778",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734637341b9f507521afa9a778",
+   "url": "https://open.spotify.com/track/40riOy7x9W7GXjyGp4pjAv",
+   "album_url": "https://open.spotify.com/album/2widuo17g5CEC66IbzveRu",
+   "played_at": "2026-11-30T19:46:03.430Z"
+  },
   {
    "name": "Bad Company - 2015 Remaster",
    "artist": "Bad Company",
@@ -471,78 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0ToHhkK4qtwEyKOxhQpMbJ",
    "album_url": "https://open.spotify.com/album/5C1NUv7hNWS6n0GBtLetKM",
    "played_at": "2026-11-29T21:11:55.841Z"
-  },
-  {
-   "name": "End of You",
-   "artist": "Poppy, Amy Lee, Courtney LaPlante",
-   "album": "End of You",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02460c53e36b10048efc49e76c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273460c53e36b10048efc49e76c",
-   "url": "https://open.spotify.com/track/0PsFsv5xUyX06ZhIEtFkeA",
-   "album_url": "https://open.spotify.com/album/7heJiiZpgQXmqVIoz2Fra1",
-   "played_at": "2026-11-29T21:08:51.568Z"
-  },
-  {
-   "name": "Shattered Heart",
-   "artist": "The Warning",
-   "album": "XXI Century Blood",
-   "year": 2017,
-   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
-   "url": "https://open.spotify.com/track/1AASMBle7o3xOuFYciTgIj",
-   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "played_at": "2026-11-29T20:59:22.168Z"
-  },
-  {
-   "name": "Shoot to Thrill",
-   "artist": "AC/DC",
-   "album": "Back In Black",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
-   "url": "https://open.spotify.com/track/0C80GCp0mMuBzLf3EAXqxv",
-   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "played_at": "2026-11-29T20:54:09.421Z"
-  },
-  {
-   "name": "Burnout",
-   "artist": "The Warning",
-   "album": "Burnout",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e029c02073e690dee5c4b07b047",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2739c02073e690dee5c4b07b047",
-   "url": "https://open.spotify.com/track/3m1XjVSdOzGGedI15JgsMa",
-   "album_url": "https://open.spotify.com/album/5Bjbfx9AELAXq13zH6CsV0",
-   "played_at": "2026-11-29T20:48:50.836Z"
-  },
-  {
-   "name": "White Rabbit",
-   "artist": "Jefferson Airplane",
-   "album": "Surrealistic Pillow",
-   "year": 1967,
-   "image": "https://i.scdn.co/image/ab67616d00001e026a74089537c2dbd548c4a95e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736a74089537c2dbd548c4a95e",
-   "url": "https://open.spotify.com/track/4vpeKl0vMGdAXpZiQB2Dtd",
-   "album_url": "https://open.spotify.com/album/6lPb7Eoon6QPbscWbMsk6a",
-   "played_at": "2026-11-29T20:45:25.240Z"
-  },
-  {
-   "name": "The Next Time I Fall (with Amy Grant)",
-   "artist": "Peter Cetera, Amy Grant",
-   "album": "Solitude / Solitaire",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e029cd3665c5518c19b9ba36676",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2739cd3665c5518c19b9ba36676",
-   "url": "https://open.spotify.com/track/7zSDDsIlks515d0tZGM64x",
-   "album_url": "https://open.spotify.com/album/1O2sEdKLsSHROEyYgUQmnb",
-   "played_at": "2026-11-29T20:42:54.130Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10751,
+   "plays": 10752,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28820,
+   "plays": 28823,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12052,
+   "plays": 12053,
    "covers": [
     {
      "name": "Material Girl",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18780,
+   "plays": 18782,
    "covers": [
     {
      "name": "ERROR",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Michael Lewis on DOGE, Elon Musk, and the Rebels Who Resisted",
+   "show": "The Middle with Jeremy Hobson",
+   "show_uri": "spotify:show:5l5B4IoLnVHnFMLmGSar2f",
+   "release_date": "2026-11-30",
+   "duration_ms": 1610057,
+   "image": "https://i.scdn.co/image/ab67656300005f1f1cc0c0deccccaa2f44b6e0c7",
+   "first_seen": "2026-11-30T18:40:02Z",
+   "progress_ms": 1610057,
+   "last_seen": "2026-11-30T20:10:03Z",
+   "url": "https://open.spotify.com/episode/5lg7hPbrmV4XheqwvzpFUM",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
+  },
+  {
    "name": "Ukrainian strike takes out elite Russian drone base in occupied Zaporizhzhia",
    "show": "Ukraine: The Latest",
    "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-11-30T19:40:02Z",
    "url": "https://open.spotify.com/episode/65aKcKuK6OtvOCJomgSp85",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "Michael Lewis on DOGE, Elon Musk, and the Rebels Who Resisted",
-   "show": "The Middle with Jeremy Hobson",
-   "show_uri": "spotify:show:5l5B4IoLnVHnFMLmGSar2f",
-   "release_date": "2026-11-30",
-   "duration_ms": 1610057,
-   "image": "https://i.scdn.co/image/ab67656300005f1f1cc0c0deccccaa2f44b6e0c7",
-   "first_seen": "2026-11-30T18:40:02Z",
-   "progress_ms": 1264121,
-   "last_seen": "2026-11-30T18:40:02Z",
-   "url": "https://open.spotify.com/episode/5lg7hPbrmV4XheqwvzpFUM",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
   },
   {
    "name": "The new age of hacking – Who’s targeting who?",
