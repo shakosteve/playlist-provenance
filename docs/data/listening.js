@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-30T20:10:08Z",
- "synced": "2026-11-30T20:10:01Z",
+ "generated": "2026-11-30T20:40:08Z",
+ "synced": "2026-11-30T20:40:02Z",
  "totals": {
-  "plays": 125764,
-  "hours": 8551.2,
+  "plays": 125770,
+  "hours": 8551.6,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Werewolves of London",
+   "artist": "Warren Zevon",
+   "album": "Excitable Boy",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e02719d1d37e0e4ecf4d01c99cb",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273719d1d37e0e4ecf4d01c99cb",
+   "url": "https://open.spotify.com/track/6kotXaSQaGYxE62hVpdHWu",
+   "album_url": "https://open.spotify.com/album/03WJAI8NnJHvCNqnlLw8kg",
+   "played_at": "2026-11-30T20:29:45.455Z"
+  },
+  {
+   "name": "Dr. Feelgood",
+   "artist": "Mötley Crüe",
+   "album": "Dr. Feelgood",
+   "year": 1989,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fc30908354ee3be55dc6feb2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fc30908354ee3be55dc6feb2",
+   "url": "https://open.spotify.com/track/5dnwXK73BDZ0H2L06ZrKcE",
+   "album_url": "https://open.spotify.com/album/4MDYr65P5RQb6VHt80T3o8",
+   "played_at": "2026-11-30T20:26:15.517Z"
+  },
+  {
+   "name": "Little Wing",
+   "artist": "Jimi Hendrix",
+   "album": "Axis: Bold As Love",
+   "year": 1967,
+   "image": "https://i.scdn.co/image/ab67616d00001e0219dcd95d28b63d10164327f2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27319dcd95d28b63d10164327f2",
+   "url": "https://open.spotify.com/track/1Eolhana7nKHYpcYpdVcT5",
+   "album_url": "https://open.spotify.com/album/3uFZf8rykoHo7XMIQVYW6r",
+   "played_at": "2026-11-30T20:21:25.035Z"
+  },
+  {
+   "name": "Heat Of The Moment",
+   "artist": "Asia",
+   "album": "Asia",
+   "year": 1982,
+   "image": "https://i.scdn.co/image/ab67616d00001e022323f86e757c3436b3cc38af",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732323f86e757c3436b3cc38af",
+   "url": "https://open.spotify.com/track/1nmZ8yqKkfooOuYvtFctDp",
+   "album_url": "https://open.spotify.com/album/5TkfP3cqWgeBvCugPeiGNl",
+   "played_at": "2026-11-30T20:18:58.823Z"
+  },
+  {
+   "name": "Never",
+   "artist": "Heart",
+   "album": "Heart",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e02aac099da610b063763c63117",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273aac099da610b063763c63117",
+   "url": "https://open.spotify.com/track/4yEMyaB6PGBpQvac2yD9wZ",
+   "album_url": "https://open.spotify.com/album/0zM8rTVzPoT7SD4ZMds430",
+   "played_at": "2026-11-30T20:15:10.420Z"
+  },
+  {
+   "name": "It Ain't Me Babe",
+   "artist": "Joaquin Phoenix, Reese Witherspoon",
+   "album": "Walk The Line (Original Motion Picture Soundtrack)",
+   "year": 2005,
+   "image": "https://i.scdn.co/image/ab67616d00001e020ff166bfd4a462cc7f4068a6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730ff166bfd4a462cc7f4068a6",
+   "url": "https://open.spotify.com/track/0jasbGRELTM14tJi9SxGGF",
+   "album_url": "https://open.spotify.com/album/6ICcWbsZxt5fVG02IbZuZg",
+   "played_at": "2026-11-30T20:11:03.317Z"
+  },
   {
    "name": "Billie Jean",
    "artist": "Michael Jackson",
@@ -471,72 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2WPLFvAldG0GG6Ad3Xa0TO",
    "album_url": "https://open.spotify.com/album/6D9I7GZsqc3pwDg3DFrtjs",
    "played_at": "2026-11-29T23:11:12.141Z"
-  },
-  {
-   "name": "Thrill",
-   "artist": "BAND-MAID",
-   "album": "New Beginning",
-   "year": 2015,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c9d078b963bf1205f26eb90b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c9d078b963bf1205f26eb90b",
-   "url": "https://open.spotify.com/track/7wBVGv4ZncSobd8fCu0WM1",
-   "album_url": "https://open.spotify.com/album/3fGJG29oqHwWqqyV5UGUQa",
-   "played_at": "2026-11-29T23:09:03.939Z"
-  },
-  {
-   "name": "Fly To The Angels",
-   "artist": "Slaughter",
-   "album": "Mass Slaughter: The Best Of Slaughter",
-   "year": 1995,
-   "image": "https://i.scdn.co/image/ab67616d00001e0240b90f1a11cfc3f4ec22610f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27340b90f1a11cfc3f4ec22610f",
-   "url": "https://open.spotify.com/track/1KkKFxAOb4kDpWH8IeLa7A",
-   "album_url": "https://open.spotify.com/album/3eefJebHQxT81kCOMr41l4",
-   "played_at": "2026-11-29T23:04:57.495Z"
-  },
-  {
-   "name": "Glitch",
-   "artist": "Freeze the Fall",
-   "album": "Glitch",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e02309c17ed3cfd2645414d755d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273309c17ed3cfd2645414d755d",
-   "url": "https://open.spotify.com/track/7nVvFUMdzAzxok6QO4I6B5",
-   "album_url": "https://open.spotify.com/album/4Uinxyppo7XgR1VyMYxMSV",
-   "played_at": "2026-11-29T22:42:26.150Z"
-  },
-  {
-   "name": "Umai",
-   "artist": "Shireen",
-   "album": "Matriarch",
-   "year": 2017,
-   "image": "https://i.scdn.co/image/ab67616d00001e022855aaa0eefc3e6586a46d5f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732855aaa0eefc3e6586a46d5f",
-   "url": "https://open.spotify.com/track/3C821qtpWKmA0acEYMjXLQ",
-   "album_url": "https://open.spotify.com/album/4ENwBjtTvOOWfl0hrbVAyD",
-   "played_at": "2026-11-29T22:39:05.064Z"
-  },
-  {
-   "name": "Qué Más Quieres",
-   "artist": "The Warning",
-   "album": "Hell You Call A Dream / Qué Más Quieres",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e021de072325338eb79a68f30f5",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731de072325338eb79a68f30f5",
-   "url": "https://open.spotify.com/track/41hP8Zj09hdeQywGGIcXxA",
-   "album_url": "https://open.spotify.com/album/0tkvYVQovNWfCE5tf1Viir",
-   "played_at": "2026-11-29T21:15:02.656Z"
-  },
-  {
-   "name": "Ohio",
-   "artist": "Crosby, Stills, Nash & Young",
-   "album": "So Far",
-   "year": 1974,
-   "image": "https://i.scdn.co/image/ab67616d00001e026ae632b15daa8ac05ed90f28",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736ae632b15daa8ac05ed90f28",
-   "url": "https://open.spotify.com/track/0ToHhkK4qtwEyKOxhQpMbJ",
-   "album_url": "https://open.spotify.com/album/5C1NUv7hNWS6n0GBtLetKM",
-   "played_at": "2026-11-29T21:11:55.841Z"
   }
  ],
  "top_artists": [
@@ -584,7 +584,7 @@ window.LISTENING = {
   },
   {
    "name": "Heart",
-   "plays": 1938,
+   "plays": 1939,
    "url": "https://open.spotify.com/artist/34jw2BbxjoYalTp8cJFCPv",
    "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0"
   },
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7100,
+   "plays": 7101,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28823,
+   "plays": 28824,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33082,
+   "plays": 33085,
    "covers": [
     {
      "name": "Back In Black",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12053,
+   "plays": 12054,
    "covers": [
     {
      "name": "Material Girl",
@@ -1231,7 +1231,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2730ff166bfd4a462cc7f4068a6",
      "url": "https://open.spotify.com/track/7bh6o0jqTn2Bh0M7vHln6f",
      "album_url": "https://open.spotify.com/album/6ICcWbsZxt5fVG02IbZuZg",
-     "plays": 887
+     "plays": 888
     },
     {
      "name": "My Immortal",
