@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-30T18:40:08Z",
- "synced": "2026-11-30T18:40:01Z",
+ "generated": "2026-11-30T19:10:07Z",
+ "synced": "2026-11-30T19:10:01Z",
  "totals": {
-  "plays": 125751,
-  "hours": 8550.2,
+  "plays": 125754,
+  "hours": 8550.4,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Livin' On A Prayer",
+   "artist": "Bon Jovi",
+   "album": "Slippery When Wet",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e021336b31b6a1799f0de5807ac",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731336b31b6a1799f0de5807ac",
+   "url": "https://open.spotify.com/track/37ZJ0p5Jm13JPevGcx4SkF",
+   "album_url": "https://open.spotify.com/album/0kBfgEilUFCMIQY5IOjG4t",
+   "played_at": "2026-11-30T19:00:06.647Z"
+  },
+  {
+   "name": "Free Falling",
+   "artist": "The Warning",
+   "album": "ESCAPE THE MIND",
+   "year": 2015,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ebd25082bf514bd05cc4cfd2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
+   "url": "https://open.spotify.com/track/2drd2oHqFi0PCW13FXQnDG",
+   "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
+   "played_at": "2026-11-30T18:55:56.928Z"
+  },
+  {
+   "name": "Addicted To Love",
+   "artist": "Robert Palmer, Eric 'ET' Thorngren",
+   "album": "Riptide",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e02f3bc80c86bab200ea5ffe10b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273f3bc80c86bab200ea5ffe10b",
+   "url": "https://open.spotify.com/track/5izGeTxueiFX1UPFGohY9w",
+   "album_url": "https://open.spotify.com/album/73bPiJRwVPkE8dpyCikfFd",
+   "played_at": "2026-11-30T18:52:02.035Z"
+  },
   {
    "name": "Big Time - 2012 Remaster",
    "artist": "Peter Gabriel",
@@ -504,45 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1l6DV8qhmCdgOKLSAFzPOe",
    "album_url": "https://open.spotify.com/album/2uT123xlHuqvz14JR0KQSs",
    "played_at": "2026-11-29T20:27:03.410Z"
-  },
-  {
-   "name": "Want Ya",
-   "artist": "The Rumours",
-   "album": "Want Ya",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e0265d468ea8dd8e6cc7ff76afe",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27365d468ea8dd8e6cc7ff76afe",
-   "url": "https://open.spotify.com/track/7eW6bHr98JJ2oy49XD8CDn",
-   "album_url": "https://open.spotify.com/album/6yiC6ufrAdO5uh4X2U7d2q",
-   "played_at": "2026-11-29T20:21:41.113Z"
-  },
-  {
-   "name": "Run Away With Me",
-   "artist": "Carly Rae Jepsen",
-   "album": "Run Away With Me",
-   "year": 2026,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c71457c1e2936377027b4fb6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c71457c1e2936377027b4fb6",
-   "url": "https://open.spotify.com/track/6uIKIVwiGB6duZ0rVGYDee",
-   "album_url": "https://open.spotify.com/album/4VzabwrRyW9Fyc2cLkw9DG",
-   "played_at": "2026-11-28T23:38:56.123Z"
-  },
-  {
-   "name": "Jackson",
-   "artist": "Joaquin Phoenix, Reese Witherspoon",
-   "album": "Walk The Line (Original Motion Picture Soundtrack)",
-   "year": 2005,
-   "image": "https://i.scdn.co/image/ab67616d00001e020ff166bfd4a462cc7f4068a6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2730ff166bfd4a462cc7f4068a6",
-   "url": "https://open.spotify.com/track/2QiHR2oLg8Eqj1QgBvUnUM",
-   "album_url": "https://open.spotify.com/album/6ICcWbsZxt5fVG02IbZuZg",
-   "played_at": "2026-11-28T18:27:12.142Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10750,
+   "plays": 10751,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33079,
+   "plays": 33081,
    "covers": [
     {
      "name": "Back In Black",
@@ -1087,7 +1087,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2731336b31b6a1799f0de5807ac",
      "url": "https://open.spotify.com/track/0rmGAIH9LNJewFw7nKzZnc",
      "album_url": "https://open.spotify.com/album/0kBfgEilUFCMIQY5IOjG4t",
-     "plays": 687
+     "plays": 688
     },
     {
      "name": "Sharp Dressed Man - 2008 Remaster",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15855,
+   "plays": 15856,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1358,7 +1358,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
      "url": "https://open.spotify.com/track/2drd2oHqFi0PCW13FXQnDG",
      "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
-     "plays": 519
+     "plays": 520
     },
     {
      "name": "If You Want Blood (You've Got It)",
