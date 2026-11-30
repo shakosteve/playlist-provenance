@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-11-30T19:10:07Z",
- "synced": "2026-11-30T19:10:01Z",
+ "generated": "2026-11-30T19:40:08Z",
+ "synced": "2026-11-30T19:40:01Z",
  "totals": {
-  "plays": 125754,
-  "hours": 8550.4,
+  "plays": 125758,
+  "hours": 8550.7,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Bad Company - 2015 Remaster",
+   "artist": "Bad Company",
+   "album": "Bad Company (Deluxe)",
+   "year": 1974,
+   "image": "https://i.scdn.co/image/ab67616d00001e029adafd7f9d57380d1d0373af",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2739adafd7f9d57380d1d0373af",
+   "url": "https://open.spotify.com/track/36vTL8WP4ZoD1bbUaW0V3E",
+   "album_url": "https://open.spotify.com/album/4fuDpBLCt9ChDlqw48bj7p",
+   "played_at": "2026-11-30T19:39:31.528Z"
+  },
+  {
+   "name": "Fishin' in the Dark",
+   "artist": "Nitty Gritty Dirt Band",
+   "album": "Hold On",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c6ca6d0306c1787ceee3eab9",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c6ca6d0306c1787ceee3eab9",
+   "url": "https://open.spotify.com/track/7lJbTVbDEMa3w7NFamrwdq",
+   "album_url": "https://open.spotify.com/album/5ToL8KapdzZAMtOT7Y4USs",
+   "played_at": "2026-11-30T19:34:43.033Z"
+  },
+  {
+   "name": "My Immortal",
+   "artist": "Evanescence",
+   "album": "Fallen",
+   "year": 2003,
+   "image": "https://i.scdn.co/image/ab67616d00001e0225f49ab23f0ec6332efef432",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27325f49ab23f0ec6332efef432",
+   "url": "https://open.spotify.com/track/4UzVcXufOhGUwF56HT7b8M",
+   "album_url": "https://open.spotify.com/album/02w1xMzzdF2OJxTeh1basm",
+   "played_at": "2026-11-30T19:31:19.714Z"
+  },
+  {
+   "name": "Whole Lotta Love - Live",
+   "artist": "Jimmy Page, The Black Crowes",
+   "album": "Live at the Greek",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fa6e624fbe4dbca748770195",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fa6e624fbe4dbca748770195",
+   "url": "https://open.spotify.com/track/1NpILLKnL2kQYwb6bCtiPe",
+   "album_url": "https://open.spotify.com/album/27DJov9N9ian0RrcMO1Iak",
+   "played_at": "2026-11-30T19:26:56.621Z"
+  },
   {
    "name": "Livin' On A Prayer",
    "artist": "Bon Jovi",
@@ -493,50 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/7zSDDsIlks515d0tZGM64x",
    "album_url": "https://open.spotify.com/album/1O2sEdKLsSHROEyYgUQmnb",
    "played_at": "2026-11-29T20:42:54.130Z"
-  },
-  {
-   "name": "Jailbreak",
-   "artist": "AC/DC",
-   "album": "'74 Jailbreak",
-   "year": 1984,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b3e1f355a5c8a2ad3b1aae48",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b3e1f355a5c8a2ad3b1aae48",
-   "url": "https://open.spotify.com/track/5UKeFkVeUfvP6S43I8s9mt",
-   "album_url": "https://open.spotify.com/album/7kkopGL8qBX9KNQu88tH2y",
-   "played_at": "2026-11-29T20:39:07.455Z"
-  },
-  {
-   "name": "Magic Carpet Ride",
-   "artist": "Steppenwolf",
-   "album": "The Second",
-   "year": 1968,
-   "image": "https://i.scdn.co/image/ab67616d00001e02626d1849afa1bc27a8743dfe",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273626d1849afa1bc27a8743dfe",
-   "url": "https://open.spotify.com/track/4c4jJJoaiY21t2TyRZgdWS",
-   "album_url": "https://open.spotify.com/album/2Y5GORWYwVAZ8msuEuh5FN",
-   "played_at": "2026-11-29T20:34:26.026Z"
-  },
-  {
-   "name": "So Easy (To Fall In Love)",
-   "artist": "Olivia Dean",
-   "album": "The Art of Loving",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2739a336bfb6d40bbd90a507417",
-   "url": "https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397",
-   "album_url": "https://open.spotify.com/album/0l8zYqoUeBYg47Gmevq9HZ",
-   "played_at": "2026-11-29T20:29:52.936Z"
-  },
-  {
-   "name": "Love In An Elevator - Single Version",
-   "artist": "Aerosmith",
-   "album": "Big Ones",
-   "year": 1994,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d5fdfcb083cb825348505a93",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fdfcb083cb825348505a93",
-   "url": "https://open.spotify.com/track/1l6DV8qhmCdgOKLSAFzPOe",
-   "album_url": "https://open.spotify.com/album/2uT123xlHuqvz14JR0KQSs",
-   "played_at": "2026-11-29T20:27:03.410Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28819,
+   "plays": 28820,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33081,
+   "plays": 33082,
    "covers": [
     {
      "name": "Back In Black",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12051,
+   "plays": 12052,
    "covers": [
     {
      "name": "Material Girl",
@@ -1242,7 +1242,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27325f49ab23f0ec6332efef432",
      "url": "https://open.spotify.com/track/4UzVcXufOhGUwF56HT7b8M",
      "album_url": "https://open.spotify.com/album/02w1xMzzdF2OJxTeh1basm",
-     "plays": 683
+     "plays": 684
     },
     {
      "name": "Americano",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18779,
+   "plays": 18780,
    "covers": [
     {
      "name": "ERROR",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Ukrainian strike takes out elite Russian drone base in occupied Zaporizhzhia",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-11-30",
+   "duration_ms": 3015601,
+   "image": "https://i.scdn.co/image/ab67656300005f1f31a64c2e71c810288bdb7833",
+   "first_seen": "2026-11-30T17:40:02Z",
+   "progress_ms": 2341477,
+   "last_seen": "2026-11-30T19:40:02Z",
+   "url": "https://open.spotify.com/episode/65aKcKuK6OtvOCJomgSp85",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
    "name": "Michael Lewis on DOGE, Elon Musk, and the Rebels Who Resisted",
    "show": "The Middle with Jeremy Hobson",
    "show_uri": "spotify:show:5l5B4IoLnVHnFMLmGSar2f",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-11-30T18:40:02Z",
    "url": "https://open.spotify.com/episode/5lg7hPbrmV4XheqwvzpFUM",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
-  },
-  {
-   "name": "Ukrainian strike takes out elite Russian drone base in occupied Zaporizhzhia",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-11-30",
-   "duration_ms": 3015601,
-   "image": "https://i.scdn.co/image/ab67656300005f1f31a64c2e71c810288bdb7833",
-   "first_seen": "2026-11-30T17:40:02Z",
-   "progress_ms": 1838774,
-   "last_seen": "2026-11-30T18:10:02Z",
-   "url": "https://open.spotify.com/episode/65aKcKuK6OtvOCJomgSp85",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   },
   {
    "name": "The new age of hacking – Who’s targeting who?",
