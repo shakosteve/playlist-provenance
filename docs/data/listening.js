@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-01T15:10:11Z",
- "synced": "2026-12-01T15:10:02Z",
+ "generated": "2026-12-01T15:40:06Z",
+ "synced": "2026-12-01T15:40:01Z",
  "totals": {
-  "plays": 125780,
-  "hours": 8552.4,
+  "plays": 125784,
+  "hours": 8552.7,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Fade Away",
+   "artist": "The Warning",
+   "album": "ESCAPE THE MIND",
+   "year": 2015,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ebd25082bf514bd05cc4cfd2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
+   "url": "https://open.spotify.com/track/5tn18hld9Kj4H4fuLJ2Wck",
+   "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
+   "played_at": "2026-12-01T15:29:32.942Z"
+  },
+  {
+   "name": "Purple Rain",
+   "artist": "Prince",
+   "album": "Purple Rain",
+   "year": 1984,
+   "image": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738a2ce3f148f57584269c3782",
+   "url": "https://open.spotify.com/track/1uvyZBs4IZYRebHIB1747m",
+   "album_url": "https://open.spotify.com/album/2umoqwMrmjBBPeaqgYu6J9",
+   "played_at": "2026-12-01T15:26:12.551Z"
+  },
+  {
+   "name": "Let It All Go",
+   "artist": "Beats Antique, Preservation Hall Jazz Band",
+   "album": "Shadowbox",
+   "year": 2016,
+   "image": "https://i.scdn.co/image/ab67616d00001e0200a7c78579418967f80cbfb2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27300a7c78579418967f80cbfb2",
+   "url": "https://open.spotify.com/track/5xDBeP7eDtTIh9xlWG1ZuZ",
+   "album_url": "https://open.spotify.com/album/4a9ZBC1e52r3z79P3MX6zn",
+   "played_at": "2026-12-01T15:17:30.142Z"
+  },
+  {
+   "name": "50 Ways to Leave Your Lover",
+   "artist": "Paul Simon",
+   "album": "Still Crazy After All These Years",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e02f081c7a1a21fb8f983a9d3cb",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273f081c7a1a21fb8f983a9d3cb",
+   "url": "https://open.spotify.com/track/6Qb7gtV6Q4MnUjSbkFcopl",
+   "album_url": "https://open.spotify.com/album/4A366gjTrYQwmRtkTezF2W",
+   "played_at": "2026-12-01T15:13:27.419Z"
+  },
   {
    "name": "Cherish",
    "artist": "Madonna",
@@ -493,56 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4wYq5wugZDzQiMZQYG4wVB",
    "album_url": "https://open.spotify.com/album/3JwFNl80WWeXPiKEjIFbqa",
    "played_at": "2026-11-30T14:56:24.277Z"
-  },
-  {
-   "name": "Every Little Thing She Does Is Magic",
-   "artist": "The Police",
-   "album": "Ghost In The Machine (Remastered 2003)",
-   "year": 1981,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b7879980ef2ea7ac1cc29316",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b7879980ef2ea7ac1cc29316",
-   "url": "https://open.spotify.com/track/44aTAUBF0g6sMkMNE8I5kd",
-   "album_url": "https://open.spotify.com/album/5jkwdY6jS1Hzi8epr6HW7h",
-   "played_at": "2026-11-30T14:50:59.173Z"
-  },
-  {
-   "name": "Limelight",
-   "artist": "Rush",
-   "album": "Moving Pictures (2011 Remaster)",
-   "year": 1981,
-   "image": "https://i.scdn.co/image/ab67616d00001e0272833c1ae3343cbfb4617073",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27372833c1ae3343cbfb4617073",
-   "url": "https://open.spotify.com/track/0K6yUnIKNsFtfIpTgGtcHm",
-   "album_url": "https://open.spotify.com/album/2xg7iIKoSqaDNpDbJnyCjY",
-   "played_at": "2026-11-30T14:46:38.218Z"
-  },
-  {
-   "name": "Time for Me to Fly",
-   "artist": "REO Speedwagon",
-   "album": "You Can Tune a Piano, But You Can't Tuna Fish",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e0240c8a6ff21a1d52575185f38",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27340c8a6ff21a1d52575185f38",
-   "url": "https://open.spotify.com/track/0cO7JEo8deKuQMWpDyjenY",
-   "album_url": "https://open.spotify.com/album/3w0BIqN0uMoOT2l2ppKuXx",
-   "played_at": "2026-11-30T14:42:17.772Z"
-  },
-  {
-   "name": "Don't Stop Believin' (2022 Remaster)",
-   "artist": "Journey",
-   "album": "Escape (2022 Remaster)",
-   "year": 1981,
-   "image": "https://i.scdn.co/image/ab67616d00001e0223290120a609a65e14cfe018",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27323290120a609a65e14cfe018",
-   "url": "https://open.spotify.com/track/5RKQ5NdjSh2QzD4MaunT91",
-   "album_url": "https://open.spotify.com/album/4guAwaniEAEQSW0NCpo4gm",
-   "played_at": "2026-11-30T14:38:35.885Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10753,
+   "plays": 10754,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28828,
+   "plays": 28829,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33087,
+   "plays": 33088,
    "covers": [
     {
      "name": "Back In Black",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15857,
+   "plays": 15859,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1358,7 +1358,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
      "url": "https://open.spotify.com/track/2drd2oHqFi0PCW13FXQnDG",
      "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
-     "plays": 520
+     "plays": 521
     },
     {
      "name": "If You Want Blood (You've Got It)",
