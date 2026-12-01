@@ -1,15 +1,103 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-01T16:10:08Z",
- "synced": "2026-12-01T16:10:01Z",
+ "generated": "2026-12-01T17:10:07Z",
+ "synced": "2026-12-01T17:10:01Z",
  "totals": {
-  "plays": 125789,
-  "hours": 8553.1,
+  "plays": 125797,
+  "hours": 8553.6,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Closer To The Heart",
+   "artist": "Rush",
+   "album": "A Farewell To Kings",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c3d872d5405c76e3956cbbb6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c3d872d5405c76e3956cbbb6",
+   "url": "https://open.spotify.com/track/4u3oXuVeOGoByIMz9pnOKf",
+   "album_url": "https://open.spotify.com/album/18i33u5FvfvgHjZMulpyO2",
+   "played_at": "2026-12-01T17:08:12.811Z"
+  },
+  {
+   "name": "Walking The Dog",
+   "artist": "The Rolling Stones",
+   "album": "The Rolling Stones",
+   "year": 1964,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e5bd9c16543752620815ebdc",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e5bd9c16543752620815ebdc",
+   "url": "https://open.spotify.com/track/43SkTJJ2xleDaeiE4TIM70",
+   "album_url": "https://open.spotify.com/album/0bJMFJ2XQwpO5nKTrYdUtX",
+   "played_at": "2026-12-01T17:05:20.348Z"
+  },
+  {
+   "name": "Take The Money And Run - Live",
+   "artist": "Steve Miller Band",
+   "album": "Live! Breaking Ground August 3, 1977",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02bb8183e59cd224aa51e51b0f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273bb8183e59cd224aa51e51b0f",
+   "url": "https://open.spotify.com/track/2QG19QsBSBk7SArTPgNN8g",
+   "album_url": "https://open.spotify.com/album/1GYpibjfj4EFsTsTI1DDjh",
+   "played_at": "2026-12-01T17:02:10.655Z"
+  },
+  {
+   "name": "Immigrant Song - Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Mothership (Remastered)",
+   "year": 2007,
+   "image": "https://i.scdn.co/image/ab67616d00001e0222f1b6c28ce5735646b2e569",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27322f1b6c28ce5735646b2e569",
+   "url": "https://open.spotify.com/track/2uuMXKKmdXrY2XxsqTsGp0",
+   "album_url": "https://open.spotify.com/album/4wExFfncaUIqSgoxnqa3Eh",
+   "played_at": "2026-12-01T16:57:54.446Z"
+  },
+  {
+   "name": "Whole Lotta Love - Live",
+   "artist": "Jimmy Page, The Black Crowes",
+   "album": "Live at the Greek",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fa6e624fbe4dbca748770195",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fa6e624fbe4dbca748770195",
+   "url": "https://open.spotify.com/track/1NpILLKnL2kQYwb6bCtiPe",
+   "album_url": "https://open.spotify.com/album/27DJov9N9ian0RrcMO1Iak",
+   "played_at": "2026-12-01T16:55:27.182Z"
+  },
+  {
+   "name": "Rise Above This",
+   "artist": "Seether",
+   "album": "Finding Beauty In Negative Spaces (Bonus Track Version)",
+   "year": 2007,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c418220159462cdd7cfeb9a1",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c418220159462cdd7cfeb9a1",
+   "url": "https://open.spotify.com/track/4dZ4iHhsqQAQ4em4abLB6C",
+   "album_url": "https://open.spotify.com/album/59Tni3gA1OczshFWTMxmbo",
+   "played_at": "2026-12-01T16:49:36.010Z"
+  },
+  {
+   "name": "Love's Been A Little Bit Hard On Me",
+   "artist": "Juice Newton",
+   "album": "Juice Newton's Greatest Hits",
+   "year": 1988,
+   "image": "https://i.scdn.co/image/ab67616d00001e0299a6a7a4b4fe71d5362d16b7",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27399a6a7a4b4fe71d5362d16b7",
+   "url": "https://open.spotify.com/track/37zpChlZkoFuScXLoiu0WE",
+   "album_url": "https://open.spotify.com/album/0fSvQOkU8rRgcsW6MerdVw",
+   "played_at": "2026-12-01T16:46:11.653Z"
+  },
+  {
+   "name": "The Power (7\" Version)",
+   "artist": "SNAP!",
+   "album": "The Power",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e02dbdaebc580486417330f2500",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273dbdaebc580486417330f2500",
+   "url": "https://open.spotify.com/track/0gRhXiFgrIz8OfSW4up1k1",
+   "album_url": "https://open.spotify.com/album/02RKBqDzmc2uSo3L1CZM04",
+   "played_at": "2026-12-01T16:42:55.447Z"
+  },
   {
    "name": "Smoking Gun",
    "artist": "Jackie Evancho",
@@ -449,94 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3DPyS3odFIWQ3E2IFqHEdG",
    "album_url": "https://open.spotify.com/album/688l8IJXR4cmgGj0Ekl0DR",
    "played_at": "2026-11-30T15:55:02.480Z"
-  },
-  {
-   "name": "In The Dark - Remastered 2010",
-   "artist": "Billy Squier",
-   "album": "Don't Say No (Remastered 2010)",
-   "year": 1981,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f4822f8034e697410a14a297",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f4822f8034e697410a14a297",
-   "url": "https://open.spotify.com/track/2dgjjOdz8qnGXLos9xbNNV",
-   "album_url": "https://open.spotify.com/album/6TwlLNU5Zd9qGuNgSLeWPt",
-   "played_at": "2026-11-30T15:51:09.869Z"
-  },
-  {
-   "name": "Queen Of Hearts",
-   "artist": "Juice Newton",
-   "album": "Juice",
-   "year": 1981,
-   "image": "https://i.scdn.co/image/ab67616d00001e02662ce40b359cf7f6990fbee8",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273662ce40b359cf7f6990fbee8",
-   "url": "https://open.spotify.com/track/6R6ib5FgDYlG0rPA9c5DVv",
-   "album_url": "https://open.spotify.com/album/13TOuCZy3QU2Tt1llKPUqc",
-   "played_at": "2026-11-30T15:46:59.378Z"
-  },
-  {
-   "name": "The One",
-   "artist": "The Warning",
-   "album": "Queen of the Murder Scene",
-   "year": 2018,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e0871bbaad013df7b7e56c2a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
-   "url": "https://open.spotify.com/track/62w3LeX5YDzqztqQK2Wel5",
-   "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-   "played_at": "2026-11-30T15:43:32.977Z"
-  },
-  {
-   "name": "Fabienk",
-   "artist": "Angine de Poitrine",
-   "album": "Vol.II",
-   "year": 2026,
-   "image": "https://i.scdn.co/image/ab67616d00001e024821b77fd92093513d7634b5",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734821b77fd92093513d7634b5",
-   "url": "https://open.spotify.com/track/1KVkzkmFBx4A8bCma6ruKA",
-   "album_url": "https://open.spotify.com/album/3FqqIeynZXFBcyLS9FlWMo",
-   "played_at": "2026-11-30T15:39:14.262Z"
-  },
-  {
-   "name": "Double Vision",
-   "artist": "Foreigner",
-   "album": "Double Vision (Expanded)",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e025627aa0842d6287bbb223cbf",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735627aa0842d6287bbb223cbf",
-   "url": "https://open.spotify.com/track/0fsj3HxzBHev6EJ7OLFE3r",
-   "album_url": "https://open.spotify.com/album/6lu6DYE0eHHp1gd3QGUYhu",
-   "played_at": "2026-11-30T15:32:42.473Z"
-  },
-  {
-   "name": "Juke Box Hero",
-   "artist": "Foreigner",
-   "album": "4 (Expanded)",
-   "year": 1981,
-   "image": "https://i.scdn.co/image/ab67616d00001e023cd67ccf241ae843f6da62f3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733cd67ccf241ae843f6da62f3",
-   "url": "https://open.spotify.com/track/00qOE7OjRl0BpYiCiweZB2",
-   "album_url": "https://open.spotify.com/album/2Pw51hAGvWpTA3AYl2WVuu",
-   "played_at": "2026-11-30T15:28:57.374Z"
-  },
-  {
-   "name": "Six Feet Deep - Live from Auditorio Nacional, CDMX",
-   "artist": "The Warning",
-   "album": "Live from Auditorio Nacional, CDMX",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
-   "url": "https://open.spotify.com/track/54SyANvduVctJjUQAsQiGM",
-   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-   "played_at": "2026-11-30T15:24:37.075Z"
-  },
-  {
-   "name": "Light My Fire",
-   "artist": "The Doors",
-   "album": "The Doors",
-   "year": 1967,
-   "image": "https://i.scdn.co/image/ab67616d00001e0200d037dd3dfb578da4692088",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27300d037dd3dfb578da4692088",
-   "url": "https://open.spotify.com/track/5uvosCdMlFdTXhoazkTI5R",
-   "album_url": "https://open.spotify.com/album/1jWmEhn3ggaL6isoyLfwBn",
-   "played_at": "2026-11-30T15:21:34.682Z"
   }
  ],
  "top_artists": [
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2319,
+   "plays": 2320,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -578,7 +578,7 @@ window.LISTENING = {
   },
   {
    "name": "Steve Miller Band",
-   "plays": 1970,
+   "plays": 1971,
    "url": "https://open.spotify.com/artist/6QtGlUje9TIkLrgPZrESuk",
    "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780"
   },
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7101,
+   "plays": 7102,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -921,13 +921,13 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273e5bd9c16543752620815ebdc",
      "url": "https://open.spotify.com/track/43SkTJJ2xleDaeiE4TIM70",
      "album_url": "https://open.spotify.com/album/0bJMFJ2XQwpO5nKTrYdUtX",
-     "plays": 228
+     "plays": 229
     }
    ]
   },
   {
    "decade": 1970,
-   "plays": 28830,
+   "plays": 28831,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33089,
+   "plays": 33090,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9791,
+   "plays": 9792,
    "covers": [
     {
      "name": "Amazing",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12054,
+   "plays": 12056,
    "covers": [
     {
      "name": "Material Girl",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18785,
+   "plays": 18787,
    "covers": [
     {
      "name": "ERROR",
