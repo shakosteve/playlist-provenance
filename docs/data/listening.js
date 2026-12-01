@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-01T03:10:08Z",
- "synced": "2026-12-01T03:10:02Z",
+ "generated": "2026-12-01T03:40:08Z",
+ "synced": "2026-12-01T03:40:02Z",
  "totals": {
   "plays": 125771,
   "hours": 8551.6,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Russia Expert: Ukraine Is Finally Breaking Russia's Army - But Now the Most Dangerous Phase Begins",
+   "show": "Decoding Geopolitics Podcast with Dominik Presl",
+   "show_uri": "spotify:show:4280ZedhnCYLFurjyzjmco",
+   "release_date": "2026-11-30",
+   "duration_ms": 2016682,
+   "image": "https://i.scdn.co/image/ab67656300005f1f908790ac584371fee8e27d0e",
+   "first_seen": "2026-12-01T03:40:02Z",
+   "progress_ms": 389270,
+   "last_seen": "2026-12-01T03:40:02Z",
+   "url": "https://open.spotify.com/episode/52VS7v4gUHTWdA2ZIVfbvr",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fab3cb125200d6c73efdfc670"
+  },
+  {
    "name": "UCLA’s Blowout, Cowboys Collapse & a $7K Bet Fail",
    "show": "Kennedy Saves the World",
    "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-11-29T19:10:03Z",
    "url": "https://open.spotify.com/episode/2BFk99EHaGKmoCyvZMdIFv",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c"
-  },
-  {
-   "name": "Huang Out, Huang Back In",
-   "show": "Getting Hammered®",
-   "show_uri": "spotify:show:53vma6orvxtnzLmO5P8yLQ",
-   "release_date": "2026-11-25",
-   "duration_ms": 3571577,
-   "image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8",
-   "first_seen": "2026-11-25T13:40:02Z",
-   "progress_ms": 3541543,
-   "last_seen": "2026-11-29T18:10:02Z",
-   "url": "https://open.spotify.com/episode/4ZOJ9NMxjAAqHSUbwR9Lpt",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8"
   }
  ],
  "top_shows": [
