@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-01T19:40:08Z",
- "synced": "2026-12-01T19:40:01Z",
+ "generated": "2026-12-01T20:10:08Z",
+ "synced": "2026-12-01T20:10:01Z",
  "totals": {
-  "plays": 125811,
-  "hours": 8554.6,
+  "plays": 125813,
+  "hours": 8554.7,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Human - Remastered 2003",
+   "artist": "The Human League",
+   "album": "The Very Best Of The Human League",
+   "year": 2005,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c241836c5bd6c40669cb437b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c241836c5bd6c40669cb437b",
+   "url": "https://open.spotify.com/track/3gE2Af7Tgd1iZOO1xbTqoh",
+   "album_url": "https://open.spotify.com/album/02H0fLEbpeRdM8xkRk2fAU",
+   "played_at": "2026-12-01T19:44:21.221Z"
+  },
+  {
+   "name": "Night Fever - From \"Saturday Night Fever\" Soundtrack",
+   "artist": "Bee Gees",
+   "album": "How Can You Mend A Broken Heart",
+   "year": 2020,
+   "image": "https://i.scdn.co/image/ab67616d00001e02bdcea025a483b9642f17a9f8",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273bdcea025a483b9642f17a9f8",
+   "url": "https://open.spotify.com/track/0qemIQjSxcKyf42VPfZnfa",
+   "album_url": "https://open.spotify.com/album/4vAhQeeWkSjVn0p5GAaLBx",
+   "played_at": "2026-12-01T19:40:31.670Z"
+  },
   {
    "name": "Are You Gonna Go My Way",
    "artist": "Lenny Kravitz",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4yEMyaB6PGBpQvac2yD9wZ",
    "album_url": "https://open.spotify.com/album/0zM8rTVzPoT7SD4ZMds430",
    "played_at": "2026-11-30T20:15:10.420Z"
-  },
-  {
-   "name": "It Ain't Me Babe",
-   "artist": "Joaquin Phoenix, Reese Witherspoon",
-   "album": "Walk The Line (Original Motion Picture Soundtrack)",
-   "year": 2005,
-   "image": "https://i.scdn.co/image/ab67616d00001e020ff166bfd4a462cc7f4068a6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2730ff166bfd4a462cc7f4068a6",
-   "url": "https://open.spotify.com/track/0jasbGRELTM14tJi9SxGGF",
-   "album_url": "https://open.spotify.com/album/6ICcWbsZxt5fVG02IbZuZg",
-   "played_at": "2026-11-30T20:11:03.317Z"
-  },
-  {
-   "name": "Billie Jean",
-   "artist": "Michael Jackson",
-   "album": "Thriller 25 Super Deluxe Edition",
-   "year": 2008,
-   "image": "https://i.scdn.co/image/ab67616d00001e024121faee8df82c526cbab2be",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734121faee8df82c526cbab2be",
-   "url": "https://open.spotify.com/track/5ChkMS8OtdzJeqyybCc9R5",
-   "album_url": "https://open.spotify.com/album/1C2h7mLntPSeVYciMRTF4a",
-   "played_at": "2026-11-30T20:07:57.390Z"
   }
  ],
  "top_artists": [
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12057,
+   "plays": 12058,
    "covers": [
     {
      "name": "Material Girl",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18787,
+   "plays": 18788,
    "covers": [
     {
      "name": "ERROR",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Putin targets Kyiv bridges as Estonia closes border with Russia",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-01",
+   "duration_ms": 3125263,
+   "image": "https://i.scdn.co/image/ab67656300005f1f4f5dec7d514f1661872c315d",
+   "first_seen": "2026-12-01T18:10:02Z",
+   "progress_ms": 2934613,
+   "last_seen": "2026-12-01T20:10:02Z",
+   "url": "https://open.spotify.com/episode/1hbegiaWQl5cLTn4skzmNY",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
    "name": "Fistfights & Wig Shops w/ Greg Fitzsimmons",
    "show": "Adam Carolla Show",
    "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-01T19:10:03Z",
    "url": "https://open.spotify.com/episode/0IyGyyT6HoyCk9rPedVejP",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
-  },
-  {
-   "name": "Putin targets Kyiv bridges as Estonia closes border with Russia",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-01",
-   "duration_ms": 3125263,
-   "image": "https://i.scdn.co/image/ab67656300005f1f4f5dec7d514f1661872c315d",
-   "first_seen": "2026-12-01T18:10:02Z",
-   "progress_ms": 1673061,
-   "last_seen": "2026-12-01T18:40:02Z",
-   "url": "https://open.spotify.com/episode/1hbegiaWQl5cLTn4skzmNY",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   },
   {
    "name": "USAID Trouble Fighting Disinformation",
