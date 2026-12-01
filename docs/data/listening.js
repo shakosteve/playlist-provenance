@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-01T23:10:07Z",
- "synced": "2026-12-01T23:10:01Z",
+ "generated": "2026-12-01T23:40:09Z",
+ "synced": "2026-12-01T23:40:01Z",
  "totals": {
-  "plays": 125824,
-  "hours": 8555.6,
+  "plays": 125831,
+  "hours": 8556.0,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "The Chain - 2004 Remaster",
+   "artist": "Fleetwood Mac",
+   "album": "Rumours (Super Deluxe)",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e52a59a28efa4773dd2bfe1b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e52a59a28efa4773dd2bfe1b",
+   "url": "https://open.spotify.com/track/5e9TFTbltYBg2xThimr0rU",
+   "album_url": "https://open.spotify.com/album/0BwWUstDMUbgq2NYONRqlu",
+   "played_at": "2026-12-01T23:37:41.688Z"
+  },
+  {
+   "name": "Son of a Preacher Man",
+   "artist": "Dusty Springfield",
+   "album": "Dusty In Memphis [Deluxe Edition]",
+   "year": 1969,
+   "image": "https://i.scdn.co/image/ab67616d00001e025aaa2395bb5c2016c1e2f6f0",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735aaa2395bb5c2016c1e2f6f0",
+   "url": "https://open.spotify.com/track/7odHgoLFi3GQ90E9PeraI3",
+   "album_url": "https://open.spotify.com/album/6SNMenG3NjZyqgI5p4Hcmg",
+   "played_at": "2026-12-01T23:33:11.005Z"
+  },
+  {
+   "name": "Bad News",
+   "artist": "NOAPOLOGY",
+   "album": "Uncovered",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e2128ce797b85ee7de274abb",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e2128ce797b85ee7de274abb",
+   "url": "https://open.spotify.com/track/6WXnv6IZK6ogP6ZJnmQbwr",
+   "album_url": "https://open.spotify.com/album/3xhloSIytfKpvaWWrMHjOs",
+   "played_at": "2026-12-01T23:30:41.272Z"
+  },
+  {
+   "name": "Help Me, Rhonda - Single Version/Remastered 2001",
+   "artist": "The Beach Boys",
+   "album": "Summer Days (And Summer Nights) [Remastered]",
+   "year": 1965,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ffe1a4788385a4835ae14df8",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ffe1a4788385a4835ae14df8",
+   "url": "https://open.spotify.com/track/3haZcHm3HydDVxm3je3Zmg",
+   "album_url": "https://open.spotify.com/album/13f845bYjx8MUVF2bl1uJ0",
+   "played_at": "2026-12-01T23:27:38.865Z"
+  },
+  {
+   "name": "My Kinda Lover - Remastered 2010",
+   "artist": "Billy Squier",
+   "album": "Don't Say No (Remastered 2010)",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e02f4822f8034e697410a14a297",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273f4822f8034e697410a14a297",
+   "url": "https://open.spotify.com/track/6g14FUj5zU9FDRwBi963vS",
+   "album_url": "https://open.spotify.com/album/6TwlLNU5Zd9qGuNgSLeWPt",
+   "played_at": "2026-12-01T23:24:48.581Z"
+  },
+  {
+   "name": "Gettin' Jiggy Wit It",
+   "artist": "Will Smith",
+   "album": "Big Willie Style",
+   "year": 1997,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ddf2f9edabd166c60047e3c4",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ddf2f9edabd166c60047e3c4",
+   "url": "https://open.spotify.com/track/0weAUscowxeqDtpCgtbpgp",
+   "album_url": "https://open.spotify.com/album/2esWeP8Ln1sXA0jbDmi3Zq",
+   "played_at": "2026-12-01T23:21:14.564Z"
+  },
+  {
+   "name": "The Rain Song - Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Houses of the Holy (Remaster)",
+   "year": 1973,
+   "image": "https://i.scdn.co/image/ab67616d00001e021aa47e71c4edfeaddb65cd54",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa47e71c4edfeaddb65cd54",
+   "url": "https://open.spotify.com/track/3JLrri1xSCui3bzITDJbkk",
+   "album_url": "https://open.spotify.com/album/0GqpoHJREPp0iuXK3HzrHk",
+   "played_at": "2026-12-01T23:15:02.482Z"
+  },
   {
    "name": "No More Tears",
    "artist": "Ozzy Osbourne",
@@ -460,83 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5tn18hld9Kj4H4fuLJ2Wck",
    "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
    "played_at": "2026-12-01T15:29:32.942Z"
-  },
-  {
-   "name": "Purple Rain",
-   "artist": "Prince",
-   "album": "Purple Rain",
-   "year": 1984,
-   "image": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738a2ce3f148f57584269c3782",
-   "url": "https://open.spotify.com/track/1uvyZBs4IZYRebHIB1747m",
-   "album_url": "https://open.spotify.com/album/2umoqwMrmjBBPeaqgYu6J9",
-   "played_at": "2026-12-01T15:26:12.551Z"
-  },
-  {
-   "name": "Let It All Go",
-   "artist": "Beats Antique, Preservation Hall Jazz Band",
-   "album": "Shadowbox",
-   "year": 2016,
-   "image": "https://i.scdn.co/image/ab67616d00001e0200a7c78579418967f80cbfb2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27300a7c78579418967f80cbfb2",
-   "url": "https://open.spotify.com/track/5xDBeP7eDtTIh9xlWG1ZuZ",
-   "album_url": "https://open.spotify.com/album/4a9ZBC1e52r3z79P3MX6zn",
-   "played_at": "2026-12-01T15:17:30.142Z"
-  },
-  {
-   "name": "50 Ways to Leave Your Lover",
-   "artist": "Paul Simon",
-   "album": "Still Crazy After All These Years",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f081c7a1a21fb8f983a9d3cb",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f081c7a1a21fb8f983a9d3cb",
-   "url": "https://open.spotify.com/track/6Qb7gtV6Q4MnUjSbkFcopl",
-   "album_url": "https://open.spotify.com/album/4A366gjTrYQwmRtkTezF2W",
-   "played_at": "2026-12-01T15:13:27.419Z"
-  },
-  {
-   "name": "Cherish",
-   "artist": "Madonna",
-   "album": "The Immaculate Collection",
-   "year": 1990,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e275f1fbda1c7bc82f9c386b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e275f1fbda1c7bc82f9c386b",
-   "url": "https://open.spotify.com/track/6WjrgHvISFS0Oj3vk3XLiE",
-   "album_url": "https://open.spotify.com/album/5MzwGwnO9gkh0z6Nl4FF8h",
-   "played_at": "2026-12-01T15:09:49.346Z"
-  },
-  {
-   "name": "Givin the Dog a Bone",
-   "artist": "AC/DC",
-   "album": "Back In Black",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
-   "url": "https://open.spotify.com/track/6rAy2MsMUabbqu2VygrblP",
-   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "played_at": "2026-12-01T14:41:24.685Z"
-  },
-  {
-   "name": "Roll Over Beethoven - Live at Wembley Stadium",
-   "artist": "Electric Light Orchestra",
-   "album": "Jeff Lynne's ELO - Wembley or Bust",
-   "year": 2017,
-   "image": "https://i.scdn.co/image/ab67616d00001e02cbc233cd23d3bd3989bb30c7",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273cbc233cd23d3bd3989bb30c7",
-   "url": "https://open.spotify.com/track/48SNVQrgRLqOmId1piQL0f",
-   "album_url": "https://open.spotify.com/album/1XbEZpVOHsd6xzPxbTnMi3",
-   "played_at": "2026-12-01T14:37:51.733Z"
-  },
-  {
-   "name": "If You Could Read My Mind",
-   "artist": "Gordon Lightfoot",
-   "album": "If You Could Read My Mind",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e028fd7eec31ed567629f4ab420",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738fd7eec31ed567629f4ab420",
-   "url": "https://open.spotify.com/track/57ct8jKi6trntXiRV0NnXi",
-   "album_url": "https://open.spotify.com/album/6bzqUICBtzct7TiQC8if9s",
-   "played_at": "2026-12-01T14:31:42.864Z"
   }
  ],
  "top_artists": [
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2321,
+   "plays": 2322,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -732,7 +732,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273f4822f8034e697410a14a297",
    "url": "https://open.spotify.com/track/6g14FUj5zU9FDRwBi963vS",
    "album_url": "https://open.spotify.com/album/6TwlLNU5Zd9qGuNgSLeWPt",
-   "plays": 890
+   "plays": 891
   }
  ],
  "decades": [
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7104,
+   "plays": 7106,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28835,
+   "plays": 28837,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33096,
+   "plays": 33097,
    "covers": [
     {
      "name": "Back In Black",
@@ -1054,7 +1054,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273f4822f8034e697410a14a297",
      "url": "https://open.spotify.com/track/6g14FUj5zU9FDRwBi963vS",
      "album_url": "https://open.spotify.com/album/6TwlLNU5Zd9qGuNgSLeWPt",
-     "plays": 890
+     "plays": 891
     },
     {
      "name": "Manic Monday",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9797,
+   "plays": 9798,
    "covers": [
     {
      "name": "Amazing",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18791,
+   "plays": 18792,
    "covers": [
     {
      "name": "ERROR",
