@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-01T11:10:11Z",
- "synced": "2026-12-01T11:10:02Z",
+ "generated": "2026-12-01T12:40:09Z",
+ "synced": "2026-12-01T12:40:02Z",
  "totals": {
   "plays": 125771,
   "hours": 8551.6,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Fistfights & Wig Shops w/ Greg Fitzsimmons",
+   "show": "Adam Carolla Show",
+   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
+   "release_date": "2026-12-01",
+   "duration_ms": 6399739,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
+   "first_seen": "2026-12-01T12:40:03Z",
+   "progress_ms": 80181,
+   "last_seen": "2026-12-01T12:40:03Z",
+   "url": "https://open.spotify.com/episode/0IyGyyT6HoyCk9rPedVejP",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
+  },
+  {
    "name": "USAID Trouble Fighting Disinformation",
    "show": "RealClearPolitics Podcast",
    "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-11-30T03:10:02Z",
    "url": "https://open.spotify.com/episode/4kxZ9wFyZ3PDkAGJNmf3wk",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f886dd25a83ead6abeffe92b0"
-  },
-  {
-   "name": "Can the West Make Amends for Slavery Without Paying Reparations? [Archive]",
-   "show": "Intelligence Squared",
-   "show_uri": "spotify:show:7gnNY9Fy8QSRbjXZ00A9jW",
-   "release_date": "2026-11-29",
-   "duration_ms": 3878112,
-   "image": "https://i.scdn.co/image/ab67656300005f1ff0d729d183b40e8de855aabd",
-   "first_seen": "2026-11-30T01:10:03Z",
-   "progress_ms": 687475,
-   "last_seen": "2026-11-30T01:10:03Z",
-   "url": "https://open.spotify.com/episode/37VDgsPrdvmeO7txKU5exp",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f4b328600f6be4cce175cc6b9"
   }
  ],
  "top_shows": [
