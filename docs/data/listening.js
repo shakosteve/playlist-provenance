@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-01T20:10:08Z",
- "synced": "2026-12-01T20:10:01Z",
+ "generated": "2026-12-01T20:40:07Z",
+ "synced": "2026-12-01T20:40:01Z",
  "totals": {
-  "plays": 125813,
-  "hours": 8554.7,
+  "plays": 125818,
+  "hours": 8555.1,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "St. Elmos Fire (Man in Motion)",
+   "artist": "John Parr",
+   "album": "St. Elmo's Fire - Music From The Original Motion Picture Soundtrack",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c500e7ab2ab870a9fed56e8f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c500e7ab2ab870a9fed56e8f",
+   "url": "https://open.spotify.com/track/1A2PWRltFrX8iB8IP3CUgo",
+   "album_url": "https://open.spotify.com/album/70P9doc1EAqyb36gRmaPcU",
+   "played_at": "2026-12-01T20:26:41.412Z"
+  },
+  {
+   "name": "Hallelujah - Bonus Track",
+   "artist": "HAIM",
+   "album": "Women In Music Pt. III",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e8be33a5e8efee9be2afffc3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e8be33a5e8efee9be2afffc3",
+   "url": "https://open.spotify.com/track/3ag4ODA4AwOhHG5pGcX0Lk",
+   "album_url": "https://open.spotify.com/album/396EJBtUzseofX2YCBJVvM",
+   "played_at": "2026-12-01T20:22:29.083Z"
+  },
+  {
+   "name": "Jump - 2015 Remaster",
+   "artist": "Van Halen",
+   "album": "1984 (Remastered)",
+   "year": 1984,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b414c63fb435b622238c15ed",
+   "url": "https://open.spotify.com/track/7N3PAbqfTjSEU1edb2tY8j",
+   "album_url": "https://open.spotify.com/album/3REUXdj5OPKhuDTrTtCBU0",
+   "played_at": "2026-12-01T20:19:17.722Z"
+  },
+  {
+   "name": "Eternal Love",
+   "artist": "The Warning",
+   "album": "ESCAPE THE MIND",
+   "year": 2015,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ebd25082bf514bd05cc4cfd2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
+   "url": "https://open.spotify.com/track/53sRcXJjU8aS7cDoHCu8bv",
+   "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
+   "played_at": "2026-12-01T20:15:15.665Z"
+  },
+  {
+   "name": "Age of Machine",
+   "artist": "Greta Van Fleet",
+   "album": "The Battle at Garden’s Gate",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02339cc033bcc476d11dffba4c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273339cc033bcc476d11dffba4c",
+   "url": "https://open.spotify.com/track/6XALorRRo9aQdBIQN0UWyn",
+   "album_url": "https://open.spotify.com/album/7kjLKy9JLbwM9F7eDQEnd2",
+   "played_at": "2026-12-01T20:11:45.614Z"
+  },
   {
    "name": "Human - Remastered 2003",
    "artist": "The Human League",
@@ -482,67 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0XVR94voJPToKX1XoOw0ot",
    "album_url": "https://open.spotify.com/album/5QkOpsZupEPLq186YOrBNe",
    "played_at": "2026-11-30T20:42:42.693Z"
-  },
-  {
-   "name": "Werewolves of London",
-   "artist": "Warren Zevon",
-   "album": "Excitable Boy",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e02719d1d37e0e4ecf4d01c99cb",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273719d1d37e0e4ecf4d01c99cb",
-   "url": "https://open.spotify.com/track/6kotXaSQaGYxE62hVpdHWu",
-   "album_url": "https://open.spotify.com/album/03WJAI8NnJHvCNqnlLw8kg",
-   "played_at": "2026-11-30T20:29:45.455Z"
-  },
-  {
-   "name": "Dr. Feelgood",
-   "artist": "Mötley Crüe",
-   "album": "Dr. Feelgood",
-   "year": 1989,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fc30908354ee3be55dc6feb2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fc30908354ee3be55dc6feb2",
-   "url": "https://open.spotify.com/track/5dnwXK73BDZ0H2L06ZrKcE",
-   "album_url": "https://open.spotify.com/album/4MDYr65P5RQb6VHt80T3o8",
-   "played_at": "2026-11-30T20:26:15.517Z"
-  },
-  {
-   "name": "Little Wing",
-   "artist": "Jimi Hendrix",
-   "album": "Axis: Bold As Love",
-   "year": 1967,
-   "image": "https://i.scdn.co/image/ab67616d00001e0219dcd95d28b63d10164327f2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27319dcd95d28b63d10164327f2",
-   "url": "https://open.spotify.com/track/1Eolhana7nKHYpcYpdVcT5",
-   "album_url": "https://open.spotify.com/album/3uFZf8rykoHo7XMIQVYW6r",
-   "played_at": "2026-11-30T20:21:25.035Z"
-  },
-  {
-   "name": "Heat Of The Moment",
-   "artist": "Asia",
-   "album": "Asia",
-   "year": 1982,
-   "image": "https://i.scdn.co/image/ab67616d00001e022323f86e757c3436b3cc38af",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732323f86e757c3436b3cc38af",
-   "url": "https://open.spotify.com/track/1nmZ8yqKkfooOuYvtFctDp",
-   "album_url": "https://open.spotify.com/album/5TkfP3cqWgeBvCugPeiGNl",
-   "played_at": "2026-11-30T20:18:58.823Z"
-  },
-  {
-   "name": "Never",
-   "artist": "Heart",
-   "album": "Heart",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e02aac099da610b063763c63117",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273aac099da610b063763c63117",
-   "url": "https://open.spotify.com/track/4yEMyaB6PGBpQvac2yD9wZ",
-   "album_url": "https://open.spotify.com/album/0zM8rTVzPoT7SD4ZMds430",
-   "played_at": "2026-11-30T20:15:10.420Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10754,
+   "plays": 10755,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -572,7 +572,7 @@ window.LISTENING = {
   },
   {
    "name": "Van Halen",
-   "plays": 2059,
+   "plays": 2060,
    "url": "https://open.spotify.com/artist/2cnMpRsOVqtPMfq7YiFE6K",
    "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed"
   },
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33093,
+   "plays": 33095,
    "covers": [
     {
      "name": "Back In Black",
@@ -1076,7 +1076,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273b414c63fb435b622238c15ed",
      "url": "https://open.spotify.com/track/05RgAMGypEvqhNs5hPCbMS",
      "album_url": "https://open.spotify.com/album/3REUXdj5OPKhuDTrTtCBU0",
-     "plays": 696
+     "plays": 697
     },
     {
      "name": "You Give Love A Bad Name",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15861,
+   "plays": 15862,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1358,7 +1358,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
      "url": "https://open.spotify.com/track/2drd2oHqFi0PCW13FXQnDG",
      "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
-     "plays": 521
+     "plays": 522
     },
     {
      "name": "If You Want Blood (You've Got It)",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18788,
+   "plays": 18790,
    "covers": [
     {
      "name": "ERROR",
@@ -1463,7 +1463,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273339cc033bcc476d11dffba4c",
      "url": "https://open.spotify.com/track/3RQjHiFJnKQKFKjQ7XI8DD",
      "album_url": "https://open.spotify.com/album/7kjLKy9JLbwM9F7eDQEnd2",
-     "plays": 446
+     "plays": 447
     },
     {
      "name": "You Suck, Baby",
