@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-01T17:40:07Z",
- "synced": "2026-12-01T17:40:01Z",
+ "generated": "2026-12-01T18:10:07Z",
+ "synced": "2026-12-01T18:10:01Z",
  "totals": {
-  "plays": 125803,
-  "hours": 8554.0,
+  "plays": 125804,
+  "hours": 8554.1,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Lay Down Sally",
+   "artist": "Eric Clapton",
+   "album": "Slowhand 35th Anniversary (Super Deluxe)",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e026f093a6ae88a5ca8ed53b9f7",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736f093a6ae88a5ca8ed53b9f7",
+   "url": "https://open.spotify.com/track/6io0LJIP9ntX35hTfaxwQG",
+   "album_url": "https://open.spotify.com/album/5MAL7e4EnKXW1hFg6NbFqP",
+   "played_at": "2026-12-01T17:40:12.005Z"
+  },
   {
    "name": "Where There's a Whip There's a Way",
    "artist": "Faster Pussycat",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/7lJbTVbDEMa3w7NFamrwdq",
    "album_url": "https://open.spotify.com/album/5ToL8KapdzZAMtOT7Y4USs",
    "played_at": "2026-11-30T19:34:43.033Z"
-  },
-  {
-   "name": "My Immortal",
-   "artist": "Evanescence",
-   "album": "Fallen",
-   "year": 2003,
-   "image": "https://i.scdn.co/image/ab67616d00001e0225f49ab23f0ec6332efef432",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27325f49ab23f0ec6332efef432",
-   "url": "https://open.spotify.com/track/4UzVcXufOhGUwF56HT7b8M",
-   "album_url": "https://open.spotify.com/album/02w1xMzzdF2OJxTeh1basm",
-   "played_at": "2026-11-30T19:31:19.714Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28832,
+   "plays": 28833,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Putin targets Kyiv bridges as Estonia closes border with Russia",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-01",
+   "duration_ms": 3125263,
+   "image": "https://i.scdn.co/image/ab67656300005f1f4f5dec7d514f1661872c315d",
+   "first_seen": "2026-12-01T18:10:02Z",
+   "progress_ms": 20372,
+   "last_seen": "2026-12-01T18:10:02Z",
+   "url": "https://open.spotify.com/episode/1hbegiaWQl5cLTn4skzmNY",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
    "name": "USAID Trouble Fighting Disinformation",
    "show": "RealClearPolitics Podcast",
    "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-11-30T04:40:03Z",
    "url": "https://open.spotify.com/episode/3Pod91k7dCmf4SQUziDZZT",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
-  },
-  {
-   "name": "Rings of Power Season 3: Episodes 7 & 8 - SOLO RANT & LORE DIVE",
-   "show": "An Unexpected Podcast: Talkin' Tolkien",
-   "show_uri": "spotify:show:6FPTndfWLnXeXsc64HGGa5",
-   "release_date": "2026-11-29",
-   "duration_ms": 4418324,
-   "image": "https://i.scdn.co/image/ab67656300005f1f8d654213f635bb3e70fe4f14",
-   "first_seen": "2026-11-30T00:40:02Z",
-   "progress_ms": 4555880,
-   "last_seen": "2026-11-30T03:10:02Z",
-   "url": "https://open.spotify.com/episode/4kxZ9wFyZ3PDkAGJNmf3wk",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f886dd25a83ead6abeffe92b0"
   }
  ],
  "top_shows": [
