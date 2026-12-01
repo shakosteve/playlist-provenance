@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-01T19:10:08Z",
- "synced": "2026-12-01T19:10:01Z",
+ "generated": "2026-12-01T19:40:08Z",
+ "synced": "2026-12-01T19:40:01Z",
  "totals": {
-  "plays": 125804,
-  "hours": 8554.1,
+  "plays": 125811,
+  "hours": 8554.6,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Are You Gonna Go My Way",
+   "artist": "Lenny Kravitz",
+   "album": "Are You Gonna Go My Way",
+   "year": 1993,
+   "image": "https://i.scdn.co/image/ab67616d00001e02542d87e4d1512bf7facb3860",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273542d87e4d1512bf7facb3860",
+   "url": "https://open.spotify.com/track/45Ia1U4KtIjAPPU7Wv1Sea",
+   "album_url": "https://open.spotify.com/album/35LzZH7Fgog8lf1hfcdoMQ",
+   "played_at": "2026-12-01T19:36:58.270Z"
+  },
+  {
+   "name": "A Thousand Miles",
+   "artist": "Vanessa Carlton",
+   "album": "Be Not Nobody",
+   "year": 2002,
+   "image": "https://i.scdn.co/image/ab67616d00001e02bc3ada3a19bb4e657f10917e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273bc3ada3a19bb4e657f10917e",
+   "url": "https://open.spotify.com/track/4w1lzcaoZ1IC2K5TwjalRP",
+   "album_url": "https://open.spotify.com/album/5e7T2qUigzt0oIr50KsOld",
+   "played_at": "2026-12-01T19:33:25.774Z"
+  },
+  {
+   "name": "Round and Round",
+   "artist": "Ratt",
+   "album": "The Essentials: Ratt",
+   "year": 1984,
+   "image": "https://i.scdn.co/image/ab67616d00001e023e6f0c0b02ca72a70f6b9b50",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733e6f0c0b02ca72a70f6b9b50",
+   "url": "https://open.spotify.com/track/57P8gH8rjt4OqEoqzut1bL",
+   "album_url": "https://open.spotify.com/album/0zhBC0ytIvsL8Kvf0xtPMp",
+   "played_at": "2026-12-01T19:29:27.760Z"
+  },
+  {
+   "name": "Umai",
+   "artist": "Shireen",
+   "album": "Matriarch",
+   "year": 2017,
+   "image": "https://i.scdn.co/image/ab67616d00001e022855aaa0eefc3e6586a46d5f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732855aaa0eefc3e6586a46d5f",
+   "url": "https://open.spotify.com/track/3C821qtpWKmA0acEYMjXLQ",
+   "album_url": "https://open.spotify.com/album/4ENwBjtTvOOWfl0hrbVAyD",
+   "played_at": "2026-12-01T19:25:01.482Z"
+  },
+  {
+   "name": "Small Town",
+   "artist": "John Mellencamp",
+   "album": "Scarecrow",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b46e7ea6a6b2fa45caa23393",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b46e7ea6a6b2fa45caa23393",
+   "url": "https://open.spotify.com/track/2HsjJJL4DhPCzMlnaGv7ap",
+   "album_url": "https://open.spotify.com/album/1BYEhfr8qQGNhbqPAbfnxk",
+   "played_at": "2026-12-01T19:18:41.945Z"
+  },
+  {
+   "name": "Voodoo Child (Slight Return)",
+   "artist": "Jimi Hendrix",
+   "album": "Electric Ladyland",
+   "year": 1968,
+   "image": "https://i.scdn.co/image/ab67616d00001e02522088789d49e216d9818292",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273522088789d49e216d9818292",
+   "url": "https://open.spotify.com/track/2AxCeJ6PSsBYiTckM0HLY7",
+   "album_url": "https://open.spotify.com/album/5z090LQztiqh13wYspQvKQ",
+   "played_at": "2026-12-01T19:14:59.847Z"
+  },
+  {
+   "name": "Cradle Of Love",
+   "artist": "Billy Idol",
+   "album": "Charmed Life",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e029290a5f1a7e0e3e9ddb11073",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2739290a5f1a7e0e3e9ddb11073",
+   "url": "https://open.spotify.com/track/5TSANSqPTD6nBG0NSJWmVB",
+   "album_url": "https://open.spotify.com/album/4GCciwt8efweJZ4AEEvnTQ",
+   "played_at": "2026-12-01T19:09:45.909Z"
+  },
   {
    "name": "Lay Down Sally",
    "artist": "Eric Clapton",
@@ -460,83 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5ChkMS8OtdzJeqyybCc9R5",
    "album_url": "https://open.spotify.com/album/1C2h7mLntPSeVYciMRTF4a",
    "played_at": "2026-11-30T20:07:57.390Z"
-  },
-  {
-   "name": "Kerosene",
-   "artist": "The Warning",
-   "album": "Kerosene",
-   "year": 2026,
-   "image": "https://i.scdn.co/image/ab67616d00001e026bc799c6c712870ffe1d1546",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736bc799c6c712870ffe1d1546",
-   "url": "https://open.spotify.com/track/2xixXiLYi3FsNF0m9vEV2G",
-   "album_url": "https://open.spotify.com/album/65GiY2SnJWKtFIGyFDKSDm",
-   "played_at": "2026-11-30T20:03:03.036Z"
-  },
-  {
-   "name": "Hot Blooded",
-   "artist": "Foreigner",
-   "album": "Double Vision (Expanded)",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e025627aa0842d6287bbb223cbf",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735627aa0842d6287bbb223cbf",
-   "url": "https://open.spotify.com/track/6xMHglHoafdDFGXS6qfwSH",
-   "album_url": "https://open.spotify.com/album/6lu6DYE0eHHp1gd3QGUYhu",
-   "played_at": "2026-11-30T19:59:36.560Z"
-  },
-  {
-   "name": "The Wizard - 2014 Remaster",
-   "artist": "Black Sabbath",
-   "album": "Black Sabbath (2014 Remaster)",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e02975ae67d8fb422586b8e2f83",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273975ae67d8fb422586b8e2f83",
-   "url": "https://open.spotify.com/track/6sjTzevtstOxOMsFsypsEm",
-   "album_url": "https://open.spotify.com/album/4ZLy3U2q17Yjw7jkjXPJQj",
-   "played_at": "2026-11-30T19:55:07.454Z"
-  },
-  {
-   "name": "Coming Home",
-   "artist": "Eskobar",
-   "album": "Coming Home",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e023f78eb9dd0c9d9890a7f3305",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733f78eb9dd0c9d9890a7f3305",
-   "url": "https://open.spotify.com/track/1m3xdSBER0Vcv68BWW4vmn",
-   "album_url": "https://open.spotify.com/album/1fUNSjW6MG9QlPNDus7TQ7",
-   "played_at": "2026-11-30T19:50:44.137Z"
-  },
-  {
-   "name": "Hotel California - 2013 Remaster",
-   "artist": "Eagles",
-   "album": "Hotel California (2013 Remaster)",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e024637341b9f507521afa9a778",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734637341b9f507521afa9a778",
-   "url": "https://open.spotify.com/track/40riOy7x9W7GXjyGp4pjAv",
-   "album_url": "https://open.spotify.com/album/2widuo17g5CEC66IbzveRu",
-   "played_at": "2026-11-30T19:46:03.430Z"
-  },
-  {
-   "name": "Bad Company - 2015 Remaster",
-   "artist": "Bad Company",
-   "album": "Bad Company (Deluxe)",
-   "year": 1974,
-   "image": "https://i.scdn.co/image/ab67616d00001e029adafd7f9d57380d1d0373af",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2739adafd7f9d57380d1d0373af",
-   "url": "https://open.spotify.com/track/36vTL8WP4ZoD1bbUaW0V3E",
-   "album_url": "https://open.spotify.com/album/4fuDpBLCt9ChDlqw48bj7p",
-   "played_at": "2026-11-30T19:39:31.528Z"
-  },
-  {
-   "name": "Fishin' in the Dark",
-   "artist": "Nitty Gritty Dirt Band",
-   "album": "Hold On",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c6ca6d0306c1787ceee3eab9",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c6ca6d0306c1787ceee3eab9",
-   "url": "https://open.spotify.com/track/7lJbTVbDEMa3w7NFamrwdq",
-   "album_url": "https://open.spotify.com/album/5ToL8KapdzZAMtOT7Y4USs",
-   "played_at": "2026-11-30T19:34:43.033Z"
   }
  ],
  "top_artists": [
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7103,
+   "plays": 7104,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -866,7 +866,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273522088789d49e216d9818292",
      "url": "https://open.spotify.com/track/2aoo2jlRnM3A0NyLQqMN2f",
      "album_url": "https://open.spotify.com/album/5z090LQztiqh13wYspQvKQ",
-     "plays": 434
+     "plays": 435
     },
     {
      "name": "White Rabbit",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33091,
+   "plays": 33093,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9794,
+   "plays": 9796,
    "covers": [
     {
      "name": "Amazing",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12056,
+   "plays": 12057,
    "covers": [
     {
      "name": "Material Girl",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15860,
+   "plays": 15861,
    "covers": [
     {
      "name": "XXI Century Blood",
