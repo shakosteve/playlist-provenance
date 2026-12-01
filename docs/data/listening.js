@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-01T17:10:07Z",
- "synced": "2026-12-01T17:10:01Z",
+ "generated": "2026-12-01T17:40:07Z",
+ "synced": "2026-12-01T17:40:01Z",
  "totals": {
-  "plays": 125797,
-  "hours": 8553.6,
+  "plays": 125803,
+  "hours": 8554.0,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Where There's a Whip There's a Way",
+   "artist": "Faster Pussycat",
+   "album": "Wake Me When It's Over",
+   "year": 1989,
+   "image": "https://i.scdn.co/image/ab67616d00001e028ab5ed6d08f40e7924f4b446",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738ab5ed6d08f40e7924f4b446",
+   "url": "https://open.spotify.com/track/0TmjXlfLcOq1jUpdiWVTKp",
+   "album_url": "https://open.spotify.com/album/37X0TI6pz7fSg2aUREHzys",
+   "played_at": "2026-12-01T17:36:15.369Z"
+  },
+  {
+   "name": "Jolene",
+   "artist": "Dolly Parton",
+   "album": "Jolene",
+   "year": 1974,
+   "image": "https://i.scdn.co/image/ab67616d00001e02220f3b1f40e3276662155f16",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273220f3b1f40e3276662155f16",
+   "url": "https://open.spotify.com/track/2SpEHTbUuebeLkgs9QB7Ue",
+   "album_url": "https://open.spotify.com/album/5DyOxuvdSmTSNAmkfcsBsj",
+   "played_at": "2026-12-01T17:29:29.969Z"
+  },
+  {
+   "name": "Groove Is in the Heart",
+   "artist": "Deee-Lite",
+   "album": "World Clique",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e02cbcb5083c56df2a557625bca",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273cbcb5083c56df2a557625bca",
+   "url": "https://open.spotify.com/track/2He3NOyqtLNE3RQPpeDdSb",
+   "album_url": "https://open.spotify.com/album/4sTAgYLZy5zwqR3kT1g0oh",
+   "played_at": "2026-12-01T17:26:46.250Z"
+  },
+  {
+   "name": "Bring It on Home - Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin II (Remaster)",
+   "year": 1969,
+   "image": "https://i.scdn.co/image/ab67616d00001e02f396ea414b735ef23e2ed1a9",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273f396ea414b735ef23e2ed1a9",
+   "url": "https://open.spotify.com/track/1rxD34LAtkafrMUHqHIV76",
+   "album_url": "https://open.spotify.com/album/58MQ0PLijVHePUonQlK76Y",
+   "played_at": "2026-12-01T17:22:54.057Z"
+  },
+  {
+   "name": "The Way You Make Me Feel - 2012 Remaster",
+   "artist": "Michael Jackson",
+   "album": "Bad 25th Anniversary",
+   "year": 2012,
+   "image": "https://i.scdn.co/image/ab67616d00001e02605223665713cdf285ee0c81",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273605223665713cdf285ee0c81",
+   "url": "https://open.spotify.com/track/0sKlV58cODrjxGFOyf9IXY",
+   "album_url": "https://open.spotify.com/album/24TAupSNVWSAHL0R7n71vm",
+   "played_at": "2026-12-01T17:18:33.734Z"
+  },
+  {
+   "name": "Love In An Elevator - Single Version",
+   "artist": "Aerosmith",
+   "album": "Big Ones",
+   "year": 1994,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d5fdfcb083cb825348505a93",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fdfcb083cb825348505a93",
+   "url": "https://open.spotify.com/track/1l6DV8qhmCdgOKLSAFzPOe",
+   "album_url": "https://open.spotify.com/album/2uT123xlHuqvz14JR0KQSs",
+   "played_at": "2026-12-01T17:13:35.172Z"
+  },
   {
    "name": "Closer To The Heart",
    "artist": "Rush",
@@ -471,72 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4UzVcXufOhGUwF56HT7b8M",
    "album_url": "https://open.spotify.com/album/02w1xMzzdF2OJxTeh1basm",
    "played_at": "2026-11-30T19:31:19.714Z"
-  },
-  {
-   "name": "Whole Lotta Love - Live",
-   "artist": "Jimmy Page, The Black Crowes",
-   "album": "Live at the Greek",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fa6e624fbe4dbca748770195",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fa6e624fbe4dbca748770195",
-   "url": "https://open.spotify.com/track/1NpILLKnL2kQYwb6bCtiPe",
-   "album_url": "https://open.spotify.com/album/27DJov9N9ian0RrcMO1Iak",
-   "played_at": "2026-11-30T19:26:56.621Z"
-  },
-  {
-   "name": "Livin' On A Prayer",
-   "artist": "Bon Jovi",
-   "album": "Slippery When Wet",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e021336b31b6a1799f0de5807ac",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731336b31b6a1799f0de5807ac",
-   "url": "https://open.spotify.com/track/37ZJ0p5Jm13JPevGcx4SkF",
-   "album_url": "https://open.spotify.com/album/0kBfgEilUFCMIQY5IOjG4t",
-   "played_at": "2026-11-30T19:00:06.647Z"
-  },
-  {
-   "name": "Free Falling",
-   "artist": "The Warning",
-   "album": "ESCAPE THE MIND",
-   "year": 2015,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ebd25082bf514bd05cc4cfd2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
-   "url": "https://open.spotify.com/track/2drd2oHqFi0PCW13FXQnDG",
-   "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
-   "played_at": "2026-11-30T18:55:56.928Z"
-  },
-  {
-   "name": "Addicted To Love",
-   "artist": "Robert Palmer, Eric 'ET' Thorngren",
-   "album": "Riptide",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f3bc80c86bab200ea5ffe10b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f3bc80c86bab200ea5ffe10b",
-   "url": "https://open.spotify.com/track/5izGeTxueiFX1UPFGohY9w",
-   "album_url": "https://open.spotify.com/album/73bPiJRwVPkE8dpyCikfFd",
-   "played_at": "2026-11-30T18:52:02.035Z"
-  },
-  {
-   "name": "Big Time - 2012 Remaster",
-   "artist": "Peter Gabriel",
-   "album": "So (25th Anniversary Deluxe Edition)",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e0255ca4eeb9d2b6d51d04f19eb",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27355ca4eeb9d2b6d51d04f19eb",
-   "url": "https://open.spotify.com/track/6IuOHB4yZcU935GKqT1K6I",
-   "album_url": "https://open.spotify.com/album/1vJ8rCzq6BJtKGz9Yf6oT3",
-   "played_at": "2026-11-30T15:59:32.011Z"
-  },
-  {
-   "name": "Suicide Blonde",
-   "artist": "INXS",
-   "album": "X",
-   "year": 1990,
-   "image": "https://i.scdn.co/image/ab67616d00001e02232a7dbebc9249b8c2fc1b4c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273232a7dbebc9249b8c2fc1b4c",
-   "url": "https://open.spotify.com/track/3DPyS3odFIWQ3E2IFqHEdG",
-   "album_url": "https://open.spotify.com/album/688l8IJXR4cmgGj0Ekl0DR",
-   "played_at": "2026-11-30T15:55:02.480Z"
   }
  ],
  "top_artists": [
@@ -554,13 +554,13 @@ window.LISTENING = {
   },
   {
    "name": "Aerosmith",
-   "plays": 2608,
+   "plays": 2609,
    "url": "https://open.spotify.com/artist/7Ey4PD4MYsKc5I2dolUwbH",
    "image": "https://i.scdn.co/image/ab67616d00001e02587b26d49596162397b29ec8"
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2320,
+   "plays": 2321,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7102,
+   "plays": 7103,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28831,
+   "plays": 28832,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33090,
+   "plays": 33091,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9792,
+   "plays": 9794,
    "covers": [
     {
      "name": "Amazing",
@@ -1148,7 +1148,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fdfcb083cb825348505a93",
      "url": "https://open.spotify.com/track/5fMwvrqujbQjUxcNPcYrUF",
      "album_url": "https://open.spotify.com/album/2uT123xlHuqvz14JR0KQSs",
-     "plays": 502
+     "plays": 503
     },
     {
      "name": "Uncle Tom's Cabin",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15859,
+   "plays": 15860,
    "covers": [
     {
      "name": "XXI Century Blood",
