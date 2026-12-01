@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-01T03:40:08Z",
- "synced": "2026-12-01T03:40:02Z",
+ "generated": "2026-12-01T04:10:07Z",
+ "synced": "2026-12-01T04:10:01Z",
  "totals": {
   "plays": 125771,
   "hours": 8551.6,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Making Spirits Bright with Straight No Chaser!",
+   "show": "Adam Carolla Show",
+   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
+   "release_date": "2026-11-30",
+   "duration_ms": 6259879,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
+   "first_seen": "2026-11-30T23:10:02Z",
+   "progress_ms": 6259879,
+   "last_seen": "2026-12-01T04:10:02Z",
+   "url": "https://open.spotify.com/episode/1N7FDszJeflsNtu7axxijj",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
+  },
+  {
    "name": "Russia Expert: Ukraine Is Finally Breaking Russia's Army - But Now the Most Dangerous Phase Begins",
    "show": "Decoding Geopolitics Podcast with Dominik Presl",
    "show_uri": "spotify:show:4280ZedhnCYLFurjyzjmco",
@@ -1499,8 +1512,8 @@ window.LISTENING = {
    "duration_ms": 2016682,
    "image": "https://i.scdn.co/image/ab67656300005f1f908790ac584371fee8e27d0e",
    "first_seen": "2026-12-01T03:40:02Z",
-   "progress_ms": 389270,
-   "last_seen": "2026-12-01T03:40:02Z",
+   "progress_ms": 1969018,
+   "last_seen": "2026-12-01T04:10:02Z",
    "url": "https://open.spotify.com/episode/52VS7v4gUHTWdA2ZIVfbvr",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fab3cb125200d6c73efdfc670"
   },
@@ -1516,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-12-01T03:10:02Z",
    "url": "https://open.spotify.com/episode/4CoiYQmhLcDZeREH5az0Xr",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "Making Spirits Bright with Straight No Chaser!",
-   "show": "Adam Carolla Show",
-   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
-   "release_date": "2026-11-30",
-   "duration_ms": 6259879,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
-   "first_seen": "2026-11-30T23:10:02Z",
-   "progress_ms": 4910407,
-   "last_seen": "2026-12-01T02:10:02Z",
-   "url": "https://open.spotify.com/episode/1N7FDszJeflsNtu7axxijj",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   },
   {
    "name": "Michael Lewis on DOGE, Elon Musk, and the Rebels Who Resisted",
