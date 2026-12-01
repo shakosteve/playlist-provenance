@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-01T04:10:07Z",
- "synced": "2026-12-01T04:10:01Z",
+ "generated": "2026-12-01T04:40:08Z",
+ "synced": "2026-12-01T04:40:01Z",
  "totals": {
   "plays": 125771,
   "hours": 8551.6,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "UCLA’s Blowout, Cowboys Collapse & a $7K Bet Fail",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2026-11-30",
+   "duration_ms": 1023765,
+   "image": "https://i.scdn.co/image/ab67656300005f1f5fad7f157da7fd28087a154a",
+   "first_seen": "2026-12-01T03:10:02Z",
+   "progress_ms": 1023765,
+   "last_seen": "2026-12-01T04:40:03Z",
+   "url": "https://open.spotify.com/episode/4CoiYQmhLcDZeREH5az0Xr",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
+  {
+   "name": "USAID Trouble Fighting Disinformation",
+   "show": "RealClearPolitics Podcast",
+   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
+   "release_date": "2026-11-30",
+   "duration_ms": 2966230,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe4cc3725e3d4e633ed7bb3b3",
+   "first_seen": "2026-12-01T04:40:02Z",
+   "progress_ms": 1322733,
+   "last_seen": "2026-12-01T04:40:02Z",
+   "url": "https://open.spotify.com/episode/2nLVC7Bp4s6X6U8ki70SQA",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
+  },
+  {
    "name": "Making Spirits Bright with Straight No Chaser!",
    "show": "Adam Carolla Show",
    "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
@@ -1516,19 +1542,6 @@ window.LISTENING = {
    "last_seen": "2026-12-01T04:10:02Z",
    "url": "https://open.spotify.com/episode/52VS7v4gUHTWdA2ZIVfbvr",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fab3cb125200d6c73efdfc670"
-  },
-  {
-   "name": "UCLA’s Blowout, Cowboys Collapse & a $7K Bet Fail",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-11-30",
-   "duration_ms": 1023765,
-   "image": "https://i.scdn.co/image/ab67656300005f1f5fad7f157da7fd28087a154a",
-   "first_seen": "2026-12-01T03:10:02Z",
-   "progress_ms": 798252,
-   "last_seen": "2026-12-01T03:10:02Z",
-   "url": "https://open.spotify.com/episode/4CoiYQmhLcDZeREH5az0Xr",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
   },
   {
    "name": "Michael Lewis on DOGE, Elon Musk, and the Rebels Who Resisted",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-11-30T01:10:03Z",
    "url": "https://open.spotify.com/episode/37VDgsPrdvmeO7txKU5exp",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f4b328600f6be4cce175cc6b9"
-  },
-  {
-   "name": "In Moscow's Shadows 273: When A Kleptocracy Starts Eating Its Own",
-   "show": "In Moscow's Shadows",
-   "show_uri": "spotify:show:1NKCazxYstY6o8vhpGQSjF",
-   "release_date": "2026-11-29",
-   "duration_ms": 3138591,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c",
-   "first_seen": "2026-11-29T16:10:02Z",
-   "progress_ms": 3108031,
-   "last_seen": "2026-11-29T19:10:03Z",
-   "url": "https://open.spotify.com/episode/2BFk99EHaGKmoCyvZMdIFv",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c"
   }
  ],
  "top_shows": [
