@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-01T13:40:08Z",
- "synced": "2026-12-01T13:40:01Z",
+ "generated": "2026-12-01T14:10:08Z",
+ "synced": "2026-12-01T14:10:01Z",
  "totals": {
-  "plays": 125771,
-  "hours": 8551.6,
+  "plays": 125772,
+  "hours": 8551.7,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Dirty Diana - 2012 Remaster",
+   "artist": "Michael Jackson",
+   "album": "Bad (Remastered)",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e02eb2087dcd1eb61f833bdedff",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273eb2087dcd1eb61f833bdedff",
+   "url": "https://open.spotify.com/track/0AcgKF7kbSoCkh3n7vlHwK",
+   "album_url": "https://open.spotify.com/album/3Us57CjssWnHjTUIXBuIeH",
+   "played_at": "2026-12-01T14:06:17.031Z"
+  },
   {
    "name": "Mainstreet",
    "artist": "Bob Seger",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2J3Om9weznMixCXGaM9lCm",
    "album_url": "https://open.spotify.com/album/665P8jG1v3RyOv0qK9Zidu",
    "played_at": "2026-11-30T14:07:08.369Z"
-  },
-  {
-   "name": "Kashmir",
-   "artist": "Lez Zeppelin",
-   "album": "Lez Zeppelin",
-   "year": 2007,
-   "image": "https://i.scdn.co/image/ab67616d00001e024cd0de706733b5d8adb2fc3c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734cd0de706733b5d8adb2fc3c",
-   "url": "https://open.spotify.com/track/2oXhx1rlq7onrInYYC8IDO",
-   "album_url": "https://open.spotify.com/album/5ol7zB4NfApisnuFDXoecx",
-   "played_at": "2026-11-29T23:53:06.423Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33085,
+   "plays": 33086,
    "covers": [
     {
      "name": "Back In Black",
@@ -1499,8 +1499,8 @@ window.LISTENING = {
    "duration_ms": 6399739,
    "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
    "first_seen": "2026-12-01T12:40:03Z",
-   "progress_ms": 3060738,
-   "last_seen": "2026-12-01T13:40:02Z",
+   "progress_ms": 4327180,
+   "last_seen": "2026-12-01T14:10:03Z",
    "url": "https://open.spotify.com/episode/0IyGyyT6HoyCk9rPedVejP",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   },
