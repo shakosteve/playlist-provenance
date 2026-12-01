@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-01T14:40:08Z",
- "synced": "2026-12-01T14:40:01Z",
+ "generated": "2026-12-01T15:10:11Z",
+ "synced": "2026-12-01T15:10:02Z",
  "totals": {
-  "plays": 125778,
-  "hours": 8552.2,
+  "plays": 125780,
+  "hours": 8552.4,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Cherish",
+   "artist": "Madonna",
+   "album": "The Immaculate Collection",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e275f1fbda1c7bc82f9c386b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e275f1fbda1c7bc82f9c386b",
+   "url": "https://open.spotify.com/track/6WjrgHvISFS0Oj3vk3XLiE",
+   "album_url": "https://open.spotify.com/album/5MzwGwnO9gkh0z6Nl4FF8h",
+   "played_at": "2026-12-01T15:09:49.346Z"
+  },
+  {
+   "name": "Givin the Dog a Bone",
+   "artist": "AC/DC",
+   "album": "Back In Black",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
+   "url": "https://open.spotify.com/track/6rAy2MsMUabbqu2VygrblP",
+   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
+   "played_at": "2026-12-01T14:41:24.685Z"
+  },
   {
    "name": "Roll Over Beethoven - Live at Wembley Stadium",
    "artist": "Electric Light Orchestra",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5RKQ5NdjSh2QzD4MaunT91",
    "album_url": "https://open.spotify.com/album/4guAwaniEAEQSW0NCpo4gm",
    "played_at": "2026-11-30T14:38:35.885Z"
-  },
-  {
-   "name": "You Shook Me All Night Long",
-   "artist": "AC/DC",
-   "album": "Back In Black",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
-   "url": "https://open.spotify.com/track/2SiXAy7TuUkycRVbbWDEpo",
-   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "played_at": "2026-11-30T14:34:25.875Z"
-  },
-  {
-   "name": "2120 South Michigan Avenue - Long Version",
-   "artist": "The Rolling Stones",
-   "album": "12 X 5",
-   "year": 1964,
-   "image": "https://i.scdn.co/image/ab67616d00001e029d6ee4590d050ec9563daa92",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2739d6ee4590d050ec9563daa92",
-   "url": "https://open.spotify.com/track/4KoBKbnRh4BywqvY5VPkts",
-   "album_url": "https://open.spotify.com/album/2Hnje5QVKaPVNuGJ5yHC7Z",
-   "played_at": "2026-11-30T14:30:54.953Z"
   }
  ],
  "top_artists": [
@@ -548,7 +548,7 @@ window.LISTENING = {
   },
   {
    "name": "AC/DC",
-   "plays": 4009,
+   "plays": 4010,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -566,7 +566,7 @@ window.LISTENING = {
   },
   {
    "name": "Madonna",
-   "plays": 2116,
+   "plays": 2117,
    "url": "https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW",
    "image": "https://i.scdn.co/image/ab67616d00001e026b44fa8f5415cc4c945117be"
   },
@@ -633,7 +633,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
    "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
    "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "plays": 1587
+   "plays": 1588
   },
   {
    "name": "Material Girl",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33086,
+   "plays": 33087,
    "covers": [
     {
      "name": "Back In Black",
@@ -1032,7 +1032,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
      "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
      "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-     "plays": 1587
+     "plays": 1588
     },
     {
      "name": "Rocket - Remastered 2017",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9789,
+   "plays": 9790,
    "covers": [
     {
      "name": "Amazing",
