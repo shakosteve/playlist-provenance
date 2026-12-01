@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-01T21:40:07Z",
- "synced": "2026-12-01T21:40:02Z",
+ "generated": "2026-12-01T22:40:08Z",
+ "synced": "2026-12-01T22:40:02Z",
  "totals": {
-  "plays": 125818,
-  "hours": 8555.1,
+  "plays": 125819,
+  "hours": 8555.2,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "The Steps",
+   "artist": "HAIM",
+   "album": "Women In Music Pt. III",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e8be33a5e8efee9be2afffc3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e8be33a5e8efee9be2afffc3",
+   "url": "https://open.spotify.com/track/5X2RisOZS9i5MsR8EVw58p",
+   "album_url": "https://open.spotify.com/album/396EJBtUzseofX2YCBJVvM",
+   "played_at": "2026-12-01T20:42:31.013Z"
+  },
   {
    "name": "St. Elmos Fire (Man in Motion)",
    "artist": "John Parr",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0AcgKF7kbSoCkh3n7vlHwK",
    "album_url": "https://open.spotify.com/album/3Us57CjssWnHjTUIXBuIeH",
    "played_at": "2026-12-01T14:06:17.031Z"
-  },
-  {
-   "name": "Mainstreet",
-   "artist": "Bob Seger",
-   "album": "Night Moves",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e02676a8230a422123e8012557e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273676a8230a422123e8012557e",
-   "url": "https://open.spotify.com/track/0XVR94voJPToKX1XoOw0ot",
-   "album_url": "https://open.spotify.com/album/5QkOpsZupEPLq186YOrBNe",
-   "played_at": "2026-11-30T20:42:42.693Z"
   }
  ],
  "top_artists": [
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18790,
+   "plays": 18791,
    "covers": [
     {
      "name": "ERROR",
@@ -1491,6 +1491,19 @@ window.LISTENING = {
   }
  ],
  "episodes": [
+  {
+   "name": "How to Survive a 'Psycho' Roommate (And Spot Red Flags Early)",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2026-12-01",
+   "duration_ms": 926976,
+   "image": "https://i.scdn.co/image/ab67656300005f1f08936559830b9ef7365bda40",
+   "first_seen": "2026-12-01T22:40:02Z",
+   "progress_ms": 912800,
+   "last_seen": "2026-12-01T22:40:02Z",
+   "url": "https://open.spotify.com/episode/3Y5wtlpcGWzgz1beHX1zvS",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
   {
    "name": "Putin targets Kyiv bridges as Estonia closes border with Russia",
    "show": "Ukraine: The Latest",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-11-30T05:10:02Z",
    "url": "https://open.spotify.com/episode/3LDIYpAaDfeh88IFj5hyxH",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fdd3837a132fb0b313263e65e"
-  },
-  {
-   "name": "Minnesota Now: Nov. 25, 2026",
-   "show": "Minnesota Now",
-   "show_uri": "spotify:show:61oEbjIMX0lVNvf0MyrEX8",
-   "release_date": "2026-11-25",
-   "duration_ms": 3264940,
-   "image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343",
-   "first_seen": "2026-11-30T04:40:03Z",
-   "progress_ms": 991763,
-   "last_seen": "2026-11-30T04:40:03Z",
-   "url": "https://open.spotify.com/episode/3Pod91k7dCmf4SQUziDZZT",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
   }
  ],
  "top_shows": [
