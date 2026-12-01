@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-01T15:40:06Z",
- "synced": "2026-12-01T15:40:01Z",
+ "generated": "2026-12-01T16:10:08Z",
+ "synced": "2026-12-01T16:10:01Z",
  "totals": {
-  "plays": 125784,
-  "hours": 8552.7,
+  "plays": 125789,
+  "hours": 8553.1,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Smoking Gun",
+   "artist": "Jackie Evancho",
+   "album": "Smoking Gun",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e029b00a3a62d6125cbdce08575",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2739b00a3a62d6125cbdce08575",
+   "url": "https://open.spotify.com/track/7EGTm5wU1WWPWIO4GBWq2P",
+   "album_url": "https://open.spotify.com/album/1nfnX7vJQcGK0SBWcOr7mv",
+   "played_at": "2026-12-01T15:57:47.273Z"
+  },
+  {
+   "name": "3AM",
+   "artist": "Matchbox Twenty",
+   "album": "Yourself or Someone Like You",
+   "year": 1996,
+   "image": "https://i.scdn.co/image/ab67616d00001e0211585490475c991f8c83bca7",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27311585490475c991f8c83bca7",
+   "url": "https://open.spotify.com/track/5vYA1mW9g2Coh1HUFUSmlb",
+   "album_url": "https://open.spotify.com/album/4vUXTcKz7tXxrNl84meN6i",
+   "played_at": "2026-12-01T15:53:45.249Z"
+  },
+  {
+   "name": "Africa",
+   "artist": "TOTO",
+   "album": "Toto IV",
+   "year": 1982,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ebd6d20c0082524244ef83df",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd6d20c0082524244ef83df",
+   "url": "https://open.spotify.com/track/2374M0fQpWi3dLnB54qaLX",
+   "album_url": "https://open.spotify.com/album/62U7xIHcID94o20Of5ea4D",
+   "played_at": "2026-12-01T15:49:58.874Z"
+  },
+  {
+   "name": "Fever",
+   "artist": "The Sixsters",
+   "album": "I'm Gonna Be",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e020cde6e1513d7528fb789d708",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730cde6e1513d7528fb789d708",
+   "url": "https://open.spotify.com/track/2UjzN59gFTmybXfT3aeZBh",
+   "album_url": "https://open.spotify.com/album/0Qv3cNebPzkTO8CNcbJLsd",
+   "played_at": "2026-12-01T15:45:02.976Z"
+  },
+  {
+   "name": "War Pigs / Luke's Wall - 2012 - Remaster",
+   "artist": "Black Sabbath",
+   "album": "Paranoid (Remaster)",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d5fccf9ce08b6a1e7d12a222",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fccf9ce08b6a1e7d12a222",
+   "url": "https://open.spotify.com/track/2rd9ETlulTbz6BYZcdvIE1",
+   "album_url": "https://open.spotify.com/album/6r7LZXAVueS5DqdrvXJJK7",
+   "played_at": "2026-12-01T15:41:41.478Z"
+  },
   {
    "name": "Fade Away",
    "artist": "The Warning",
@@ -482,61 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5uvosCdMlFdTXhoazkTI5R",
    "album_url": "https://open.spotify.com/album/1jWmEhn3ggaL6isoyLfwBn",
    "played_at": "2026-11-30T15:21:34.682Z"
-  },
-  {
-   "name": "Take The Money And Run",
-   "artist": "Steve Miller Band",
-   "album": "Fly Like An Eagle",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e022fc23e78e87d793054bba090",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732fc23e78e87d793054bba090",
-   "url": "https://open.spotify.com/track/1ZhrREyOOeFV6TxDOyiPwu",
-   "album_url": "https://open.spotify.com/album/0fjJOLqG3v7vXRYhz2wxPC",
-   "played_at": "2026-11-30T15:14:24.483Z"
-  },
-  {
-   "name": "Lyin' Eyes - 2013 Remaster",
-   "artist": "Eagles",
-   "album": "One of These Nights (2013 Remaster)",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e025d0a8e54aba5181c79593b94",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735d0a8e54aba5181c79593b94",
-   "url": "https://open.spotify.com/track/5lQKRR3MdJLtAwNBiT8Cq0",
-   "album_url": "https://open.spotify.com/album/0F77QekrNe8vVAjU2sepja",
-   "played_at": "2026-11-30T15:11:33.807Z"
-  },
-  {
-   "name": "La Grange - 2019 Remaster",
-   "artist": "ZZ Top",
-   "album": "Goin' 50",
-   "year": 2019,
-   "image": "https://i.scdn.co/image/ab67616d00001e0266f8b13d81aa47dc66a51c58",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27366f8b13d81aa47dc66a51c58",
-   "url": "https://open.spotify.com/track/1MVqP6dzp0EZ2T4TpAxWnS",
-   "album_url": "https://open.spotify.com/album/3iCffsNF6mYOY87PWhhqcp",
-   "played_at": "2026-11-30T15:05:11.381Z"
-  },
-  {
-   "name": "Crazy On You",
-   "artist": "Heart",
-   "album": "Dreamboat Annie",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e028e8c08ca2feb999bb84f05e6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738e8c08ca2feb999bb84f05e6",
-   "url": "https://open.spotify.com/track/5zH710lFSLtkHbMkslLDjR",
-   "album_url": "https://open.spotify.com/album/2N0AgtWbCmVoNUl2GN1opH",
-   "played_at": "2026-11-30T15:01:18.285Z"
-  },
-  {
-   "name": "Whole Lotta Rosie",
-   "artist": "AC/DC",
-   "album": "Let There Be Rock",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ff9064748ad3e70d76a55c66",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff9064748ad3e70d76a55c66",
-   "url": "https://open.spotify.com/track/4wYq5wugZDzQiMZQYG4wVB",
-   "album_url": "https://open.spotify.com/album/3JwFNl80WWeXPiKEjIFbqa",
-   "played_at": "2026-11-30T14:56:24.277Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28829,
+   "plays": 28830,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -960,7 +960,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fccf9ce08b6a1e7d12a222",
      "url": "https://open.spotify.com/track/3IOQZRcEkplCXg6LofKqE9",
      "album_url": "https://open.spotify.com/album/6r7LZXAVueS5DqdrvXJJK7",
-     "plays": 720
+     "plays": 721
     },
     {
      "name": "Crazy On You",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33088,
+   "plays": 33089,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9790,
+   "plays": 9791,
    "covers": [
     {
      "name": "Amazing",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18783,
+   "plays": 18785,
    "covers": [
     {
      "name": "ERROR",
