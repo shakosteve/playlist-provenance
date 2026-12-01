@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-01T14:10:08Z",
- "synced": "2026-12-01T14:10:01Z",
+ "generated": "2026-12-01T14:40:08Z",
+ "synced": "2026-12-01T14:40:01Z",
  "totals": {
-  "plays": 125772,
-  "hours": 8551.7,
+  "plays": 125778,
+  "hours": 8552.2,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Roll Over Beethoven - Live at Wembley Stadium",
+   "artist": "Electric Light Orchestra",
+   "album": "Jeff Lynne's ELO - Wembley or Bust",
+   "year": 2017,
+   "image": "https://i.scdn.co/image/ab67616d00001e02cbc233cd23d3bd3989bb30c7",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273cbc233cd23d3bd3989bb30c7",
+   "url": "https://open.spotify.com/track/48SNVQrgRLqOmId1piQL0f",
+   "album_url": "https://open.spotify.com/album/1XbEZpVOHsd6xzPxbTnMi3",
+   "played_at": "2026-12-01T14:37:51.733Z"
+  },
+  {
+   "name": "If You Could Read My Mind",
+   "artist": "Gordon Lightfoot",
+   "album": "If You Could Read My Mind",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e028fd7eec31ed567629f4ab420",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738fd7eec31ed567629f4ab420",
+   "url": "https://open.spotify.com/track/57ct8jKi6trntXiRV0NnXi",
+   "album_url": "https://open.spotify.com/album/6bzqUICBtzct7TiQC8if9s",
+   "played_at": "2026-12-01T14:31:42.864Z"
+  },
+  {
+   "name": "Won't Get Fooled Again - Live At Shepperton Studios",
+   "artist": "The Who",
+   "album": "The Kids Are Alright",
+   "year": 1979,
+   "image": "https://i.scdn.co/image/ab67616d00001e02abef710700c2ff38ef1c463f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273abef710700c2ff38ef1c463f",
+   "url": "https://open.spotify.com/track/3QOitd28s7rOZ0C5OkzIaQ",
+   "album_url": "https://open.spotify.com/album/0dHf3EzHyFV4s1JhOyCjGp",
+   "played_at": "2026-12-01T14:27:53.591Z"
+  },
+  {
+   "name": "Black Water - Single Version",
+   "artist": "The Doobie Brothers",
+   "album": "Best of The Doobies",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e02338ef055d7501cf241e7437e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273338ef055d7501cf241e7437e",
+   "url": "https://open.spotify.com/track/3x1v32I3SZNvC7q7bDhcGm",
+   "album_url": "https://open.spotify.com/album/32xyhzHlGGsDvs1E7qihRA",
+   "played_at": "2026-12-01T14:18:32.896Z"
+  },
+  {
+   "name": "Learning To Fly",
+   "artist": "Tom Petty and the Heartbreakers",
+   "album": "Into The Great Wide Open",
+   "year": 1991,
+   "image": "https://i.scdn.co/image/ab67616d00001e0227bd7d234a31296df34b9a64",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27327bd7d234a31296df34b9a64",
+   "url": "https://open.spotify.com/track/17S4XrLvF5jlGvGCJHgF51",
+   "album_url": "https://open.spotify.com/album/42G5ULkCRRl3crJMlg6eKd",
+   "played_at": "2026-12-01T14:14:13.741Z"
+  },
+  {
+   "name": "CHOKE - Live from Auditorio Nacional, CDMX",
+   "artist": "The Warning",
+   "album": "Live from Auditorio Nacional, CDMX",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
+   "url": "https://open.spotify.com/track/3zgbw0cxkS1DQ36O5hGydt",
+   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
+   "played_at": "2026-12-01T14:10:11.156Z"
+  },
   {
    "name": "Dirty Diana - 2012 Remaster",
    "artist": "Michael Jackson",
@@ -471,78 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4KoBKbnRh4BywqvY5VPkts",
    "album_url": "https://open.spotify.com/album/2Hnje5QVKaPVNuGJ5yHC7Z",
    "played_at": "2026-11-30T14:30:54.953Z"
-  },
-  {
-   "name": "Barracuda",
-   "artist": "Heart",
-   "album": "Little Queen",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
-   "url": "https://open.spotify.com/track/4KfSdst7rW39C0sfhArdrz",
-   "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
-   "played_at": "2026-11-30T14:27:16.076Z"
-  },
-  {
-   "name": "Shake Me",
-   "artist": "Cinderella",
-   "album": "Night Songs",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e028e591199defaa8a0fcfca286",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738e591199defaa8a0fcfca286",
-   "url": "https://open.spotify.com/track/1Qjpl8Kav6rrO92ZuG0OK8",
-   "album_url": "https://open.spotify.com/album/6Af1uU7Di8q9oHyXpgvrmY",
-   "played_at": "2026-11-30T14:22:54.186Z"
-  },
-  {
-   "name": "Graceland",
-   "artist": "Paul Simon",
-   "album": "Graceland (25th Anniversary Deluxe Edition)",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e5855edffddef46b7feff49b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e5855edffddef46b7feff49b",
-   "url": "https://open.spotify.com/track/51KKQAgYFoJHgVIuJWHdHb",
-   "album_url": "https://open.spotify.com/album/6WgGWYw6XXQyLTsWt7tXky",
-   "played_at": "2026-11-30T14:19:11.172Z"
-  },
-  {
-   "name": "Jack & Diane",
-   "artist": "John Mellencamp",
-   "album": "American Fool",
-   "year": 1982,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b1945b44ce8868740f132f8e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b1945b44ce8868740f132f8e",
-   "url": "https://open.spotify.com/track/43btz2xjMKpcmjkuRsvxyg",
-   "album_url": "https://open.spotify.com/album/4gouGcdQn9OvjX42xnWrF0",
-   "played_at": "2026-11-30T14:14:19.484Z"
-  },
-  {
-   "name": "Ain't No Rest for the Wicked",
-   "artist": "Cage The Elephant",
-   "album": "Cage The Elephant (Expanded Edition)",
-   "year": 2009,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e4800c920780ac18d4ab6730",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e4800c920780ac18d4ab6730",
-   "url": "https://open.spotify.com/track/3Pzh926pXggbMe2ZpXyMV7",
-   "album_url": "https://open.spotify.com/album/7H814Cg8HV0qpoMheYbhNn",
-   "played_at": "2026-11-30T14:10:04.374Z"
-  },
-  {
-   "name": "Pain on a Chain",
-   "artist": "Speed of Light",
-   "album": "Pain on a Chain",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02bd490c93ab6b22836881027a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273bd490c93ab6b22836881027a",
-   "url": "https://open.spotify.com/track/2J3Om9weznMixCXGaM9lCm",
-   "album_url": "https://open.spotify.com/album/665P8jG1v3RyOv0qK9Zidu",
-   "played_at": "2026-11-30T14:07:08.369Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10752,
+   "plays": 10753,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28825,
+   "plays": 28828,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9788,
+   "plays": 9789,
    "covers": [
     {
      "name": "Amazing",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15856,
+   "plays": 15857,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18782,
+   "plays": 18783,
    "covers": [
     {
      "name": "ERROR",
@@ -1441,7 +1441,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
      "url": "https://open.spotify.com/track/3zgbw0cxkS1DQ36O5hGydt",
      "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-     "plays": 496
+     "plays": 497
     },
     {
      "name": "Shot In The Dark",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "USAID Trouble Fighting Disinformation",
+   "show": "RealClearPolitics Podcast",
+   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
+   "release_date": "2026-11-30",
+   "duration_ms": 2966230,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe4cc3725e3d4e633ed7bb3b3",
+   "first_seen": "2026-12-01T04:40:02Z",
+   "progress_ms": 2842897,
+   "last_seen": "2026-12-01T14:40:03Z",
+   "url": "https://open.spotify.com/episode/2nLVC7Bp4s6X6U8ki70SQA",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
+  },
+  {
    "name": "Fistfights & Wig Shops w/ Greg Fitzsimmons",
    "show": "Adam Carolla Show",
    "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-01T14:10:03Z",
    "url": "https://open.spotify.com/episode/0IyGyyT6HoyCk9rPedVejP",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
-  },
-  {
-   "name": "USAID Trouble Fighting Disinformation",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-11-30",
-   "duration_ms": 2966230,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe4cc3725e3d4e633ed7bb3b3",
-   "first_seen": "2026-12-01T04:40:02Z",
-   "progress_ms": 2827336,
-   "last_seen": "2026-12-01T07:10:02Z",
-   "url": "https://open.spotify.com/episode/2nLVC7Bp4s6X6U8ki70SQA",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
   },
   {
    "name": "UCLA’s Blowout, Cowboys Collapse & a $7K Bet Fail",
