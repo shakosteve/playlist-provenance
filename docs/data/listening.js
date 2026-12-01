@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-01T18:40:09Z",
- "synced": "2026-12-01T18:40:01Z",
+ "generated": "2026-12-01T19:10:08Z",
+ "synced": "2026-12-01T19:10:01Z",
  "totals": {
   "plays": 125804,
   "hours": 8554.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Fistfights & Wig Shops w/ Greg Fitzsimmons",
+   "show": "Adam Carolla Show",
+   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
+   "release_date": "2026-12-01",
+   "duration_ms": 6399739,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
+   "first_seen": "2026-12-01T12:40:03Z",
+   "progress_ms": 6397592,
+   "last_seen": "2026-12-01T19:10:03Z",
+   "url": "https://open.spotify.com/episode/0IyGyyT6HoyCk9rPedVejP",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
+  },
+  {
    "name": "Putin targets Kyiv bridges as Estonia closes border with Russia",
    "show": "Ukraine: The Latest",
    "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
@@ -1516,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-12-01T14:40:03Z",
    "url": "https://open.spotify.com/episode/2nLVC7Bp4s6X6U8ki70SQA",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
-  },
-  {
-   "name": "Fistfights & Wig Shops w/ Greg Fitzsimmons",
-   "show": "Adam Carolla Show",
-   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
-   "release_date": "2026-12-01",
-   "duration_ms": 6399739,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
-   "first_seen": "2026-12-01T12:40:03Z",
-   "progress_ms": 4327180,
-   "last_seen": "2026-12-01T14:10:03Z",
-   "url": "https://open.spotify.com/episode/0IyGyyT6HoyCk9rPedVejP",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   },
   {
    "name": "UCLA’s Blowout, Cowboys Collapse & a $7K Bet Fail",
