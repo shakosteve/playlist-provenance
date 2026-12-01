@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-01T04:40:08Z",
- "synced": "2026-12-01T04:40:01Z",
+ "generated": "2026-12-01T05:10:07Z",
+ "synced": "2026-12-01T05:10:01Z",
  "totals": {
   "plays": 125771,
   "hours": 8551.6,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "USAID Trouble Fighting Disinformation",
+   "show": "RealClearPolitics Podcast",
+   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
+   "release_date": "2026-11-30",
+   "duration_ms": 2966230,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe4cc3725e3d4e633ed7bb3b3",
+   "first_seen": "2026-12-01T04:40:02Z",
+   "progress_ms": 2827057,
+   "last_seen": "2026-12-01T05:10:02Z",
+   "url": "https://open.spotify.com/episode/2nLVC7Bp4s6X6U8ki70SQA",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
+  },
+  {
    "name": "UCLA’s Blowout, Cowboys Collapse & a $7K Bet Fail",
    "show": "Kennedy Saves the World",
    "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-01T04:40:03Z",
    "url": "https://open.spotify.com/episode/4CoiYQmhLcDZeREH5az0Xr",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "USAID Trouble Fighting Disinformation",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-11-30",
-   "duration_ms": 2966230,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe4cc3725e3d4e633ed7bb3b3",
-   "first_seen": "2026-12-01T04:40:02Z",
-   "progress_ms": 1322733,
-   "last_seen": "2026-12-01T04:40:02Z",
-   "url": "https://open.spotify.com/episode/2nLVC7Bp4s6X6U8ki70SQA",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
   },
   {
    "name": "Making Spirits Bright with Straight No Chaser!",
