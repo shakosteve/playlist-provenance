@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-01T22:40:08Z",
- "synced": "2026-12-01T22:40:02Z",
+ "generated": "2026-12-01T23:10:07Z",
+ "synced": "2026-12-01T23:10:01Z",
  "totals": {
-  "plays": 125819,
-  "hours": 8555.2,
+  "plays": 125824,
+  "hours": 8555.6,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "No More Tears",
+   "artist": "Ozzy Osbourne",
+   "album": "No More Tears (Expanded Edition)",
+   "year": 1991,
+   "image": "https://i.scdn.co/image/ab67616d00001e02509342e69eb341df70e5c2e3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273509342e69eb341df70e5c2e3",
+   "url": "https://open.spotify.com/track/7w6PJe5KBPyvuRYxFkPssC",
+   "album_url": "https://open.spotify.com/album/6eh82ojicL8RSJF7GkYTh7",
+   "played_at": "2026-12-01T23:07:21.209Z"
+  },
+  {
+   "name": "Lola (2020 Stereo Remaster)",
+   "artist": "The Kinks",
+   "album": "Lola Versus Powerman and the Moneygoround, Pt. 1",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e02da0e0c87f57499b479e7da59",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273da0e0c87f57499b479e7da59",
+   "url": "https://open.spotify.com/track/4Tjs8b6jL1s18sjURJtswp",
+   "album_url": "https://open.spotify.com/album/6cv47fKkAyi9Lm5wwud4It",
+   "played_at": "2026-12-01T22:59:55.789Z"
+  },
+  {
+   "name": "Girls, Girls, Girls",
+   "artist": "Mötley Crüe",
+   "album": "Girls, Girls, Girls (Deluxe Version)",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c1b41df3ca1fc7f6a69feb4f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c1b41df3ca1fc7f6a69feb4f",
+   "url": "https://open.spotify.com/track/3439OLNIeD3y68kVuoZUO5",
+   "album_url": "https://open.spotify.com/album/0vPZhR1KpbRNBOQBsDScS8",
+   "played_at": "2026-12-01T22:55:53.182Z"
+  },
+  {
+   "name": "Come Away With Me",
+   "artist": "Norah Jones",
+   "album": "Come Away With Me (Super Deluxe Edition)",
+   "year": 2002,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c648a42b5dad72c8aafceeec",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c648a42b5dad72c8aafceeec",
+   "url": "https://open.spotify.com/track/6jGnykaS6TkWp15utXSAeI",
+   "album_url": "https://open.spotify.com/album/3ArSFkv4OQOosOvYTrZNIl",
+   "played_at": "2026-12-01T22:51:22.262Z"
+  },
+  {
+   "name": "Dancing Queen",
+   "artist": "ABBA",
+   "album": "Arrival",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e0270f7a1b35d5165c85b95a0e0",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27370f7a1b35d5165c85b95a0e0",
+   "url": "https://open.spotify.com/track/0GjEhVFGZW8afUYGChu3Rr",
+   "album_url": "https://open.spotify.com/album/1V6a99EbTTIegOhWoPxYI9",
+   "played_at": "2026-12-01T22:44:01.264Z"
+  },
   {
    "name": "The Steps",
    "artist": "HAIM",
@@ -482,61 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/57ct8jKi6trntXiRV0NnXi",
    "album_url": "https://open.spotify.com/album/6bzqUICBtzct7TiQC8if9s",
    "played_at": "2026-12-01T14:31:42.864Z"
-  },
-  {
-   "name": "Won't Get Fooled Again - Live At Shepperton Studios",
-   "artist": "The Who",
-   "album": "The Kids Are Alright",
-   "year": 1979,
-   "image": "https://i.scdn.co/image/ab67616d00001e02abef710700c2ff38ef1c463f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273abef710700c2ff38ef1c463f",
-   "url": "https://open.spotify.com/track/3QOitd28s7rOZ0C5OkzIaQ",
-   "album_url": "https://open.spotify.com/album/0dHf3EzHyFV4s1JhOyCjGp",
-   "played_at": "2026-12-01T14:27:53.591Z"
-  },
-  {
-   "name": "Black Water - Single Version",
-   "artist": "The Doobie Brothers",
-   "album": "Best of The Doobies",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e02338ef055d7501cf241e7437e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273338ef055d7501cf241e7437e",
-   "url": "https://open.spotify.com/track/3x1v32I3SZNvC7q7bDhcGm",
-   "album_url": "https://open.spotify.com/album/32xyhzHlGGsDvs1E7qihRA",
-   "played_at": "2026-12-01T14:18:32.896Z"
-  },
-  {
-   "name": "Learning To Fly",
-   "artist": "Tom Petty and the Heartbreakers",
-   "album": "Into The Great Wide Open",
-   "year": 1991,
-   "image": "https://i.scdn.co/image/ab67616d00001e0227bd7d234a31296df34b9a64",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27327bd7d234a31296df34b9a64",
-   "url": "https://open.spotify.com/track/17S4XrLvF5jlGvGCJHgF51",
-   "album_url": "https://open.spotify.com/album/42G5ULkCRRl3crJMlg6eKd",
-   "played_at": "2026-12-01T14:14:13.741Z"
-  },
-  {
-   "name": "CHOKE - Live from Auditorio Nacional, CDMX",
-   "artist": "The Warning",
-   "album": "Live from Auditorio Nacional, CDMX",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
-   "url": "https://open.spotify.com/track/3zgbw0cxkS1DQ36O5hGydt",
-   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-   "played_at": "2026-12-01T14:10:11.156Z"
-  },
-  {
-   "name": "Dirty Diana - 2012 Remaster",
-   "artist": "Michael Jackson",
-   "album": "Bad (Remastered)",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e02eb2087dcd1eb61f833bdedff",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273eb2087dcd1eb61f833bdedff",
-   "url": "https://open.spotify.com/track/0AcgKF7kbSoCkh3n7vlHwK",
-   "album_url": "https://open.spotify.com/album/3Us57CjssWnHjTUIXBuIeH",
-   "played_at": "2026-12-01T14:06:17.031Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28833,
+   "plays": 28835,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33095,
+   "plays": 33096,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9796,
+   "plays": 9797,
    "covers": [
     {
      "name": "Amazing",
@@ -1137,7 +1137,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273509342e69eb341df70e5c2e3",
      "url": "https://open.spotify.com/track/0S3gpZzlT9Hb7CCSV2owX7",
      "album_url": "https://open.spotify.com/album/6eh82ojicL8RSJF7GkYTh7",
-     "plays": 536
+     "plays": 537
     },
     {
      "name": "Janie's Got A Gun",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12058,
+   "plays": 12059,
    "covers": [
     {
      "name": "Material Girl",
@@ -1275,7 +1275,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273c648a42b5dad72c8aafceeec",
      "url": "https://open.spotify.com/track/1zNXF2svmdlNxfS5XeNUgr",
      "album_url": "https://open.spotify.com/album/3ArSFkv4OQOosOvYTrZNIl",
-     "plays": 254
+     "plays": 255
     },
     {
      "name": "Superstition - Single Version",
