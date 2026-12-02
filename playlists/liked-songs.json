@@ -7,8 +7,26 @@
   "public": false,
   "followers": null,
   "snapshot_id": null,
-  "fetched": "2026-11-25T15:40:13Z",
+  "fetched": "2026-12-02T17:10:15Z",
   "tracks": [
+    {
+      "uri": "spotify:track:5bLt019S9PrNBfFOmDqiuB",
+      "name": "I Believe In a Thing Called Love",
+      "artists": [
+        "The Darkness"
+      ],
+      "artist_uris": [
+        "spotify:artist:5r1bdqzhgRoHC3YcCV6N5a"
+      ],
+      "album": "Feel Good Music",
+      "album_uri": "spotify:album:6GdtBY55ZdXPPgvjOTm6k1",
+      "duration_ms": 217653,
+      "isrc": "GBAHS0300635",
+      "added_at": "2026-12-02T16:50:38Z",
+      "release_date": "2017-02-16",
+      "explicit": false,
+      "is_local": false
+    },
     {
       "uri": "spotify:track:1NpILLKnL2kQYwb6bCtiPe",
       "name": "Whole Lotta Love - Live",

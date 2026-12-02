@@ -3,8 +3,17 @@
   <title>Liked Songs</title>
   <creator>Steven</creator>
   <info>https://open.spotify.com/collection/tracks</info>
-  <date>2026-11-25T15:40:13Z</date>
+  <date>2026-12-02T17:10:15Z</date>
   <trackList>
+    <track>
+      <title>I Believe In a Thing Called Love</title>
+      <creator>The Darkness</creator>
+      <album>Feel Good Music</album>
+      <duration>217653</duration>
+      <identifier>isrc:GBAHS0300635</identifier>
+      <identifier>spotify:track:5bLt019S9PrNBfFOmDqiuB</identifier>
+      <info>https://open.spotify.com/track/5bLt019S9PrNBfFOmDqiuB</info>
+    </track>
     <track>
       <title>Whole Lotta Love - Live</title>
       <creator>Jimmy Page, The Black Crowes</creator>
