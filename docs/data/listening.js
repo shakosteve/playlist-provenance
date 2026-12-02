@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-02T03:10:08Z",
- "synced": "2026-12-02T03:10:01Z",
+ "generated": "2026-12-02T03:40:09Z",
+ "synced": "2026-12-02T03:40:02Z",
  "totals": {
   "plays": 125850,
   "hours": 8557.4,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Adam Carolla: Hollywood’s Secret Rebels Keep Coming to Me",
+   "show": "Heretics | Andrew Gold",
+   "show_uri": "spotify:show:2NiFf7pGB4pqkvbrnS1b9X",
+   "release_date": "2026-10-26",
+   "duration_ms": 3182890,
+   "image": "https://i.scdn.co/image/ab67656300005f1f20a68d386d8c70d9bfc8df2a",
+   "first_seen": "2026-12-02T03:40:02Z",
+   "progress_ms": 1391895,
+   "last_seen": "2026-12-02T03:40:02Z",
+   "url": "https://open.spotify.com/episode/76F5Y4921kWcjEFNeRHX3D",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd8823e1f61ecdf67e483b5ce"
+  },
+  {
    "name": "Is the AR-15 Rifle Excluded From the Second Amendment? The Supreme Court Will Decide",
    "show": "WSJ Opinion: Potomac Watch",
    "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-11-30T19:40:02Z",
    "url": "https://open.spotify.com/episode/65aKcKuK6OtvOCJomgSp85",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "The new age of hacking – Who’s targeting who?",
-   "show": "This Is Not A Drill with Gavin Esler",
-   "show_uri": "spotify:show:6804XxgEpwWDuxwONETitC",
-   "release_date": "2026-11-19",
-   "duration_ms": 1984574,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbde8919c1f29a785dd96b473",
-   "first_seen": "2026-11-30T04:40:02Z",
-   "progress_ms": 1984574,
-   "last_seen": "2026-11-30T14:40:03Z",
-   "url": "https://open.spotify.com/episode/7JYPDYZKuM0xaRDwH2g9QM",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f21b71d53153954213fb9b458"
   }
  ],
  "top_shows": [
