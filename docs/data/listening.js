@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-02T02:40:08Z",
- "synced": "2026-12-02T02:40:01Z",
+ "generated": "2026-12-02T03:10:08Z",
+ "synced": "2026-12-02T03:10:01Z",
  "totals": {
-  "plays": 125845,
-  "hours": 8557.1,
+  "plays": 125850,
+  "hours": 8557.4,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Time for Me to Fly",
+   "artist": "REO Speedwagon",
+   "album": "You Can Tune a Piano, But You Can't Tuna Fish",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e0240c8a6ff21a1d52575185f38",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27340c8a6ff21a1d52575185f38",
+   "url": "https://open.spotify.com/track/0cO7JEo8deKuQMWpDyjenY",
+   "album_url": "https://open.spotify.com/album/3w0BIqN0uMoOT2l2ppKuXx",
+   "played_at": "2026-12-02T03:03:53.544Z"
+  },
+  {
+   "name": "DISCIPLE",
+   "artist": "The Warning",
+   "album": "ERROR",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e0209fe21cd518d989e0c31224d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
+   "url": "https://open.spotify.com/track/5wvsoPecGLpTFCFg8qhM2a",
+   "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
+   "played_at": "2026-12-02T03:00:11.651Z"
+  },
+  {
+   "name": "Jungle Love",
+   "artist": "Steve Miller Band",
+   "album": "Book Of Dreams",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e020d9826176c32372e81a8a6cf",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730d9826176c32372e81a8a6cf",
+   "url": "https://open.spotify.com/track/1EuqRlDP9RuzeCRVcjr1PY",
+   "album_url": "https://open.spotify.com/album/36G9sqbDXXbE7Mv9GTDMXd",
+   "played_at": "2026-12-02T02:56:31.075Z"
+  },
+  {
+   "name": "Monster",
+   "artist": "L7",
+   "album": "Bricks Are Heavy",
+   "year": 1992,
+   "image": "https://i.scdn.co/image/ab67616d00001e02946c2a344a47393f80170cdc",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273946c2a344a47393f80170cdc",
+   "url": "https://open.spotify.com/track/4gEmS1pwdSjAEmrHdar9je",
+   "album_url": "https://open.spotify.com/album/0z7Dc7FRsDH7E4kj32mKyM",
+   "played_at": "2026-12-02T02:53:22.927Z"
+  },
+  {
+   "name": "Oh Well feat. Chris Stapleton",
+   "artist": "Slash, Chris Stapleton",
+   "album": "Oh Well feat. Chris Stapleton",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a288a30f4133154538ea5d3d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a288a30f4133154538ea5d3d",
+   "url": "https://open.spotify.com/track/6xvriZfsi9MZ8TAE2wqY2z",
+   "album_url": "https://open.spotify.com/album/0Rl9omLw3rdkK7OiSnHGAG",
+   "played_at": "2026-12-02T02:50:25.881Z"
+  },
   {
    "name": "I Am The Lightning",
    "artist": "Des Rocs",
@@ -482,67 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0TmjXlfLcOq1jUpdiWVTKp",
    "album_url": "https://open.spotify.com/album/37X0TI6pz7fSg2aUREHzys",
    "played_at": "2026-12-01T17:36:15.369Z"
-  },
-  {
-   "name": "Jolene",
-   "artist": "Dolly Parton",
-   "album": "Jolene",
-   "year": 1974,
-   "image": "https://i.scdn.co/image/ab67616d00001e02220f3b1f40e3276662155f16",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273220f3b1f40e3276662155f16",
-   "url": "https://open.spotify.com/track/2SpEHTbUuebeLkgs9QB7Ue",
-   "album_url": "https://open.spotify.com/album/5DyOxuvdSmTSNAmkfcsBsj",
-   "played_at": "2026-12-01T17:29:29.969Z"
-  },
-  {
-   "name": "Groove Is in the Heart",
-   "artist": "Deee-Lite",
-   "album": "World Clique",
-   "year": 1990,
-   "image": "https://i.scdn.co/image/ab67616d00001e02cbcb5083c56df2a557625bca",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273cbcb5083c56df2a557625bca",
-   "url": "https://open.spotify.com/track/2He3NOyqtLNE3RQPpeDdSb",
-   "album_url": "https://open.spotify.com/album/4sTAgYLZy5zwqR3kT1g0oh",
-   "played_at": "2026-12-01T17:26:46.250Z"
-  },
-  {
-   "name": "Bring It on Home - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Led Zeppelin II (Remaster)",
-   "year": 1969,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f396ea414b735ef23e2ed1a9",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f396ea414b735ef23e2ed1a9",
-   "url": "https://open.spotify.com/track/1rxD34LAtkafrMUHqHIV76",
-   "album_url": "https://open.spotify.com/album/58MQ0PLijVHePUonQlK76Y",
-   "played_at": "2026-12-01T17:22:54.057Z"
-  },
-  {
-   "name": "The Way You Make Me Feel - 2012 Remaster",
-   "artist": "Michael Jackson",
-   "album": "Bad 25th Anniversary",
-   "year": 2012,
-   "image": "https://i.scdn.co/image/ab67616d00001e02605223665713cdf285ee0c81",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273605223665713cdf285ee0c81",
-   "url": "https://open.spotify.com/track/0sKlV58cODrjxGFOyf9IXY",
-   "album_url": "https://open.spotify.com/album/24TAupSNVWSAHL0R7n71vm",
-   "played_at": "2026-12-01T17:18:33.734Z"
-  },
-  {
-   "name": "Love In An Elevator - Single Version",
-   "artist": "Aerosmith",
-   "album": "Big Ones",
-   "year": 1994,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d5fdfcb083cb825348505a93",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fdfcb083cb825348505a93",
-   "url": "https://open.spotify.com/track/1l6DV8qhmCdgOKLSAFzPOe",
-   "album_url": "https://open.spotify.com/album/2uT123xlHuqvz14JR0KQSs",
-   "played_at": "2026-12-01T17:13:35.172Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10756,
+   "plays": 10757,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -578,7 +578,7 @@ window.LISTENING = {
   },
   {
    "name": "Steve Miller Band",
-   "plays": 1971,
+   "plays": 1972,
    "url": "https://open.spotify.com/artist/6QtGlUje9TIkLrgPZrESuk",
    "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780"
   },
@@ -666,7 +666,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
    "url": "https://open.spotify.com/track/5On0z2PZjPf5x7eB2afLEf",
    "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-   "plays": 1320
+   "plays": 1321
   },
   {
    "name": "More Than a Feeling",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28843,
+   "plays": 28845,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9799,
+   "plays": 9800,
    "covers": [
     {
      "name": "Amazing",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18793,
+   "plays": 18795,
    "covers": [
     {
      "name": "ERROR",
@@ -1408,7 +1408,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
      "url": "https://open.spotify.com/track/5On0z2PZjPf5x7eB2afLEf",
      "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-     "plays": 1320
+     "plays": 1321
     },
     {
      "name": "Leroy",
