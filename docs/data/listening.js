@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-02T01:40:07Z",
- "synced": "2026-12-02T01:40:01Z",
+ "generated": "2026-12-02T02:10:08Z",
+ "synced": "2026-12-02T02:10:01Z",
  "totals": {
-  "plays": 125840,
-  "hours": 8556.7,
+  "plays": 125845,
+  "hours": 8557.1,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "I Am The Lightning",
+   "artist": "Des Rocs",
+   "album": "Dream Machine",
+   "year": 2023,
+   "image": "https://i.scdn.co/image/ab67616d00001e024669c1c3e972cb4a5f3156ce",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734669c1c3e972cb4a5f3156ce",
+   "url": "https://open.spotify.com/track/3JagwLg4b6kE7javgIXiXE",
+   "album_url": "https://open.spotify.com/album/02iJHr1zEaEUiB3kCuNnB0",
+   "played_at": "2026-12-02T02:01:48.079Z"
+  },
+  {
+   "name": "Dust to Dust",
+   "artist": "The Warning",
+   "album": "Queen of the Murder Scene",
+   "year": 2018,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e0871bbaad013df7b7e56c2a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
+   "url": "https://open.spotify.com/track/3byoK5Yi2YT9Gcc4xS8qKE",
+   "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
+   "played_at": "2026-12-02T01:57:49.553Z"
+  },
+  {
+   "name": "Black Sabbath - 2014 Remaster",
+   "artist": "Black Sabbath",
+   "album": "Black Sabbath (2014 Remaster)",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e02975ae67d8fb422586b8e2f83",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273975ae67d8fb422586b8e2f83",
+   "url": "https://open.spotify.com/track/0xIZPPBfLqQEAj1BLmGrNc",
+   "album_url": "https://open.spotify.com/album/4ZLy3U2q17Yjw7jkjXPJQj",
+   "played_at": "2026-12-02T01:54:05.446Z"
+  },
+  {
+   "name": "Feuer frei!",
+   "artist": "Rammstein",
+   "album": "Mutter",
+   "year": 2001,
+   "image": "https://i.scdn.co/image/ab67616d00001e0225d8b7c6feee0c8d6593d606",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27325d8b7c6feee0c8d6593d606",
+   "url": "https://open.spotify.com/track/73JZKk0nb1WOUmh1Eo3Unc",
+   "album_url": "https://open.spotify.com/album/7ikuEzL6xeAgu6yT6YVLy7",
+   "played_at": "2026-12-02T01:47:45.950Z"
+  },
+  {
+   "name": "My Immortal",
+   "artist": "Evanescence",
+   "album": "Fallen",
+   "year": 2003,
+   "image": "https://i.scdn.co/image/ab67616d00001e0225f49ab23f0ec6332efef432",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27325f49ab23f0ec6332efef432",
+   "url": "https://open.spotify.com/track/4UzVcXufOhGUwF56HT7b8M",
+   "album_url": "https://open.spotify.com/album/02w1xMzzdF2OJxTeh1basm",
+   "played_at": "2026-12-02T01:41:55.763Z"
+  },
   {
    "name": "Rock & Roll Band",
    "artist": "Boston",
@@ -482,67 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1l6DV8qhmCdgOKLSAFzPOe",
    "album_url": "https://open.spotify.com/album/2uT123xlHuqvz14JR0KQSs",
    "played_at": "2026-12-01T17:13:35.172Z"
-  },
-  {
-   "name": "Closer To The Heart",
-   "artist": "Rush",
-   "album": "A Farewell To Kings",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c3d872d5405c76e3956cbbb6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c3d872d5405c76e3956cbbb6",
-   "url": "https://open.spotify.com/track/4u3oXuVeOGoByIMz9pnOKf",
-   "album_url": "https://open.spotify.com/album/18i33u5FvfvgHjZMulpyO2",
-   "played_at": "2026-12-01T17:08:12.811Z"
-  },
-  {
-   "name": "Walking The Dog",
-   "artist": "The Rolling Stones",
-   "album": "The Rolling Stones",
-   "year": 1964,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e5bd9c16543752620815ebdc",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e5bd9c16543752620815ebdc",
-   "url": "https://open.spotify.com/track/43SkTJJ2xleDaeiE4TIM70",
-   "album_url": "https://open.spotify.com/album/0bJMFJ2XQwpO5nKTrYdUtX",
-   "played_at": "2026-12-01T17:05:20.348Z"
-  },
-  {
-   "name": "Take The Money And Run - Live",
-   "artist": "Steve Miller Band",
-   "album": "Live! Breaking Ground August 3, 1977",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02bb8183e59cd224aa51e51b0f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273bb8183e59cd224aa51e51b0f",
-   "url": "https://open.spotify.com/track/2QG19QsBSBk7SArTPgNN8g",
-   "album_url": "https://open.spotify.com/album/1GYpibjfj4EFsTsTI1DDjh",
-   "played_at": "2026-12-01T17:02:10.655Z"
-  },
-  {
-   "name": "Immigrant Song - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Mothership (Remastered)",
-   "year": 2007,
-   "image": "https://i.scdn.co/image/ab67616d00001e0222f1b6c28ce5735646b2e569",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27322f1b6c28ce5735646b2e569",
-   "url": "https://open.spotify.com/track/2uuMXKKmdXrY2XxsqTsGp0",
-   "album_url": "https://open.spotify.com/album/4wExFfncaUIqSgoxnqa3Eh",
-   "played_at": "2026-12-01T16:57:54.446Z"
-  },
-  {
-   "name": "Whole Lotta Love - Live",
-   "artist": "Jimmy Page, The Black Crowes",
-   "album": "Live at the Greek",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fa6e624fbe4dbca748770195",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fa6e624fbe4dbca748770195",
-   "url": "https://open.spotify.com/track/1NpILLKnL2kQYwb6bCtiPe",
-   "album_url": "https://open.spotify.com/album/27DJov9N9ian0RrcMO1Iak",
-   "played_at": "2026-12-01T16:55:27.182Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10755,
+   "plays": 10756,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -622,7 +622,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
    "url": "https://open.spotify.com/track/3byoK5Yi2YT9Gcc4xS8qKE",
    "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-   "plays": 1910
+   "plays": 1911
   },
   {
    "name": "Back In Black",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28842,
+   "plays": 28843,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12060,
+   "plays": 12062,
    "covers": [
     {
      "name": "Material Girl",
@@ -1242,7 +1242,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27325f49ab23f0ec6332efef432",
      "url": "https://open.spotify.com/track/4UzVcXufOhGUwF56HT7b8M",
      "album_url": "https://open.spotify.com/album/02w1xMzzdF2OJxTeh1basm",
-     "plays": 684
+     "plays": 685
     },
     {
      "name": "Americano",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15863,
+   "plays": 15864,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1325,7 +1325,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
      "url": "https://open.spotify.com/track/3byoK5Yi2YT9Gcc4xS8qKE",
      "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-     "plays": 1910
+     "plays": 1911
     },
     {
      "name": "Rhyme or Reason",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18792,
+   "plays": 18793,
    "covers": [
     {
      "name": "ERROR",
