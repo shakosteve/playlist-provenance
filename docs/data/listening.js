@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-01T23:40:09Z",
- "synced": "2026-12-01T23:40:01Z",
+ "generated": "2026-12-02T00:10:08Z",
+ "synced": "2026-12-02T00:10:01Z",
  "totals": {
-  "plays": 125831,
-  "hours": 8556.0,
+  "plays": 125835,
+  "hours": 8556.4,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Bohemian Rhapsody",
+   "artist": "Queen",
+   "album": "A Night At The Opera",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fdab4a163ab9f6db72c952ee",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fdab4a163ab9f6db72c952ee",
+   "url": "https://open.spotify.com/track/2JiDi0qAXsPwhPqA2qaKGt",
+   "album_url": "https://open.spotify.com/album/1TkbyIkf6GSrO5e7gWS4AM",
+   "played_at": "2026-12-01T23:58:52.484Z"
+  },
+  {
+   "name": "You Should Be Dancing",
+   "artist": "Bee Gees",
+   "album": "Children Of The World",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e0245b4e9481e0846c16553a048",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27345b4e9481e0846c16553a048",
+   "url": "https://open.spotify.com/track/2xiOdusRnZezQok1RgLNeS",
+   "album_url": "https://open.spotify.com/album/4V8z8vZUCyYUBlUI9CfSbY",
+   "played_at": "2026-12-01T23:52:57.729Z"
+  },
+  {
+   "name": "Runnin' Down A Dream",
+   "artist": "Tom Petty",
+   "album": "The Best Of Everything - The Definitive Career Spanning Hits Collection 1976-2016",
+   "year": 2019,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a2bc5fd7e51b61a904e7c20c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a2bc5fd7e51b61a904e7c20c",
+   "url": "https://open.spotify.com/track/5yAu4njFSdM47dfsTkQPZ2",
+   "album_url": "https://open.spotify.com/album/32OhZ2CWxc259H9w52JMTH",
+   "played_at": "2026-12-01T23:48:40.733Z"
+  },
+  {
+   "name": "Aqualung",
+   "artist": "Jethro Tull",
+   "album": "Aqualung (Special Edition)",
+   "year": 1971,
+   "image": "https://i.scdn.co/image/ab67616d00001e028bc3269ba09264dcf9a5b924",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738bc3269ba09264dcf9a5b924",
+   "url": "https://open.spotify.com/track/5UuikgHTxSRFRnC0zXx10i",
+   "album_url": "https://open.spotify.com/album/0NGM3Ftwjw0dLNpAowmz3x",
+   "played_at": "2026-12-01T23:44:18.348Z"
+  },
   {
    "name": "The Chain - 2004 Remaster",
    "artist": "Fleetwood Mac",
@@ -493,50 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5vYA1mW9g2Coh1HUFUSmlb",
    "album_url": "https://open.spotify.com/album/4vUXTcKz7tXxrNl84meN6i",
    "played_at": "2026-12-01T15:53:45.249Z"
-  },
-  {
-   "name": "Africa",
-   "artist": "TOTO",
-   "album": "Toto IV",
-   "year": 1982,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ebd6d20c0082524244ef83df",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd6d20c0082524244ef83df",
-   "url": "https://open.spotify.com/track/2374M0fQpWi3dLnB54qaLX",
-   "album_url": "https://open.spotify.com/album/62U7xIHcID94o20Of5ea4D",
-   "played_at": "2026-12-01T15:49:58.874Z"
-  },
-  {
-   "name": "Fever",
-   "artist": "The Sixsters",
-   "album": "I'm Gonna Be",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e020cde6e1513d7528fb789d708",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2730cde6e1513d7528fb789d708",
-   "url": "https://open.spotify.com/track/2UjzN59gFTmybXfT3aeZBh",
-   "album_url": "https://open.spotify.com/album/0Qv3cNebPzkTO8CNcbJLsd",
-   "played_at": "2026-12-01T15:45:02.976Z"
-  },
-  {
-   "name": "War Pigs / Luke's Wall - 2012 - Remaster",
-   "artist": "Black Sabbath",
-   "album": "Paranoid (Remaster)",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d5fccf9ce08b6a1e7d12a222",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fccf9ce08b6a1e7d12a222",
-   "url": "https://open.spotify.com/track/2rd9ETlulTbz6BYZcdvIE1",
-   "album_url": "https://open.spotify.com/album/6r7LZXAVueS5DqdrvXJJK7",
-   "played_at": "2026-12-01T15:41:41.478Z"
-  },
-  {
-   "name": "Fade Away",
-   "artist": "The Warning",
-   "album": "ESCAPE THE MIND",
-   "year": 2015,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ebd25082bf514bd05cc4cfd2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
-   "url": "https://open.spotify.com/track/5tn18hld9Kj4H4fuLJ2Wck",
-   "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
-   "played_at": "2026-12-01T15:29:32.942Z"
   }
  ],
  "top_artists": [
@@ -590,7 +590,7 @@ window.LISTENING = {
   },
   {
    "name": "Queen",
-   "plays": 1926,
+   "plays": 1927,
    "url": "https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d",
    "image": "https://i.scdn.co/image/ab67616d00001e0207744e2ed983efa3e6620a47"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28837,
+   "plays": 28840,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15862,
+   "plays": 15863,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Is the AR-15 Rifle Excluded From the Second Amendment? The Supreme Court Will Decide",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-01",
+   "duration_ms": 1669041,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2026-12-02T00:10:02Z",
+   "progress_ms": 631042,
+   "last_seen": "2026-12-02T00:10:02Z",
+   "url": "https://open.spotify.com/episode/2ktT585QGN7Q7CHVnGbKvQ",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
    "name": "How to Survive a 'Psycho' Roommate (And Spot Red Flags Early)",
    "show": "Kennedy Saves the World",
    "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-11-30T14:40:03Z",
    "url": "https://open.spotify.com/episode/3nz7JdkhxsRP8EdwrlBB7u",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f21b71d53153954213fb9b458"
-  },
-  {
-   "name": "What Robert Pattinson As James Bond Says About Hollywood",
-   "show": "The Town with Matthew Belloni",
-   "show_uri": "spotify:show:4uXizLZjslhw7nyDPocta2",
-   "release_date": "2026-11-17",
-   "duration_ms": 2065045,
-   "image": "https://i.scdn.co/image/ab67656300005f1fdf9302e7d9cd089e767ed68d",
-   "first_seen": "2026-11-30T02:40:02Z",
-   "progress_ms": 2065045,
-   "last_seen": "2026-11-30T05:10:02Z",
-   "url": "https://open.spotify.com/episode/3LDIYpAaDfeh88IFj5hyxH",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fdd3837a132fb0b313263e65e"
   }
  ],
  "top_shows": [
