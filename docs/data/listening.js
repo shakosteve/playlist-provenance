@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-02T18:10:08Z",
- "synced": "2026-12-02T18:10:01Z",
+ "generated": "2026-12-02T18:40:08Z",
+ "synced": "2026-12-02T18:40:01Z",
  "totals": {
   "plays": 125850,
   "hours": 8557.4,
@@ -1492,19 +1492,6 @@ window.LISTENING = {
  ],
  "episodes": [
   {
-   "name": "Emmanuelle Chriqui: Working In Hollywood When It Was Fun",
-   "show": "Adam Carolla Show",
-   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
-   "release_date": "2026-12-02",
-   "duration_ms": 6352979,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
-   "first_seen": "2026-12-02T17:40:02Z",
-   "progress_ms": 1924725,
-   "last_seen": "2026-12-02T18:10:02Z",
-   "url": "https://open.spotify.com/episode/6hrspih21C2au6VTykVBe1",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
-  },
-  {
    "name": "I Am A Lineman For the Congress",
    "show": "Getting Hammered®",
    "show_uri": "spotify:show:53vma6orvxtnzLmO5P8yLQ",
@@ -1512,10 +1499,23 @@ window.LISTENING = {
    "duration_ms": 3914931,
    "image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8",
    "first_seen": "2026-12-02T13:40:02Z",
-   "progress_ms": 3010277,
-   "last_seen": "2026-12-02T14:10:02Z",
+   "progress_ms": 3086086,
+   "last_seen": "2026-12-02T18:40:04Z",
    "url": "https://open.spotify.com/episode/6cW9YIeFTbC1a9gsOiDXTu",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8"
+  },
+  {
+   "name": "Emmanuelle Chriqui: Working In Hollywood When It Was Fun",
+   "show": "Adam Carolla Show",
+   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
+   "release_date": "2026-12-02",
+   "duration_ms": 6352979,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
+   "first_seen": "2026-12-02T17:40:02Z",
+   "progress_ms": 3724691,
+   "last_seen": "2026-12-02T18:40:02Z",
+   "url": "https://open.spotify.com/episode/6hrspih21C2au6VTykVBe1",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   },
   {
    "name": "Adam Carolla: Hollywood’s Secret Rebels Keep Coming to Me",
