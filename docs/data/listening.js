@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-02T02:10:08Z",
- "synced": "2026-12-02T02:10:01Z",
+ "generated": "2026-12-02T02:40:08Z",
+ "synced": "2026-12-02T02:40:01Z",
  "totals": {
   "plays": 125845,
   "hours": 8557.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Is the AR-15 Rifle Excluded From the Second Amendment? The Supreme Court Will Decide",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-01",
+   "duration_ms": 1669041,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2026-12-02T00:10:02Z",
+   "progress_ms": 1669041,
+   "last_seen": "2026-12-02T02:40:03Z",
+   "url": "https://open.spotify.com/episode/2ktT585QGN7Q7CHVnGbKvQ",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
    "name": "How to Survive a 'Psycho' Roommate (And Spot Red Flags Early)",
    "show": "Kennedy Saves the World",
    "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
@@ -1516,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-12-02T00:40:03Z",
    "url": "https://open.spotify.com/episode/6nLjN5jXxrQxxkLkRyYMl0",
    "show_image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409"
-  },
-  {
-   "name": "Is the AR-15 Rifle Excluded From the Second Amendment? The Supreme Court Will Decide",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-01",
-   "duration_ms": 1669041,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2026-12-02T00:10:02Z",
-   "progress_ms": 631042,
-   "last_seen": "2026-12-02T00:10:02Z",
-   "url": "https://open.spotify.com/episode/2ktT585QGN7Q7CHVnGbKvQ",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   },
   {
    "name": "Putin targets Kyiv bridges as Estonia closes border with Russia",
