@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-02T00:40:08Z",
- "synced": "2026-12-02T00:40:01Z",
+ "generated": "2026-12-02T01:40:07Z",
+ "synced": "2026-12-02T01:40:01Z",
  "totals": {
-  "plays": 125835,
-  "hours": 8556.4,
+  "plays": 125840,
+  "hours": 8556.7,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Rock & Roll Band",
+   "artist": "Boston",
+   "album": "Boston",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e028c1fadcc997a65384f34d694",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
+   "url": "https://open.spotify.com/track/5E89Izp4YhPyNShoxiOJ1u",
+   "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
+   "played_at": "2026-12-02T01:37:32.826Z"
+  },
+  {
+   "name": "Pour Some Sugar On Me - Remastered 2017",
+   "artist": "Def Leppard",
+   "album": "Hysteria (Super Deluxe)",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e02222cb38afc3b3b47d9df26aa",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
+   "url": "https://open.spotify.com/track/0PdM2a6oIjqepoEfcJo0RO",
+   "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
+   "played_at": "2026-12-02T01:34:31.915Z"
+  },
+  {
+   "name": "We've Got Tonight",
+   "artist": "Bob Seger",
+   "album": "Stranger In Town",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ef063cb80508c55eb443a671",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ef063cb80508c55eb443a671",
+   "url": "https://open.spotify.com/track/3mj46XKJ2aEm1z7ZvbwyLi",
+   "album_url": "https://open.spotify.com/album/1vhib5WLHRVdOpRjiTHk15",
+   "played_at": "2026-12-02T01:30:02.722Z"
+  },
+  {
+   "name": "Everybody Wants You",
+   "artist": "Billy Squier",
+   "album": "Absolute Hits",
+   "year": 2005,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fddbed2db48c40dbb2b6a093",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fddbed2db48c40dbb2b6a093",
+   "url": "https://open.spotify.com/track/2Z9B8sd6HgEfCWqvOfhFD0",
+   "album_url": "https://open.spotify.com/album/36vJNbcqq5tRLh8yHwjsBG",
+   "played_at": "2026-12-02T01:25:20.922Z"
+  },
+  {
+   "name": "Cherry Pie",
+   "artist": "Warrant",
+   "album": "Cherry Pie",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ca00891c544ffcab44bf7a34",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ca00891c544ffcab44bf7a34",
+   "url": "https://open.spotify.com/track/7LygtNjQ65PSdzVjUnHXQb",
+   "album_url": "https://open.spotify.com/album/4LgsHyufRmmcB1HIqTES19",
+   "played_at": "2026-12-02T01:21:32.202Z"
+  },
   {
    "name": "Bohemian Rhapsody",
    "artist": "Queen",
@@ -482,61 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1NpILLKnL2kQYwb6bCtiPe",
    "album_url": "https://open.spotify.com/album/27DJov9N9ian0RrcMO1Iak",
    "played_at": "2026-12-01T16:55:27.182Z"
-  },
-  {
-   "name": "Rise Above This",
-   "artist": "Seether",
-   "album": "Finding Beauty In Negative Spaces (Bonus Track Version)",
-   "year": 2007,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c418220159462cdd7cfeb9a1",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c418220159462cdd7cfeb9a1",
-   "url": "https://open.spotify.com/track/4dZ4iHhsqQAQ4em4abLB6C",
-   "album_url": "https://open.spotify.com/album/59Tni3gA1OczshFWTMxmbo",
-   "played_at": "2026-12-01T16:49:36.010Z"
-  },
-  {
-   "name": "Love's Been A Little Bit Hard On Me",
-   "artist": "Juice Newton",
-   "album": "Juice Newton's Greatest Hits",
-   "year": 1988,
-   "image": "https://i.scdn.co/image/ab67616d00001e0299a6a7a4b4fe71d5362d16b7",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27399a6a7a4b4fe71d5362d16b7",
-   "url": "https://open.spotify.com/track/37zpChlZkoFuScXLoiu0WE",
-   "album_url": "https://open.spotify.com/album/0fSvQOkU8rRgcsW6MerdVw",
-   "played_at": "2026-12-01T16:46:11.653Z"
-  },
-  {
-   "name": "The Power (7\" Version)",
-   "artist": "SNAP!",
-   "album": "The Power",
-   "year": 1990,
-   "image": "https://i.scdn.co/image/ab67616d00001e02dbdaebc580486417330f2500",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273dbdaebc580486417330f2500",
-   "url": "https://open.spotify.com/track/0gRhXiFgrIz8OfSW4up1k1",
-   "album_url": "https://open.spotify.com/album/02RKBqDzmc2uSo3L1CZM04",
-   "played_at": "2026-12-01T16:42:55.447Z"
-  },
-  {
-   "name": "Smoking Gun",
-   "artist": "Jackie Evancho",
-   "album": "Smoking Gun",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e029b00a3a62d6125cbdce08575",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2739b00a3a62d6125cbdce08575",
-   "url": "https://open.spotify.com/track/7EGTm5wU1WWPWIO4GBWq2P",
-   "album_url": "https://open.spotify.com/album/1nfnX7vJQcGK0SBWcOr7mv",
-   "played_at": "2026-12-01T15:57:47.273Z"
-  },
-  {
-   "name": "3AM",
-   "artist": "Matchbox Twenty",
-   "album": "Yourself or Someone Like You",
-   "year": 1996,
-   "image": "https://i.scdn.co/image/ab67616d00001e0211585490475c991f8c83bca7",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27311585490475c991f8c83bca7",
-   "url": "https://open.spotify.com/track/5vYA1mW9g2Coh1HUFUSmlb",
-   "album_url": "https://open.spotify.com/album/4vUXTcKz7tXxrNl84meN6i",
-   "played_at": "2026-12-01T15:53:45.249Z"
   }
  ],
  "top_artists": [
@@ -655,7 +655,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
    "url": "https://open.spotify.com/track/1F1ek5FOLawYoPuZI0GITr",
    "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
-   "plays": 1330
+   "plays": 1331
   },
   {
    "name": "ERROR",
@@ -677,7 +677,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
    "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
    "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-   "plays": 1114
+   "plays": 1115
   },
   {
    "name": "Leroy",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28840,
+   "plays": 28842,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -938,7 +938,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
      "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
      "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-     "plays": 1114
+     "plays": 1115
     },
     {
      "name": "Barracuda",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33097,
+   "plays": 33098,
    "covers": [
     {
      "name": "Back In Black",
@@ -1043,7 +1043,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
      "url": "https://open.spotify.com/track/1F1ek5FOLawYoPuZI0GITr",
      "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
-     "plays": 1330
+     "plays": 1331
     },
     {
      "name": "My Kinda Lover - Remastered 2010",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9798,
+   "plays": 9799,
    "covers": [
     {
      "name": "Amazing",
@@ -1159,7 +1159,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ca00891c544ffcab44bf7a34",
      "url": "https://open.spotify.com/track/3WW3g2scq0m7ZY5JCxrdWw",
      "album_url": "https://open.spotify.com/album/4LgsHyufRmmcB1HIqTES19",
-     "plays": 495
+     "plays": 496
     },
     {
      "name": "The Sign",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12059,
+   "plays": 12060,
    "covers": [
     {
      "name": "Material Girl",
