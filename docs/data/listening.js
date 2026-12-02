@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-02T00:10:08Z",
- "synced": "2026-12-02T00:10:01Z",
+ "generated": "2026-12-02T00:40:08Z",
+ "synced": "2026-12-02T00:40:01Z",
  "totals": {
   "plays": 125835,
   "hours": 8556.4,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "How to Survive a 'Psycho' Roommate (And Spot Red Flags Early)",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2026-12-01",
+   "duration_ms": 926976,
+   "image": "https://i.scdn.co/image/ab67656300005f1f08936559830b9ef7365bda40",
+   "first_seen": "2026-12-01T22:40:02Z",
+   "progress_ms": 926976,
+   "last_seen": "2026-12-02T00:40:04Z",
+   "url": "https://open.spotify.com/episode/3Y5wtlpcGWzgz1beHX1zvS",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
+  {
+   "name": "Are Kids the Next Frontier for GLP-1s?",
+   "show": "The Journal.",
+   "show_uri": "spotify:show:0KxdEdeY2Wb3zr28dMlQva",
+   "release_date": "2026-12-01",
+   "duration_ms": 1001221,
+   "image": "https://i.scdn.co/image/ab67656300005f1feac66b281f32fde2eb723476",
+   "first_seen": "2026-12-02T00:40:02Z",
+   "progress_ms": 192018,
+   "last_seen": "2026-12-02T00:40:03Z",
+   "url": "https://open.spotify.com/episode/6nLjN5jXxrQxxkLkRyYMl0",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409"
+  },
+  {
    "name": "Is the AR-15 Rifle Excluded From the Second Amendment? The Supreme Court Will Decide",
    "show": "WSJ Opinion: Potomac Watch",
    "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
@@ -1503,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-12-02T00:10:02Z",
    "url": "https://open.spotify.com/episode/2ktT585QGN7Q7CHVnGbKvQ",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "How to Survive a 'Psycho' Roommate (And Spot Red Flags Early)",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-12-01",
-   "duration_ms": 926976,
-   "image": "https://i.scdn.co/image/ab67656300005f1f08936559830b9ef7365bda40",
-   "first_seen": "2026-12-01T22:40:02Z",
-   "progress_ms": 912800,
-   "last_seen": "2026-12-01T22:40:02Z",
-   "url": "https://open.spotify.com/episode/3Y5wtlpcGWzgz1beHX1zvS",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
   },
   {
    "name": "Putin targets Kyiv bridges as Estonia closes border with Russia",
@@ -1632,19 +1645,6 @@ window.LISTENING = {
    "progress_ms": 1984574,
    "last_seen": "2026-11-30T14:40:03Z",
    "url": "https://open.spotify.com/episode/7JYPDYZKuM0xaRDwH2g9QM",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f21b71d53153954213fb9b458"
-  },
-  {
-   "name": "The Jensen Huang scandal is a global security emergency",
-   "show": "This Is Not A Drill with Gavin Esler",
-   "show_uri": "spotify:show:6804XxgEpwWDuxwONETitC",
-   "release_date": "2026-11-26",
-   "duration_ms": 1552561,
-   "image": "https://i.scdn.co/image/ab67656300005f1f1fd94abb5950b41334e64ad8",
-   "first_seen": "2026-11-30T13:10:02Z",
-   "progress_ms": 1552561,
-   "last_seen": "2026-11-30T14:40:03Z",
-   "url": "https://open.spotify.com/episode/3nz7JdkhxsRP8EdwrlBB7u",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f21b71d53153954213fb9b458"
   }
  ],
