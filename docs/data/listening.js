@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-02T13:10:08Z",
- "synced": "2026-12-02T13:10:02Z",
+ "generated": "2026-12-02T13:40:09Z",
+ "synced": "2026-12-02T13:40:01Z",
  "totals": {
   "plays": 125850,
   "hours": 8557.4,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "I Am A Lineman For the Congress",
+   "show": "Getting Hammered®",
+   "show_uri": "spotify:show:53vma6orvxtnzLmO5P8yLQ",
+   "release_date": "2026-12-02",
+   "duration_ms": 3914931,
+   "image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8",
+   "first_seen": "2026-12-02T13:40:02Z",
+   "progress_ms": 882500,
+   "last_seen": "2026-12-02T13:40:02Z",
+   "url": "https://open.spotify.com/episode/6cW9YIeFTbC1a9gsOiDXTu",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8"
+  },
+  {
    "name": "Adam Carolla: Hollywood’s Secret Rebels Keep Coming to Me",
    "show": "Heretics | Andrew Gold",
    "show_uri": "spotify:show:2NiFf7pGB4pqkvbrnS1b9X",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-11-30T20:10:03Z",
    "url": "https://open.spotify.com/episode/5lg7hPbrmV4XheqwvzpFUM",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
-  },
-  {
-   "name": "Ukrainian strike takes out elite Russian drone base in occupied Zaporizhzhia",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-11-30",
-   "duration_ms": 3015601,
-   "image": "https://i.scdn.co/image/ab67656300005f1f31a64c2e71c810288bdb7833",
-   "first_seen": "2026-11-30T17:40:02Z",
-   "progress_ms": 2341477,
-   "last_seen": "2026-11-30T19:40:02Z",
-   "url": "https://open.spotify.com/episode/65aKcKuK6OtvOCJomgSp85",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   }
  ],
  "top_shows": [
