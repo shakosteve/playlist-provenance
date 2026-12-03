@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-03T19:40:08Z",
- "synced": "2026-12-03T19:40:01Z",
+ "generated": "2026-12-03T20:10:07Z",
+ "synced": "2026-12-03T20:10:01Z",
  "totals": {
-  "plays": 125884,
-  "hours": 8559.7,
+  "plays": 125889,
+  "hours": 8560.1,
   "artists": 703,
   "albums": 1535,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "The Wizard - 2014 Remaster",
+   "artist": "Black Sabbath",
+   "album": "Black Sabbath (2014 Remaster)",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e02975ae67d8fb422586b8e2f83",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273975ae67d8fb422586b8e2f83",
+   "url": "https://open.spotify.com/track/6sjTzevtstOxOMsFsypsEm",
+   "album_url": "https://open.spotify.com/album/4ZLy3U2q17Yjw7jkjXPJQj",
+   "played_at": "2026-12-03T20:01:25.735Z"
+  },
+  {
+   "name": "Magic Man",
+   "artist": "Heart",
+   "album": "Dreamboat Annie",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e028e8c08ca2feb999bb84f05e6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738e8c08ca2feb999bb84f05e6",
+   "url": "https://open.spotify.com/track/4sUlsy0tPv9n5nqrqeA0lE",
+   "album_url": "https://open.spotify.com/album/2N0AgtWbCmVoNUl2GN1opH",
+   "played_at": "2026-12-03T19:57:02.529Z"
+  },
+  {
+   "name": "Shout",
+   "artist": "Tears For Fears",
+   "album": "Songs From The Big Chair",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e025e12c35cb4c848a927ef4b69",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735e12c35cb4c848a927ef4b69",
+   "url": "https://open.spotify.com/track/6UQDkQdtvj3f7F7edAsqda",
+   "album_url": "https://open.spotify.com/album/5STbVtgFy6y7uPshY1RRqb",
+   "played_at": "2026-12-03T19:51:33.739Z"
+  },
+  {
+   "name": "What Good's A Rock Without A Roll?",
+   "artist": "Black Spiders",
+   "album": "Sons Of The North",
+   "year": 2011,
+   "image": "https://i.scdn.co/image/ab67616d00001e026724fae9bc203a9d4defd736",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736724fae9bc203a9d4defd736",
+   "url": "https://open.spotify.com/track/0FrhD37RheksdxcDi4tgx3",
+   "album_url": "https://open.spotify.com/album/7KDzhHeTeAjmBFO3ixlMGm",
+   "played_at": "2026-12-03T19:44:59.380Z"
+  },
+  {
+   "name": "Silver Lining",
+   "artist": "Blood Harmony",
+   "album": "Blood Harmony",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e02631268258857695ef7953630",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273631268258857695ef7953630",
+   "url": "https://open.spotify.com/track/3JUCwc72OLC2jte10LTgsm",
+   "album_url": "https://open.spotify.com/album/6na54nRQQEqtPoNprUJb6r",
+   "played_at": "2026-12-03T19:40:29.219Z"
+  },
   {
    "name": "I Shot The Sheriff",
    "artist": "Eric Clapton",
@@ -482,61 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/73JZKk0nb1WOUmh1Eo3Unc",
    "album_url": "https://open.spotify.com/album/7ikuEzL6xeAgu6yT6YVLy7",
    "played_at": "2026-12-02T01:47:45.950Z"
-  },
-  {
-   "name": "My Immortal",
-   "artist": "Evanescence",
-   "album": "Fallen",
-   "year": 2003,
-   "image": "https://i.scdn.co/image/ab67616d00001e0225f49ab23f0ec6332efef432",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27325f49ab23f0ec6332efef432",
-   "url": "https://open.spotify.com/track/4UzVcXufOhGUwF56HT7b8M",
-   "album_url": "https://open.spotify.com/album/02w1xMzzdF2OJxTeh1basm",
-   "played_at": "2026-12-02T01:41:55.763Z"
-  },
-  {
-   "name": "Rock & Roll Band",
-   "artist": "Boston",
-   "album": "Boston",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e028c1fadcc997a65384f34d694",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
-   "url": "https://open.spotify.com/track/5E89Izp4YhPyNShoxiOJ1u",
-   "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-   "played_at": "2026-12-02T01:37:32.826Z"
-  },
-  {
-   "name": "Pour Some Sugar On Me - Remastered 2017",
-   "artist": "Def Leppard",
-   "album": "Hysteria (Super Deluxe)",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e02222cb38afc3b3b47d9df26aa",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
-   "url": "https://open.spotify.com/track/0PdM2a6oIjqepoEfcJo0RO",
-   "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
-   "played_at": "2026-12-02T01:34:31.915Z"
-  },
-  {
-   "name": "We've Got Tonight",
-   "artist": "Bob Seger",
-   "album": "Stranger In Town",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ef063cb80508c55eb443a671",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ef063cb80508c55eb443a671",
-   "url": "https://open.spotify.com/track/3mj46XKJ2aEm1z7ZvbwyLi",
-   "album_url": "https://open.spotify.com/album/1vhib5WLHRVdOpRjiTHk15",
-   "played_at": "2026-12-02T01:30:02.722Z"
-  },
-  {
-   "name": "Everybody Wants You",
-   "artist": "Billy Squier",
-   "album": "Absolute Hits",
-   "year": 2005,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fddbed2db48c40dbb2b6a093",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fddbed2db48c40dbb2b6a093",
-   "url": "https://open.spotify.com/track/2Z9B8sd6HgEfCWqvOfhFD0",
-   "album_url": "https://open.spotify.com/album/36vJNbcqq5tRLh8yHwjsBG",
-   "played_at": "2026-12-02T01:25:20.922Z"
   }
  ],
  "top_artists": [
@@ -584,7 +584,7 @@ window.LISTENING = {
   },
   {
    "name": "Heart",
-   "plays": 1939,
+   "plays": 1940,
    "url": "https://open.spotify.com/artist/34jw2BbxjoYalTp8cJFCPv",
    "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28856,
+   "plays": 28858,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -971,7 +971,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2738e8c08ca2feb999bb84f05e6",
      "url": "https://open.spotify.com/track/5zH710lFSLtkHbMkslLDjR",
      "album_url": "https://open.spotify.com/album/2N0AgtWbCmVoNUl2GN1opH",
-     "plays": 711
+     "plays": 712
     },
     {
      "name": "Stairway to Heaven - Remaster",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33103,
+   "plays": 33104,
    "covers": [
     {
      "name": "Back In Black",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15865,
+   "plays": 15866,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18803,
+   "plays": 18804,
    "covers": [
     {
      "name": "ERROR",
