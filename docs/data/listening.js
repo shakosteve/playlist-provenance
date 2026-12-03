@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-03T02:40:07Z",
- "synced": "2026-12-03T02:40:02Z",
+ "generated": "2026-12-03T03:40:08Z",
+ "synced": "2026-12-03T03:40:01Z",
  "totals": {
   "plays": 125852,
   "hours": 8557.5,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Nato weighs shooting down Russian missiles over Ukraine",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-02",
+   "duration_ms": 3031118,
+   "image": "https://i.scdn.co/image/ab67656300005f1f39e2c8a3bb6ad92acb14ce6e",
+   "first_seen": "2026-12-03T03:40:02Z",
+   "progress_ms": 1476085,
+   "last_seen": "2026-12-03T03:40:02Z",
+   "url": "https://open.spotify.com/episode/0oaiNuTHmLK7MRTuv7jTUK",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
    "name": "Emmanuelle Chriqui: Working In Hollywood When It Was Fun",
    "show": "Adam Carolla Show",
    "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-01T04:10:02Z",
    "url": "https://open.spotify.com/episode/1N7FDszJeflsNtu7axxijj",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
-  },
-  {
-   "name": "Russia Expert: Ukraine Is Finally Breaking Russia's Army - But Now the Most Dangerous Phase Begins",
-   "show": "Decoding Geopolitics Podcast with Dominik Presl",
-   "show_uri": "spotify:show:4280ZedhnCYLFurjyzjmco",
-   "release_date": "2026-11-30",
-   "duration_ms": 2016682,
-   "image": "https://i.scdn.co/image/ab67656300005f1f908790ac584371fee8e27d0e",
-   "first_seen": "2026-12-01T03:40:02Z",
-   "progress_ms": 1969018,
-   "last_seen": "2026-12-01T04:10:02Z",
-   "url": "https://open.spotify.com/episode/52VS7v4gUHTWdA2ZIVfbvr",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fab3cb125200d6c73efdfc670"
   }
  ],
  "top_shows": [
