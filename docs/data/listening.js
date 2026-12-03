@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-03T15:40:08Z",
- "synced": "2026-12-03T15:40:02Z",
+ "generated": "2026-12-03T16:10:07Z",
+ "synced": "2026-12-03T16:10:01Z",
  "totals": {
-  "plays": 125872,
-  "hours": 8558.9,
+  "plays": 125876,
+  "hours": 8559.2,
   "artists": 703,
   "albums": 1535,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Little Deuce Coupe - Remastered 2001",
+   "artist": "The Beach Boys",
+   "album": "Surfer Girl (Remastered)",
+   "year": 1963,
+   "image": "https://i.scdn.co/image/ab67616d00001e023149dcf7671f99b4b52f8b91",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733149dcf7671f99b4b52f8b91",
+   "url": "https://open.spotify.com/track/75WMOzv7195ziyx0qEw1yE",
+   "album_url": "https://open.spotify.com/album/1AhsZr98dNCfhO1XC4Ht7C",
+   "played_at": "2026-12-03T15:56:12.967Z"
+  },
+  {
+   "name": "Paralyzer",
+   "artist": "Finger Eleven",
+   "album": "Them Vs. You Vs. Me (Deluxe Edition)",
+   "year": 2007,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e9c3c16b480e1c5a84d7b188",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e9c3c16b480e1c5a84d7b188",
+   "url": "https://open.spotify.com/track/28IEbk5a7twNTbUEvWslUb",
+   "album_url": "https://open.spotify.com/album/2pCfqddO9tLKRz3wzSNGsZ",
+   "played_at": "2026-12-03T15:54:31.488Z"
+  },
+  {
+   "name": "Señorita",
+   "artist": "Shawn Mendes, Camila Cabello",
+   "album": "Shawn Mendes (Deluxe)",
+   "year": 2019,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c820f033bd82bef4355d1563",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c820f033bd82bef4355d1563",
+   "url": "https://open.spotify.com/track/6v3KW9xbzN5yKLt9YKDYA2",
+   "album_url": "https://open.spotify.com/album/0xzScN8P3hQAz3BT3YYX5w",
+   "played_at": "2026-12-03T15:51:02.931Z"
+  },
+  {
+   "name": "Since I've Been Loving You - (Live at MSG 1973) [Remaster]",
+   "artist": "Led Zeppelin",
+   "album": "The Song Remains the Same (Remaster)",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e021ac4670157a26949de3ba875",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731ac4670157a26949de3ba875",
+   "url": "https://open.spotify.com/track/6Xfw7G8EZXh9QIh8faW6q4",
+   "album_url": "https://open.spotify.com/album/0ui4S0TZghkf1d1Wz0oWpk",
+   "played_at": "2026-12-03T15:47:51.580Z"
+  },
   {
    "name": "Heaven Is A Place On Earth - Promo 7\" Edit",
    "artist": "Belinda Carlisle",
@@ -493,50 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6WXnv6IZK6ogP6ZJnmQbwr",
    "album_url": "https://open.spotify.com/album/3xhloSIytfKpvaWWrMHjOs",
    "played_at": "2026-12-01T23:30:41.272Z"
-  },
-  {
-   "name": "Help Me, Rhonda - Single Version/Remastered 2001",
-   "artist": "The Beach Boys",
-   "album": "Summer Days (And Summer Nights) [Remastered]",
-   "year": 1965,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ffe1a4788385a4835ae14df8",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ffe1a4788385a4835ae14df8",
-   "url": "https://open.spotify.com/track/3haZcHm3HydDVxm3je3Zmg",
-   "album_url": "https://open.spotify.com/album/13f845bYjx8MUVF2bl1uJ0",
-   "played_at": "2026-12-01T23:27:38.865Z"
-  },
-  {
-   "name": "My Kinda Lover - Remastered 2010",
-   "artist": "Billy Squier",
-   "album": "Don't Say No (Remastered 2010)",
-   "year": 1981,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f4822f8034e697410a14a297",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f4822f8034e697410a14a297",
-   "url": "https://open.spotify.com/track/6g14FUj5zU9FDRwBi963vS",
-   "album_url": "https://open.spotify.com/album/6TwlLNU5Zd9qGuNgSLeWPt",
-   "played_at": "2026-12-01T23:24:48.581Z"
-  },
-  {
-   "name": "Gettin' Jiggy Wit It",
-   "artist": "Will Smith",
-   "album": "Big Willie Style",
-   "year": 1997,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ddf2f9edabd166c60047e3c4",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ddf2f9edabd166c60047e3c4",
-   "url": "https://open.spotify.com/track/0weAUscowxeqDtpCgtbpgp",
-   "album_url": "https://open.spotify.com/album/2esWeP8Ln1sXA0jbDmi3Zq",
-   "played_at": "2026-12-01T23:21:14.564Z"
-  },
-  {
-   "name": "The Rain Song - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Houses of the Holy (Remaster)",
-   "year": 1973,
-   "image": "https://i.scdn.co/image/ab67616d00001e021aa47e71c4edfeaddb65cd54",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa47e71c4edfeaddb65cd54",
-   "url": "https://open.spotify.com/track/3JLrri1xSCui3bzITDJbkk",
-   "album_url": "https://open.spotify.com/album/0GqpoHJREPp0iuXK3HzrHk",
-   "played_at": "2026-12-01T23:15:02.482Z"
   }
  ],
  "top_artists": [
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2322,
+   "plays": 2323,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7107,
+   "plays": 7108,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28851,
+   "plays": 28852,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12064,
+   "plays": 12065,
    "covers": [
     {
      "name": "Material Girl",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15864,
+   "plays": 15865,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1499,8 +1499,8 @@ window.LISTENING = {
    "duration_ms": 6321580,
    "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
    "first_seen": "2026-12-03T12:40:02Z",
-   "progress_ms": 3718960,
-   "last_seen": "2026-12-03T13:40:03Z",
+   "progress_ms": 4645630,
+   "last_seen": "2026-12-03T16:10:02Z",
    "url": "https://open.spotify.com/episode/49KBhhY2Wmm6ew2jimUmWL",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   },
