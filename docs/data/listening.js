@@ -1,15 +1,103 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-03T14:40:08Z",
- "synced": "2026-12-03T14:40:01Z",
+ "generated": "2026-12-03T15:10:06Z",
+ "synced": "2026-12-03T15:10:01Z",
  "totals": {
-  "plays": 125857,
-  "hours": 8557.8,
+  "plays": 125865,
+  "hours": 8558.3,
   "artists": 703,
-  "albums": 1534,
+  "albums": 1535,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Closer To The Heart",
+   "artist": "Rush",
+   "album": "A Farewell To Kings",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c3d872d5405c76e3956cbbb6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c3d872d5405c76e3956cbbb6",
+   "url": "https://open.spotify.com/track/4u3oXuVeOGoByIMz9pnOKf",
+   "album_url": "https://open.spotify.com/album/18i33u5FvfvgHjZMulpyO2",
+   "played_at": "2026-12-03T15:06:26.109Z"
+  },
+  {
+   "name": "Celebration",
+   "artist": "Kool & The Gang",
+   "album": "Celebrate!",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02887b7c596249f628db6c6473",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273887b7c596249f628db6c6473",
+   "url": "https://open.spotify.com/track/3K7Q9PHUWPTaknlbFPThn2",
+   "album_url": "https://open.spotify.com/album/2kc4mhFRsoIRVD0XEYnwhI",
+   "played_at": "2026-12-03T15:03:33.754Z"
+  },
+  {
+   "name": "this is a banger i swear",
+   "artist": "Jasmine Star",
+   "album": "this is a banger i swear",
+   "year": 2023,
+   "image": "https://i.scdn.co/image/ab67616d00001e021f084aa854887a6a6a8c3d96",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731f084aa854887a6a6a8c3d96",
+   "url": "https://open.spotify.com/track/5XhHIRWPiuoaRN4jV6UfQg",
+   "album_url": "https://open.spotify.com/album/6sPQLEFYkBlgnFIvZCI7YI",
+   "played_at": "2026-12-03T14:58:34.206Z"
+  },
+  {
+   "name": "Lady - Remastered 2022",
+   "artist": "Little River Band",
+   "album": "Sleeper Catcher (Remastered 2022)",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ad53be7d2ec379399660c1ec",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ad53be7d2ec379399660c1ec",
+   "url": "https://open.spotify.com/track/23TrwDkYnBPea6i6FPd6Wd",
+   "album_url": "https://open.spotify.com/album/5XXymqS9NunPlUbovZK8WJ",
+   "played_at": "2026-12-03T14:55:57.932Z"
+  },
+  {
+   "name": "Dirty Deeds",
+   "artist": "Joan Jett & the Blackhearts",
+   "album": "The Hit List",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e024762653c281c71d8837d180b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734762653c281c71d8837d180b",
+   "url": "https://open.spotify.com/track/5EmjBlrR2TzVzyveICMllj",
+   "album_url": "https://open.spotify.com/album/2mIFpqxnoM71gHMBKlzZtM",
+   "played_at": "2026-12-03T14:51:07.445Z"
+  },
+  {
+   "name": "Bang Bang (My Baby Shot Me Down)",
+   "artist": "Nancy Sinatra",
+   "album": "How Does That Grab You? (2024 Reissue)",
+   "year": 1966,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c98f495819698b300a53cc32",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c98f495819698b300a53cc32",
+   "url": "https://open.spotify.com/track/1hvKYV2SkmX1D2AeRCDxLH",
+   "album_url": "https://open.spotify.com/album/7lkW8dx8Feb7tzVNMgxGCm",
+   "played_at": "2026-12-03T14:47:49.255Z"
+  },
+  {
+   "name": "Sweet Emotion",
+   "artist": "Aerosmith",
+   "album": "Toys In The Attic",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e0225edcbfadf4e03b1eb903721",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27325edcbfadf4e03b1eb903721",
+   "url": "https://open.spotify.com/track/78vUFFdtaBqVQ0niVZfODw",
+   "album_url": "https://open.spotify.com/album/5vfG06N1AdovD6awsDcxM2",
+   "played_at": "2026-12-03T14:45:05.831Z"
+  },
+  {
+   "name": "VENT'ANNI",
+   "artist": "Måneskin",
+   "album": "Teatro d'ira - Vol. I",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e025aa05015cfa7bd2943c29b21",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735aa05015cfa7bd2943c29b21",
+   "url": "https://open.spotify.com/track/6Vfo6O3hk38vDcSpazNo3p",
+   "album_url": "https://open.spotify.com/album/7KF1Ain9mYYlg5M46g0i4A",
+   "played_at": "2026-12-03T14:40:30.825Z"
+  },
   {
    "name": "AMOUR",
    "artist": "The Warning",
@@ -449,94 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1A2PWRltFrX8iB8IP3CUgo",
    "album_url": "https://open.spotify.com/album/70P9doc1EAqyb36gRmaPcU",
    "played_at": "2026-12-01T20:26:41.412Z"
-  },
-  {
-   "name": "Hallelujah - Bonus Track",
-   "artist": "HAIM",
-   "album": "Women In Music Pt. III",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e8be33a5e8efee9be2afffc3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e8be33a5e8efee9be2afffc3",
-   "url": "https://open.spotify.com/track/3ag4ODA4AwOhHG5pGcX0Lk",
-   "album_url": "https://open.spotify.com/album/396EJBtUzseofX2YCBJVvM",
-   "played_at": "2026-12-01T20:22:29.083Z"
-  },
-  {
-   "name": "Jump - 2015 Remaster",
-   "artist": "Van Halen",
-   "album": "1984 (Remastered)",
-   "year": 1984,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b414c63fb435b622238c15ed",
-   "url": "https://open.spotify.com/track/7N3PAbqfTjSEU1edb2tY8j",
-   "album_url": "https://open.spotify.com/album/3REUXdj5OPKhuDTrTtCBU0",
-   "played_at": "2026-12-01T20:19:17.722Z"
-  },
-  {
-   "name": "Eternal Love",
-   "artist": "The Warning",
-   "album": "ESCAPE THE MIND",
-   "year": 2015,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ebd25082bf514bd05cc4cfd2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
-   "url": "https://open.spotify.com/track/53sRcXJjU8aS7cDoHCu8bv",
-   "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
-   "played_at": "2026-12-01T20:15:15.665Z"
-  },
-  {
-   "name": "Age of Machine",
-   "artist": "Greta Van Fleet",
-   "album": "The Battle at Garden’s Gate",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02339cc033bcc476d11dffba4c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273339cc033bcc476d11dffba4c",
-   "url": "https://open.spotify.com/track/6XALorRRo9aQdBIQN0UWyn",
-   "album_url": "https://open.spotify.com/album/7kjLKy9JLbwM9F7eDQEnd2",
-   "played_at": "2026-12-01T20:11:45.614Z"
-  },
-  {
-   "name": "Human - Remastered 2003",
-   "artist": "The Human League",
-   "album": "The Very Best Of The Human League",
-   "year": 2005,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c241836c5bd6c40669cb437b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c241836c5bd6c40669cb437b",
-   "url": "https://open.spotify.com/track/3gE2Af7Tgd1iZOO1xbTqoh",
-   "album_url": "https://open.spotify.com/album/02H0fLEbpeRdM8xkRk2fAU",
-   "played_at": "2026-12-01T19:44:21.221Z"
-  },
-  {
-   "name": "Night Fever - From \"Saturday Night Fever\" Soundtrack",
-   "artist": "Bee Gees",
-   "album": "How Can You Mend A Broken Heart",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e02bdcea025a483b9642f17a9f8",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273bdcea025a483b9642f17a9f8",
-   "url": "https://open.spotify.com/track/0qemIQjSxcKyf42VPfZnfa",
-   "album_url": "https://open.spotify.com/album/4vAhQeeWkSjVn0p5GAaLBx",
-   "played_at": "2026-12-01T19:40:31.670Z"
-  },
-  {
-   "name": "Are You Gonna Go My Way",
-   "artist": "Lenny Kravitz",
-   "album": "Are You Gonna Go My Way",
-   "year": 1993,
-   "image": "https://i.scdn.co/image/ab67616d00001e02542d87e4d1512bf7facb3860",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273542d87e4d1512bf7facb3860",
-   "url": "https://open.spotify.com/track/45Ia1U4KtIjAPPU7Wv1Sea",
-   "album_url": "https://open.spotify.com/album/35LzZH7Fgog8lf1hfcdoMQ",
-   "played_at": "2026-12-01T19:36:58.270Z"
-  },
-  {
-   "name": "A Thousand Miles",
-   "artist": "Vanessa Carlton",
-   "album": "Be Not Nobody",
-   "year": 2002,
-   "image": "https://i.scdn.co/image/ab67616d00001e02bc3ada3a19bb4e657f10917e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273bc3ada3a19bb4e657f10917e",
-   "url": "https://open.spotify.com/track/4w1lzcaoZ1IC2K5TwjalRP",
-   "album_url": "https://open.spotify.com/album/5e7T2qUigzt0oIr50KsOld",
-   "played_at": "2026-12-01T19:33:25.774Z"
   }
  ],
  "top_artists": [
@@ -554,7 +554,7 @@ window.LISTENING = {
   },
   {
    "name": "Aerosmith",
-   "plays": 2609,
+   "plays": 2610,
    "url": "https://open.spotify.com/artist/7Ey4PD4MYsKc5I2dolUwbH",
    "image": "https://i.scdn.co/image/ab67616d00001e02587b26d49596162397b29ec8"
   },
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7106,
+   "plays": 7107,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28846,
+   "plays": 28849,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33101,
+   "plays": 33102,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9800,
+   "plays": 9801,
    "covers": [
     {
      "name": "Amazing",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18798,
+   "plays": 18800,
    "covers": [
     {
      "name": "ERROR",
@@ -1485,7 +1485,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2735aa05015cfa7bd2943c29b21",
      "url": "https://open.spotify.com/track/6Vfo6O3hk38vDcSpazNo3p",
      "album_url": "https://open.spotify.com/album/7KF1Ain9mYYlg5M46g0i4A",
-     "plays": 413
+     "plays": 414
     }
    ]
   }
