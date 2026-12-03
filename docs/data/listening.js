@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-03T18:10:07Z",
- "synced": "2026-12-03T18:10:01Z",
+ "generated": "2026-12-03T18:40:07Z",
+ "synced": "2026-12-03T18:40:01Z",
  "totals": {
   "plays": 125876,
   "hours": 8559.2,
@@ -1499,10 +1499,23 @@ window.LISTENING = {
    "duration_ms": 6321580,
    "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
    "first_seen": "2026-12-03T12:40:02Z",
-   "progress_ms": 6321580,
-   "last_seen": "2026-12-03T18:10:02Z",
+   "progress_ms": 6342348,
+   "last_seen": "2026-12-03T18:40:02Z",
    "url": "https://open.spotify.com/episode/49KBhhY2Wmm6ew2jimUmWL",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
+  },
+  {
+   "name": "An Outburst of Common Sense in Congress / Everything Jensen Huang Doesn’t Know",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-02",
+   "duration_ms": 1800045,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2026-12-03T18:40:02Z",
+   "progress_ms": 60199,
+   "last_seen": "2026-12-03T18:40:02Z",
+   "url": "https://open.spotify.com/episode/2P7UZQm0q6MOEZFkUagGDw",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   },
   {
    "name": "Nato weighs shooting down Russian missiles over Ukraine",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-01T19:10:03Z",
    "url": "https://open.spotify.com/episode/0IyGyyT6HoyCk9rPedVejP",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
-  },
-  {
-   "name": "USAID Trouble Fighting Disinformation",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-11-30",
-   "duration_ms": 2966230,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe4cc3725e3d4e633ed7bb3b3",
-   "first_seen": "2026-12-01T04:40:02Z",
-   "progress_ms": 2842897,
-   "last_seen": "2026-12-01T14:40:03Z",
-   "url": "https://open.spotify.com/episode/2nLVC7Bp4s6X6U8ki70SQA",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
   }
  ],
  "top_shows": [
