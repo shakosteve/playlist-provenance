@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-03T01:10:09Z",
- "synced": "2026-12-03T01:10:01Z",
+ "generated": "2026-12-03T02:40:07Z",
+ "synced": "2026-12-03T02:40:02Z",
  "totals": {
-  "plays": 125850,
-  "hours": 8557.4,
+  "plays": 125852,
+  "hours": 8557.5,
   "artists": 703,
   "albums": 1534,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Live Like This",
+   "artist": "Return to Dust",
+   "album": "Return to Dust",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e02416863729de216cc315bac0d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273416863729de216cc315bac0d",
+   "url": "https://open.spotify.com/track/3XCi9pzqNzPDb2qqrufi1R",
+   "album_url": "https://open.spotify.com/album/2iMQfRVysuYVHB4UEhT6dB",
+   "played_at": "2026-12-03T02:33:25.521Z"
+  },
+  {
+   "name": "It's a Long Way to the Top (If You Wanna Rock 'N' Roll)",
+   "artist": "AC/DC",
+   "album": "High Voltage",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e028c7f355d649e0a3cfcf6fc39",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c7f355d649e0a3cfcf6fc39",
+   "url": "https://open.spotify.com/track/7nemcVsXVFZF01iqpIIo2Y",
+   "album_url": "https://open.spotify.com/album/19AUoKWRAaQYrggVvdQnqq",
+   "played_at": "2026-12-03T02:29:28.149Z"
+  },
   {
    "name": "Time for Me to Fly",
    "artist": "REO Speedwagon",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5TSANSqPTD6nBG0NSJWmVB",
    "album_url": "https://open.spotify.com/album/4GCciwt8efweJZ4AEEvnTQ",
    "played_at": "2026-12-01T19:09:45.909Z"
-  },
-  {
-   "name": "Lay Down Sally",
-   "artist": "Eric Clapton",
-   "album": "Slowhand 35th Anniversary (Super Deluxe)",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e026f093a6ae88a5ca8ed53b9f7",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736f093a6ae88a5ca8ed53b9f7",
-   "url": "https://open.spotify.com/track/6io0LJIP9ntX35hTfaxwQG",
-   "album_url": "https://open.spotify.com/album/5MAL7e4EnKXW1hFg6NbFqP",
-   "played_at": "2026-12-01T17:40:12.005Z"
-  },
-  {
-   "name": "Where There's a Whip There's a Way",
-   "artist": "Faster Pussycat",
-   "album": "Wake Me When It's Over",
-   "year": 1989,
-   "image": "https://i.scdn.co/image/ab67616d00001e028ab5ed6d08f40e7924f4b446",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738ab5ed6d08f40e7924f4b446",
-   "url": "https://open.spotify.com/track/0TmjXlfLcOq1jUpdiWVTKp",
-   "album_url": "https://open.spotify.com/album/37X0TI6pz7fSg2aUREHzys",
-   "played_at": "2026-12-01T17:36:15.369Z"
   }
  ],
  "top_artists": [
@@ -548,7 +548,7 @@ window.LISTENING = {
   },
   {
    "name": "AC/DC",
-   "plays": 4010,
+   "plays": 4011,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28845,
+   "plays": 28846,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18795,
+   "plays": 18796,
    "covers": [
     {
      "name": "ERROR",
