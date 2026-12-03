@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-03T23:10:08Z",
- "synced": "2026-12-03T23:10:02Z",
+ "generated": "2026-12-03T23:40:19Z",
+ "synced": "2026-12-03T23:40:01Z",
  "totals": {
-  "plays": 125895,
-  "hours": 8560.7,
+  "plays": 125902,
+  "hours": 8561.2,
   "artists": 703,
   "albums": 1535,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Black Velvet",
+   "artist": "Alannah Myles",
+   "album": "Alannah Myles",
+   "year": 1989,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c45bb46127a23d1beeead273",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c45bb46127a23d1beeead273",
+   "url": "https://open.spotify.com/track/3469whchIAwhnlg2Sfuf8Z",
+   "album_url": "https://open.spotify.com/album/552joC0kVpcbJm7LFLqGDm",
+   "played_at": "2026-12-03T23:38:29.328Z"
+  },
+  {
+   "name": "Shot Down in Flames",
+   "artist": "AC/DC",
+   "album": "Highway to Hell",
+   "year": 1979,
+   "image": "https://i.scdn.co/image/ab67616d00001e0243058ea096fa35ac33c43587",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27343058ea096fa35ac33c43587",
+   "url": "https://open.spotify.com/track/6pivm7pNF4GyBkHNGseHCS",
+   "album_url": "https://open.spotify.com/album/10v912xgTZbjAtYfyKWJCS",
+   "played_at": "2026-12-03T23:33:40.734Z"
+  },
+  {
+   "name": "Manic Monday",
+   "artist": "The Bangles",
+   "album": "Different Light (Expanded Edition)",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e024aaad3bb593721bcaa6827d6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734aaad3bb593721bcaa6827d6",
+   "url": "https://open.spotify.com/track/00vYs0qZA40Z8AAaN7xmMO",
+   "album_url": "https://open.spotify.com/album/7qEP3i0f0zfk6JUFW3SyeN",
+   "played_at": "2026-12-03T23:29:14.399Z"
+  },
+  {
+   "name": "Higher Love",
+   "artist": "Steve Winwood",
+   "album": "Back In The High Life",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e028362a7a26eaf279f336f1494",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738362a7a26eaf279f336f1494",
+   "url": "https://open.spotify.com/track/4ZExvJvQXPEeYzGU0N3THi",
+   "album_url": "https://open.spotify.com/album/1VV4tdUYIjRlhKxu1gMw4d",
+   "played_at": "2026-12-03T23:26:09.502Z"
+  },
+  {
+   "name": "Sunrise",
+   "artist": "Norah Jones",
+   "album": "Feels Like Home",
+   "year": 2004,
+   "image": "https://i.scdn.co/image/ab67616d00001e0264026be0e09c1beda2f67c32",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27364026be0e09c1beda2f67c32",
+   "url": "https://open.spotify.com/track/7zkLpY72g6lKQbiHDqri1S",
+   "album_url": "https://open.spotify.com/album/7GaAXgbFSpcJOiLlFGYyOL",
+   "played_at": "2026-12-03T23:20:17.400Z"
+  },
+  {
+   "name": "Z",
+   "artist": "The Warning",
+   "album": "ERROR",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e0209fe21cd518d989e0c31224d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
+   "url": "https://open.spotify.com/track/4L8rZacefAFsbYBI6iqQgz",
+   "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
+   "played_at": "2026-12-03T23:14:25.682Z"
+  },
+  {
+   "name": "Crazy",
+   "artist": "Aerosmith",
+   "album": "Get A Grip",
+   "year": 1993,
+   "image": "https://i.scdn.co/image/ab67616d00001e0291b246743456e285a20a46ed",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27391b246743456e285a20a46ed",
+   "url": "https://open.spotify.com/track/3QxKpdTB8ZSFn8MGeCCpsQ",
+   "album_url": "https://open.spotify.com/album/180jTzor4W2MQ9HW5h5Fh4",
+   "played_at": "2026-12-03T23:11:22.579Z"
+  },
   {
    "name": "18 and Life",
    "artist": "Skid Row",
@@ -460,101 +537,24 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6rAy2MsMUabbqu2VygrblP",
    "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
    "played_at": "2026-12-03T14:19:22.396Z"
-  },
-  {
-   "name": "You're in Love",
-   "artist": "Ratt",
-   "album": "The Essentials: Ratt",
-   "year": 1984,
-   "image": "https://i.scdn.co/image/ab67616d00001e023e6f0c0b02ca72a70f6b9b50",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733e6f0c0b02ca72a70f6b9b50",
-   "url": "https://open.spotify.com/track/191IZHdn5NNTMsb68Dpe6O",
-   "album_url": "https://open.spotify.com/album/0zhBC0ytIvsL8Kvf0xtPMp",
-   "played_at": "2026-12-03T14:15:49.487Z"
-  },
-  {
-   "name": "You Suck, Baby",
-   "artist": "The Rumours",
-   "album": "Suck It",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e026eccd72f6088746bbe6505e2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736eccd72f6088746bbe6505e2",
-   "url": "https://open.spotify.com/track/4c9i9qIhwRbajZi1L0rY6a",
-   "album_url": "https://open.spotify.com/album/4vRrW6y94BPhKv7PddBJ38",
-   "played_at": "2026-12-03T14:12:34.198Z"
-  },
-  {
-   "name": "Live Like This",
-   "artist": "Return to Dust",
-   "album": "Return to Dust",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e02416863729de216cc315bac0d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273416863729de216cc315bac0d",
-   "url": "https://open.spotify.com/track/3XCi9pzqNzPDb2qqrufi1R",
-   "album_url": "https://open.spotify.com/album/2iMQfRVysuYVHB4UEhT6dB",
-   "played_at": "2026-12-03T02:33:25.521Z"
-  },
-  {
-   "name": "It's a Long Way to the Top (If You Wanna Rock 'N' Roll)",
-   "artist": "AC/DC",
-   "album": "High Voltage",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e028c7f355d649e0a3cfcf6fc39",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c7f355d649e0a3cfcf6fc39",
-   "url": "https://open.spotify.com/track/7nemcVsXVFZF01iqpIIo2Y",
-   "album_url": "https://open.spotify.com/album/19AUoKWRAaQYrggVvdQnqq",
-   "played_at": "2026-12-03T02:29:28.149Z"
-  },
-  {
-   "name": "Time for Me to Fly",
-   "artist": "REO Speedwagon",
-   "album": "You Can Tune a Piano, But You Can't Tuna Fish",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e0240c8a6ff21a1d52575185f38",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27340c8a6ff21a1d52575185f38",
-   "url": "https://open.spotify.com/track/0cO7JEo8deKuQMWpDyjenY",
-   "album_url": "https://open.spotify.com/album/3w0BIqN0uMoOT2l2ppKuXx",
-   "played_at": "2026-12-02T03:03:53.544Z"
-  },
-  {
-   "name": "DISCIPLE",
-   "artist": "The Warning",
-   "album": "ERROR",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e0209fe21cd518d989e0c31224d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
-   "url": "https://open.spotify.com/track/5wvsoPecGLpTFCFg8qhM2a",
-   "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-   "played_at": "2026-12-02T03:00:11.651Z"
-  },
-  {
-   "name": "Jungle Love",
-   "artist": "Steve Miller Band",
-   "album": "Book Of Dreams",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e020d9826176c32372e81a8a6cf",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2730d9826176c32372e81a8a6cf",
-   "url": "https://open.spotify.com/track/1EuqRlDP9RuzeCRVcjr1PY",
-   "album_url": "https://open.spotify.com/album/36G9sqbDXXbE7Mv9GTDMXd",
-   "played_at": "2026-12-02T02:56:31.075Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10760,
+   "plays": 10761,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
   {
    "name": "AC/DC",
-   "plays": 4012,
+   "plays": 4013,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
   {
    "name": "Aerosmith",
-   "plays": 2610,
+   "plays": 2611,
    "url": "https://open.spotify.com/artist/7Ey4PD4MYsKc5I2dolUwbH",
    "image": "https://i.scdn.co/image/ab67616d00001e02587b26d49596162397b29ec8"
   },
@@ -666,7 +666,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
    "url": "https://open.spotify.com/track/5On0z2PZjPf5x7eB2afLEf",
    "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-   "plays": 1322
+   "plays": 1323
   },
   {
    "name": "More Than a Feeling",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28859,
+   "plays": 28860,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33108,
+   "plays": 33111,
    "covers": [
     {
      "name": "Back In Black",
@@ -1065,7 +1065,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2734aaad3bb593721bcaa6827d6",
      "url": "https://open.spotify.com/track/00vYs0qZA40Z8AAaN7xmMO",
      "album_url": "https://open.spotify.com/album/7qEP3i0f0zfk6JUFW3SyeN",
-     "plays": 699
+     "plays": 700
     },
     {
      "name": "Panama - 2015 Remaster",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9804,
+   "plays": 9805,
    "covers": [
     {
      "name": "Amazing",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12066,
+   "plays": 12067,
    "covers": [
     {
      "name": "Material Girl",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18804,
+   "plays": 18805,
    "covers": [
     {
      "name": "ERROR",
@@ -1408,7 +1408,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
      "url": "https://open.spotify.com/track/5On0z2PZjPf5x7eB2afLEf",
      "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-     "plays": 1322
+     "plays": 1323
     },
     {
      "name": "Leroy",
@@ -1499,8 +1499,8 @@ window.LISTENING = {
    "duration_ms": 1800045,
    "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
    "first_seen": "2026-12-03T18:40:02Z",
-   "progress_ms": 1430150,
-   "last_seen": "2026-12-03T22:40:02Z",
+   "progress_ms": 1800045,
+   "last_seen": "2026-12-03T23:40:02Z",
    "url": "https://open.spotify.com/episode/2P7UZQm0q6MOEZFkUagGDw",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   },
