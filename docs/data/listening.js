@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-03T18:40:07Z",
- "synced": "2026-12-03T18:40:01Z",
+ "generated": "2026-12-03T19:10:08Z",
+ "synced": "2026-12-03T19:10:01Z",
  "totals": {
-  "plays": 125876,
+  "plays": 125877,
   "hours": 8559.2,
   "artists": 703,
   "albums": 1535,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Time After Time",
+   "artist": "Ozzy Osbourne",
+   "album": "No More Tears (Expanded Edition)",
+   "year": 1991,
+   "image": "https://i.scdn.co/image/ab67616d00001e02509342e69eb341df70e5c2e3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273509342e69eb341df70e5c2e3",
+   "url": "https://open.spotify.com/track/1U7WBCkBxc7bGeP6v5juEq",
+   "album_url": "https://open.spotify.com/album/6eh82ojicL8RSJF7GkYTh7",
+   "played_at": "2026-12-03T19:06:49.315Z"
+  },
   {
    "name": "Little Deuce Coupe - Remastered 2001",
    "artist": "The Beach Boys",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/7odHgoLFi3GQ90E9PeraI3",
    "album_url": "https://open.spotify.com/album/6SNMenG3NjZyqgI5p4Hcmg",
    "played_at": "2026-12-01T23:33:11.005Z"
-  },
-  {
-   "name": "Bad News",
-   "artist": "NOAPOLOGY",
-   "album": "Uncovered",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e2128ce797b85ee7de274abb",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e2128ce797b85ee7de274abb",
-   "url": "https://open.spotify.com/track/6WXnv6IZK6ogP6ZJnmQbwr",
-   "album_url": "https://open.spotify.com/album/3xhloSIytfKpvaWWrMHjOs",
-   "played_at": "2026-12-01T23:30:41.272Z"
   }
  ],
  "top_artists": [
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9801,
+   "plays": 9802,
    "covers": [
     {
      "name": "Amazing",
@@ -1137,7 +1137,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273509342e69eb341df70e5c2e3",
      "url": "https://open.spotify.com/track/0S3gpZzlT9Hb7CCSV2owX7",
      "album_url": "https://open.spotify.com/album/6eh82ojicL8RSJF7GkYTh7",
-     "plays": 537
+     "plays": 538
     },
     {
      "name": "Janie's Got A Gun",
