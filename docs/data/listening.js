@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-03T22:40:07Z",
- "synced": "2026-12-03T22:40:01Z",
+ "generated": "2026-12-03T23:10:08Z",
+ "synced": "2026-12-03T23:10:02Z",
  "totals": {
-  "plays": 125894,
+  "plays": 125895,
   "hours": 8560.7,
   "artists": 703,
   "albums": 1535,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "18 and Life",
+   "artist": "Skid Row",
+   "album": "Skid Row",
+   "year": 1989,
+   "image": "https://i.scdn.co/image/ab67616d00001e02bb639863b7b716acf67bfa64",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273bb639863b7b716acf67bfa64",
+   "url": "https://open.spotify.com/track/3620P9KJS2PDebJ9ABFitc",
+   "album_url": "https://open.spotify.com/album/0L5J7BLU1AKDuSewTMpw7E",
+   "played_at": "2026-12-03T23:05:39.513Z"
+  },
   {
    "name": "Sharp Dressed Man (2008 Remaster)",
    "artist": "ZZ Top",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1EuqRlDP9RuzeCRVcjr1PY",
    "album_url": "https://open.spotify.com/album/36G9sqbDXXbE7Mv9GTDMXd",
    "played_at": "2026-12-02T02:56:31.075Z"
-  },
-  {
-   "name": "Monster",
-   "artist": "L7",
-   "album": "Bricks Are Heavy",
-   "year": 1992,
-   "image": "https://i.scdn.co/image/ab67616d00001e02946c2a344a47393f80170cdc",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273946c2a344a47393f80170cdc",
-   "url": "https://open.spotify.com/track/4gEmS1pwdSjAEmrHdar9je",
-   "album_url": "https://open.spotify.com/album/0z7Dc7FRsDH7E4kj32mKyM",
-   "played_at": "2026-12-02T02:53:22.927Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33107,
+   "plays": 33108,
    "covers": [
     {
      "name": "Back In Black",
