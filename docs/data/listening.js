@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-03T03:40:08Z",
- "synced": "2026-12-03T03:40:01Z",
+ "generated": "2026-12-03T04:10:08Z",
+ "synced": "2026-12-03T04:10:01Z",
  "totals": {
   "plays": 125852,
   "hours": 8557.5,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "MLB’s Long Winter",
+   "show": "The Powers That Be: Daily",
+   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
+   "release_date": "2026-12-02",
+   "duration_ms": 1094661,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe4280c6368a389cfbd7fa10f",
+   "first_seen": "2026-12-03T04:10:02Z",
+   "progress_ms": 12753,
+   "last_seen": "2026-12-03T04:10:02Z",
+   "url": "https://open.spotify.com/episode/0rnSHDxMMUvkQJU8pODXe5",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
+  },
+  {
    "name": "Nato weighs shooting down Russian missiles over Ukraine",
    "show": "Ukraine: The Latest",
    "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-01T04:40:03Z",
    "url": "https://open.spotify.com/episode/4CoiYQmhLcDZeREH5az0Xr",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "Making Spirits Bright with Straight No Chaser!",
-   "show": "Adam Carolla Show",
-   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
-   "release_date": "2026-11-30",
-   "duration_ms": 6259879,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
-   "first_seen": "2026-11-30T23:10:02Z",
-   "progress_ms": 6259879,
-   "last_seen": "2026-12-01T04:10:02Z",
-   "url": "https://open.spotify.com/episode/1N7FDszJeflsNtu7axxijj",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   }
  ],
  "top_shows": [
