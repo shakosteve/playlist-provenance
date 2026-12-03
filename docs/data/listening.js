@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-03T15:10:06Z",
- "synced": "2026-12-03T15:10:01Z",
+ "generated": "2026-12-03T15:40:08Z",
+ "synced": "2026-12-03T15:40:02Z",
  "totals": {
-  "plays": 125865,
-  "hours": 8558.3,
+  "plays": 125872,
+  "hours": 8558.9,
   "artists": 703,
   "albums": 1535,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Heaven Is A Place On Earth - Promo 7\" Edit",
+   "artist": "Belinda Carlisle",
+   "album": "Heaven On Earth (Deluxe Edition)",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e023d7a9b3dd60f47955a0cb234",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733d7a9b3dd60f47955a0cb234",
+   "url": "https://open.spotify.com/track/3EvpaRZkKWxsgDIO2zMH7g",
+   "album_url": "https://open.spotify.com/album/34SBayfOPJb9ztyCTvS3no",
+   "played_at": "2026-12-03T15:39:27.221Z"
+  },
+  {
+   "name": "MONEY",
+   "artist": "The Warning",
+   "album": "MONEY",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e6814ae84bffc82b6bd756b4",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e6814ae84bffc82b6bd756b4",
+   "url": "https://open.spotify.com/track/6uEwHhQjA253wuQQ6KDMAj",
+   "album_url": "https://open.spotify.com/album/5kVYC2LhvuwUxVhfLQ9i6T",
+   "played_at": "2026-12-03T15:35:33.044Z"
+  },
+  {
+   "name": "Piano Man",
+   "artist": "Billy Joel",
+   "album": "The Essential Billy Joel",
+   "year": 2001,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d287ed0734d4fcf11f9a0000",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d287ed0734d4fcf11f9a0000",
+   "url": "https://open.spotify.com/track/3FCto7hnn1shUyZL42YgfO",
+   "album_url": "https://open.spotify.com/album/7r36rel1M4gyBavfcJP6Yz",
+   "played_at": "2026-12-03T15:32:17.726Z"
+  },
+  {
+   "name": "Something About You",
+   "artist": "Boston",
+   "album": "Boston",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e028c1fadcc997a65384f34d694",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
+   "url": "https://open.spotify.com/track/1KxNmUInjFsoDFrLaTtpLZ",
+   "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
+   "played_at": "2026-12-03T15:26:37.925Z"
+  },
+  {
+   "name": "Folsom Prison Blues",
+   "artist": "Joaquin Phoenix",
+   "album": "Walk The Line (Original Motion Picture Soundtrack)",
+   "year": 2005,
+   "image": "https://i.scdn.co/image/ab67616d00001e020ff166bfd4a462cc7f4068a6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730ff166bfd4a462cc7f4068a6",
+   "url": "https://open.spotify.com/track/7bh6o0jqTn2Bh0M7vHln6f",
+   "album_url": "https://open.spotify.com/album/6ICcWbsZxt5fVG02IbZuZg",
+   "played_at": "2026-12-03T15:22:49.490Z"
+  },
+  {
+   "name": "ELEVATE",
+   "artist": "Dorothy",
+   "album": "THE WAY (Deluxe)",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e02eb137cacdbeb81a2961f1697",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273eb137cacdbeb81a2961f1697",
+   "url": "https://open.spotify.com/track/2JFdwYlUkWYnZOer20BcHu",
+   "album_url": "https://open.spotify.com/album/6dvrpWZMYRBtFiYHMisNgD",
+   "played_at": "2026-12-03T15:19:56.856Z"
+  },
+  {
+   "name": "Won't Get Fooled Again - Live At Shepperton Studios",
+   "artist": "The Who",
+   "album": "The Kids Are Alright",
+   "year": 1979,
+   "image": "https://i.scdn.co/image/ab67616d00001e02abef710700c2ff38ef1c463f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273abef710700c2ff38ef1c463f",
+   "url": "https://open.spotify.com/track/3QOitd28s7rOZ0C5OkzIaQ",
+   "album_url": "https://open.spotify.com/album/0dHf3EzHyFV4s1JhOyCjGp",
+   "played_at": "2026-12-03T15:15:46.724Z"
+  },
   {
    "name": "Closer To The Heart",
    "artist": "Rush",
@@ -460,89 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3JLrri1xSCui3bzITDJbkk",
    "album_url": "https://open.spotify.com/album/0GqpoHJREPp0iuXK3HzrHk",
    "played_at": "2026-12-01T23:15:02.482Z"
-  },
-  {
-   "name": "No More Tears",
-   "artist": "Ozzy Osbourne",
-   "album": "No More Tears (Expanded Edition)",
-   "year": 1991,
-   "image": "https://i.scdn.co/image/ab67616d00001e02509342e69eb341df70e5c2e3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273509342e69eb341df70e5c2e3",
-   "url": "https://open.spotify.com/track/7w6PJe5KBPyvuRYxFkPssC",
-   "album_url": "https://open.spotify.com/album/6eh82ojicL8RSJF7GkYTh7",
-   "played_at": "2026-12-01T23:07:21.209Z"
-  },
-  {
-   "name": "Lola (2020 Stereo Remaster)",
-   "artist": "The Kinks",
-   "album": "Lola Versus Powerman and the Moneygoround, Pt. 1",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e02da0e0c87f57499b479e7da59",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273da0e0c87f57499b479e7da59",
-   "url": "https://open.spotify.com/track/4Tjs8b6jL1s18sjURJtswp",
-   "album_url": "https://open.spotify.com/album/6cv47fKkAyi9Lm5wwud4It",
-   "played_at": "2026-12-01T22:59:55.789Z"
-  },
-  {
-   "name": "Girls, Girls, Girls",
-   "artist": "Mötley Crüe",
-   "album": "Girls, Girls, Girls (Deluxe Version)",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c1b41df3ca1fc7f6a69feb4f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c1b41df3ca1fc7f6a69feb4f",
-   "url": "https://open.spotify.com/track/3439OLNIeD3y68kVuoZUO5",
-   "album_url": "https://open.spotify.com/album/0vPZhR1KpbRNBOQBsDScS8",
-   "played_at": "2026-12-01T22:55:53.182Z"
-  },
-  {
-   "name": "Come Away With Me",
-   "artist": "Norah Jones",
-   "album": "Come Away With Me (Super Deluxe Edition)",
-   "year": 2002,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c648a42b5dad72c8aafceeec",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c648a42b5dad72c8aafceeec",
-   "url": "https://open.spotify.com/track/6jGnykaS6TkWp15utXSAeI",
-   "album_url": "https://open.spotify.com/album/3ArSFkv4OQOosOvYTrZNIl",
-   "played_at": "2026-12-01T22:51:22.262Z"
-  },
-  {
-   "name": "Dancing Queen",
-   "artist": "ABBA",
-   "album": "Arrival",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e0270f7a1b35d5165c85b95a0e0",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27370f7a1b35d5165c85b95a0e0",
-   "url": "https://open.spotify.com/track/0GjEhVFGZW8afUYGChu3Rr",
-   "album_url": "https://open.spotify.com/album/1V6a99EbTTIegOhWoPxYI9",
-   "played_at": "2026-12-01T22:44:01.264Z"
-  },
-  {
-   "name": "The Steps",
-   "artist": "HAIM",
-   "album": "Women In Music Pt. III",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e8be33a5e8efee9be2afffc3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e8be33a5e8efee9be2afffc3",
-   "url": "https://open.spotify.com/track/5X2RisOZS9i5MsR8EVw58p",
-   "album_url": "https://open.spotify.com/album/396EJBtUzseofX2YCBJVvM",
-   "played_at": "2026-12-01T20:42:31.013Z"
-  },
-  {
-   "name": "St. Elmos Fire (Man in Motion)",
-   "artist": "John Parr",
-   "album": "St. Elmo's Fire - Music From The Original Motion Picture Soundtrack",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c500e7ab2ab870a9fed56e8f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c500e7ab2ab870a9fed56e8f",
-   "url": "https://open.spotify.com/track/1A2PWRltFrX8iB8IP3CUgo",
-   "album_url": "https://open.spotify.com/album/70P9doc1EAqyb36gRmaPcU",
-   "played_at": "2026-12-01T20:26:41.412Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10758,
+   "plays": 10759,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -677,7 +677,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
    "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
    "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-   "plays": 1115
+   "plays": 1116
   },
   {
    "name": "Leroy",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28849,
+   "plays": 28851,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -938,7 +938,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
      "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
      "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-     "plays": 1115
+     "plays": 1116
     },
     {
      "name": "Barracuda",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33102,
+   "plays": 33103,
    "covers": [
     {
      "name": "Back In Black",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12062,
+   "plays": 12064,
    "covers": [
     {
      "name": "Material Girl",
@@ -1231,7 +1231,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2730ff166bfd4a462cc7f4068a6",
      "url": "https://open.spotify.com/track/7bh6o0jqTn2Bh0M7vHln6f",
      "album_url": "https://open.spotify.com/album/6ICcWbsZxt5fVG02IbZuZg",
-     "plays": 888
+     "plays": 889
     },
     {
      "name": "My Immortal",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18800,
+   "plays": 18802,
    "covers": [
     {
      "name": "ERROR",
