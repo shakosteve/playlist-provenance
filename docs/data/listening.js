@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-03T04:10:08Z",
- "synced": "2026-12-03T04:10:01Z",
+ "generated": "2026-12-03T04:40:08Z",
+ "synced": "2026-12-03T04:40:01Z",
  "totals": {
   "plays": 125852,
   "hours": 8557.5,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Nato weighs shooting down Russian missiles over Ukraine",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-02",
+   "duration_ms": 3031118,
+   "image": "https://i.scdn.co/image/ab67656300005f1f39e2c8a3bb6ad92acb14ce6e",
+   "first_seen": "2026-12-03T03:40:02Z",
+   "progress_ms": 2078211,
+   "last_seen": "2026-12-03T04:40:02Z",
+   "url": "https://open.spotify.com/episode/0oaiNuTHmLK7MRTuv7jTUK",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
    "name": "MLB’s Long Winter",
    "show": "The Powers That Be: Daily",
    "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-03T04:10:02Z",
    "url": "https://open.spotify.com/episode/0rnSHDxMMUvkQJU8pODXe5",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
-  },
-  {
-   "name": "Nato weighs shooting down Russian missiles over Ukraine",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-02",
-   "duration_ms": 3031118,
-   "image": "https://i.scdn.co/image/ab67656300005f1f39e2c8a3bb6ad92acb14ce6e",
-   "first_seen": "2026-12-03T03:40:02Z",
-   "progress_ms": 1476085,
-   "last_seen": "2026-12-03T03:40:02Z",
-   "url": "https://open.spotify.com/episode/0oaiNuTHmLK7MRTuv7jTUK",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   },
   {
    "name": "Emmanuelle Chriqui: Working In Hollywood When It Was Fun",
