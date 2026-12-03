@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-03T20:10:07Z",
- "synced": "2026-12-03T20:10:01Z",
+ "generated": "2026-12-03T21:10:07Z",
+ "synced": "2026-12-03T21:10:01Z",
  "totals": {
-  "plays": 125889,
-  "hours": 8560.1,
+  "plays": 125893,
+  "hours": 8560.6,
   "artists": 703,
   "albums": 1535,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Feels So Good",
+   "artist": "Chuck Mangione",
+   "album": "Feels So Good",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e2c1f7c1ee0ee027f41178fd",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e2c1f7c1ee0ee027f41178fd",
+   "url": "https://open.spotify.com/track/2M7EflZCPCqqRLB9hy5MDy",
+   "album_url": "https://open.spotify.com/album/5w0p1F0Q1wBqsX2UiX6CCD",
+   "played_at": "2026-12-03T20:28:52.914Z"
+  },
+  {
+   "name": "Sledgehammer - 2012 Remaster",
+   "artist": "Peter Gabriel",
+   "album": "So (25th Anniversary Deluxe Edition)",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e0255ca4eeb9d2b6d51d04f19eb",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27355ca4eeb9d2b6d51d04f19eb",
+   "url": "https://open.spotify.com/track/4AUS8KNz7zX8XFu9L38GT0",
+   "album_url": "https://open.spotify.com/album/1vJ8rCzq6BJtKGz9Yf6oT3",
+   "played_at": "2026-12-03T20:19:09.708Z"
+  },
+  {
+   "name": "Gonna Make You Sweat (Everybody Dance Now) (feat. Freedom Williams)",
+   "artist": "C & C Music Factory, Freedom Williams",
+   "album": "Super Hits",
+   "year": 2000,
+   "image": "https://i.scdn.co/image/ab67616d00001e02bf6cc1130a676e73730f6311",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273bf6cc1130a676e73730f6311",
+   "url": "https://open.spotify.com/track/7eheoW4hxrH51ww2QePVwF",
+   "album_url": "https://open.spotify.com/album/7wlnHCWKkBXBWtYgpaCaz7",
+   "played_at": "2026-12-03T20:13:57.220Z"
+  },
+  {
+   "name": "Money for Nothing",
+   "artist": "Dire Straits",
+   "album": "Brothers in Arms",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fb995d2871f084b34afae3b3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fb995d2871f084b34afae3b3",
+   "url": "https://open.spotify.com/track/4yqtwO7MQIIXqoiRBPHAgR",
+   "album_url": "https://open.spotify.com/album/7jvcSnCnugLcisBCNBm60s",
+   "played_at": "2026-12-03T20:09:52.706Z"
+  },
   {
    "name": "The Wizard - 2014 Remaster",
    "artist": "Black Sabbath",
@@ -493,50 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6xvriZfsi9MZ8TAE2wqY2z",
    "album_url": "https://open.spotify.com/album/0Rl9omLw3rdkK7OiSnHGAG",
    "played_at": "2026-12-02T02:50:25.881Z"
-  },
-  {
-   "name": "I Am The Lightning",
-   "artist": "Des Rocs",
-   "album": "Dream Machine",
-   "year": 2023,
-   "image": "https://i.scdn.co/image/ab67616d00001e024669c1c3e972cb4a5f3156ce",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734669c1c3e972cb4a5f3156ce",
-   "url": "https://open.spotify.com/track/3JagwLg4b6kE7javgIXiXE",
-   "album_url": "https://open.spotify.com/album/02iJHr1zEaEUiB3kCuNnB0",
-   "played_at": "2026-12-02T02:01:48.079Z"
-  },
-  {
-   "name": "Dust to Dust",
-   "artist": "The Warning",
-   "album": "Queen of the Murder Scene",
-   "year": 2018,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e0871bbaad013df7b7e56c2a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
-   "url": "https://open.spotify.com/track/3byoK5Yi2YT9Gcc4xS8qKE",
-   "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-   "played_at": "2026-12-02T01:57:49.553Z"
-  },
-  {
-   "name": "Black Sabbath - 2014 Remaster",
-   "artist": "Black Sabbath",
-   "album": "Black Sabbath (2014 Remaster)",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e02975ae67d8fb422586b8e2f83",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273975ae67d8fb422586b8e2f83",
-   "url": "https://open.spotify.com/track/0xIZPPBfLqQEAj1BLmGrNc",
-   "album_url": "https://open.spotify.com/album/4ZLy3U2q17Yjw7jkjXPJQj",
-   "played_at": "2026-12-02T01:54:05.446Z"
-  },
-  {
-   "name": "Feuer frei!",
-   "artist": "Rammstein",
-   "album": "Mutter",
-   "year": 2001,
-   "image": "https://i.scdn.co/image/ab67616d00001e0225d8b7c6feee0c8d6593d606",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27325d8b7c6feee0c8d6593d606",
-   "url": "https://open.spotify.com/track/73JZKk0nb1WOUmh1Eo3Unc",
-   "album_url": "https://open.spotify.com/album/7ikuEzL6xeAgu6yT6YVLy7",
-   "played_at": "2026-12-02T01:47:45.950Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28858,
+   "plays": 28859,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33104,
+   "plays": 33106,
    "covers": [
     {
      "name": "Back In Black",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12065,
+   "plays": 12066,
    "covers": [
     {
      "name": "Material Girl",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "An Outburst of Common Sense in Congress / Everything Jensen Huang Doesn’t Know",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-02",
+   "duration_ms": 1800045,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2026-12-03T18:40:02Z",
+   "progress_ms": 831380,
+   "last_seen": "2026-12-03T21:10:02Z",
+   "url": "https://open.spotify.com/episode/2P7UZQm0q6MOEZFkUagGDw",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
    "name": "Dave Landau DESTROYS Gavin Newsom & The View",
    "show": "Adam Carolla Show",
    "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-03T18:40:02Z",
    "url": "https://open.spotify.com/episode/49KBhhY2Wmm6ew2jimUmWL",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
-  },
-  {
-   "name": "An Outburst of Common Sense in Congress / Everything Jensen Huang Doesn’t Know",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-02",
-   "duration_ms": 1800045,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2026-12-03T18:40:02Z",
-   "progress_ms": 60199,
-   "last_seen": "2026-12-03T18:40:02Z",
-   "url": "https://open.spotify.com/episode/2P7UZQm0q6MOEZFkUagGDw",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   },
   {
    "name": "Nato weighs shooting down Russian missiles over Ukraine",
