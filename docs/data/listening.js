@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-03T22:10:09Z",
- "synced": "2026-12-03T22:10:02Z",
+ "generated": "2026-12-03T22:40:07Z",
+ "synced": "2026-12-03T22:40:01Z",
  "totals": {
-  "plays": 125893,
-  "hours": 8560.6,
+  "plays": 125894,
+  "hours": 8560.7,
   "artists": 703,
   "albums": 1535,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Sharp Dressed Man (2008 Remaster)",
+   "artist": "ZZ Top",
+   "album": "Eliminator",
+   "year": 1983,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a2b4f98f60e3cacf3866b2e3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a2b4f98f60e3cacf3866b2e3",
+   "url": "https://open.spotify.com/track/0bRNszTbTFLNlunAeh7eom",
+   "album_url": "https://open.spotify.com/album/4KW6YVbF8E3kexYcl0k4IK",
+   "played_at": "2026-12-03T22:14:35.672Z"
+  },
   {
    "name": "Feels So Good",
    "artist": "Chuck Mangione",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4gEmS1pwdSjAEmrHdar9je",
    "album_url": "https://open.spotify.com/album/0z7Dc7FRsDH7E4kj32mKyM",
    "played_at": "2026-12-02T02:53:22.927Z"
-  },
-  {
-   "name": "Oh Well feat. Chris Stapleton",
-   "artist": "Slash, Chris Stapleton",
-   "album": "Oh Well feat. Chris Stapleton",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a288a30f4133154538ea5d3d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a288a30f4133154538ea5d3d",
-   "url": "https://open.spotify.com/track/6xvriZfsi9MZ8TAE2wqY2z",
-   "album_url": "https://open.spotify.com/album/0Rl9omLw3rdkK7OiSnHGAG",
-   "played_at": "2026-12-02T02:50:25.881Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33106,
+   "plays": 33107,
    "covers": [
     {
      "name": "Back In Black",
@@ -1499,8 +1499,8 @@ window.LISTENING = {
    "duration_ms": 1800045,
    "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
    "first_seen": "2026-12-03T18:40:02Z",
-   "progress_ms": 831380,
-   "last_seen": "2026-12-03T21:10:02Z",
+   "progress_ms": 1430150,
+   "last_seen": "2026-12-03T22:40:02Z",
    "url": "https://open.spotify.com/episode/2P7UZQm0q6MOEZFkUagGDw",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   },
