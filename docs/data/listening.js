@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-03T19:10:08Z",
- "synced": "2026-12-03T19:10:01Z",
+ "generated": "2026-12-03T19:40:08Z",
+ "synced": "2026-12-03T19:40:01Z",
  "totals": {
-  "plays": 125877,
-  "hours": 8559.2,
+  "plays": 125884,
+  "hours": 8559.7,
   "artists": 703,
   "albums": 1535,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "I Shot The Sheriff",
+   "artist": "Eric Clapton",
+   "album": "461 Ocean Blvd. (Deluxe Edition)",
+   "year": 1974,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d752956b8a82ffa07baa835e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d752956b8a82ffa07baa835e",
+   "url": "https://open.spotify.com/track/0UOxp1BpnD8uPQMKU4wKjz",
+   "album_url": "https://open.spotify.com/album/408nODJ1r3nO7f3qWkCrCB",
+   "played_at": "2026-12-03T19:36:31.929Z"
+  },
+  {
+   "name": "American Woman - 2024 Remaster",
+   "artist": "The Guess Who",
+   "album": "American Woman (2024 Remaster)",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e0266997bea96acd48cb2ed15e6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27366997bea96acd48cb2ed15e6",
+   "url": "https://open.spotify.com/track/4GoldMP2p0yYNSsvHasZgo",
+   "album_url": "https://open.spotify.com/album/3AHpOJBIj8eUBbEUmTxsGQ",
+   "played_at": "2026-12-03T19:32:07.553Z"
+  },
+  {
+   "name": "50 Ways to Leave Your Lover",
+   "artist": "Paul Simon",
+   "album": "Still Crazy After All These Years",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e02f081c7a1a21fb8f983a9d3cb",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273f081c7a1a21fb8f983a9d3cb",
+   "url": "https://open.spotify.com/track/6Qb7gtV6Q4MnUjSbkFcopl",
+   "album_url": "https://open.spotify.com/album/4A366gjTrYQwmRtkTezF2W",
+   "played_at": "2026-12-03T19:26:58.525Z"
+  },
+  {
+   "name": "Let Me Take You Home Tonight",
+   "artist": "Boston",
+   "album": "Boston",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e028c1fadcc997a65384f34d694",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
+   "url": "https://open.spotify.com/track/6485cn8SoHq6qPdmeQcw4x",
+   "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
+   "played_at": "2026-12-03T19:23:20.475Z"
+  },
+  {
+   "name": "Give Me One Reason",
+   "artist": "Tracy Chapman",
+   "album": "New Beginning",
+   "year": 1995,
+   "image": "https://i.scdn.co/image/ab67616d00001e026b38571f15487588ed53032f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736b38571f15487588ed53032f",
+   "url": "https://open.spotify.com/track/4vDBJeeQCbhP9FaPPMsYkY",
+   "album_url": "https://open.spotify.com/album/3XsOzkIBoHsxZ7jP3QF2oB",
+   "played_at": "2026-12-03T19:18:33.346Z"
+  },
+  {
+   "name": "S!CK - Live from Auditorio Nacional, CDMX",
+   "artist": "The Warning",
+   "album": "Live from Auditorio Nacional, CDMX",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
+   "url": "https://open.spotify.com/track/10zZP6IvvcFJvFbcCQnGhP",
+   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
+   "played_at": "2026-12-03T19:14:04.393Z"
+  },
+  {
+   "name": "Walkin' On The Sun",
+   "artist": "Smash Mouth",
+   "album": "Fush Yu Mang (20th Anniversary Edition)",
+   "year": 1997,
+   "image": "https://i.scdn.co/image/ab67616d00001e0266ec7d795b727cd90bd09690",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27366ec7d795b727cd90bd09690",
+   "url": "https://open.spotify.com/track/4TQeNHx85xcP9YRkvJC6K1",
+   "album_url": "https://open.spotify.com/album/1CsztoJYGwGURMCppulrOt",
+   "played_at": "2026-12-03T19:10:17.647Z"
+  },
   {
    "name": "Time After Time",
    "artist": "Ozzy Osbourne",
@@ -460,89 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2Z9B8sd6HgEfCWqvOfhFD0",
    "album_url": "https://open.spotify.com/album/36vJNbcqq5tRLh8yHwjsBG",
    "played_at": "2026-12-02T01:25:20.922Z"
-  },
-  {
-   "name": "Cherry Pie",
-   "artist": "Warrant",
-   "album": "Cherry Pie",
-   "year": 1990,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ca00891c544ffcab44bf7a34",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ca00891c544ffcab44bf7a34",
-   "url": "https://open.spotify.com/track/7LygtNjQ65PSdzVjUnHXQb",
-   "album_url": "https://open.spotify.com/album/4LgsHyufRmmcB1HIqTES19",
-   "played_at": "2026-12-02T01:21:32.202Z"
-  },
-  {
-   "name": "Bohemian Rhapsody",
-   "artist": "Queen",
-   "album": "A Night At The Opera",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fdab4a163ab9f6db72c952ee",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fdab4a163ab9f6db72c952ee",
-   "url": "https://open.spotify.com/track/2JiDi0qAXsPwhPqA2qaKGt",
-   "album_url": "https://open.spotify.com/album/1TkbyIkf6GSrO5e7gWS4AM",
-   "played_at": "2026-12-01T23:58:52.484Z"
-  },
-  {
-   "name": "You Should Be Dancing",
-   "artist": "Bee Gees",
-   "album": "Children Of The World",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e0245b4e9481e0846c16553a048",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27345b4e9481e0846c16553a048",
-   "url": "https://open.spotify.com/track/2xiOdusRnZezQok1RgLNeS",
-   "album_url": "https://open.spotify.com/album/4V8z8vZUCyYUBlUI9CfSbY",
-   "played_at": "2026-12-01T23:52:57.729Z"
-  },
-  {
-   "name": "Runnin' Down A Dream",
-   "artist": "Tom Petty",
-   "album": "The Best Of Everything - The Definitive Career Spanning Hits Collection 1976-2016",
-   "year": 2019,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a2bc5fd7e51b61a904e7c20c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a2bc5fd7e51b61a904e7c20c",
-   "url": "https://open.spotify.com/track/5yAu4njFSdM47dfsTkQPZ2",
-   "album_url": "https://open.spotify.com/album/32OhZ2CWxc259H9w52JMTH",
-   "played_at": "2026-12-01T23:48:40.733Z"
-  },
-  {
-   "name": "Aqualung",
-   "artist": "Jethro Tull",
-   "album": "Aqualung (Special Edition)",
-   "year": 1971,
-   "image": "https://i.scdn.co/image/ab67616d00001e028bc3269ba09264dcf9a5b924",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738bc3269ba09264dcf9a5b924",
-   "url": "https://open.spotify.com/track/5UuikgHTxSRFRnC0zXx10i",
-   "album_url": "https://open.spotify.com/album/0NGM3Ftwjw0dLNpAowmz3x",
-   "played_at": "2026-12-01T23:44:18.348Z"
-  },
-  {
-   "name": "The Chain - 2004 Remaster",
-   "artist": "Fleetwood Mac",
-   "album": "Rumours (Super Deluxe)",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e52a59a28efa4773dd2bfe1b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e52a59a28efa4773dd2bfe1b",
-   "url": "https://open.spotify.com/track/5e9TFTbltYBg2xThimr0rU",
-   "album_url": "https://open.spotify.com/album/0BwWUstDMUbgq2NYONRqlu",
-   "played_at": "2026-12-01T23:37:41.688Z"
-  },
-  {
-   "name": "Son of a Preacher Man",
-   "artist": "Dusty Springfield",
-   "album": "Dusty In Memphis [Deluxe Edition]",
-   "year": 1969,
-   "image": "https://i.scdn.co/image/ab67616d00001e025aaa2395bb5c2016c1e2f6f0",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735aaa2395bb5c2016c1e2f6f0",
-   "url": "https://open.spotify.com/track/7odHgoLFi3GQ90E9PeraI3",
-   "album_url": "https://open.spotify.com/album/6SNMenG3NjZyqgI5p4Hcmg",
-   "played_at": "2026-12-01T23:33:11.005Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10759,
+   "plays": 10760,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -677,7 +677,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
    "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
    "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-   "plays": 1116
+   "plays": 1117
   },
   {
    "name": "Leroy",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28852,
+   "plays": 28856,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -938,7 +938,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
      "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
      "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-     "plays": 1116
+     "plays": 1117
     },
     {
      "name": "Barracuda",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9802,
+   "plays": 9804,
    "covers": [
     {
      "name": "Amazing",
@@ -1181,7 +1181,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27366ec7d795b727cd90bd09690",
      "url": "https://open.spotify.com/track/4TQeNHx85xcP9YRkvJC6K1",
      "album_url": "https://open.spotify.com/album/1CsztoJYGwGURMCppulrOt",
-     "plays": 438
+     "plays": 439
     },
     {
      "name": "Fly Away",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18802,
+   "plays": 18803,
    "covers": [
     {
      "name": "ERROR",
@@ -1441,7 +1441,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
      "url": "https://open.spotify.com/track/3zgbw0cxkS1DQ36O5hGydt",
      "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-     "plays": 497
+     "plays": 498
     },
     {
      "name": "Shot In The Dark",
