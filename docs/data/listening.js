@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-04T22:40:08Z",
- "synced": "2026-12-04T22:40:01Z",
+ "generated": "2026-12-04T23:10:08Z",
+ "synced": "2026-12-04T23:10:02Z",
  "totals": {
   "plays": 125923,
   "hours": 8562.8,
@@ -1499,10 +1499,23 @@ window.LISTENING = {
    "duration_ms": 2014302,
    "image": "https://i.scdn.co/image/ab67656300005f1f1c0c240984131c91a58195bc",
    "first_seen": "2026-12-04T20:40:02Z",
-   "progress_ms": 1412664,
-   "last_seen": "2026-12-04T22:40:02Z",
+   "progress_ms": 2100412,
+   "last_seen": "2026-12-04T23:10:02Z",
    "url": "https://open.spotify.com/episode/4BbicVVXTpbGbXoc1FQWgS",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
+   "name": "Happy Hour: How Josh Cellars Went Viral & Conquered Wine",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2026-12-04",
+   "duration_ms": 1116949,
+   "image": "https://i.scdn.co/image/ab67656300005f1f812bc8b5e006336f6b3175b4",
+   "first_seen": "2026-12-04T23:10:02Z",
+   "progress_ms": 957239,
+   "last_seen": "2026-12-04T23:10:02Z",
+   "url": "https://open.spotify.com/episode/0E1D53obRi9U5sy5lP96fT",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
   },
   {
    "name": "Bing Gordon on the Gamification of Everything",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-03T18:40:02Z",
    "url": "https://open.spotify.com/episode/49KBhhY2Wmm6ew2jimUmWL",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
-  },
-  {
-   "name": "Nato weighs shooting down Russian missiles over Ukraine",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-02",
-   "duration_ms": 3031118,
-   "image": "https://i.scdn.co/image/ab67656300005f1f39e2c8a3bb6ad92acb14ce6e",
-   "first_seen": "2026-12-03T03:40:02Z",
-   "progress_ms": 2168600,
-   "last_seen": "2026-12-03T07:10:02Z",
-   "url": "https://open.spotify.com/episode/0oaiNuTHmLK7MRTuv7jTUK",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   }
  ],
  "top_shows": [
