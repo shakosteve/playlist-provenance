@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-04T20:10:09Z",
- "synced": "2026-12-04T20:10:01Z",
+ "generated": "2026-12-04T20:40:08Z",
+ "synced": "2026-12-04T20:40:01Z",
  "totals": {
   "plays": 125923,
   "hours": 8562.8,
@@ -1499,10 +1499,23 @@ window.LISTENING = {
    "duration_ms": 3098410,
    "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
    "first_seen": "2026-12-04T16:40:02Z",
-   "progress_ms": 3098410,
-   "last_seen": "2026-12-04T20:10:02Z",
+   "progress_ms": 3501621,
+   "last_seen": "2026-12-04T20:40:03Z",
    "url": "https://open.spotify.com/episode/2K70mAzL6eW1R2INDvZMg1",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
+  },
+  {
+   "name": "Kremlin accuses MI6 of 'absurd' plot to annex part of Russia",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-04",
+   "duration_ms": 2014302,
+   "image": "https://i.scdn.co/image/ab67656300005f1f1c0c240984131c91a58195bc",
+   "first_seen": "2026-12-04T20:40:02Z",
+   "progress_ms": 955702,
+   "last_seen": "2026-12-04T20:40:03Z",
+   "url": "https://open.spotify.com/episode/4BbicVVXTpbGbXoc1FQWgS",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   },
   {
    "name": "Explosives accident at Russian nuclear centre",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-03T07:10:02Z",
    "url": "https://open.spotify.com/episode/0oaiNuTHmLK7MRTuv7jTUK",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "MLB’s Long Winter",
-   "show": "The Powers That Be: Daily",
-   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
-   "release_date": "2026-12-02",
-   "duration_ms": 1094661,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe4280c6368a389cfbd7fa10f",
-   "first_seen": "2026-12-03T04:10:02Z",
-   "progress_ms": 12753,
-   "last_seen": "2026-12-03T04:10:02Z",
-   "url": "https://open.spotify.com/episode/0rnSHDxMMUvkQJU8pODXe5",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
   }
  ],
  "top_shows": [
