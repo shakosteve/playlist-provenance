@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-04T00:10:08Z",
- "synced": "2026-12-04T00:10:01Z",
+ "generated": "2026-12-04T01:10:07Z",
+ "synced": "2026-12-04T01:10:01Z",
  "totals": {
-  "plays": 125904,
-  "hours": 8561.3,
+  "plays": 125906,
+  "hours": 8561.5,
   "artists": 703,
   "albums": 1535,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Carry on Wayward Son",
+   "artist": "Kansas",
+   "album": "Leftoverture (Expanded Edition)",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e021be40e44db112e123e5e8b51",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731be40e44db112e123e5e8b51",
+   "url": "https://open.spotify.com/track/4DMKwE2E2iYDKY01C335Uw",
+   "album_url": "https://open.spotify.com/album/7MejfRSNnrpcLZIxkeZDqR",
+   "played_at": "2026-12-04T01:06:18.629Z"
+  },
   {
    "name": "Hot Blooded",
    "artist": "Foreigner",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6Vfo6O3hk38vDcSpazNo3p",
    "album_url": "https://open.spotify.com/album/7KF1Ain9mYYlg5M46g0i4A",
    "played_at": "2026-12-03T14:40:30.825Z"
-  },
-  {
-   "name": "AMOUR",
-   "artist": "The Warning",
-   "album": "ERROR",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e0209fe21cd518d989e0c31224d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
-   "url": "https://open.spotify.com/track/7tgH5rFMIMTfNaycKeMbDb",
-   "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-   "played_at": "2026-12-03T14:28:28.490Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28861,
+   "plays": 28863,
    "covers": [
     {
      "name": "More Than a Feeling",
