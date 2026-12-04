@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-04T01:10:07Z",
- "synced": "2026-12-04T01:10:01Z",
+ "generated": "2026-12-04T01:40:07Z",
+ "synced": "2026-12-04T01:40:01Z",
  "totals": {
-  "plays": 125906,
-  "hours": 8561.5,
+  "plays": 125908,
+  "hours": 8561.7,
   "artists": 703,
   "albums": 1535,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "No More Tears",
+   "artist": "Ozzy Osbourne",
+   "album": "No More Tears (Expanded Edition)",
+   "year": 1991,
+   "image": "https://i.scdn.co/image/ab67616d00001e02509342e69eb341df70e5c2e3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273509342e69eb341df70e5c2e3",
+   "url": "https://open.spotify.com/track/7w6PJe5KBPyvuRYxFkPssC",
+   "album_url": "https://open.spotify.com/album/6eh82ojicL8RSJF7GkYTh7",
+   "played_at": "2026-12-04T01:19:03.469Z"
+  },
+  {
+   "name": "Mandolin Rain",
+   "artist": "Bruce Hornsby and the Range",
+   "album": "The Way It Is",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e026cfad72543b5cf95b5864146",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736cfad72543b5cf95b5864146",
+   "url": "https://open.spotify.com/track/3T8Ye4NB0MQhcEcxzMdAuH",
+   "album_url": "https://open.spotify.com/album/243jhZJtyIZtEkrD6vhRLn",
+   "played_at": "2026-12-04T01:11:37.989Z"
+  },
   {
    "name": "Carry on Wayward Son",
    "artist": "Kansas",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1hvKYV2SkmX1D2AeRCDxLH",
    "album_url": "https://open.spotify.com/album/7lkW8dx8Feb7tzVNMgxGCm",
    "played_at": "2026-12-03T14:47:49.255Z"
-  },
-  {
-   "name": "Sweet Emotion",
-   "artist": "Aerosmith",
-   "album": "Toys In The Attic",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e0225edcbfadf4e03b1eb903721",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27325edcbfadf4e03b1eb903721",
-   "url": "https://open.spotify.com/track/78vUFFdtaBqVQ0niVZfODw",
-   "album_url": "https://open.spotify.com/album/5vfG06N1AdovD6awsDcxM2",
-   "played_at": "2026-12-03T14:45:05.831Z"
-  },
-  {
-   "name": "VENT'ANNI",
-   "artist": "Måneskin",
-   "album": "Teatro d'ira - Vol. I",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e025aa05015cfa7bd2943c29b21",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735aa05015cfa7bd2943c29b21",
-   "url": "https://open.spotify.com/track/6Vfo6O3hk38vDcSpazNo3p",
-   "album_url": "https://open.spotify.com/album/7KF1Ain9mYYlg5M46g0i4A",
-   "played_at": "2026-12-03T14:40:30.825Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33111,
+   "plays": 33112,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9805,
+   "plays": 9806,
    "covers": [
     {
      "name": "Amazing",
@@ -1137,7 +1137,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273509342e69eb341df70e5c2e3",
      "url": "https://open.spotify.com/track/0S3gpZzlT9Hb7CCSV2owX7",
      "album_url": "https://open.spotify.com/album/6eh82ojicL8RSJF7GkYTh7",
-     "plays": 538
+     "plays": 539
     },
     {
      "name": "Janie's Got A Gun",
