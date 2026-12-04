@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-04T14:40:07Z",
- "synced": "2026-12-04T14:40:01Z",
+ "generated": "2026-12-04T15:10:08Z",
+ "synced": "2026-12-04T15:10:02Z",
  "totals": {
   "plays": 125922,
   "hours": 8562.7,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Nvidia CEO Jensen Huang’s Testimony in the House",
+   "show": "RealClearPolitics Podcast",
+   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
+   "release_date": "2026-12-02",
+   "duration_ms": 3065704,
+   "image": "https://i.scdn.co/image/ab67656300005f1f6cfc67f7100460f79cf5a613",
+   "first_seen": "2026-12-04T15:10:02Z",
+   "progress_ms": 261680,
+   "last_seen": "2026-12-04T15:10:02Z",
+   "url": "https://open.spotify.com/episode/6YMeSx1zX2t0wgpbXFVMmR",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
+  },
+  {
    "name": "Nvidia’s Jensen Huang Testifies on AI Chips, China, and His Affair With Alice Huang",
    "show": "WSJ Opinion: Potomac Watch",
    "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-02T04:40:02Z",
    "url": "https://open.spotify.com/episode/76F5Y4921kWcjEFNeRHX3D",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd8823e1f61ecdf67e483b5ce"
-  },
-  {
-   "name": "Is the AR-15 Rifle Excluded From the Second Amendment? The Supreme Court Will Decide",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-01",
-   "duration_ms": 1669041,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2026-12-02T00:10:02Z",
-   "progress_ms": 1669041,
-   "last_seen": "2026-12-02T02:40:03Z",
-   "url": "https://open.spotify.com/episode/2ktT585QGN7Q7CHVnGbKvQ",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   }
  ],
  "top_shows": [
