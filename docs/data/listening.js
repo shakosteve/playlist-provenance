@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-04T14:10:07Z",
- "synced": "2026-12-04T14:10:02Z",
+ "generated": "2026-12-04T14:40:07Z",
+ "synced": "2026-12-04T14:40:01Z",
  "totals": {
-  "plays": 125916,
-  "hours": 8562.3,
+  "plays": 125922,
+  "hours": 8562.7,
   "artists": 703,
   "albums": 1535,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Borderline",
+   "artist": "Madonna",
+   "album": "Borderline",
+   "year": 1984,
+   "image": "https://i.scdn.co/image/ab67616d00001e02562ce96025289488ff8ba4b6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273562ce96025289488ff8ba4b6",
+   "url": "https://open.spotify.com/track/4sfSGt1c19O2LI7lLn272S",
+   "album_url": "https://open.spotify.com/album/6cjHCJvAo9ohp6jsY8QcdQ",
+   "played_at": "2026-12-04T14:32:16.309Z"
+  },
+  {
+   "name": "Are You Gonna Go My Way",
+   "artist": "Lenny Kravitz",
+   "album": "Are You Gonna Go My Way",
+   "year": 1993,
+   "image": "https://i.scdn.co/image/ab67616d00001e02542d87e4d1512bf7facb3860",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273542d87e4d1512bf7facb3860",
+   "url": "https://open.spotify.com/track/45Ia1U4KtIjAPPU7Wv1Sea",
+   "album_url": "https://open.spotify.com/album/35LzZH7Fgog8lf1hfcdoMQ",
+   "played_at": "2026-12-04T14:28:17.412Z"
+  },
+  {
+   "name": "Love Alive",
+   "artist": "Heart",
+   "album": "Little Queen",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
+   "url": "https://open.spotify.com/track/5tVYmyLGmwJAdyXOGAKdHI",
+   "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
+   "played_at": "2026-12-04T14:24:44.982Z"
+  },
+  {
+   "name": "Revelation",
+   "artist": "Saving Escape",
+   "album": "Old Soul",
+   "year": 2019,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
+   "url": "https://open.spotify.com/track/3NaoRnjEtJTpqHTCiZPg9W",
+   "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
+   "played_at": "2026-12-04T14:20:22.780Z"
+  },
+  {
+   "name": "Black Hole Sun",
+   "artist": "Soundgarden",
+   "album": "Superunknown (Deluxe Edition)",
+   "year": 1994,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ae6d8e36136353d550b2587d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ae6d8e36136353d550b2587d",
+   "url": "https://open.spotify.com/track/2EoOZnxNgtmZaD8uUmz2nD",
+   "album_url": "https://open.spotify.com/album/29sTacnS0qA9xri6YS8xLA",
+   "played_at": "2026-12-04T14:16:13.589Z"
+  },
+  {
+   "name": "Pull Me Down",
+   "artist": "Saving Escape",
+   "album": "Old Soul",
+   "year": 2019,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
+   "url": "https://open.spotify.com/track/2dxCVBmv3qqNXiUp6QzD8k",
+   "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
+   "played_at": "2026-12-04T14:10:54.387Z"
+  },
   {
    "name": "Foreplay / Long Time",
    "artist": "Boston",
@@ -471,72 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6v3KW9xbzN5yKLt9YKDYA2",
    "album_url": "https://open.spotify.com/album/0xzScN8P3hQAz3BT3YYX5w",
    "played_at": "2026-12-03T15:51:02.931Z"
-  },
-  {
-   "name": "Since I've Been Loving You - (Live at MSG 1973) [Remaster]",
-   "artist": "Led Zeppelin",
-   "album": "The Song Remains the Same (Remaster)",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e021ac4670157a26949de3ba875",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731ac4670157a26949de3ba875",
-   "url": "https://open.spotify.com/track/6Xfw7G8EZXh9QIh8faW6q4",
-   "album_url": "https://open.spotify.com/album/0ui4S0TZghkf1d1Wz0oWpk",
-   "played_at": "2026-12-03T15:47:51.580Z"
-  },
-  {
-   "name": "Heaven Is A Place On Earth - Promo 7\" Edit",
-   "artist": "Belinda Carlisle",
-   "album": "Heaven On Earth (Deluxe Edition)",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e023d7a9b3dd60f47955a0cb234",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733d7a9b3dd60f47955a0cb234",
-   "url": "https://open.spotify.com/track/3EvpaRZkKWxsgDIO2zMH7g",
-   "album_url": "https://open.spotify.com/album/34SBayfOPJb9ztyCTvS3no",
-   "played_at": "2026-12-03T15:39:27.221Z"
-  },
-  {
-   "name": "MONEY",
-   "artist": "The Warning",
-   "album": "MONEY",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e6814ae84bffc82b6bd756b4",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e6814ae84bffc82b6bd756b4",
-   "url": "https://open.spotify.com/track/6uEwHhQjA253wuQQ6KDMAj",
-   "album_url": "https://open.spotify.com/album/5kVYC2LhvuwUxVhfLQ9i6T",
-   "played_at": "2026-12-03T15:35:33.044Z"
-  },
-  {
-   "name": "Piano Man",
-   "artist": "Billy Joel",
-   "album": "The Essential Billy Joel",
-   "year": 2001,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d287ed0734d4fcf11f9a0000",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d287ed0734d4fcf11f9a0000",
-   "url": "https://open.spotify.com/track/3FCto7hnn1shUyZL42YgfO",
-   "album_url": "https://open.spotify.com/album/7r36rel1M4gyBavfcJP6Yz",
-   "played_at": "2026-12-03T15:32:17.726Z"
-  },
-  {
-   "name": "Something About You",
-   "artist": "Boston",
-   "album": "Boston",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e028c1fadcc997a65384f34d694",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
-   "url": "https://open.spotify.com/track/1KxNmUInjFsoDFrLaTtpLZ",
-   "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-   "played_at": "2026-12-03T15:26:37.925Z"
-  },
-  {
-   "name": "Folsom Prison Blues",
-   "artist": "Joaquin Phoenix",
-   "album": "Walk The Line (Original Motion Picture Soundtrack)",
-   "year": 2005,
-   "image": "https://i.scdn.co/image/ab67616d00001e020ff166bfd4a462cc7f4068a6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2730ff166bfd4a462cc7f4068a6",
-   "url": "https://open.spotify.com/track/7bh6o0jqTn2Bh0M7vHln6f",
-   "album_url": "https://open.spotify.com/album/6ICcWbsZxt5fVG02IbZuZg",
-   "played_at": "2026-12-03T15:22:49.490Z"
   }
  ],
  "top_artists": [
@@ -566,7 +566,7 @@ window.LISTENING = {
   },
   {
    "name": "Madonna",
-   "plays": 2117,
+   "plays": 2118,
    "url": "https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW",
    "image": "https://i.scdn.co/image/ab67616d00001e026b44fa8f5415cc4c945117be"
   },
@@ -584,7 +584,7 @@ window.LISTENING = {
   },
   {
    "name": "Heart",
-   "plays": 1940,
+   "plays": 1941,
    "url": "https://open.spotify.com/artist/34jw2BbxjoYalTp8cJFCPv",
    "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0"
   },
@@ -596,7 +596,7 @@ window.LISTENING = {
   },
   {
    "name": "Saving Escape",
-   "plays": 1690,
+   "plays": 1692,
    "url": "https://open.spotify.com/artist/2VfhnjHV7e3M499VPa1w71",
    "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13"
   }
@@ -699,7 +699,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
    "url": "https://open.spotify.com/track/7sBi5RImk3idy4kfSkbsMq",
    "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
-   "plays": 1008
+   "plays": 1010
   },
   {
    "name": "Escape the Mind",
@@ -721,7 +721,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
    "url": "https://open.spotify.com/track/4KfSdst7rW39C0sfhArdrz",
    "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
-   "plays": 915
+   "plays": 916
   },
   {
    "name": "My Kinda Lover - Remastered 2010",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28866,
+   "plays": 28867,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -949,7 +949,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
      "url": "https://open.spotify.com/track/4KfSdst7rW39C0sfhArdrz",
      "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
-     "plays": 915
+     "plays": 916
     },
     {
      "name": "Iron Man - 2012 - Remaster",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33113,
+   "plays": 33114,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9807,
+   "plays": 9809,
    "covers": [
     {
      "name": "Amazing",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15866,
+   "plays": 15868,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1336,7 +1336,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
      "url": "https://open.spotify.com/track/7sBi5RImk3idy4kfSkbsMq",
      "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
-     "plays": 1008
+     "plays": 1010
     },
     {
      "name": "Escape the Mind",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Nvidia’s Jensen Huang Testifies on AI Chips, China, and His Affair With Alice Huang",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-03",
+   "duration_ms": 1330050,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2026-12-04T13:10:02Z",
+   "progress_ms": 1330050,
+   "last_seen": "2026-12-04T14:40:02Z",
+   "url": "https://open.spotify.com/episode/0mdDU10gHpUxxV2vhuLuru",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
    "name": "If You Knew What Hollywood Stars Really Think… | The Critical Drinker",
    "show": "Heretics | Andrew Gold",
    "show_uri": "spotify:show:2NiFf7pGB4pqkvbrnS1b9X",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-04T13:10:02Z",
    "url": "https://open.spotify.com/episode/1CmxI2xQScIURKLwgnflXm",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd8823e1f61ecdf67e483b5ce"
-  },
-  {
-   "name": "Nvidia’s Jensen Huang Testifies on AI Chips, China, and His Affair With Alice Huang",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-03",
-   "duration_ms": 1330050,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2026-12-04T13:10:02Z",
-   "progress_ms": 1083574,
-   "last_seen": "2026-12-04T13:10:02Z",
-   "url": "https://open.spotify.com/episode/0mdDU10gHpUxxV2vhuLuru",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   },
   {
    "name": "If You Knew Why They Really Want You To Stockpile... | Energy Insider Richard Lyon",
