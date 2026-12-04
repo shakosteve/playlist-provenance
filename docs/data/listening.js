@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-04T13:10:07Z",
- "synced": "2026-12-04T13:10:01Z",
+ "generated": "2026-12-04T13:40:06Z",
+ "synced": "2026-12-04T13:40:01Z",
  "totals": {
-  "plays": 125909,
-  "hours": 8561.8,
+  "plays": 125910,
+  "hours": 8561.9,
   "artists": 703,
   "albums": 1535,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Teach Your Children",
+   "artist": "Crosby, Stills, Nash & Young",
+   "album": "Deja Vu",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e0206e00756085191abc01e4cf0",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27306e00756085191abc01e4cf0",
+   "url": "https://open.spotify.com/track/29HaKOpeLSYvqdFyEQSRdj",
+   "album_url": "https://open.spotify.com/album/5bHkK1X4WEOzNvRhehvOcb",
+   "played_at": "2026-12-04T13:39:08.737Z"
+  },
   {
    "name": "Hold On",
    "artist": "Wilson Phillips",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/23TrwDkYnBPea6i6FPd6Wd",
    "album_url": "https://open.spotify.com/album/5XXymqS9NunPlUbovZK8WJ",
    "played_at": "2026-12-03T14:55:57.932Z"
-  },
-  {
-   "name": "Dirty Deeds",
-   "artist": "Joan Jett & the Blackhearts",
-   "album": "The Hit List",
-   "year": 1990,
-   "image": "https://i.scdn.co/image/ab67616d00001e024762653c281c71d8837d180b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734762653c281c71d8837d180b",
-   "url": "https://open.spotify.com/track/5EmjBlrR2TzVzyveICMllj",
-   "album_url": "https://open.spotify.com/album/2mIFpqxnoM71gHMBKlzZtM",
-   "played_at": "2026-12-03T14:51:07.445Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28863,
+   "plays": 28864,
    "covers": [
     {
      "name": "More Than a Feeling",
