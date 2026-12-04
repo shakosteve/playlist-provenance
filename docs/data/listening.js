@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-03T23:40:19Z",
- "synced": "2026-12-03T23:40:01Z",
+ "generated": "2026-12-04T00:10:08Z",
+ "synced": "2026-12-04T00:10:01Z",
  "totals": {
-  "plays": 125902,
-  "hours": 8561.2,
+  "plays": 125904,
+  "hours": 8561.3,
   "artists": 703,
   "albums": 1535,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Hot Blooded",
+   "artist": "Foreigner",
+   "album": "Double Vision (Expanded)",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e025627aa0842d6287bbb223cbf",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735627aa0842d6287bbb223cbf",
+   "url": "https://open.spotify.com/track/6xMHglHoafdDFGXS6qfwSH",
+   "album_url": "https://open.spotify.com/album/6lu6DYE0eHHp1gd3QGUYhu",
+   "played_at": "2026-12-03T23:49:36.113Z"
+  },
+  {
+   "name": "New Religion",
+   "artist": "Return to Dust",
+   "album": "New Religion",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b5a64128299f70fb089f0a81",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b5a64128299f70fb089f0a81",
+   "url": "https://open.spotify.com/track/5ItheWnN7f9EVs7OQ2Bvq1",
+   "album_url": "https://open.spotify.com/album/5DDs6pTK33l5LT0198WmM5",
+   "played_at": "2026-12-03T23:45:07.050Z"
+  },
   {
    "name": "Black Velvet",
    "artist": "Alannah Myles",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/7tgH5rFMIMTfNaycKeMbDb",
    "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
    "played_at": "2026-12-03T14:28:28.490Z"
-  },
-  {
-   "name": "Walk This Way (feat. Aerosmith)",
-   "artist": "Run–D.M.C., Aerosmith",
-   "album": "Raising Hell",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e028eba18f886ca46ae6f948c54",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738eba18f886ca46ae6f948c54",
-   "url": "https://open.spotify.com/track/6qUEOWqOzu1rLPUPQ1ECpx",
-   "album_url": "https://open.spotify.com/album/7AFsTiojVaB2I58oZ1tMRg",
-   "played_at": "2026-12-03T14:24:33.302Z"
-  },
-  {
-   "name": "Givin the Dog a Bone",
-   "artist": "AC/DC",
-   "album": "Back In Black",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
-   "url": "https://open.spotify.com/track/6rAy2MsMUabbqu2VygrblP",
-   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "played_at": "2026-12-03T14:19:22.396Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28860,
+   "plays": 28861,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18805,
+   "plays": 18806,
    "covers": [
     {
      "name": "ERROR",
@@ -1491,6 +1491,19 @@ window.LISTENING = {
   }
  ],
  "episodes": [
+  {
+   "name": "Surviving NYC at Christmas: Subway Safety & Tourist Rules",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2026-12-03",
+   "duration_ms": 603178,
+   "image": "https://i.scdn.co/image/ab67656300005f1f1a1dfad2b5dc536bf24497cc",
+   "first_seen": "2026-12-04T00:10:03Z",
+   "progress_ms": 603178,
+   "last_seen": "2026-12-04T00:10:03Z",
+   "url": "https://open.spotify.com/episode/5bgZfbSr7rSW8xfFTQyRVe",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
   {
    "name": "An Outburst of Common Sense in Congress / Everything Jensen Huang Doesn’t Know",
    "show": "WSJ Opinion: Potomac Watch",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-01T20:10:02Z",
    "url": "https://open.spotify.com/episode/1hbegiaWQl5cLTn4skzmNY",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "Fistfights & Wig Shops w/ Greg Fitzsimmons",
-   "show": "Adam Carolla Show",
-   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
-   "release_date": "2026-12-01",
-   "duration_ms": 6399739,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
-   "first_seen": "2026-12-01T12:40:03Z",
-   "progress_ms": 6397592,
-   "last_seen": "2026-12-01T19:10:03Z",
-   "url": "https://open.spotify.com/episode/0IyGyyT6HoyCk9rPedVejP",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   }
  ],
  "top_shows": [
