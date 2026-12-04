@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-04T01:40:07Z",
- "synced": "2026-12-04T01:40:01Z",
+ "generated": "2026-12-04T02:40:08Z",
+ "synced": "2026-12-04T02:40:01Z",
  "totals": {
-  "plays": 125908,
-  "hours": 8561.7,
+  "plays": 125909,
+  "hours": 8561.8,
   "artists": 703,
   "albums": 1535,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Hold On",
+   "artist": "Wilson Phillips",
+   "album": "Wilson Phillips",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e023168e1f416b81862ccc83594",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733168e1f416b81862ccc83594",
+   "url": "https://open.spotify.com/track/4VZDv8sASBS8UruUBGTFdk",
+   "album_url": "https://open.spotify.com/album/1Xi55xFMaymXdSWshmxhw2",
+   "played_at": "2026-12-04T02:33:45.516Z"
+  },
   {
    "name": "No More Tears",
    "artist": "Ozzy Osbourne",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5EmjBlrR2TzVzyveICMllj",
    "album_url": "https://open.spotify.com/album/2mIFpqxnoM71gHMBKlzZtM",
    "played_at": "2026-12-03T14:51:07.445Z"
-  },
-  {
-   "name": "Bang Bang (My Baby Shot Me Down)",
-   "artist": "Nancy Sinatra",
-   "album": "How Does That Grab You? (2024 Reissue)",
-   "year": 1966,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c98f495819698b300a53cc32",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c98f495819698b300a53cc32",
-   "url": "https://open.spotify.com/track/1hvKYV2SkmX1D2AeRCDxLH",
-   "album_url": "https://open.spotify.com/album/7lkW8dx8Feb7tzVNMgxGCm",
-   "played_at": "2026-12-03T14:47:49.255Z"
   }
  ],
  "top_artists": [
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9806,
+   "plays": 9807,
    "covers": [
     {
      "name": "Amazing",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "If You Knew What Hollywood Stars Really Think… | The Critical Drinker",
+   "show": "Heretics | Andrew Gold",
+   "show_uri": "spotify:show:2NiFf7pGB4pqkvbrnS1b9X",
+   "release_date": "2026-11-30",
+   "duration_ms": 3312298,
+   "image": "https://i.scdn.co/image/ab67656300005f1f20a68d386d8c70d9bfc8df2a",
+   "first_seen": "2026-12-04T02:40:02Z",
+   "progress_ms": 230030,
+   "last_seen": "2026-12-04T02:40:02Z",
+   "url": "https://open.spotify.com/episode/1CmxI2xQScIURKLwgnflXm",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd8823e1f61ecdf67e483b5ce"
+  },
+  {
    "name": "Surviving NYC at Christmas: Subway Safety & Tourist Rules",
    "show": "Kennedy Saves the World",
    "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-02T00:40:03Z",
    "url": "https://open.spotify.com/episode/6nLjN5jXxrQxxkLkRyYMl0",
    "show_image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409"
-  },
-  {
-   "name": "Putin targets Kyiv bridges as Estonia closes border with Russia",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-01",
-   "duration_ms": 3125263,
-   "image": "https://i.scdn.co/image/ab67656300005f1f4f5dec7d514f1661872c315d",
-   "first_seen": "2026-12-01T18:10:02Z",
-   "progress_ms": 2934613,
-   "last_seen": "2026-12-01T20:10:02Z",
-   "url": "https://open.spotify.com/episode/1hbegiaWQl5cLTn4skzmNY",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   }
  ],
  "top_shows": [
