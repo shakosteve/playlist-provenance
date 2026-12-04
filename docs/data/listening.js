@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-04T16:40:09Z",
- "synced": "2026-12-04T16:40:01Z",
+ "generated": "2026-12-04T17:10:19Z",
+ "synced": "2026-12-04T17:10:01Z",
  "totals": {
   "plays": 125923,
   "hours": 8562.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Is Anthropic’s Halo Fading?",
+   "show": "The Powers That Be: Daily",
+   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
+   "release_date": "2026-12-04",
+   "duration_ms": 1363617,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe4280c6368a389cfbd7fa10f",
+   "first_seen": "2026-12-04T17:10:02Z",
+   "progress_ms": 1069387,
+   "last_seen": "2026-12-04T17:10:02Z",
+   "url": "https://open.spotify.com/episode/6ZenVQo2orMaSiKTA7QeuA",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
+  },
+  {
    "name": "Bing Gordon on the Gamification of Everything",
    "show": "Odd Lots",
    "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-03T04:10:02Z",
    "url": "https://open.spotify.com/episode/0rnSHDxMMUvkQJU8pODXe5",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
-  },
-  {
-   "name": "Emmanuelle Chriqui: Working In Hollywood When It Was Fun",
-   "show": "Adam Carolla Show",
-   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
-   "release_date": "2026-12-02",
-   "duration_ms": 6352979,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
-   "first_seen": "2026-12-02T17:40:02Z",
-   "progress_ms": 6352979,
-   "last_seen": "2026-12-03T01:10:03Z",
-   "url": "https://open.spotify.com/episode/6hrspih21C2au6VTykVBe1",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   }
  ],
  "top_shows": [
