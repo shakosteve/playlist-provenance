@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-04T12:40:08Z",
- "synced": "2026-12-04T12:40:01Z",
+ "generated": "2026-12-04T13:10:07Z",
+ "synced": "2026-12-04T13:10:01Z",
  "totals": {
   "plays": 125909,
   "hours": 8561.8,
@@ -1499,9 +1499,35 @@ window.LISTENING = {
    "duration_ms": 3312298,
    "image": "https://i.scdn.co/image/ab67656300005f1f20a68d386d8c70d9bfc8df2a",
    "first_seen": "2026-12-04T02:40:02Z",
-   "progress_ms": 2734647,
-   "last_seen": "2026-12-04T12:40:02Z",
+   "progress_ms": 3312298,
+   "last_seen": "2026-12-04T13:10:02Z",
    "url": "https://open.spotify.com/episode/1CmxI2xQScIURKLwgnflXm",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd8823e1f61ecdf67e483b5ce"
+  },
+  {
+   "name": "Nvidia’s Jensen Huang Testifies on AI Chips, China, and His Affair With Alice Huang",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-03",
+   "duration_ms": 1330050,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2026-12-04T13:10:02Z",
+   "progress_ms": 1083574,
+   "last_seen": "2026-12-04T13:10:02Z",
+   "url": "https://open.spotify.com/episode/0mdDU10gHpUxxV2vhuLuru",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
+   "name": "If You Knew Why They Really Want You To Stockpile... | Energy Insider Richard Lyon",
+   "show": "heretics. | andrew gold",
+   "show_uri": "spotify:show:2NiFf7pGB4pqkvbrnS1b9X",
+   "release_date": "2026-11-26",
+   "duration_ms": 3043840,
+   "image": "https://i.scdn.co/image/ab67656300005f1f20a68d386d8c70d9bfc8df2a",
+   "first_seen": "2026-12-04T13:10:02Z",
+   "progress_ms": 91680,
+   "last_seen": "2026-12-04T13:10:02Z",
+   "url": "https://open.spotify.com/episode/4Jlhwjbfa8IxFKNb7PAT4X",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd8823e1f61ecdf67e483b5ce"
   },
   {
@@ -1620,32 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-02T02:40:03Z",
    "url": "https://open.spotify.com/episode/2ktT585QGN7Q7CHVnGbKvQ",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "How to Survive a 'Psycho' Roommate (And Spot Red Flags Early)",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-12-01",
-   "duration_ms": 926976,
-   "image": "https://i.scdn.co/image/ab67656300005f1f08936559830b9ef7365bda40",
-   "first_seen": "2026-12-01T22:40:02Z",
-   "progress_ms": 926976,
-   "last_seen": "2026-12-02T00:40:04Z",
-   "url": "https://open.spotify.com/episode/3Y5wtlpcGWzgz1beHX1zvS",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "Are Kids the Next Frontier for GLP-1s?",
-   "show": "The Journal.",
-   "show_uri": "spotify:show:0KxdEdeY2Wb3zr28dMlQva",
-   "release_date": "2026-12-01",
-   "duration_ms": 1001221,
-   "image": "https://i.scdn.co/image/ab67656300005f1feac66b281f32fde2eb723476",
-   "first_seen": "2026-12-02T00:40:02Z",
-   "progress_ms": 192018,
-   "last_seen": "2026-12-02T00:40:03Z",
-   "url": "https://open.spotify.com/episode/6nLjN5jXxrQxxkLkRyYMl0",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409"
   }
  ],
  "top_shows": [
