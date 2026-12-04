@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-04T13:40:06Z",
- "synced": "2026-12-04T13:40:01Z",
+ "generated": "2026-12-04T14:10:07Z",
+ "synced": "2026-12-04T14:10:02Z",
  "totals": {
-  "plays": 125910,
-  "hours": 8561.9,
+  "plays": 125916,
+  "hours": 8562.3,
   "artists": 703,
   "albums": 1535,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Foreplay / Long Time",
+   "artist": "Boston",
+   "album": "Boston",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e028c1fadcc997a65384f34d694",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
+   "url": "https://open.spotify.com/track/39C5FuZ8C8M0QI8CrMsPkR",
+   "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
+   "played_at": "2026-12-04T14:07:22.022Z"
+  },
+  {
+   "name": "Solsbury Hill",
+   "artist": "Peter Gabriel",
+   "album": "Peter Gabriel 1: Car (Remastered Version)",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e0258f54aa9cab1beffa7b806c1",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27358f54aa9cab1beffa7b806c1",
+   "url": "https://open.spotify.com/track/1CM1wOqD2AIjt2MWd31LV2",
+   "album_url": "https://open.spotify.com/album/4jd6oC0It60c1J3GpXCv6M",
+   "played_at": "2026-12-04T13:59:33.845Z"
+  },
+  {
+   "name": "Get Mine",
+   "artist": "Saving Escape",
+   "album": "Get Mine",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02730eac18e294e49eab51a34e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273730eac18e294e49eab51a34e",
+   "url": "https://open.spotify.com/track/08gbLPbnnIg00c9l4yleXD",
+   "album_url": "https://open.spotify.com/album/2DAfvJsZK92xQzXzAMtD5Q",
+   "played_at": "2026-12-04T13:55:12.039Z"
+  },
+  {
+   "name": "Are You Gonna Be My Girl",
+   "artist": "Jet",
+   "album": "Get Born (Deluxe Edition)",
+   "year": 2003,
+   "image": "https://i.scdn.co/image/ab67616d00001e0201fe3e94ab830a543d8f6a93",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27301fe3e94ab830a543d8f6a93",
+   "url": "https://open.spotify.com/track/72zZfHPYx43shcP3eKkYi5",
+   "album_url": "https://open.spotify.com/album/6svS1vGX5qyK9mhz8ijzxs",
+   "played_at": "2026-12-04T13:50:03.124Z"
+  },
+  {
+   "name": "Dull Knives (Cut Better) - Live from Auditorio Nacional, CDMX",
+   "artist": "The Warning",
+   "album": "Live from Auditorio Nacional, CDMX",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
+   "url": "https://open.spotify.com/track/3ZNEXOjMlvICFMH0GvvdJE",
+   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
+   "played_at": "2026-12-04T13:46:28.722Z"
+  },
+  {
+   "name": "Bark at the Moon",
+   "artist": "Ozzy Osbourne",
+   "album": "Bark At The Moon (Expanded Edition)",
+   "year": 1983,
+   "image": "https://i.scdn.co/image/ab67616d00001e02feeaf9a5c2beb414fb2b7090",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273feeaf9a5c2beb414fb2b7090",
+   "url": "https://open.spotify.com/track/2E7W1X4maFFcjHrVrFA7Vs",
+   "album_url": "https://open.spotify.com/album/537qKeG5gbEvKJpQ4Qmszn",
+   "played_at": "2026-12-04T13:43:26.322Z"
+  },
   {
    "name": "Teach Your Children",
    "artist": "Crosby, Stills, Nash & Young",
@@ -471,78 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/7bh6o0jqTn2Bh0M7vHln6f",
    "album_url": "https://open.spotify.com/album/6ICcWbsZxt5fVG02IbZuZg",
    "played_at": "2026-12-03T15:22:49.490Z"
-  },
-  {
-   "name": "ELEVATE",
-   "artist": "Dorothy",
-   "album": "THE WAY (Deluxe)",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02eb137cacdbeb81a2961f1697",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273eb137cacdbeb81a2961f1697",
-   "url": "https://open.spotify.com/track/2JFdwYlUkWYnZOer20BcHu",
-   "album_url": "https://open.spotify.com/album/6dvrpWZMYRBtFiYHMisNgD",
-   "played_at": "2026-12-03T15:19:56.856Z"
-  },
-  {
-   "name": "Won't Get Fooled Again - Live At Shepperton Studios",
-   "artist": "The Who",
-   "album": "The Kids Are Alright",
-   "year": 1979,
-   "image": "https://i.scdn.co/image/ab67616d00001e02abef710700c2ff38ef1c463f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273abef710700c2ff38ef1c463f",
-   "url": "https://open.spotify.com/track/3QOitd28s7rOZ0C5OkzIaQ",
-   "album_url": "https://open.spotify.com/album/0dHf3EzHyFV4s1JhOyCjGp",
-   "played_at": "2026-12-03T15:15:46.724Z"
-  },
-  {
-   "name": "Closer To The Heart",
-   "artist": "Rush",
-   "album": "A Farewell To Kings",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c3d872d5405c76e3956cbbb6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c3d872d5405c76e3956cbbb6",
-   "url": "https://open.spotify.com/track/4u3oXuVeOGoByIMz9pnOKf",
-   "album_url": "https://open.spotify.com/album/18i33u5FvfvgHjZMulpyO2",
-   "played_at": "2026-12-03T15:06:26.109Z"
-  },
-  {
-   "name": "Celebration",
-   "artist": "Kool & The Gang",
-   "album": "Celebrate!",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02887b7c596249f628db6c6473",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273887b7c596249f628db6c6473",
-   "url": "https://open.spotify.com/track/3K7Q9PHUWPTaknlbFPThn2",
-   "album_url": "https://open.spotify.com/album/2kc4mhFRsoIRVD0XEYnwhI",
-   "played_at": "2026-12-03T15:03:33.754Z"
-  },
-  {
-   "name": "this is a banger i swear",
-   "artist": "Jasmine Star",
-   "album": "this is a banger i swear",
-   "year": 2023,
-   "image": "https://i.scdn.co/image/ab67616d00001e021f084aa854887a6a6a8c3d96",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731f084aa854887a6a6a8c3d96",
-   "url": "https://open.spotify.com/track/5XhHIRWPiuoaRN4jV6UfQg",
-   "album_url": "https://open.spotify.com/album/6sPQLEFYkBlgnFIvZCI7YI",
-   "played_at": "2026-12-03T14:58:34.206Z"
-  },
-  {
-   "name": "Lady - Remastered 2022",
-   "artist": "Little River Band",
-   "album": "Sleeper Catcher (Remastered 2022)",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ad53be7d2ec379399660c1ec",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ad53be7d2ec379399660c1ec",
-   "url": "https://open.spotify.com/track/23TrwDkYnBPea6i6FPd6Wd",
-   "album_url": "https://open.spotify.com/album/5XXymqS9NunPlUbovZK8WJ",
-   "played_at": "2026-12-03T14:55:57.932Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10761,
+   "plays": 10762,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -596,7 +596,7 @@ window.LISTENING = {
   },
   {
    "name": "Saving Escape",
-   "plays": 1689,
+   "plays": 1690,
    "url": "https://open.spotify.com/artist/2VfhnjHV7e3M499VPa1w71",
    "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13"
   }
@@ -677,7 +677,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
    "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
    "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-   "plays": 1117
+   "plays": 1118
   },
   {
    "name": "Leroy",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28864,
+   "plays": 28866,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -938,7 +938,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
      "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
      "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-     "plays": 1117
+     "plays": 1118
     },
     {
      "name": "Barracuda",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33112,
+   "plays": 33113,
    "covers": [
     {
      "name": "Back In Black",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12067,
+   "plays": 12068,
    "covers": [
     {
      "name": "Material Girl",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18806,
+   "plays": 18808,
    "covers": [
     {
      "name": "ERROR",
@@ -1441,7 +1441,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
      "url": "https://open.spotify.com/track/3zgbw0cxkS1DQ36O5hGydt",
      "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-     "plays": 498
+     "plays": 499
     },
     {
      "name": "Shot In The Dark",
