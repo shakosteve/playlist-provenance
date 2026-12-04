@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-04T16:10:07Z",
- "synced": "2026-12-04T16:10:01Z",
+ "generated": "2026-12-04T16:40:09Z",
+ "synced": "2026-12-04T16:40:01Z",
  "totals": {
   "plays": 125923,
   "hours": 8562.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Bing Gordon on the Gamification of Everything",
+   "show": "Odd Lots",
+   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
+   "release_date": "2026-12-04",
+   "duration_ms": 3098410,
+   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
+   "first_seen": "2026-12-04T16:40:02Z",
+   "progress_ms": 188702,
+   "last_seen": "2026-12-04T16:40:02Z",
+   "url": "https://open.spotify.com/episode/2K70mAzL6eW1R2INDvZMg1",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
+  },
+  {
    "name": "Explosives accident at Russian nuclear centre",
    "show": "Newshour",
    "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-03T01:10:03Z",
    "url": "https://open.spotify.com/episode/6hrspih21C2au6VTykVBe1",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
-  },
-  {
-   "name": "I Am A Lineman For the Congress",
-   "show": "Getting Hammered®",
-   "show_uri": "spotify:show:53vma6orvxtnzLmO5P8yLQ",
-   "release_date": "2026-12-02",
-   "duration_ms": 3914931,
-   "image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8",
-   "first_seen": "2026-12-02T13:40:02Z",
-   "progress_ms": 3086086,
-   "last_seen": "2026-12-02T18:40:04Z",
-   "url": "https://open.spotify.com/episode/6cW9YIeFTbC1a9gsOiDXTu",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8"
   }
  ],
  "top_shows": [
