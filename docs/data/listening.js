@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-04T17:40:07Z",
- "synced": "2026-12-04T17:40:01Z",
+ "generated": "2026-12-04T18:10:08Z",
+ "synced": "2026-12-04T18:10:01Z",
  "totals": {
   "plays": 125923,
   "hours": 8562.8,
@@ -1492,19 +1492,6 @@ window.LISTENING = {
  ],
  "episodes": [
   {
-   "name": "Is Anthropic’s Halo Fading?",
-   "show": "The Powers That Be: Daily",
-   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
-   "release_date": "2026-12-04",
-   "duration_ms": 1363617,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe4280c6368a389cfbd7fa10f",
-   "first_seen": "2026-12-04T17:10:02Z",
-   "progress_ms": 1363617,
-   "last_seen": "2026-12-04T17:40:02Z",
-   "url": "https://open.spotify.com/episode/6ZenVQo2orMaSiKTA7QeuA",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
-  },
-  {
    "name": "Bing Gordon on the Gamification of Everything",
    "show": "Odd Lots",
    "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
@@ -1512,8 +1499,8 @@ window.LISTENING = {
    "duration_ms": 3098410,
    "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
    "first_seen": "2026-12-04T16:40:02Z",
-   "progress_ms": 188702,
-   "last_seen": "2026-12-04T16:40:02Z",
+   "progress_ms": 913466,
+   "last_seen": "2026-12-04T18:10:03Z",
    "url": "https://open.spotify.com/episode/2K70mAzL6eW1R2INDvZMg1",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
   },
@@ -1525,10 +1512,23 @@ window.LISTENING = {
    "duration_ms": 2550987,
    "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
    "first_seen": "2026-12-04T15:40:02Z",
-   "progress_ms": 1732592,
-   "last_seen": "2026-12-04T16:10:02Z",
+   "progress_ms": 2550987,
+   "last_seen": "2026-12-04T18:10:02Z",
    "url": "https://open.spotify.com/episode/5FGyl7PDHO5aC3RW77ahbo",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
+  },
+  {
+   "name": "Is Anthropic’s Halo Fading?",
+   "show": "The Powers That Be: Daily",
+   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
+   "release_date": "2026-12-04",
+   "duration_ms": 1363617,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe4280c6368a389cfbd7fa10f",
+   "first_seen": "2026-12-04T17:10:02Z",
+   "progress_ms": 1363617,
+   "last_seen": "2026-12-04T17:40:02Z",
+   "url": "https://open.spotify.com/episode/6ZenVQo2orMaSiKTA7QeuA",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
   },
   {
    "name": "Nvidia CEO Jensen Huang’s Testimony in the House",
