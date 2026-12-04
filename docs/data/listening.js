@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-04T23:10:08Z",
- "synced": "2026-12-04T23:10:02Z",
+ "generated": "2026-12-04T23:40:07Z",
+ "synced": "2026-12-04T23:40:01Z",
  "totals": {
   "plays": 125923,
   "hours": 8562.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "#2115 - L.A.’s DOOMSDAY STORM Is a Massive DUD | Part 1",
+   "show": "The Adam and Dr. Drew Show",
+   "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
+   "release_date": "2026-12-02",
+   "duration_ms": 3112437,
+   "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
+   "first_seen": "2026-12-04T23:40:02Z",
+   "progress_ms": 388662,
+   "last_seen": "2026-12-04T23:40:02Z",
+   "url": "https://open.spotify.com/episode/65q0oJabMelRAw60WDJTeY",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
+  },
+  {
    "name": "Kremlin accuses MI6 of 'absurd' plot to annex part of Russia",
    "show": "Ukraine: The Latest",
    "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-03T23:40:02Z",
    "url": "https://open.spotify.com/episode/2P7UZQm0q6MOEZFkUagGDw",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "Dave Landau DESTROYS Gavin Newsom & The View",
-   "show": "Adam Carolla Show",
-   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
-   "release_date": "2026-12-03",
-   "duration_ms": 6321580,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
-   "first_seen": "2026-12-03T12:40:02Z",
-   "progress_ms": 6342348,
-   "last_seen": "2026-12-03T18:40:02Z",
-   "url": "https://open.spotify.com/episode/49KBhhY2Wmm6ew2jimUmWL",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   }
  ],
  "top_shows": [
