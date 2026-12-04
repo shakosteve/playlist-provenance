@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-04T10:40:07Z",
- "synced": "2026-12-04T10:40:01Z",
+ "generated": "2026-12-04T12:10:07Z",
+ "synced": "2026-12-04T12:10:01Z",
  "totals": {
   "plays": 125909,
   "hours": 8561.8,
