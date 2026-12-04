@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-04T15:10:08Z",
- "synced": "2026-12-04T15:10:02Z",
+ "generated": "2026-12-04T15:40:09Z",
+ "synced": "2026-12-04T15:40:01Z",
  "totals": {
-  "plays": 125922,
-  "hours": 8562.7,
+  "plays": 125923,
+  "hours": 8562.8,
   "artists": 703,
   "albums": 1535,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Forty Six & 2",
+   "artist": "TOOL",
+   "album": "Ænima",
+   "year": 1996,
+   "image": "https://i.scdn.co/image/ab67616d00001e0247daa44983fa6079910ed295",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27347daa44983fa6079910ed295",
+   "url": "https://open.spotify.com/track/6AioOohg4bQZFA4jIYQQ2r",
+   "album_url": "https://open.spotify.com/album/6yWMN087PgSimbcVmHLEwG",
+   "played_at": "2026-12-04T15:19:30.737Z"
+  },
   {
    "name": "Borderline",
    "artist": "Madonna",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/28IEbk5a7twNTbUEvWslUb",
    "album_url": "https://open.spotify.com/album/2pCfqddO9tLKRz3wzSNGsZ",
    "played_at": "2026-12-03T15:54:31.488Z"
-  },
-  {
-   "name": "Señorita",
-   "artist": "Shawn Mendes, Camila Cabello",
-   "album": "Shawn Mendes (Deluxe)",
-   "year": 2019,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c820f033bd82bef4355d1563",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c820f033bd82bef4355d1563",
-   "url": "https://open.spotify.com/track/6v3KW9xbzN5yKLt9YKDYA2",
-   "album_url": "https://open.spotify.com/album/0xzScN8P3hQAz3BT3YYX5w",
-   "played_at": "2026-12-03T15:51:02.931Z"
   }
  ],
  "top_artists": [
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9809,
+   "plays": 9810,
    "covers": [
     {
      "name": "Amazing",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Explosives accident at Russian nuclear centre",
+   "show": "Newshour",
+   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
+   "release_date": "2026-12-04",
+   "duration_ms": 2550987,
+   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
+   "first_seen": "2026-12-04T15:40:02Z",
+   "progress_ms": 352156,
+   "last_seen": "2026-12-04T15:40:02Z",
+   "url": "https://open.spotify.com/episode/5FGyl7PDHO5aC3RW77ahbo",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
+  },
+  {
    "name": "Nvidia CEO Jensen Huang’s Testimony in the House",
    "show": "RealClearPolitics Podcast",
    "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-02T18:40:04Z",
    "url": "https://open.spotify.com/episode/6cW9YIeFTbC1a9gsOiDXTu",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8"
-  },
-  {
-   "name": "Adam Carolla: Hollywood’s Secret Rebels Keep Coming to Me",
-   "show": "Heretics | Andrew Gold",
-   "show_uri": "spotify:show:2NiFf7pGB4pqkvbrnS1b9X",
-   "release_date": "2026-10-26",
-   "duration_ms": 3182890,
-   "image": "https://i.scdn.co/image/ab67656300005f1f20a68d386d8c70d9bfc8df2a",
-   "first_seen": "2026-12-02T03:40:02Z",
-   "progress_ms": 2229366,
-   "last_seen": "2026-12-02T04:40:02Z",
-   "url": "https://open.spotify.com/episode/76F5Y4921kWcjEFNeRHX3D",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd8823e1f61ecdf67e483b5ce"
   }
  ],
  "top_shows": [
