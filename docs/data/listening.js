@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-04T21:40:08Z",
- "synced": "2026-12-04T21:40:02Z",
+ "generated": "2026-12-04T22:40:08Z",
+ "synced": "2026-12-04T22:40:01Z",
  "totals": {
   "plays": 125923,
   "hours": 8562.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Kremlin accuses MI6 of 'absurd' plot to annex part of Russia",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-04",
+   "duration_ms": 2014302,
+   "image": "https://i.scdn.co/image/ab67656300005f1f1c0c240984131c91a58195bc",
+   "first_seen": "2026-12-04T20:40:02Z",
+   "progress_ms": 1412664,
+   "last_seen": "2026-12-04T22:40:02Z",
+   "url": "https://open.spotify.com/episode/4BbicVVXTpbGbXoc1FQWgS",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
    "name": "Bing Gordon on the Gamification of Everything",
    "show": "Odd Lots",
    "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-04T20:40:03Z",
    "url": "https://open.spotify.com/episode/2K70mAzL6eW1R2INDvZMg1",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
-  },
-  {
-   "name": "Kremlin accuses MI6 of 'absurd' plot to annex part of Russia",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-04",
-   "duration_ms": 2014302,
-   "image": "https://i.scdn.co/image/ab67656300005f1f1c0c240984131c91a58195bc",
-   "first_seen": "2026-12-04T20:40:02Z",
-   "progress_ms": 955702,
-   "last_seen": "2026-12-04T20:40:03Z",
-   "url": "https://open.spotify.com/episode/4BbicVVXTpbGbXoc1FQWgS",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   },
   {
    "name": "Explosives accident at Russian nuclear centre",
