@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-05T21:10:08Z",
- "synced": "2026-12-05T21:10:01Z",
+ "generated": "2026-12-05T21:40:08Z",
+ "synced": "2026-12-05T21:40:01Z",
  "totals": {
   "plays": 125923,
   "hours": 8562.8,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "How Warren Buffett actually got rich",
+   "show": "Planet Money",
+   "show_uri": "spotify:show:4FYpq3lSeQMAhqNI81O0Cn",
+   "release_date": "2026-12-04",
+   "duration_ms": 1222713,
+   "image": "https://i.scdn.co/image/ab67656300005f1f77c36b64c1481e849252a456",
+   "first_seen": "2026-12-05T21:40:02Z",
+   "progress_ms": 1000320,
+   "last_seen": "2026-12-05T21:40:02Z",
+   "url": "https://open.spotify.com/episode/41jLMxfvXn2LueMhN7dG3Z",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fba50e2aeaa4c75e693ad3617"
+  },
+  {
+   "name": "The economics of podcasting and NPR+",
+   "show": "Planet Money",
+   "show_uri": "spotify:show:4FYpq3lSeQMAhqNI81O0Cn",
+   "release_date": "2026-11-27",
+   "duration_ms": 1455307,
+   "image": "https://i.scdn.co/image/ab67656300005f1f3d95c538e8a2297bfd8b9309",
+   "first_seen": "2026-12-05T21:40:02Z",
+   "progress_ms": 450120,
+   "last_seen": "2026-12-05T21:40:02Z",
+   "url": "https://open.spotify.com/episode/43KgJC7uIOg4JFFyD9JYmu",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fba50e2aeaa4c75e693ad3617"
+  },
+  {
    "name": "181. Rings of Power Plays like Community Theater Improv – Season 3, Episode 6",
    "show": "Exploring Tolkien",
    "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
@@ -1620,32 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-05T01:10:04Z",
    "url": "https://open.spotify.com/episode/0E1D53obRi9U5sy5lP96fT",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "Jensen Huang’s Rough Week in Washington",
-   "show": "The Journal.",
-   "show_uri": "spotify:show:0KxdEdeY2Wb3zr28dMlQva",
-   "release_date": "2026-12-04",
-   "duration_ms": 1166053,
-   "image": "https://i.scdn.co/image/ab67656300005f1f5eef8ddc600b0211c73cfc0b",
-   "first_seen": "2026-12-05T01:10:03Z",
-   "progress_ms": 1138370,
-   "last_seen": "2026-12-05T01:10:03Z",
-   "url": "https://open.spotify.com/episode/4rZxZ0JuB12B74Kxy2c6d6",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409"
-  },
-  {
-   "name": "Kremlin accuses MI6 of 'absurd' plot to annex part of Russia",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-04",
-   "duration_ms": 2014302,
-   "image": "https://i.scdn.co/image/ab67656300005f1f1c0c240984131c91a58195bc",
-   "first_seen": "2026-12-04T20:40:02Z",
-   "progress_ms": 2100412,
-   "last_seen": "2026-12-04T23:10:02Z",
-   "url": "https://open.spotify.com/episode/4BbicVVXTpbGbXoc1FQWgS",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   }
  ],
  "top_shows": [
