@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-05T12:40:08Z",
- "synced": "2026-12-05T12:40:02Z",
+ "generated": "2026-12-05T13:40:08Z",
+ "synced": "2026-12-05T13:40:01Z",
  "totals": {
   "plays": 125923,
   "hours": 8562.8,
@@ -1492,19 +1492,6 @@ window.LISTENING = {
  ],
  "episodes": [
   {
-   "name": "The Fallout of the Jensen Huang Testimony in Congress",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-12-04",
-   "duration_ms": 3103974,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
-   "first_seen": "2026-12-05T12:40:02Z",
-   "progress_ms": 489280,
-   "last_seen": "2026-12-05T12:40:02Z",
-   "url": "https://open.spotify.com/episode/2CkvqCqYnMytQ30I4m9xL4",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
-  },
-  {
    "name": "Nvidea CEO Jensen Huang Testifies Before the Senate Banking Committee",
    "show": "RealClearPolitics Podcast",
    "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
@@ -1512,10 +1499,36 @@ window.LISTENING = {
    "duration_ms": 3132656,
    "image": "https://i.scdn.co/image/ab67656300005f1fa557aa92753638f5465324cd",
    "first_seen": "2026-12-05T04:10:02Z",
-   "progress_ms": 1602302,
-   "last_seen": "2026-12-05T12:10:02Z",
+   "progress_ms": 3218077,
+   "last_seen": "2026-12-05T13:40:02Z",
    "url": "https://open.spotify.com/episode/27ZcUxo42pPhAKU4lrS7l8",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
+  },
+  {
+   "name": "The Fallout of the Jensen Huang Testimony in Congress",
+   "show": "RealClearPolitics Podcast",
+   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
+   "release_date": "2026-12-04",
+   "duration_ms": 3103974,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
+   "first_seen": "2026-12-05T12:40:02Z",
+   "progress_ms": 1320320,
+   "last_seen": "2026-12-05T13:40:02Z",
+   "url": "https://open.spotify.com/episode/2CkvqCqYnMytQ30I4m9xL4",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
+  },
+  {
+   "name": "Iran Expert: America Has Failed To Strangle Iran - And Now It’s No Longer In Control",
+   "show": "Decoding Geopolitics Podcast with Dominik Presl",
+   "show_uri": "spotify:show:4280ZedhnCYLFurjyzjmco",
+   "release_date": "2026-12-05",
+   "duration_ms": 2163797,
+   "image": "https://i.scdn.co/image/ab67656300005f1fc480f1491a9c13986dd413d4",
+   "first_seen": "2026-12-05T13:40:02Z",
+   "progress_ms": 610660,
+   "last_seen": "2026-12-05T13:40:02Z",
+   "url": "https://open.spotify.com/episode/1CyM3d4m9SMEdwNq5zGTHd",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fab3cb125200d6c73efdfc670"
   },
   {
    "name": "#2115 - Adam Doubles Down on a Controversial Take | Part 2",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-04T15:10:02Z",
    "url": "https://open.spotify.com/episode/6YMeSx1zX2t0wgpbXFVMmR",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
-  },
-  {
-   "name": "Nvidia’s Jensen Huang Testifies on AI Chips, China, and His Affair With Alice Huang",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-03",
-   "duration_ms": 1330050,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2026-12-04T13:10:02Z",
-   "progress_ms": 1330050,
-   "last_seen": "2026-12-04T14:40:02Z",
-   "url": "https://open.spotify.com/episode/0mdDU10gHpUxxV2vhuLuru",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   }
  ],
  "top_shows": [
