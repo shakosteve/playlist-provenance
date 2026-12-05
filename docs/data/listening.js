@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-05T16:10:08Z",
- "synced": "2026-12-05T16:10:01Z",
+ "generated": "2026-12-05T16:40:09Z",
+ "synced": "2026-12-05T16:40:02Z",
  "totals": {
   "plays": 125923,
   "hours": 8562.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Kremlin accuses UK and France of wanting to prolong Ukraine war",
+   "show": "Newshour",
+   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
+   "release_date": "2026-12-04",
+   "duration_ms": 2519405,
+   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
+   "first_seen": "2026-12-05T16:10:02Z",
+   "progress_ms": 1805912,
+   "last_seen": "2026-12-05T16:40:02Z",
+   "url": "https://open.spotify.com/episode/0qsPhXNdAGdTnM5GeQjufp",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
+  },
+  {
    "name": "The Fallout of the Jensen Huang Testimony in Congress",
    "show": "RealClearPolitics Podcast",
    "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-04T20:40:03Z",
    "url": "https://open.spotify.com/episode/2K70mAzL6eW1R2INDvZMg1",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
-  },
-  {
-   "name": "Explosives accident at Russian nuclear centre",
-   "show": "Newshour",
-   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
-   "release_date": "2026-12-04",
-   "duration_ms": 2550987,
-   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
-   "first_seen": "2026-12-04T15:40:02Z",
-   "progress_ms": 2550987,
-   "last_seen": "2026-12-04T18:10:02Z",
-   "url": "https://open.spotify.com/episode/5FGyl7PDHO5aC3RW77ahbo",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
   }
  ],
  "top_shows": [
