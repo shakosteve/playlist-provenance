@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-05T16:40:09Z",
- "synced": "2026-12-05T16:40:02Z",
+ "generated": "2026-12-05T17:10:06Z",
+ "synced": "2026-12-05T17:10:01Z",
  "totals": {
   "plays": 125923,
   "hours": 8562.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "The Fincher Debate and How Much AI Is Already Being Used in Hollywood",
+   "show": "The Town with Matthew Belloni",
+   "show_uri": "spotify:show:4uXizLZjslhw7nyDPocta2",
+   "release_date": "2026-12-04",
+   "duration_ms": 2151957,
+   "image": "https://i.scdn.co/image/ab67656300005f1fdfdc9eb48abbe127e26017da",
+   "first_seen": "2026-12-05T15:40:02Z",
+   "progress_ms": 2151957,
+   "last_seen": "2026-12-05T17:10:02Z",
+   "url": "https://open.spotify.com/episode/3HUMmAubbW9u09j1l6wr57",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fdd3837a132fb0b313263e65e"
+  },
+  {
    "name": "Kremlin accuses UK and France of wanting to prolong Ukraine war",
    "show": "Newshour",
    "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
@@ -1542,19 +1555,6 @@ window.LISTENING = {
    "last_seen": "2026-12-05T15:40:03Z",
    "url": "https://open.spotify.com/episode/1CyM3d4m9SMEdwNq5zGTHd",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fab3cb125200d6c73efdfc670"
-  },
-  {
-   "name": "The Fincher Debate and How Much AI Is Already Being Used in Hollywood",
-   "show": "The Town with Matthew Belloni",
-   "show_uri": "spotify:show:4uXizLZjslhw7nyDPocta2",
-   "release_date": "2026-12-04",
-   "duration_ms": 2151957,
-   "image": "https://i.scdn.co/image/ab67656300005f1fdfdc9eb48abbe127e26017da",
-   "first_seen": "2026-12-05T15:40:02Z",
-   "progress_ms": 1142463,
-   "last_seen": "2026-12-05T15:40:02Z",
-   "url": "https://open.spotify.com/episode/3HUMmAubbW9u09j1l6wr57",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fdd3837a132fb0b313263e65e"
   },
   {
    "name": "Nvidea CEO Jensen Huang Testifies Before the Senate Banking Committee",
