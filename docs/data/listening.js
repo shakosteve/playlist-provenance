@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-05T17:40:07Z",
- "synced": "2026-12-05T17:40:02Z",
+ "generated": "2026-12-05T19:10:07Z",
+ "synced": "2026-12-05T19:10:01Z",
  "totals": {
   "plays": 125923,
   "hours": 8562.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Kremlin accuses UK and France of wanting to prolong Ukraine war",
+   "show": "Newshour",
+   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
+   "release_date": "2026-12-04",
+   "duration_ms": 2519405,
+   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
+   "first_seen": "2026-12-05T16:10:02Z",
+   "progress_ms": 2375840,
+   "last_seen": "2026-12-05T19:10:02Z",
+   "url": "https://open.spotify.com/episode/0qsPhXNdAGdTnM5GeQjufp",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
+  },
+  {
    "name": "181. Rings of Power Plays like Community Theater Improv – Season 3, Episode 6",
    "show": "Exploring Tolkien",
    "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
@@ -1516,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-12-05T17:10:02Z",
    "url": "https://open.spotify.com/episode/3HUMmAubbW9u09j1l6wr57",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fdd3837a132fb0b313263e65e"
-  },
-  {
-   "name": "Kremlin accuses UK and France of wanting to prolong Ukraine war",
-   "show": "Newshour",
-   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
-   "release_date": "2026-12-04",
-   "duration_ms": 2519405,
-   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
-   "first_seen": "2026-12-05T16:10:02Z",
-   "progress_ms": 1805912,
-   "last_seen": "2026-12-05T16:40:02Z",
-   "url": "https://open.spotify.com/episode/0qsPhXNdAGdTnM5GeQjufp",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
   },
   {
    "name": "The Fallout of the Jensen Huang Testimony in Congress",
