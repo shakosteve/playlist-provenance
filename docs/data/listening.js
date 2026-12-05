@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-05T19:10:07Z",
- "synced": "2026-12-05T19:10:01Z",
+ "generated": "2026-12-05T20:10:07Z",
+ "synced": "2026-12-05T20:10:01Z",
  "totals": {
   "plays": 125923,
   "hours": 8562.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "181. Rings of Power Plays like Community Theater Improv – Season 3, Episode 6",
+   "show": "Exploring Tolkien",
+   "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
+   "release_date": "2026-12-04",
+   "duration_ms": 2849524,
+   "image": "https://i.scdn.co/image/ab67656300005f1febd9a8c05db24dea75041f11",
+   "first_seen": "2026-12-05T17:40:02Z",
+   "progress_ms": 976240,
+   "last_seen": "2026-12-05T20:10:02Z",
+   "url": "https://open.spotify.com/episode/77aqiznMBfWRhTEGjuLHUw",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
+  },
+  {
    "name": "Kremlin accuses UK and France of wanting to prolong Ukraine war",
    "show": "Newshour",
    "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-05T19:10:02Z",
    "url": "https://open.spotify.com/episode/0qsPhXNdAGdTnM5GeQjufp",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
-  },
-  {
-   "name": "181. Rings of Power Plays like Community Theater Improv – Season 3, Episode 6",
-   "show": "Exploring Tolkien",
-   "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
-   "release_date": "2026-12-04",
-   "duration_ms": 2849524,
-   "image": "https://i.scdn.co/image/ab67656300005f1febd9a8c05db24dea75041f11",
-   "first_seen": "2026-12-05T17:40:02Z",
-   "progress_ms": 89293,
-   "last_seen": "2026-12-05T17:40:02Z",
-   "url": "https://open.spotify.com/episode/77aqiznMBfWRhTEGjuLHUw",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
   },
   {
    "name": "The Fincher Debate and How Much AI Is Already Being Used in Hollywood",
