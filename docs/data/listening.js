@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-05T03:10:08Z",
- "synced": "2026-12-05T03:10:01Z",
+ "generated": "2026-12-05T04:10:08Z",
+ "synced": "2026-12-05T04:10:02Z",
  "totals": {
   "plays": 125923,
   "hours": 8562.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Nvidea CEO Jensen Huang Testifies Before the Senate Banking Committee",
+   "show": "RealClearPolitics Podcast",
+   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
+   "release_date": "2026-12-03",
+   "duration_ms": 3132656,
+   "image": "https://i.scdn.co/image/ab67656300005f1fa557aa92753638f5465324cd",
+   "first_seen": "2026-12-05T04:10:02Z",
+   "progress_ms": 683810,
+   "last_seen": "2026-12-05T04:10:02Z",
+   "url": "https://open.spotify.com/episode/27ZcUxo42pPhAKU4lrS7l8",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
+  },
+  {
    "name": "#2115 - L.A.’s DOOMSDAY STORM Is a Massive DUD | Part 1",
    "show": "The Adam and Dr. Drew Show",
    "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
@@ -1632,19 +1645,6 @@ window.LISTENING = {
    "progress_ms": 3312298,
    "last_seen": "2026-12-04T13:10:02Z",
    "url": "https://open.spotify.com/episode/1CmxI2xQScIURKLwgnflXm",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd8823e1f61ecdf67e483b5ce"
-  },
-  {
-   "name": "If You Knew Why They Really Want You To Stockpile... | Energy Insider Richard Lyon",
-   "show": "heretics. | andrew gold",
-   "show_uri": "spotify:show:2NiFf7pGB4pqkvbrnS1b9X",
-   "release_date": "2026-11-26",
-   "duration_ms": 3043840,
-   "image": "https://i.scdn.co/image/ab67656300005f1f20a68d386d8c70d9bfc8df2a",
-   "first_seen": "2026-12-04T13:10:02Z",
-   "progress_ms": 91680,
-   "last_seen": "2026-12-04T13:10:02Z",
-   "url": "https://open.spotify.com/episode/4Jlhwjbfa8IxFKNb7PAT4X",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd8823e1f61ecdf67e483b5ce"
   }
  ],
