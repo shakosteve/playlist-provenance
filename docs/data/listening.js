@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-05T21:40:08Z",
- "synced": "2026-12-05T21:40:01Z",
+ "generated": "2026-12-05T22:40:07Z",
+ "synced": "2026-12-05T22:40:01Z",
  "totals": {
   "plays": 125923,
   "hours": 8562.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "181. Rings of Power Plays like Community Theater Improv – Season 3, Episode 6",
+   "show": "Exploring Tolkien",
+   "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
+   "release_date": "2026-12-04",
+   "duration_ms": 2849524,
+   "image": "https://i.scdn.co/image/ab67656300005f1febd9a8c05db24dea75041f11",
+   "first_seen": "2026-12-05T17:40:02Z",
+   "progress_ms": 2849524,
+   "last_seen": "2026-12-05T22:40:02Z",
+   "url": "https://open.spotify.com/episode/77aqiznMBfWRhTEGjuLHUw",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
+  },
+  {
    "name": "How Warren Buffett actually got rich",
    "show": "Planet Money",
    "show_uri": "spotify:show:4FYpq3lSeQMAhqNI81O0Cn",
@@ -1516,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-12-05T21:40:02Z",
    "url": "https://open.spotify.com/episode/43KgJC7uIOg4JFFyD9JYmu",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fba50e2aeaa4c75e693ad3617"
-  },
-  {
-   "name": "181. Rings of Power Plays like Community Theater Improv – Season 3, Episode 6",
-   "show": "Exploring Tolkien",
-   "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
-   "release_date": "2026-12-04",
-   "duration_ms": 2849524,
-   "image": "https://i.scdn.co/image/ab67656300005f1febd9a8c05db24dea75041f11",
-   "first_seen": "2026-12-05T17:40:02Z",
-   "progress_ms": 2762408,
-   "last_seen": "2026-12-05T21:10:02Z",
-   "url": "https://open.spotify.com/episode/77aqiznMBfWRhTEGjuLHUw",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
   },
   {
    "name": "Kremlin accuses UK and France of wanting to prolong Ukraine war",
