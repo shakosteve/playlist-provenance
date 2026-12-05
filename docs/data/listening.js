@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-05T15:40:07Z",
- "synced": "2026-12-05T15:40:01Z",
+ "generated": "2026-12-05T16:10:08Z",
+ "synced": "2026-12-05T16:10:01Z",
  "totals": {
   "plays": 125923,
   "hours": 8562.8,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "The Fallout of the Jensen Huang Testimony in Congress",
+   "show": "RealClearPolitics Podcast",
+   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
+   "release_date": "2026-12-04",
+   "duration_ms": 3103974,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
+   "first_seen": "2026-12-05T12:40:02Z",
+   "progress_ms": 1339543,
+   "last_seen": "2026-12-05T16:10:02Z",
+   "url": "https://open.spotify.com/episode/2CkvqCqYnMytQ30I4m9xL4",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
+  },
+  {
+   "name": "How Should Washington Regulate Frontier A.I.?",
+   "show": "The Powers That Be: Daily",
+   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
+   "release_date": "2026-12-05",
+   "duration_ms": 1568574,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe4280c6368a389cfbd7fa10f",
+   "first_seen": "2026-12-05T14:10:02Z",
+   "progress_ms": 1568574,
+   "last_seen": "2026-12-05T16:10:02Z",
+   "url": "https://open.spotify.com/episode/3X3Hj5zZHLz9Y9lrLFGezA",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
+  },
+  {
    "name": "Iran Expert: America Has Failed To Strangle Iran - And Now It’s No Longer In Control",
    "show": "Decoding Geopolitics Podcast with Dominik Presl",
    "show_uri": "spotify:show:4280ZedhnCYLFurjyzjmco",
@@ -1518,19 +1544,6 @@ window.LISTENING = {
    "show_image": "https://i.scdn.co/image/ab67656300005f1fdd3837a132fb0b313263e65e"
   },
   {
-   "name": "How Should Washington Regulate Frontier A.I.?",
-   "show": "The Powers That Be: Daily",
-   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
-   "release_date": "2026-12-05",
-   "duration_ms": 1568574,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe4280c6368a389cfbd7fa10f",
-   "first_seen": "2026-12-05T14:10:02Z",
-   "progress_ms": 1364421,
-   "last_seen": "2026-12-05T15:10:02Z",
-   "url": "https://open.spotify.com/episode/3X3Hj5zZHLz9Y9lrLFGezA",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
-  },
-  {
    "name": "Nvidea CEO Jensen Huang Testifies Before the Senate Banking Committee",
    "show": "RealClearPolitics Podcast",
    "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
@@ -1541,19 +1554,6 @@ window.LISTENING = {
    "progress_ms": 3218077,
    "last_seen": "2026-12-05T13:40:02Z",
    "url": "https://open.spotify.com/episode/27ZcUxo42pPhAKU4lrS7l8",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
-  },
-  {
-   "name": "The Fallout of the Jensen Huang Testimony in Congress",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-12-04",
-   "duration_ms": 3103974,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
-   "first_seen": "2026-12-05T12:40:02Z",
-   "progress_ms": 1320320,
-   "last_seen": "2026-12-05T13:40:02Z",
-   "url": "https://open.spotify.com/episode/2CkvqCqYnMytQ30I4m9xL4",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
   },
   {
