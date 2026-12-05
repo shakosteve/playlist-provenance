@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-05T04:10:08Z",
- "synced": "2026-12-05T04:10:02Z",
+ "generated": "2026-12-05T05:40:07Z",
+ "synced": "2026-12-05T05:40:02Z",
  "totals": {
   "plays": 125923,
   "hours": 8562.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "#2115 - Adam Doubles Down on a Controversial Take | Part 2",
+   "show": "The Adam and Dr. Drew Show",
+   "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
+   "release_date": "2026-12-04",
+   "duration_ms": 2996271,
+   "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
+   "first_seen": "2026-12-05T01:10:02Z",
+   "progress_ms": 3113640,
+   "last_seen": "2026-12-05T05:40:03Z",
+   "url": "https://open.spotify.com/episode/2bBFqslAZwmDWhHqu9Sdqy",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
+  },
+  {
    "name": "Nvidea CEO Jensen Huang Testifies Before the Senate Banking Committee",
    "show": "RealClearPolitics Podcast",
    "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
@@ -1515,19 +1528,6 @@ window.LISTENING = {
    "progress_ms": 3287480,
    "last_seen": "2026-12-05T03:10:03Z",
    "url": "https://open.spotify.com/episode/65q0oJabMelRAw60WDJTeY",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
-  },
-  {
-   "name": "#2115 - Adam Doubles Down on a Controversial Take | Part 2",
-   "show": "The Adam and Dr. Drew Show",
-   "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
-   "release_date": "2026-12-04",
-   "duration_ms": 2996271,
-   "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
-   "first_seen": "2026-12-05T01:10:02Z",
-   "progress_ms": 3051624,
-   "last_seen": "2026-12-05T03:10:03Z",
-   "url": "https://open.spotify.com/episode/2bBFqslAZwmDWhHqu9Sdqy",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
   },
   {
