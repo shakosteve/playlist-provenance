@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-05T22:40:07Z",
- "synced": "2026-12-05T22:40:01Z",
+ "generated": "2026-12-05T23:10:45Z",
+ "synced": "2026-12-05T23:10:02Z",
  "totals": {
-  "plays": 125923,
-  "hours": 8562.8,
-  "artists": 703,
-  "albums": 1535,
+  "plays": 125925,
+  "hours": 8562.9,
+  "artists": 705,
+  "albums": 1537,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Sesame Street (\"Can You Tell Me How to Get To Sesame Street\")",
+   "artist": "TV Tunesters",
+   "album": "Tv's Greatest Themes: 70's (Deluxe Edition)",
+   "year": 2013,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ef854f2371d80dcd6357e70f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ef854f2371d80dcd6357e70f",
+   "url": "https://open.spotify.com/track/6sPPQ0snEdrB3aTmYmsakS",
+   "album_url": "https://open.spotify.com/album/5QbzjKkT35WrEe8BkI0Ah8",
+   "played_at": "2026-12-05T22:46:09.562Z"
+  },
+  {
+   "name": "Laverne & Shirley - Theme from the TV Series",
+   "artist": "Katie Campbell, Dominik Hauser",
+   "album": "Laverne and Shirley - Theme from the TV Series (Charles Fox, Norman Gimbel)",
+   "year": 2012,
+   "image": "https://i.scdn.co/image/ab67616d00001e0230dc1028477eea8f7aea7e78",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27330dc1028477eea8f7aea7e78",
+   "url": "https://open.spotify.com/track/2wKtsk6eXoTwa5SxqPZRcr",
+   "album_url": "https://open.spotify.com/album/6l2z1XzJdLSa85wJgt9h9F",
+   "played_at": "2026-12-05T22:43:06.455Z"
+  },
   {
    "name": "Forty Six & 2",
    "artist": "TOOL",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1U7WBCkBxc7bGeP6v5juEq",
    "album_url": "https://open.spotify.com/album/6eh82ojicL8RSJF7GkYTh7",
    "played_at": "2026-12-03T19:06:49.315Z"
-  },
-  {
-   "name": "Little Deuce Coupe - Remastered 2001",
-   "artist": "The Beach Boys",
-   "album": "Surfer Girl (Remastered)",
-   "year": 1963,
-   "image": "https://i.scdn.co/image/ab67616d00001e023149dcf7671f99b4b52f8b91",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733149dcf7671f99b4b52f8b91",
-   "url": "https://open.spotify.com/track/75WMOzv7195ziyx0qEw1yE",
-   "album_url": "https://open.spotify.com/album/1AhsZr98dNCfhO1XC4Ht7C",
-   "played_at": "2026-12-03T15:56:12.967Z"
-  },
-  {
-   "name": "Paralyzer",
-   "artist": "Finger Eleven",
-   "album": "Them Vs. You Vs. Me (Deluxe Edition)",
-   "year": 2007,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e9c3c16b480e1c5a84d7b188",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e9c3c16b480e1c5a84d7b188",
-   "url": "https://open.spotify.com/track/28IEbk5a7twNTbUEvWslUb",
-   "album_url": "https://open.spotify.com/album/2pCfqddO9tLKRz3wzSNGsZ",
-   "played_at": "2026-12-03T15:54:31.488Z"
   }
  ],
  "top_artists": [
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15868,
+   "plays": 15870,
    "covers": [
     {
      "name": "XXI Century Blood",
