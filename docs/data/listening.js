@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-05T00:40:07Z",
- "synced": "2026-12-05T00:40:01Z",
+ "generated": "2026-12-05T01:10:08Z",
+ "synced": "2026-12-05T01:10:01Z",
  "totals": {
   "plays": 125923,
   "hours": 8562.8,
@@ -1492,6 +1492,45 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Happy Hour: How Josh Cellars Went Viral & Conquered Wine",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2026-12-04",
+   "duration_ms": 1116949,
+   "image": "https://i.scdn.co/image/ab67656300005f1f812bc8b5e006336f6b3175b4",
+   "first_seen": "2026-12-04T23:10:02Z",
+   "progress_ms": 1116949,
+   "last_seen": "2026-12-05T01:10:04Z",
+   "url": "https://open.spotify.com/episode/0E1D53obRi9U5sy5lP96fT",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
+  {
+   "name": "Jensen Huang’s Rough Week in Washington",
+   "show": "The Journal.",
+   "show_uri": "spotify:show:0KxdEdeY2Wb3zr28dMlQva",
+   "release_date": "2026-12-04",
+   "duration_ms": 1166053,
+   "image": "https://i.scdn.co/image/ab67656300005f1f5eef8ddc600b0211c73cfc0b",
+   "first_seen": "2026-12-05T01:10:03Z",
+   "progress_ms": 1138370,
+   "last_seen": "2026-12-05T01:10:03Z",
+   "url": "https://open.spotify.com/episode/4rZxZ0JuB12B74Kxy2c6d6",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409"
+  },
+  {
+   "name": "#2115 - Adam Doubles Down on a Controversial Take | Part 2",
+   "show": "The Adam and Dr. Drew Show",
+   "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
+   "release_date": "2026-12-04",
+   "duration_ms": 2996271,
+   "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
+   "first_seen": "2026-12-05T01:10:02Z",
+   "progress_ms": 1101376,
+   "last_seen": "2026-12-05T01:10:02Z",
+   "url": "https://open.spotify.com/episode/2bBFqslAZwmDWhHqu9Sdqy",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
+  },
+  {
    "name": "#2115 - L.A.’s DOOMSDAY STORM Is a Massive DUD | Part 1",
    "show": "The Adam and Dr. Drew Show",
    "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
@@ -1516,19 +1555,6 @@ window.LISTENING = {
    "last_seen": "2026-12-04T23:10:02Z",
    "url": "https://open.spotify.com/episode/4BbicVVXTpbGbXoc1FQWgS",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "Happy Hour: How Josh Cellars Went Viral & Conquered Wine",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-12-04",
-   "duration_ms": 1116949,
-   "image": "https://i.scdn.co/image/ab67656300005f1f812bc8b5e006336f6b3175b4",
-   "first_seen": "2026-12-04T23:10:02Z",
-   "progress_ms": 957239,
-   "last_seen": "2026-12-04T23:10:02Z",
-   "url": "https://open.spotify.com/episode/0E1D53obRi9U5sy5lP96fT",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
   },
   {
    "name": "Bing Gordon on the Gamification of Everything",
@@ -1620,32 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-04T13:10:02Z",
    "url": "https://open.spotify.com/episode/4Jlhwjbfa8IxFKNb7PAT4X",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd8823e1f61ecdf67e483b5ce"
-  },
-  {
-   "name": "Surviving NYC at Christmas: Subway Safety & Tourist Rules",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-12-03",
-   "duration_ms": 603178,
-   "image": "https://i.scdn.co/image/ab67656300005f1f1a1dfad2b5dc536bf24497cc",
-   "first_seen": "2026-12-04T00:10:03Z",
-   "progress_ms": 603178,
-   "last_seen": "2026-12-04T00:10:03Z",
-   "url": "https://open.spotify.com/episode/5bgZfbSr7rSW8xfFTQyRVe",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "An Outburst of Common Sense in Congress / Everything Jensen Huang Doesn’t Know",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-02",
-   "duration_ms": 1800045,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2026-12-03T18:40:02Z",
-   "progress_ms": 1800045,
-   "last_seen": "2026-12-03T23:40:02Z",
-   "url": "https://open.spotify.com/episode/2P7UZQm0q6MOEZFkUagGDw",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   }
  ],
  "top_shows": [
