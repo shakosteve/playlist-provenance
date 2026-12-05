@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-05T15:10:08Z",
- "synced": "2026-12-05T15:10:01Z",
+ "generated": "2026-12-05T15:40:07Z",
+ "synced": "2026-12-05T15:40:01Z",
  "totals": {
   "plays": 125923,
   "hours": 8562.8,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Iran Expert: America Has Failed To Strangle Iran - And Now It’s No Longer In Control",
+   "show": "Decoding Geopolitics Podcast with Dominik Presl",
+   "show_uri": "spotify:show:4280ZedhnCYLFurjyzjmco",
+   "release_date": "2026-12-05",
+   "duration_ms": 2163797,
+   "image": "https://i.scdn.co/image/ab67656300005f1fc480f1491a9c13986dd413d4",
+   "first_seen": "2026-12-05T13:40:02Z",
+   "progress_ms": 2109942,
+   "last_seen": "2026-12-05T15:40:03Z",
+   "url": "https://open.spotify.com/episode/1CyM3d4m9SMEdwNq5zGTHd",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fab3cb125200d6c73efdfc670"
+  },
+  {
+   "name": "The Fincher Debate and How Much AI Is Already Being Used in Hollywood",
+   "show": "The Town with Matthew Belloni",
+   "show_uri": "spotify:show:4uXizLZjslhw7nyDPocta2",
+   "release_date": "2026-12-04",
+   "duration_ms": 2151957,
+   "image": "https://i.scdn.co/image/ab67656300005f1fdfdc9eb48abbe127e26017da",
+   "first_seen": "2026-12-05T15:40:02Z",
+   "progress_ms": 1142463,
+   "last_seen": "2026-12-05T15:40:02Z",
+   "url": "https://open.spotify.com/episode/3HUMmAubbW9u09j1l6wr57",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fdd3837a132fb0b313263e65e"
+  },
+  {
    "name": "How Should Washington Regulate Frontier A.I.?",
    "show": "The Powers That Be: Daily",
    "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
@@ -1529,19 +1555,6 @@ window.LISTENING = {
    "last_seen": "2026-12-05T13:40:02Z",
    "url": "https://open.spotify.com/episode/2CkvqCqYnMytQ30I4m9xL4",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
-  },
-  {
-   "name": "Iran Expert: America Has Failed To Strangle Iran - And Now It’s No Longer In Control",
-   "show": "Decoding Geopolitics Podcast with Dominik Presl",
-   "show_uri": "spotify:show:4280ZedhnCYLFurjyzjmco",
-   "release_date": "2026-12-05",
-   "duration_ms": 2163797,
-   "image": "https://i.scdn.co/image/ab67656300005f1fc480f1491a9c13986dd413d4",
-   "first_seen": "2026-12-05T13:40:02Z",
-   "progress_ms": 610660,
-   "last_seen": "2026-12-05T13:40:02Z",
-   "url": "https://open.spotify.com/episode/1CyM3d4m9SMEdwNq5zGTHd",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fab3cb125200d6c73efdfc670"
   },
   {
    "name": "#2115 - Adam Doubles Down on a Controversial Take | Part 2",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-04T18:10:02Z",
    "url": "https://open.spotify.com/episode/5FGyl7PDHO5aC3RW77ahbo",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
-  },
-  {
-   "name": "Is Anthropic’s Halo Fading?",
-   "show": "The Powers That Be: Daily",
-   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
-   "release_date": "2026-12-04",
-   "duration_ms": 1363617,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe4280c6368a389cfbd7fa10f",
-   "first_seen": "2026-12-04T17:10:02Z",
-   "progress_ms": 1363617,
-   "last_seen": "2026-12-04T17:40:02Z",
-   "url": "https://open.spotify.com/episode/6ZenVQo2orMaSiKTA7QeuA",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
   }
  ],
  "top_shows": [
