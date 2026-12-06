@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-06T03:10:53Z",
- "synced": "2026-12-06T03:10:02Z",
+ "generated": "2026-12-06T04:11:41Z",
+ "synced": "2026-12-06T04:10:02Z",
  "totals": {
   "plays": 125926,
   "hours": 8562.9,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Why Is the AR-15 America’s Favorite Rifle, and Can States Regulate Them ‘Up the Wazoo’?",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-04",
+   "duration_ms": 1984026,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2026-12-06T01:40:02Z",
+   "progress_ms": 2029551,
+   "last_seen": "2026-12-06T04:10:02Z",
+   "url": "https://open.spotify.com/episode/4yvNdKIB575HS98b4C34OP",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
    "name": "Could the Ukraine War Be About to Spill into Europe? ",
    "show": "Amanpour",
    "show_uri": "spotify:show:3sLR8M7JchYmhWuf8QtlyO",
@@ -1516,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-12-06T02:10:02Z",
    "url": "https://open.spotify.com/episode/6vvQUT3sv3CVdEOJhO7FPa",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f308e84512e1a6b36da9d49a7"
-  },
-  {
-   "name": "Why Is the AR-15 America’s Favorite Rifle, and Can States Regulate Them ‘Up the Wazoo’?",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-04",
-   "duration_ms": 1984026,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2026-12-06T01:40:02Z",
-   "progress_ms": 885729,
-   "last_seen": "2026-12-06T01:40:02Z",
-   "url": "https://open.spotify.com/episode/4yvNdKIB575HS98b4C34OP",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   },
   {
    "name": "181. Rings of Power Plays like Community Theater Improv – Season 3, Episode 6",
