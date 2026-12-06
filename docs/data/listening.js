@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-06T17:40:08Z",
- "synced": "2026-12-06T17:40:01Z",
+ "generated": "2026-12-06T18:10:07Z",
+ "synced": "2026-12-06T18:10:01Z",
  "totals": {
   "plays": 125929,
   "hours": 8563.2,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "An Update on Sophie's Free Agency",
+   "show": "No Hesitation with Sophie Cunningham & Drew Hanlen",
+   "show_uri": "spotify:show:0wBDPmxsp4ivXog31cGmTX",
+   "release_date": "2026-12-03",
+   "duration_ms": 2731885,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe7347614007aaeab776b33e2",
+   "first_seen": "2026-12-06T15:40:02Z",
+   "progress_ms": 2731885,
+   "last_seen": "2026-12-06T18:10:02Z",
+   "url": "https://open.spotify.com/episode/0JN7xOjzxaf5vJmuAd2PSf",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1ff71d281479683178fec972fc"
+  },
+  {
    "name": "040 - Dwarves of Our Lives",
    "show": "The Rings of Power Wrap-up",
    "show_uri": "spotify:show:6D6NcEveliOPgaimYYzJbI",
@@ -1516,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-12-06T16:10:02Z",
    "url": "https://open.spotify.com/episode/3j3WlU16eXbSnKBuK4lre7",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c"
-  },
-  {
-   "name": "An Update on Sophie's Free Agency",
-   "show": "No Hesitation with Sophie Cunningham & Drew Hanlen",
-   "show_uri": "spotify:show:0wBDPmxsp4ivXog31cGmTX",
-   "release_date": "2026-12-03",
-   "duration_ms": 2731885,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe7347614007aaeab776b33e2",
-   "first_seen": "2026-12-06T15:40:02Z",
-   "progress_ms": 2094153,
-   "last_seen": "2026-12-06T16:10:02Z",
-   "url": "https://open.spotify.com/episode/0JN7xOjzxaf5vJmuAd2PSf",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1ff71d281479683178fec972fc"
   },
   {
    "name": "Why Is the AR-15 America’s Favorite Rifle, and Can States Regulate Them ‘Up the Wazoo’?",
