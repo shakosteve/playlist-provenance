@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-06T21:10:07Z",
- "synced": "2026-12-06T21:10:01Z",
+ "generated": "2026-12-06T21:40:07Z",
+ "synced": "2026-12-06T21:40:01Z",
  "totals": {
-  "plays": 125942,
-  "hours": 8564.0,
+  "plays": 125943,
+  "hours": 8564.1,
   "artists": 706,
   "albums": 1538,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Smooth (feat. Rob Thomas)",
+   "artist": "Santana, Rob Thomas",
+   "album": "Supernatural (Remastered)",
+   "year": 1999,
+   "image": "https://i.scdn.co/image/ab67616d00001e0247eb3ea5a92904c19e102e54",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27347eb3ea5a92904c19e102e54",
+   "url": "https://open.spotify.com/track/0n2SEXB2qoRQg171q7XqeW",
+   "album_url": "https://open.spotify.com/album/10aiDpdFGyfCFEcqpx6XTq",
+   "played_at": "2026-12-06T21:12:34.262Z"
+  },
   {
    "name": "Since I've Been Loving You - (Live at MSG 1973) [Remaster]",
    "artist": "Led Zeppelin",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0bRNszTbTFLNlunAeh7eom",
    "album_url": "https://open.spotify.com/album/4KW6YVbF8E3kexYcl0k4IK",
    "played_at": "2026-12-03T22:14:35.672Z"
-  },
-  {
-   "name": "Feels So Good",
-   "artist": "Chuck Mangione",
-   "album": "Feels So Good",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e2c1f7c1ee0ee027f41178fd",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e2c1f7c1ee0ee027f41178fd",
-   "url": "https://open.spotify.com/track/2M7EflZCPCqqRLB9hy5MDy",
-   "album_url": "https://open.spotify.com/album/5w0p1F0Q1wBqsX2UiX6CCD",
-   "played_at": "2026-12-03T20:28:52.914Z"
   }
  ],
  "top_artists": [
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9811,
+   "plays": 9812,
    "covers": [
     {
      "name": "Amazing",
