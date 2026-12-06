@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-06T22:40:08Z",
- "synced": "2026-12-06T22:40:01Z",
+ "generated": "2026-12-06T23:10:07Z",
+ "synced": "2026-12-06T23:10:01Z",
  "totals": {
-  "plays": 125946,
-  "hours": 8564.3,
+  "plays": 125948,
+  "hours": 8564.5,
   "artists": 706,
-  "albums": 1538,
+  "albums": 1539,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Money for Nothing",
+   "artist": "Dire Straits",
+   "album": "Brothers in Arms",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fb995d2871f084b34afae3b3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fb995d2871f084b34afae3b3",
+   "url": "https://open.spotify.com/track/4yqtwO7MQIIXqoiRBPHAgR",
+   "album_url": "https://open.spotify.com/album/7jvcSnCnugLcisBCNBm60s",
+   "played_at": "2026-12-06T22:54:55.510Z"
+  },
+  {
+   "name": "Listen To Your Heart",
+   "artist": "Roxette",
+   "album": "Look Sharp!",
+   "year": 1988,
+   "image": "https://i.scdn.co/image/ab67616d00001e0215c293b9489fa5f5fdad4607",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27315c293b9489fa5f5fdad4607",
+   "url": "https://open.spotify.com/track/2MaBAGBIttgv86bYytdx1f",
+   "album_url": "https://open.spotify.com/album/3ZbAooTInchkC9RH7SPKVb",
+   "played_at": "2026-12-06T22:43:08.018Z"
+  },
   {
    "name": "Ladies And Gentlemen",
    "artist": "Saliva",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/7zkLpY72g6lKQbiHDqri1S",
    "album_url": "https://open.spotify.com/album/7GaAXgbFSpcJOiLlFGYyOL",
    "played_at": "2026-12-03T23:20:17.400Z"
-  },
-  {
-   "name": "Z",
-   "artist": "The Warning",
-   "album": "ERROR",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e0209fe21cd518d989e0c31224d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
-   "url": "https://open.spotify.com/track/4L8rZacefAFsbYBI6iqQgz",
-   "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-   "played_at": "2026-12-03T23:14:25.682Z"
-  },
-  {
-   "name": "Crazy",
-   "artist": "Aerosmith",
-   "album": "Get A Grip",
-   "year": 1993,
-   "image": "https://i.scdn.co/image/ab67616d00001e0291b246743456e285a20a46ed",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27391b246743456e285a20a46ed",
-   "url": "https://open.spotify.com/track/3QxKpdTB8ZSFn8MGeCCpsQ",
-   "album_url": "https://open.spotify.com/album/180jTzor4W2MQ9HW5h5Fh4",
-   "played_at": "2026-12-03T23:11:22.579Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33115,
+   "plays": 33117,
    "covers": [
     {
      "name": "Back In Black",
