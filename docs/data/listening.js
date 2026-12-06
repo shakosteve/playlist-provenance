@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-06T16:40:09Z",
- "synced": "2026-12-06T16:40:02Z",
+ "generated": "2026-12-06T17:40:08Z",
+ "synced": "2026-12-06T17:40:01Z",
  "totals": {
-  "plays": 125926,
-  "hours": 8562.9,
+  "plays": 125929,
+  "hours": 8563.2,
   "artists": 706,
   "albums": 1538,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Time Passages",
+   "artist": "Al Stewart",
+   "album": "Time Passages",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e0287cd60f090f08ec6f6051144",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27387cd60f090f08ec6f6051144",
+   "url": "https://open.spotify.com/track/5zVKisBri6JH1fooBhUaVq",
+   "album_url": "https://open.spotify.com/album/5moFY0K48zOBW37SsThYL0",
+   "played_at": "2026-12-06T17:37:58.649Z"
+  },
+  {
+   "name": "Save Me Now",
+   "artist": "Billy Idol",
+   "album": "Kings & Queens Of The Underground",
+   "year": 2014,
+   "image": "https://i.scdn.co/image/ab67616d00001e02f21a536f6ae9d324f29917ed",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273f21a536f6ae9d324f29917ed",
+   "url": "https://open.spotify.com/track/2rbH7E6pLeAOsgE5PUIEgT",
+   "album_url": "https://open.spotify.com/album/1WQHG6CYgc5fB9ByTLkskB",
+   "played_at": "2026-12-06T17:31:15.144Z"
+  },
+  {
+   "name": "Once in a Lifetime - 2005 Remaster",
+   "artist": "Talking Heads",
+   "album": "Remain in Light (Deluxe Version)",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e56fa8c916dc6ce419dcf557",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e56fa8c916dc6ce419dcf557",
+   "url": "https://open.spotify.com/track/38Ngied9rBORlAbLYNCl4k",
+   "album_url": "https://open.spotify.com/album/3AQgdwMNCiN7awXch5fAaG",
+   "played_at": "2026-12-06T17:26:42.765Z"
+  },
   {
    "name": "The Muppet Show Theme",
    "artist": "The Muppets, Joanna Newsom",
@@ -504,39 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6485cn8SoHq6qPdmeQcw4x",
    "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
    "played_at": "2026-12-03T19:23:20.475Z"
-  },
-  {
-   "name": "Give Me One Reason",
-   "artist": "Tracy Chapman",
-   "album": "New Beginning",
-   "year": 1995,
-   "image": "https://i.scdn.co/image/ab67616d00001e026b38571f15487588ed53032f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736b38571f15487588ed53032f",
-   "url": "https://open.spotify.com/track/4vDBJeeQCbhP9FaPPMsYkY",
-   "album_url": "https://open.spotify.com/album/3XsOzkIBoHsxZ7jP3QF2oB",
-   "played_at": "2026-12-03T19:18:33.346Z"
-  },
-  {
-   "name": "S!CK - Live from Auditorio Nacional, CDMX",
-   "artist": "The Warning",
-   "album": "Live from Auditorio Nacional, CDMX",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
-   "url": "https://open.spotify.com/track/10zZP6IvvcFJvFbcCQnGhP",
-   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-   "played_at": "2026-12-03T19:14:04.393Z"
-  },
-  {
-   "name": "Walkin' On The Sun",
-   "artist": "Smash Mouth",
-   "album": "Fush Yu Mang (20th Anniversary Edition)",
-   "year": 1997,
-   "image": "https://i.scdn.co/image/ab67616d00001e0266ec7d795b727cd90bd09690",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27366ec7d795b727cd90bd09690",
-   "url": "https://open.spotify.com/track/4TQeNHx85xcP9YRkvJC6K1",
-   "album_url": "https://open.spotify.com/album/1CsztoJYGwGURMCppulrOt",
-   "played_at": "2026-12-03T19:10:17.647Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28867,
+   "plays": 28868,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33114,
+   "plays": 33115,
    "covers": [
     {
      "name": "Back In Black",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15871,
+   "plays": 15872,
    "covers": [
     {
      "name": "XXI Century Blood",
