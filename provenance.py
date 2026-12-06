@@ -87,6 +87,8 @@ SHOW_CHECKS = DATA / "show_checks.json"
 PLAYLIST_CHECKS = DATA / "playlist_checks.json"
 REPLAYS = DATA / "replays.json"
 GENRES = DATA / "artist_genres.json"  # MusicBrainz genres by Spotify artist URI (`genres`)
+MB_DOWN = DATA / "musicbrainz.down"  # when MusicBrainz began failing with 503 (ISO, UTC); gone once it answers
+MB_DOWN_FLAG = timedelta(days=1)  # the report flags an outage this long as a problem
 PLAYLISTS = ROOT / "playlists"  # committed, unlike data/: a backup of playlists that matter
 PLAYLIST_LIST = PLAYLISTS / "playlists.json"  # which playlists `backup` keeps current, by Spotify ID
 UNAVAILABLE = PLAYLISTS / "unavailable.json"  # running record of those playlists' tracks that won't play here
@@ -1292,6 +1294,7 @@ def fill_genres(limit=None, delay=1.1):
     wanted = [u for u, _ in listened.most_common()
               if u not in cache or (not cache[u]["genres"] and cache[u]["checked"] < retry)][:limit]
     if not wanted:
+        MB_DOWN.unlink(missing_ok=True)  # nothing waiting on MusicBrainz, so an outage no longer matters here
         return
     session = requests.Session()
     session.headers.update({"User-Agent": f"PlaylistProvenance/1.0 ({repo_url() or 'personal listening dashboard'})",
@@ -1338,8 +1341,12 @@ def fill_genres(limit=None, delay=1.1):
         # Not a problem here, since the next run picks up where this one stopped, so the line avoids the words the
         # report's problem scan looks for.
         print("MusicBrainz unavailable (503, busy or down); genre lookups resume next run.")
+        if not MB_DOWN.exists():
+            MB_DOWN.write_text(now_iso(), encoding="utf-8")
     except requests.RequestException as e:
         print(network_down(e) or f"Genre lookup stopped: {e}")
+    else:
+        MB_DOWN.unlink(missing_ok=True)
     write_atomic(GENRES, json.dumps(cache, indent=1, ensure_ascii=False))
     left = sum(1 for u in listened if u not in cache)
     print(f"Genres looked up for {done} artist(s)" + (f"; {left} to go." if left else "; every artist checked."))
@@ -2377,6 +2384,17 @@ def report_data(now, recap_month=False):
     elif offline:
         network = (f"The internet dropped out briefly ({len(offline)} run{'s' if len(offline) != 1 else ''}, at "
                    + ", ".join(at(t) for t in offline[:6]) + "); the next run caught up.")
+    # A MusicBrainz 503 logs a quiet line (fill_genres), since it's usually a short outage on their side. One that
+    # has lasted over a day is no longer a blip: flagged as an error, so the report goes red.
+    if MB_DOWN.exists():
+        began = datetime.fromisoformat(MB_DOWN.read_text(encoding="utf-8").strip().replace("Z", "+00:00"))
+        if now - began >= MB_DOWN_FLAG:
+            hours = round((now - began).total_seconds() / 3600)
+            b = began.astimezone()
+            problems.insert(0, f"MusicBrainz has answered every genre lookup with a 503 error for {hours} hours "
+                               f"(since {b:%a %b} {b.day} at {b:%I:%M %p}".replace(" 0", " ") + "); genres aren't "
+                               "being updated. Check https://status.metabrainz.org or whether this app's requests "
+                               "are being blocked.")
     published =sum(1 for line in log if line.startswith("Published to GitHub"))
     expected = 48
     status = "bad" if any("Traceback" in l or "rror" in l for l in problems) else \
