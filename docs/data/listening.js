@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-06T01:42:24Z",
- "synced": "2026-12-06T01:40:01Z",
+ "generated": "2026-12-06T02:10:58Z",
+ "synced": "2026-12-06T02:10:01Z",
  "totals": {
   "plays": 125926,
   "hours": 8562.9,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "040 - Dwarves of Our Lives",
+   "show": "The Rings of Power Wrap-up",
+   "show_uri": "spotify:show:6D6NcEveliOPgaimYYzJbI",
+   "release_date": "2026-12-04",
+   "duration_ms": 5749848,
+   "image": "https://i.scdn.co/image/ab67656300005f1f308e84512e1a6b36da9d49a7",
+   "first_seen": "2026-12-06T02:10:02Z",
+   "progress_ms": 279920,
+   "last_seen": "2026-12-06T02:10:02Z",
+   "url": "https://open.spotify.com/episode/6vvQUT3sv3CVdEOJhO7FPa",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f308e84512e1a6b36da9d49a7"
+  },
+  {
    "name": "Why Is the AR-15 America’s Favorite Rifle, and Can States Regulate Them ‘Up the Wazoo’?",
    "show": "WSJ Opinion: Potomac Watch",
    "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-05T13:40:02Z",
    "url": "https://open.spotify.com/episode/27ZcUxo42pPhAKU4lrS7l8",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
-  },
-  {
-   "name": "#2115 - Adam Doubles Down on a Controversial Take | Part 2",
-   "show": "The Adam and Dr. Drew Show",
-   "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
-   "release_date": "2026-12-04",
-   "duration_ms": 2996271,
-   "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
-   "first_seen": "2026-12-05T01:10:02Z",
-   "progress_ms": 3113640,
-   "last_seen": "2026-12-05T05:40:03Z",
-   "url": "https://open.spotify.com/episode/2bBFqslAZwmDWhHqu9Sdqy",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
   }
  ],
  "top_shows": [
