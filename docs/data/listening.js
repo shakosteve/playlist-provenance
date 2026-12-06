@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-06T16:10:07Z",
- "synced": "2026-12-06T16:10:01Z",
+ "generated": "2026-12-06T16:40:09Z",
+ "synced": "2026-12-06T16:40:02Z",
  "totals": {
   "plays": 125926,
   "hours": 8562.9,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "040 - Dwarves of Our Lives",
+   "show": "The Rings of Power Wrap-up",
+   "show_uri": "spotify:show:6D6NcEveliOPgaimYYzJbI",
+   "release_date": "2026-12-04",
+   "duration_ms": 5749848,
+   "image": "https://i.scdn.co/image/ab67656300005f1f308e84512e1a6b36da9d49a7",
+   "first_seen": "2026-12-06T02:10:02Z",
+   "progress_ms": 283821,
+   "last_seen": "2026-12-06T16:40:04Z",
+   "url": "https://open.spotify.com/episode/6vvQUT3sv3CVdEOJhO7FPa",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f308e84512e1a6b36da9d49a7"
+  },
+  {
    "name": "In Moscow's Shadows 274: Lies, Lies, All Lies!",
    "show": "In Moscow's Shadows",
    "show_uri": "spotify:show:1NKCazxYstY6o8vhpGQSjF",
@@ -1542,19 +1555,6 @@ window.LISTENING = {
    "last_seen": "2026-12-06T03:10:02Z",
    "url": "https://open.spotify.com/episode/089rhUobQ6EJEoECgR61sA",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6"
-  },
-  {
-   "name": "040 - Dwarves of Our Lives",
-   "show": "The Rings of Power Wrap-up",
-   "show_uri": "spotify:show:6D6NcEveliOPgaimYYzJbI",
-   "release_date": "2026-12-04",
-   "duration_ms": 5749848,
-   "image": "https://i.scdn.co/image/ab67656300005f1f308e84512e1a6b36da9d49a7",
-   "first_seen": "2026-12-06T02:10:02Z",
-   "progress_ms": 279920,
-   "last_seen": "2026-12-06T02:10:02Z",
-   "url": "https://open.spotify.com/episode/6vvQUT3sv3CVdEOJhO7FPa",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f308e84512e1a6b36da9d49a7"
   },
   {
    "name": "181. Rings of Power Plays like Community Theater Improv – Season 3, Episode 6",
