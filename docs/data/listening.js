@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-06T20:40:06Z",
- "synced": "2026-12-06T20:40:01Z",
+ "generated": "2026-12-06T21:10:07Z",
+ "synced": "2026-12-06T21:10:01Z",
  "totals": {
-  "plays": 125939,
-  "hours": 8563.7,
+  "plays": 125942,
+  "hours": 8564.0,
   "artists": 706,
   "albums": 1538,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Since I've Been Loving You - (Live at MSG 1973) [Remaster]",
+   "artist": "Led Zeppelin",
+   "album": "The Song Remains the Same (Remaster)",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e021ac4670157a26949de3ba875",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731ac4670157a26949de3ba875",
+   "url": "https://open.spotify.com/track/6Xfw7G8EZXh9QIh8faW6q4",
+   "album_url": "https://open.spotify.com/album/0ui4S0TZghkf1d1Wz0oWpk",
+   "played_at": "2026-12-06T21:02:03.187Z"
+  },
+  {
+   "name": "Fever",
+   "artist": "The Sixsters",
+   "album": "I'm Gonna Be",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e020cde6e1513d7528fb789d708",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730cde6e1513d7528fb789d708",
+   "url": "https://open.spotify.com/track/2UjzN59gFTmybXfT3aeZBh",
+   "album_url": "https://open.spotify.com/album/0Qv3cNebPzkTO8CNcbJLsd",
+   "played_at": "2026-12-06T20:52:10.356Z"
+  },
   {
    "name": "Rhyme or Reason",
    "artist": "Saving Escape",
@@ -19,7 +41,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
    "url": "https://open.spotify.com/track/7sBi5RImk3idy4kfSkbsMq",
    "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
-   "played_at": "2026-12-06T19:27:08.497Z"
+   "played_at": "2026-12-06T20:48:48.864Z"
   },
   {
    "name": "Bring It on Home - Remaster",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2M7EflZCPCqqRLB9hy5MDy",
    "album_url": "https://open.spotify.com/album/5w0p1F0Q1wBqsX2UiX6CCD",
    "played_at": "2026-12-03T20:28:52.914Z"
-  },
-  {
-   "name": "Sledgehammer - 2012 Remaster",
-   "artist": "Peter Gabriel",
-   "album": "So (25th Anniversary Deluxe Edition)",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e0255ca4eeb9d2b6d51d04f19eb",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27355ca4eeb9d2b6d51d04f19eb",
-   "url": "https://open.spotify.com/track/4AUS8KNz7zX8XFu9L38GT0",
-   "album_url": "https://open.spotify.com/album/1vJ8rCzq6BJtKGz9Yf6oT3",
-   "played_at": "2026-12-03T20:19:09.708Z"
-  },
-  {
-   "name": "Gonna Make You Sweat (Everybody Dance Now) (feat. Freedom Williams)",
-   "artist": "C & C Music Factory, Freedom Williams",
-   "album": "Super Hits",
-   "year": 2000,
-   "image": "https://i.scdn.co/image/ab67616d00001e02bf6cc1130a676e73730f6311",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273bf6cc1130a676e73730f6311",
-   "url": "https://open.spotify.com/track/7eheoW4hxrH51ww2QePVwF",
-   "album_url": "https://open.spotify.com/album/7wlnHCWKkBXBWtYgpaCaz7",
-   "played_at": "2026-12-03T20:13:57.220Z"
   }
  ],
  "top_artists": [
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2324,
+   "plays": 2325,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -596,7 +596,7 @@ window.LISTENING = {
   },
   {
    "name": "Saving Escape",
-   "plays": 1693,
+   "plays": 1694,
    "url": "https://open.spotify.com/artist/2VfhnjHV7e3M499VPa1w71",
    "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13"
   }
@@ -699,7 +699,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
    "url": "https://open.spotify.com/track/7sBi5RImk3idy4kfSkbsMq",
    "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
-   "plays": 1011
+   "plays": 1012
   },
   {
    "name": "Escape the Mind",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28870,
+   "plays": 28871,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15873,
+   "plays": 15874,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1336,7 +1336,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
      "url": "https://open.spotify.com/track/7sBi5RImk3idy4kfSkbsMq",
      "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
-     "plays": 1011
+     "plays": 1012
     },
     {
      "name": "Escape the Mind",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18809,
+   "plays": 18810,
    "covers": [
     {
      "name": "ERROR",
