@@ -186,6 +186,7 @@ Their pages load `data/listening.js` directly, so they need copying into `docs/`
   - `fill_genres()` (`genres`) finds each artist by the MusicBrainz URL relation to its `open.spotify.com/artist/…` page, falling back to an exact name match with a score of 95 or more.
     - It caches `{name, mbid, found_by, genres: [[name, votes]], checked}` by artist URI in `data/artist_genres.json`, and retries misses after 30 days.
     - MusicBrainz wants about 1 request a second and a User-Agent naming the app (the repo URL, never the owner's email).
+    - A 503 is retried 3 times with backoff. One that outlasts that (an outage, as on 2026-12-05) logs "MusicBrainz unavailable …", which the report doesn't flag, since the next run carries on.
   - `artist_genres()` turns votes into weights: at most 3 genres, each with at least a fifth of the top one's votes. An umbrella genre is dropped when a narrower one ends in it ("rock" beside "hard rock"). Each play's minutes are split across its lead artist's genres.
   - The card shows the top 8 genres by share of the minutes with known genres, the genre count, the most genre-varied day, and coverage when under 95%. It credits MusicBrainz.
 - The owner compared these with Spotify's own Wrapped 2025 (in `data/account/Wrapped2025.json`, the only year the account export includes). Its year ends earlier, so its counts run a little lower.
