@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-06T15:40:07Z",
- "synced": "2026-12-06T15:40:01Z",
+ "generated": "2026-12-06T16:10:07Z",
+ "synced": "2026-12-06T16:10:01Z",
  "totals": {
   "plays": 125926,
   "hours": 8562.9,
@@ -1492,19 +1492,6 @@ window.LISTENING = {
  ],
  "episodes": [
   {
-   "name": "An Update on Sophie's Free Agency",
-   "show": "No Hesitation with Sophie Cunningham & Drew Hanlen",
-   "show_uri": "spotify:show:0wBDPmxsp4ivXog31cGmTX",
-   "release_date": "2026-12-03",
-   "duration_ms": 2731885,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe7347614007aaeab776b33e2",
-   "first_seen": "2026-12-06T15:40:02Z",
-   "progress_ms": 295692,
-   "last_seen": "2026-12-06T15:40:02Z",
-   "url": "https://open.spotify.com/episode/0JN7xOjzxaf5vJmuAd2PSf",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1ff71d281479683178fec972fc"
-  },
-  {
    "name": "In Moscow's Shadows 274: Lies, Lies, All Lies!",
    "show": "In Moscow's Shadows",
    "show_uri": "spotify:show:1NKCazxYstY6o8vhpGQSjF",
@@ -1512,10 +1499,23 @@ window.LISTENING = {
    "duration_ms": 3150480,
    "image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c",
    "first_seen": "2026-12-06T14:40:02Z",
-   "progress_ms": 2348185,
-   "last_seen": "2026-12-06T15:10:02Z",
+   "progress_ms": 3125282,
+   "last_seen": "2026-12-06T16:10:02Z",
    "url": "https://open.spotify.com/episode/3j3WlU16eXbSnKBuK4lre7",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c"
+  },
+  {
+   "name": "An Update on Sophie's Free Agency",
+   "show": "No Hesitation with Sophie Cunningham & Drew Hanlen",
+   "show_uri": "spotify:show:0wBDPmxsp4ivXog31cGmTX",
+   "release_date": "2026-12-03",
+   "duration_ms": 2731885,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe7347614007aaeab776b33e2",
+   "first_seen": "2026-12-06T15:40:02Z",
+   "progress_ms": 2094153,
+   "last_seen": "2026-12-06T16:10:02Z",
+   "url": "https://open.spotify.com/episode/0JN7xOjzxaf5vJmuAd2PSf",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1ff71d281479683178fec972fc"
   },
   {
    "name": "Why Is the AR-15 America’s Favorite Rifle, and Can States Regulate Them ‘Up the Wazoo’?",
