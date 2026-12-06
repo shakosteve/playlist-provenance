@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-06T00:41:32Z",
- "synced": "2026-12-06T00:40:01Z",
+ "generated": "2026-12-06T01:10:50Z",
+ "synced": "2026-12-06T01:10:02Z",
  "totals": {
   "plays": 125926,
   "hours": 8562.9,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Could the Ukraine War Be About to Spill into Europe? ",
+   "show": "Amanpour",
+   "show_uri": "spotify:show:3sLR8M7JchYmhWuf8QtlyO",
+   "release_date": "2026-12-05",
+   "duration_ms": 2186420,
+   "image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6",
+   "first_seen": "2026-12-06T01:10:02Z",
+   "progress_ms": 1169827,
+   "last_seen": "2026-12-06T01:10:02Z",
+   "url": "https://open.spotify.com/episode/089rhUobQ6EJEoECgR61sA",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6"
+  },
+  {
    "name": "181. Rings of Power Plays like Community Theater Improv – Season 3, Episode 6",
    "show": "Exploring Tolkien",
    "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-05T03:10:03Z",
    "url": "https://open.spotify.com/episode/65q0oJabMelRAw60WDJTeY",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
-  },
-  {
-   "name": "Happy Hour: How Josh Cellars Went Viral & Conquered Wine",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-12-04",
-   "duration_ms": 1116949,
-   "image": "https://i.scdn.co/image/ab67656300005f1f812bc8b5e006336f6b3175b4",
-   "first_seen": "2026-12-04T23:10:02Z",
-   "progress_ms": 1116949,
-   "last_seen": "2026-12-05T01:10:04Z",
-   "url": "https://open.spotify.com/episode/0E1D53obRi9U5sy5lP96fT",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
   }
  ],
  "top_shows": [
