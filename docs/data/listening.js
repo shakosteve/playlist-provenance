@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-06T23:10:07Z",
- "synced": "2026-12-06T23:10:01Z",
+ "generated": "2026-12-06T23:40:07Z",
+ "synced": "2026-12-06T23:40:01Z",
  "totals": {
-  "plays": 125948,
-  "hours": 8564.5,
+  "plays": 125949,
+  "hours": 8564.6,
   "artists": 706,
   "albums": 1539,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Love the One You're With",
+   "artist": "Crosby, Stills & Nash",
+   "album": "Replay",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e021fce24e5e0896809397a3210",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731fce24e5e0896809397a3210",
+   "url": "https://open.spotify.com/track/6kXGGyEPSRS1g9Ltm70jo9",
+   "album_url": "https://open.spotify.com/album/1ZMa2C7vUFFCqX8xcFuFX3",
+   "played_at": "2026-12-06T23:21:58.818Z"
+  },
   {
    "name": "Money for Nothing",
    "artist": "Dire Straits",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4ZExvJvQXPEeYzGU0N3THi",
    "album_url": "https://open.spotify.com/album/1VV4tdUYIjRlhKxu1gMw4d",
    "played_at": "2026-12-03T23:26:09.502Z"
-  },
-  {
-   "name": "Sunrise",
-   "artist": "Norah Jones",
-   "album": "Feels Like Home",
-   "year": 2004,
-   "image": "https://i.scdn.co/image/ab67616d00001e0264026be0e09c1beda2f67c32",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27364026be0e09c1beda2f67c32",
-   "url": "https://open.spotify.com/track/7zkLpY72g6lKQbiHDqri1S",
-   "album_url": "https://open.spotify.com/album/7GaAXgbFSpcJOiLlFGYyOL",
-   "played_at": "2026-12-03T23:20:17.400Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33117,
+   "plays": 33118,
    "covers": [
     {
      "name": "Back In Black",
