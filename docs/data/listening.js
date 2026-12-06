@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-06T14:10:08Z",
- "synced": "2026-12-06T14:10:02Z",
+ "generated": "2026-12-06T14:40:08Z",
+ "synced": "2026-12-06T14:40:01Z",
  "totals": {
   "plays": 125926,
   "hours": 8562.9,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "In Moscow's Shadows 274: Lies, Lies, All Lies!",
+   "show": "In Moscow's Shadows",
+   "show_uri": "spotify:show:1NKCazxYstY6o8vhpGQSjF",
+   "release_date": "2026-12-06",
+   "duration_ms": 3150480,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c",
+   "first_seen": "2026-12-06T14:40:02Z",
+   "progress_ms": 551731,
+   "last_seen": "2026-12-06T14:40:02Z",
+   "url": "https://open.spotify.com/episode/3j3WlU16eXbSnKBuK4lre7",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c"
+  },
+  {
    "name": "Why Is the AR-15 America’s Favorite Rifle, and Can States Regulate Them ‘Up the Wazoo’?",
    "show": "WSJ Opinion: Potomac Watch",
    "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-05T15:40:03Z",
    "url": "https://open.spotify.com/episode/1CyM3d4m9SMEdwNq5zGTHd",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fab3cb125200d6c73efdfc670"
-  },
-  {
-   "name": "Nvidea CEO Jensen Huang Testifies Before the Senate Banking Committee",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-12-03",
-   "duration_ms": 3132656,
-   "image": "https://i.scdn.co/image/ab67656300005f1fa557aa92753638f5465324cd",
-   "first_seen": "2026-12-05T04:10:02Z",
-   "progress_ms": 3218077,
-   "last_seen": "2026-12-05T13:40:02Z",
-   "url": "https://open.spotify.com/episode/27ZcUxo42pPhAKU4lrS7l8",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
   }
  ],
  "top_shows": [
