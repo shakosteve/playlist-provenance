@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-06T18:10:07Z",
- "synced": "2026-12-06T18:10:01Z",
+ "generated": "2026-12-06T18:40:07Z",
+ "synced": "2026-12-06T18:40:02Z",
  "totals": {
-  "plays": 125929,
-  "hours": 8563.2,
+  "plays": 125932,
+  "hours": 8563.3,
   "artists": 706,
   "albums": 1538,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Little Deuce Coupe - Remastered 2001",
+   "artist": "The Beach Boys",
+   "album": "Surfer Girl (Remastered)",
+   "year": 1963,
+   "image": "https://i.scdn.co/image/ab67616d00001e023149dcf7671f99b4b52f8b91",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733149dcf7671f99b4b52f8b91",
+   "url": "https://open.spotify.com/track/75WMOzv7195ziyx0qEw1yE",
+   "album_url": "https://open.spotify.com/album/1AhsZr98dNCfhO1XC4Ht7C",
+   "played_at": "2026-12-06T18:39:21.270Z"
+  },
+  {
+   "name": "Man I Need (Live) – Spotify Live Room",
+   "artist": "Olivia Dean",
+   "album": "Olivia Dean - Spotify Live Room",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e0283a8582a02ba58639b3fce04",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27383a8582a02ba58639b3fce04",
+   "url": "https://open.spotify.com/track/3yYuSzBhxR4kd4CNtfyHN7",
+   "album_url": "https://open.spotify.com/album/2BH28DBpJbk7fVT7a4IdYX",
+   "played_at": "2026-12-06T18:37:39.990Z"
+  },
+  {
+   "name": "Blaze Of Glory - From \"Young Guns II\" Soundtrack",
+   "artist": "Jon Bon Jovi",
+   "album": "Blaze Of Glory",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e02573737443786e4aed4c3cff7",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273573737443786e4aed4c3cff7",
+   "url": "https://open.spotify.com/track/1sUTfgduT0WIQO8kXKXxLC",
+   "album_url": "https://open.spotify.com/album/5QsPmoN7UK8tL5NRtSuC2Y",
+   "played_at": "2026-12-06T18:34:35.471Z"
+  },
   {
    "name": "Time Passages",
    "artist": "Al Stewart",
@@ -504,39 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0UOxp1BpnD8uPQMKU4wKjz",
    "album_url": "https://open.spotify.com/album/408nODJ1r3nO7f3qWkCrCB",
    "played_at": "2026-12-03T19:36:31.929Z"
-  },
-  {
-   "name": "American Woman - 2024 Remaster",
-   "artist": "The Guess Who",
-   "album": "American Woman (2024 Remaster)",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e0266997bea96acd48cb2ed15e6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27366997bea96acd48cb2ed15e6",
-   "url": "https://open.spotify.com/track/4GoldMP2p0yYNSsvHasZgo",
-   "album_url": "https://open.spotify.com/album/3AHpOJBIj8eUBbEUmTxsGQ",
-   "played_at": "2026-12-03T19:32:07.553Z"
-  },
-  {
-   "name": "50 Ways to Leave Your Lover",
-   "artist": "Paul Simon",
-   "album": "Still Crazy After All These Years",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f081c7a1a21fb8f983a9d3cb",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f081c7a1a21fb8f983a9d3cb",
-   "url": "https://open.spotify.com/track/6Qb7gtV6Q4MnUjSbkFcopl",
-   "album_url": "https://open.spotify.com/album/4A366gjTrYQwmRtkTezF2W",
-   "played_at": "2026-12-03T19:26:58.525Z"
-  },
-  {
-   "name": "Let Me Take You Home Tonight",
-   "artist": "Boston",
-   "album": "Boston",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e028c1fadcc997a65384f34d694",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
-   "url": "https://open.spotify.com/track/6485cn8SoHq6qPdmeQcw4x",
-   "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-   "played_at": "2026-12-03T19:23:20.475Z"
   }
  ],
  "top_artists": [
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7108,
+   "plays": 7109,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9810,
+   "plays": 9811,
    "covers": [
     {
      "name": "Amazing",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18808,
+   "plays": 18809,
    "covers": [
     {
      "name": "ERROR",
