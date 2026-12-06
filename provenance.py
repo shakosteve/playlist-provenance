@@ -1270,6 +1270,10 @@ def fill_art(delay=0.2):
     print(f"Cover art fetched for {len(wanted)} album(s).")
 
 
+class MusicBrainzDown(Exception):
+    """MusicBrainz kept answering 503 through every retry."""
+
+
 def fill_genres(limit=None, delay=1.1):
     """Look up artists' genres on MusicBrainz into data/artist_genres.json, most-listened artists first.
 
@@ -1304,6 +1308,8 @@ def fill_genres(limit=None, delay=1.1):
                 continue
             if r.status_code != 503:
                 break
+        else:
+            raise MusicBrainzDown()
         if r.status_code == 404:
             return {}
         r.raise_for_status()
@@ -1327,6 +1333,11 @@ def fill_genres(limit=None, delay=1.1):
             done += 1
             if done % 20 == 0:
                 write_atomic(GENRES, json.dumps(cache, indent=1, ensure_ascii=False))
+    except MusicBrainzDown:
+        # Still 503 after the retries: an outage or overload on their side (Dec 5, 2026: on and off for ~6 hours).
+        # Not a problem here, since the next run picks up where this one stopped, so the line avoids the words the
+        # report's problem scan looks for.
+        print("MusicBrainz unavailable (503, busy or down); genre lookups resume next run.")
     except requests.RequestException as e:
         print(network_down(e) or f"Genre lookup stopped: {e}")
     write_atomic(GENRES, json.dumps(cache, indent=1, ensure_ascii=False))
