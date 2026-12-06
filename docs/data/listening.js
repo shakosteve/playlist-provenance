@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-06T15:10:08Z",
- "synced": "2026-12-06T15:10:02Z",
+ "generated": "2026-12-06T15:40:07Z",
+ "synced": "2026-12-06T15:40:01Z",
  "totals": {
   "plays": 125926,
   "hours": 8562.9,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "An Update on Sophie's Free Agency",
+   "show": "No Hesitation with Sophie Cunningham & Drew Hanlen",
+   "show_uri": "spotify:show:0wBDPmxsp4ivXog31cGmTX",
+   "release_date": "2026-12-03",
+   "duration_ms": 2731885,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe7347614007aaeab776b33e2",
+   "first_seen": "2026-12-06T15:40:02Z",
+   "progress_ms": 295692,
+   "last_seen": "2026-12-06T15:40:02Z",
+   "url": "https://open.spotify.com/episode/0JN7xOjzxaf5vJmuAd2PSf",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1ff71d281479683178fec972fc"
+  },
+  {
    "name": "In Moscow's Shadows 274: Lies, Lies, All Lies!",
    "show": "In Moscow's Shadows",
    "show_uri": "spotify:show:1NKCazxYstY6o8vhpGQSjF",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-05T16:10:02Z",
    "url": "https://open.spotify.com/episode/3X3Hj5zZHLz9Y9lrLFGezA",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
-  },
-  {
-   "name": "Iran Expert: America Has Failed To Strangle Iran - And Now It’s No Longer In Control",
-   "show": "Decoding Geopolitics Podcast with Dominik Presl",
-   "show_uri": "spotify:show:4280ZedhnCYLFurjyzjmco",
-   "release_date": "2026-12-05",
-   "duration_ms": 2163797,
-   "image": "https://i.scdn.co/image/ab67656300005f1fc480f1491a9c13986dd413d4",
-   "first_seen": "2026-12-05T13:40:02Z",
-   "progress_ms": 2109942,
-   "last_seen": "2026-12-05T15:40:03Z",
-   "url": "https://open.spotify.com/episode/1CyM3d4m9SMEdwNq5zGTHd",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fab3cb125200d6c73efdfc670"
   }
  ],
  "top_shows": [
