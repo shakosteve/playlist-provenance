@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-06T18:40:07Z",
- "synced": "2026-12-06T18:40:02Z",
+ "generated": "2026-12-06T19:10:09Z",
+ "synced": "2026-12-06T19:10:02Z",
  "totals": {
-  "plays": 125932,
-  "hours": 8563.3,
+  "plays": 125938,
+  "hours": 8563.7,
   "artists": 706,
   "albums": 1538,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Bring It on Home - Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin II (Remaster)",
+   "year": 1969,
+   "image": "https://i.scdn.co/image/ab67616d00001e02f396ea414b735ef23e2ed1a9",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273f396ea414b735ef23e2ed1a9",
+   "url": "https://open.spotify.com/track/1rxD34LAtkafrMUHqHIV76",
+   "album_url": "https://open.spotify.com/album/58MQ0PLijVHePUonQlK76Y",
+   "played_at": "2026-12-06T19:01:26.870Z"
+  },
+  {
+   "name": "Pinball Wizard",
+   "artist": "The Who",
+   "album": "Tommy",
+   "year": 1969,
+   "image": "https://i.scdn.co/image/ab67616d00001e0274ecb94bc3e5d851a39a0334",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27374ecb94bc3e5d851a39a0334",
+   "url": "https://open.spotify.com/track/6LbbHFEajG9e4m0G3L47c4",
+   "album_url": "https://open.spotify.com/album/5cT7ee1sy2oEbFalP4asS4",
+   "played_at": "2026-12-06T18:57:06.695Z"
+  },
+  {
+   "name": "Dancing Queen",
+   "artist": "ABBA",
+   "album": "Arrival",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e0270f7a1b35d5165c85b95a0e0",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27370f7a1b35d5165c85b95a0e0",
+   "url": "https://open.spotify.com/track/0GjEhVFGZW8afUYGChu3Rr",
+   "album_url": "https://open.spotify.com/album/1V6a99EbTTIegOhWoPxYI9",
+   "played_at": "2026-12-06T18:53:24.782Z"
+  },
+  {
+   "name": "My Immortal",
+   "artist": "Evanescence",
+   "album": "Fallen",
+   "year": 2003,
+   "image": "https://i.scdn.co/image/ab67616d00001e0225f49ab23f0ec6332efef432",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27325f49ab23f0ec6332efef432",
+   "url": "https://open.spotify.com/track/4UzVcXufOhGUwF56HT7b8M",
+   "album_url": "https://open.spotify.com/album/02w1xMzzdF2OJxTeh1basm",
+   "played_at": "2026-12-06T18:49:33.804Z"
+  },
+  {
+   "name": "You Are So Beautiful",
+   "artist": "Joe Cocker",
+   "album": "I Can Stand A Little Rain",
+   "year": 1974,
+   "image": "https://i.scdn.co/image/ab67616d00001e027e595e624e19b191972d8a7a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2737e595e624e19b191972d8a7a",
+   "url": "https://open.spotify.com/track/1gJOqXpRjz9GeEEwQpcujK",
+   "album_url": "https://open.spotify.com/album/3pZNBYMFG6OSNuajvsdN4Q",
+   "played_at": "2026-12-06T18:45:10.858Z"
+  },
+  {
+   "name": "Folsom Prison Blues",
+   "artist": "Joaquin Phoenix",
+   "album": "Walk The Line (Original Motion Picture Soundtrack)",
+   "year": 2005,
+   "image": "https://i.scdn.co/image/ab67616d00001e020ff166bfd4a462cc7f4068a6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730ff166bfd4a462cc7f4068a6",
+   "url": "https://open.spotify.com/track/7bh6o0jqTn2Bh0M7vHln6f",
+   "album_url": "https://open.spotify.com/album/6ICcWbsZxt5fVG02IbZuZg",
+   "played_at": "2026-12-06T18:42:30.649Z"
+  },
   {
    "name": "Little Deuce Coupe - Remastered 2001",
    "artist": "The Beach Boys",
@@ -471,72 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4yqtwO7MQIIXqoiRBPHAgR",
    "album_url": "https://open.spotify.com/album/7jvcSnCnugLcisBCNBm60s",
    "played_at": "2026-12-03T20:09:52.706Z"
-  },
-  {
-   "name": "The Wizard - 2014 Remaster",
-   "artist": "Black Sabbath",
-   "album": "Black Sabbath (2014 Remaster)",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e02975ae67d8fb422586b8e2f83",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273975ae67d8fb422586b8e2f83",
-   "url": "https://open.spotify.com/track/6sjTzevtstOxOMsFsypsEm",
-   "album_url": "https://open.spotify.com/album/4ZLy3U2q17Yjw7jkjXPJQj",
-   "played_at": "2026-12-03T20:01:25.735Z"
-  },
-  {
-   "name": "Magic Man",
-   "artist": "Heart",
-   "album": "Dreamboat Annie",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e028e8c08ca2feb999bb84f05e6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738e8c08ca2feb999bb84f05e6",
-   "url": "https://open.spotify.com/track/4sUlsy0tPv9n5nqrqeA0lE",
-   "album_url": "https://open.spotify.com/album/2N0AgtWbCmVoNUl2GN1opH",
-   "played_at": "2026-12-03T19:57:02.529Z"
-  },
-  {
-   "name": "Shout",
-   "artist": "Tears For Fears",
-   "album": "Songs From The Big Chair",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e025e12c35cb4c848a927ef4b69",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735e12c35cb4c848a927ef4b69",
-   "url": "https://open.spotify.com/track/6UQDkQdtvj3f7F7edAsqda",
-   "album_url": "https://open.spotify.com/album/5STbVtgFy6y7uPshY1RRqb",
-   "played_at": "2026-12-03T19:51:33.739Z"
-  },
-  {
-   "name": "What Good's A Rock Without A Roll?",
-   "artist": "Black Spiders",
-   "album": "Sons Of The North",
-   "year": 2011,
-   "image": "https://i.scdn.co/image/ab67616d00001e026724fae9bc203a9d4defd736",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736724fae9bc203a9d4defd736",
-   "url": "https://open.spotify.com/track/0FrhD37RheksdxcDi4tgx3",
-   "album_url": "https://open.spotify.com/album/7KDzhHeTeAjmBFO3ixlMGm",
-   "played_at": "2026-12-03T19:44:59.380Z"
-  },
-  {
-   "name": "Silver Lining",
-   "artist": "Blood Harmony",
-   "album": "Blood Harmony",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e02631268258857695ef7953630",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273631268258857695ef7953630",
-   "url": "https://open.spotify.com/track/3JUCwc72OLC2jte10LTgsm",
-   "album_url": "https://open.spotify.com/album/6na54nRQQEqtPoNprUJb6r",
-   "played_at": "2026-12-03T19:40:29.219Z"
-  },
-  {
-   "name": "I Shot The Sheriff",
-   "artist": "Eric Clapton",
-   "album": "461 Ocean Blvd. (Deluxe Edition)",
-   "year": 1974,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d752956b8a82ffa07baa835e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d752956b8a82ffa07baa835e",
-   "url": "https://open.spotify.com/track/0UOxp1BpnD8uPQMKU4wKjz",
-   "album_url": "https://open.spotify.com/album/408nODJ1r3nO7f3qWkCrCB",
-   "played_at": "2026-12-03T19:36:31.929Z"
   }
  ],
  "top_artists": [
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2323,
+   "plays": 2324,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7109,
+   "plays": 7111,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28868,
+   "plays": 28870,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12068,
+   "plays": 12070,
    "covers": [
     {
      "name": "Material Girl",
@@ -1231,7 +1231,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2730ff166bfd4a462cc7f4068a6",
      "url": "https://open.spotify.com/track/7bh6o0jqTn2Bh0M7vHln6f",
      "album_url": "https://open.spotify.com/album/6ICcWbsZxt5fVG02IbZuZg",
-     "plays": 889
+     "plays": 890
     },
     {
      "name": "My Immortal",
@@ -1242,7 +1242,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27325f49ab23f0ec6332efef432",
      "url": "https://open.spotify.com/track/4UzVcXufOhGUwF56HT7b8M",
      "album_url": "https://open.spotify.com/album/02w1xMzzdF2OJxTeh1basm",
-     "plays": 685
+     "plays": 686
     },
     {
      "name": "Americano",
