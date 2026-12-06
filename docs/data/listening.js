@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-06T19:10:09Z",
- "synced": "2026-12-06T19:10:02Z",
+ "generated": "2026-12-06T20:40:06Z",
+ "synced": "2026-12-06T20:40:01Z",
  "totals": {
-  "plays": 125938,
+  "plays": 125939,
   "hours": 8563.7,
   "artists": 706,
   "albums": 1538,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Rhyme or Reason",
+   "artist": "Saving Escape",
+   "album": "Old Soul",
+   "year": 2019,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
+   "url": "https://open.spotify.com/track/7sBi5RImk3idy4kfSkbsMq",
+   "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
+   "played_at": "2026-12-06T19:27:08.497Z"
+  },
   {
    "name": "Bring It on Home - Remaster",
    "artist": "Led Zeppelin",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/7eheoW4hxrH51ww2QePVwF",
    "album_url": "https://open.spotify.com/album/7wlnHCWKkBXBWtYgpaCaz7",
    "played_at": "2026-12-03T20:13:57.220Z"
-  },
-  {
-   "name": "Money for Nothing",
-   "artist": "Dire Straits",
-   "album": "Brothers in Arms",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fb995d2871f084b34afae3b3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fb995d2871f084b34afae3b3",
-   "url": "https://open.spotify.com/track/4yqtwO7MQIIXqoiRBPHAgR",
-   "album_url": "https://open.spotify.com/album/7jvcSnCnugLcisBCNBm60s",
-   "played_at": "2026-12-03T20:09:52.706Z"
   }
  ],
  "top_artists": [
@@ -596,7 +596,7 @@ window.LISTENING = {
   },
   {
    "name": "Saving Escape",
-   "plays": 1692,
+   "plays": 1693,
    "url": "https://open.spotify.com/artist/2VfhnjHV7e3M499VPa1w71",
    "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13"
   }
@@ -699,7 +699,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
    "url": "https://open.spotify.com/track/7sBi5RImk3idy4kfSkbsMq",
    "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
-   "plays": 1010
+   "plays": 1011
   },
   {
    "name": "Escape the Mind",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15872,
+   "plays": 15873,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1336,7 +1336,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
      "url": "https://open.spotify.com/track/7sBi5RImk3idy4kfSkbsMq",
      "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
-     "plays": 1010
+     "plays": 1011
     },
     {
      "name": "Escape the Mind",
