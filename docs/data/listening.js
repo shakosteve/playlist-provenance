@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-05T23:10:45Z",
- "synced": "2026-12-05T23:10:02Z",
+ "generated": "2026-12-06T00:41:32Z",
+ "synced": "2026-12-06T00:40:01Z",
  "totals": {
-  "plays": 125925,
+  "plays": 125926,
   "hours": 8562.9,
-  "artists": 705,
-  "albums": 1537,
+  "artists": 706,
+  "albums": 1538,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "The Muppet Show Theme",
+   "artist": "The Muppets, Joanna Newsom",
+   "album": "The Muppets (Original Motion Picture Soundtrack)",
+   "year": 2011,
+   "image": "https://i.scdn.co/image/ab67616d00001e0249975a26b5562064db3a552b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27349975a26b5562064db3a552b",
+   "url": "https://open.spotify.com/track/2fFnUnsRZ11zSqJoZalmxq",
+   "album_url": "https://open.spotify.com/album/0mahHDhPnuYMbo3sXOEW50",
+   "played_at": "2026-12-06T00:31:56.701Z"
+  },
   {
    "name": "Sesame Street (\"Can You Tell Me How to Get To Sesame Street\")",
    "artist": "TV Tunesters",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4TQeNHx85xcP9YRkvJC6K1",
    "album_url": "https://open.spotify.com/album/1CsztoJYGwGURMCppulrOt",
    "played_at": "2026-12-03T19:10:17.647Z"
-  },
-  {
-   "name": "Time After Time",
-   "artist": "Ozzy Osbourne",
-   "album": "No More Tears (Expanded Edition)",
-   "year": 1991,
-   "image": "https://i.scdn.co/image/ab67616d00001e02509342e69eb341df70e5c2e3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273509342e69eb341df70e5c2e3",
-   "url": "https://open.spotify.com/track/1U7WBCkBxc7bGeP6v5juEq",
-   "album_url": "https://open.spotify.com/album/6eh82ojicL8RSJF7GkYTh7",
-   "played_at": "2026-12-03T19:06:49.315Z"
   }
  ],
  "top_artists": [
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15870,
+   "plays": 15871,
    "covers": [
     {
      "name": "XXI Century Blood",
