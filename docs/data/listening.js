@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-06T21:40:07Z",
- "synced": "2026-12-06T21:40:01Z",
+ "generated": "2026-12-06T22:40:08Z",
+ "synced": "2026-12-06T22:40:01Z",
  "totals": {
-  "plays": 125943,
-  "hours": 8564.1,
+  "plays": 125946,
+  "hours": 8564.3,
   "artists": 706,
   "albums": 1538,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Ladies And Gentlemen",
+   "artist": "Saliva",
+   "album": "Blood Stained Love Story",
+   "year": 2007,
+   "image": "https://i.scdn.co/image/ab67616d00001e0251de78c6e6de578bd16769bd",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27351de78c6e6de578bd16769bd",
+   "url": "https://open.spotify.com/track/48ncRBVLgiu8MY7O70VVw5",
+   "album_url": "https://open.spotify.com/album/1JA2ZEDY4s6N08dbLCrbAz",
+   "played_at": "2026-12-06T22:37:37.782Z"
+  },
+  {
+   "name": "Let Me Take You Home Tonight",
+   "artist": "Boston",
+   "album": "Boston",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e028c1fadcc997a65384f34d694",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
+   "url": "https://open.spotify.com/track/6485cn8SoHq6qPdmeQcw4x",
+   "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
+   "played_at": "2026-12-06T22:33:59.985Z"
+  },
   {
    "name": "Smooth (feat. Rob Thomas)",
    "artist": "Santana, Rob Thomas",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3QxKpdTB8ZSFn8MGeCCpsQ",
    "album_url": "https://open.spotify.com/album/180jTzor4W2MQ9HW5h5Fh4",
    "played_at": "2026-12-03T23:11:22.579Z"
-  },
-  {
-   "name": "18 and Life",
-   "artist": "Skid Row",
-   "album": "Skid Row",
-   "year": 1989,
-   "image": "https://i.scdn.co/image/ab67616d00001e02bb639863b7b716acf67bfa64",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273bb639863b7b716acf67bfa64",
-   "url": "https://open.spotify.com/track/3620P9KJS2PDebJ9ABFitc",
-   "album_url": "https://open.spotify.com/album/0L5J7BLU1AKDuSewTMpw7E",
-   "played_at": "2026-12-03T23:05:39.513Z"
-  },
-  {
-   "name": "Sharp Dressed Man (2008 Remaster)",
-   "artist": "ZZ Top",
-   "album": "Eliminator",
-   "year": 1983,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a2b4f98f60e3cacf3866b2e3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a2b4f98f60e3cacf3866b2e3",
-   "url": "https://open.spotify.com/track/0bRNszTbTFLNlunAeh7eom",
-   "album_url": "https://open.spotify.com/album/4KW6YVbF8E3kexYcl0k4IK",
-   "played_at": "2026-12-03T22:14:35.672Z"
   }
  ],
  "top_artists": [
@@ -677,7 +677,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
    "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
    "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-   "plays": 1118
+   "plays": 1120
   },
   {
    "name": "Leroy",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28871,
+   "plays": 28873,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -938,7 +938,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
      "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
      "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-     "plays": 1118
+     "plays": 1120
     },
     {
      "name": "Barracuda",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12070,
+   "plays": 12071,
    "covers": [
     {
      "name": "Material Girl",
