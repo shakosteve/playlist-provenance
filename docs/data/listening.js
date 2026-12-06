@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-06T01:10:50Z",
- "synced": "2026-12-06T01:10:02Z",
+ "generated": "2026-12-06T01:42:24Z",
+ "synced": "2026-12-06T01:40:01Z",
  "totals": {
   "plays": 125926,
   "hours": 8562.9,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Why Is the AR-15 America’s Favorite Rifle, and Can States Regulate Them ‘Up the Wazoo’?",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-04",
+   "duration_ms": 1984026,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2026-12-06T01:40:02Z",
+   "progress_ms": 885729,
+   "last_seen": "2026-12-06T01:40:02Z",
+   "url": "https://open.spotify.com/episode/4yvNdKIB575HS98b4C34OP",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
    "name": "Could the Ukraine War Be About to Spill into Europe? ",
    "show": "Amanpour",
    "show_uri": "spotify:show:3sLR8M7JchYmhWuf8QtlyO",
@@ -1632,19 +1645,6 @@ window.LISTENING = {
    "progress_ms": 3113640,
    "last_seen": "2026-12-05T05:40:03Z",
    "url": "https://open.spotify.com/episode/2bBFqslAZwmDWhHqu9Sdqy",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
-  },
-  {
-   "name": "#2115 - L.A.’s DOOMSDAY STORM Is a Massive DUD | Part 1",
-   "show": "The Adam and Dr. Drew Show",
-   "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
-   "release_date": "2026-12-02",
-   "duration_ms": 3112437,
-   "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
-   "first_seen": "2026-12-04T23:40:02Z",
-   "progress_ms": 3287480,
-   "last_seen": "2026-12-05T03:10:03Z",
-   "url": "https://open.spotify.com/episode/65q0oJabMelRAw60WDJTeY",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
   }
  ],
