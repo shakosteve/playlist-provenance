@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-06T02:10:58Z",
- "synced": "2026-12-06T02:10:01Z",
+ "generated": "2026-12-06T03:10:53Z",
+ "synced": "2026-12-06T03:10:02Z",
  "totals": {
   "plays": 125926,
   "hours": 8562.9,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Could the Ukraine War Be About to Spill into Europe? ",
+   "show": "Amanpour",
+   "show_uri": "spotify:show:3sLR8M7JchYmhWuf8QtlyO",
+   "release_date": "2026-12-05",
+   "duration_ms": 2186420,
+   "image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6",
+   "first_seen": "2026-12-06T01:10:02Z",
+   "progress_ms": 1892040,
+   "last_seen": "2026-12-06T03:10:02Z",
+   "url": "https://open.spotify.com/episode/089rhUobQ6EJEoECgR61sA",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6"
+  },
+  {
    "name": "040 - Dwarves of Our Lives",
    "show": "The Rings of Power Wrap-up",
    "show_uri": "spotify:show:6D6NcEveliOPgaimYYzJbI",
@@ -1516,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-12-06T01:40:02Z",
    "url": "https://open.spotify.com/episode/4yvNdKIB575HS98b4C34OP",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "Could the Ukraine War Be About to Spill into Europe? ",
-   "show": "Amanpour",
-   "show_uri": "spotify:show:3sLR8M7JchYmhWuf8QtlyO",
-   "release_date": "2026-12-05",
-   "duration_ms": 2186420,
-   "image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6",
-   "first_seen": "2026-12-06T01:10:02Z",
-   "progress_ms": 1169827,
-   "last_seen": "2026-12-06T01:10:02Z",
-   "url": "https://open.spotify.com/episode/089rhUobQ6EJEoECgR61sA",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6"
   },
   {
    "name": "181. Rings of Power Plays like Community Theater Improv – Season 3, Episode 6",
