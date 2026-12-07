@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-07T00:40:07Z",
- "synced": "2026-12-07T00:40:01Z",
+ "generated": "2026-12-07T01:10:08Z",
+ "synced": "2026-12-07T01:10:02Z",
  "totals": {
-  "plays": 125951,
-  "hours": 8564.7,
+  "plays": 125953,
+  "hours": 8564.9,
   "artists": 706,
   "albums": 1539,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Surfin' U.S.A. - Remastered 2001",
+   "artist": "The Beach Boys",
+   "album": "Surfin' USA (Remastered)",
+   "year": 1963,
+   "image": "https://i.scdn.co/image/ab67616d00001e027cb33b8fab5302942e6a78fb",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2737cb33b8fab5302942e6a78fb",
+   "url": "https://open.spotify.com/track/0wz1LjDb9ZNEYwOmDJ3Q4b",
+   "album_url": "https://open.spotify.com/album/6u5tGarzvESDsQiIpC4SlI",
+   "played_at": "2026-12-07T01:09:13.982Z"
+  },
+  {
+   "name": "Carry on Wayward Son",
+   "artist": "Kansas",
+   "album": "Leftoverture (Expanded Edition)",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e021be40e44db112e123e5e8b51",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731be40e44db112e123e5e8b51",
+   "url": "https://open.spotify.com/track/4DMKwE2E2iYDKY01C335Uw",
+   "album_url": "https://open.spotify.com/album/7MejfRSNnrpcLZIxkeZDqR",
+   "played_at": "2026-12-07T01:06:44.157Z"
+  },
   {
    "name": "Juke Box Hero",
    "artist": "Foreigner",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3469whchIAwhnlg2Sfuf8Z",
    "album_url": "https://open.spotify.com/album/552joC0kVpcbJm7LFLqGDm",
    "played_at": "2026-12-03T23:38:29.328Z"
-  },
-  {
-   "name": "Shot Down in Flames",
-   "artist": "AC/DC",
-   "album": "Highway to Hell",
-   "year": 1979,
-   "image": "https://i.scdn.co/image/ab67616d00001e0243058ea096fa35ac33c43587",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27343058ea096fa35ac33c43587",
-   "url": "https://open.spotify.com/track/6pivm7pNF4GyBkHNGseHCS",
-   "album_url": "https://open.spotify.com/album/10v912xgTZbjAtYfyKWJCS",
-   "played_at": "2026-12-03T23:33:40.734Z"
-  },
-  {
-   "name": "Manic Monday",
-   "artist": "The Bangles",
-   "album": "Different Light (Expanded Edition)",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e024aaad3bb593721bcaa6827d6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734aaad3bb593721bcaa6827d6",
-   "url": "https://open.spotify.com/track/00vYs0qZA40Z8AAaN7xmMO",
-   "album_url": "https://open.spotify.com/album/7qEP3i0f0zfk6JUFW3SyeN",
-   "played_at": "2026-12-03T23:29:14.399Z"
   }
  ],
  "top_artists": [
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7111,
+   "plays": 7112,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28873,
+   "plays": 28874,
    "covers": [
     {
      "name": "More Than a Feeling",
