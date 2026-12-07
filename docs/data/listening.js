@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-07T18:40:08Z",
- "synced": "2026-12-07T18:40:01Z",
+ "generated": "2026-12-07T19:10:07Z",
+ "synced": "2026-12-07T19:10:01Z",
  "totals": {
   "plays": 125979,
   "hours": 8566.7,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
+   "show": "Odd Lots",
+   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
+   "release_date": "2026-12-07",
+   "duration_ms": 2978429,
+   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
+   "first_seen": "2026-12-07T19:10:02Z",
+   "progress_ms": 947001,
+   "last_seen": "2026-12-07T19:10:02Z",
+   "url": "https://open.spotify.com/episode/6IW1HBHNaP6hViFujjykxp",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
+  },
+  {
    "name": "Ezra Klein on Bottlenecks and the AI Boom",
    "show": "Odd Lots",
    "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
@@ -1632,19 +1645,6 @@ window.LISTENING = {
    "progress_ms": 1000320,
    "last_seen": "2026-12-05T21:40:02Z",
    "url": "https://open.spotify.com/episode/41jLMxfvXn2LueMhN7dG3Z",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fba50e2aeaa4c75e693ad3617"
-  },
-  {
-   "name": "The economics of podcasting and NPR+",
-   "show": "Planet Money",
-   "show_uri": "spotify:show:4FYpq3lSeQMAhqNI81O0Cn",
-   "release_date": "2026-11-27",
-   "duration_ms": 1455307,
-   "image": "https://i.scdn.co/image/ab67656300005f1f3d95c538e8a2297bfd8b9309",
-   "first_seen": "2026-12-05T21:40:02Z",
-   "progress_ms": 450120,
-   "last_seen": "2026-12-05T21:40:02Z",
-   "url": "https://open.spotify.com/episode/43KgJC7uIOg4JFFyD9JYmu",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fba50e2aeaa4c75e693ad3617"
   }
  ],
