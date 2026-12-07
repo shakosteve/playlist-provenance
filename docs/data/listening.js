@@ -1,10 +1,10 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-06T23:40:07Z",
- "synced": "2026-12-06T23:40:01Z",
+ "generated": "2026-12-07T00:10:08Z",
+ "synced": "2026-12-07T00:10:01Z",
  "totals": {
-  "plays": 125949,
-  "hours": 8564.6,
+  "plays": 125950,
+  "hours": 8564.7,
   "artists": 706,
   "albums": 1539,
   "first": "2013-05-07T01:40:37Z"
@@ -19,7 +19,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b2731fce24e5e0896809397a3210",
    "url": "https://open.spotify.com/track/6kXGGyEPSRS1g9Ltm70jo9",
    "album_url": "https://open.spotify.com/album/1ZMa2C7vUFFCqX8xcFuFX3",
-   "played_at": "2026-12-06T23:21:58.818Z"
+   "played_at": "2026-12-07T00:00:07.803Z"
   },
   {
    "name": "Money for Nothing",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33118,
+   "plays": 33119,
    "covers": [
     {
      "name": "Back In Black",
