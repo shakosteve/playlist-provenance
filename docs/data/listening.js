@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-07T15:10:08Z",
- "synced": "2026-12-07T15:10:01Z",
+ "generated": "2026-12-07T15:40:07Z",
+ "synced": "2026-12-07T15:40:01Z",
  "totals": {
-  "plays": 125959,
-  "hours": 8565.4,
+  "plays": 125966,
+  "hours": 8565.9,
   "artists": 706,
-  "albums": 1539,
+  "albums": 1540,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Kickstart My Heart",
+   "artist": "Mötley Crüe",
+   "album": "Dr. Feelgood",
+   "year": 1989,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fc30908354ee3be55dc6feb2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fc30908354ee3be55dc6feb2",
+   "url": "https://open.spotify.com/track/4Yqy0GpeDEXLibWJCZyQew",
+   "album_url": "https://open.spotify.com/album/4MDYr65P5RQb6VHt80T3o8",
+   "played_at": "2026-12-07T15:38:14.318Z"
+  },
+  {
+   "name": "Crazy",
+   "artist": "Aerosmith",
+   "album": "Get A Grip",
+   "year": 1993,
+   "image": "https://i.scdn.co/image/ab67616d00001e0291b246743456e285a20a46ed",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27391b246743456e285a20a46ed",
+   "url": "https://open.spotify.com/track/3QxKpdTB8ZSFn8MGeCCpsQ",
+   "album_url": "https://open.spotify.com/album/180jTzor4W2MQ9HW5h5Fh4",
+   "played_at": "2026-12-07T15:33:31.300Z"
+  },
+  {
+   "name": "Is This Love - 2018 Remaster",
+   "artist": "Whitesnake",
+   "album": "Whitesnake (2018 Remaster)",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e0249113b5921d7a53f49b64bfd",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27349113b5921d7a53f49b64bfd",
+   "url": "https://open.spotify.com/track/6QyWVCLASvvtpKD0KJZs5e",
+   "album_url": "https://open.spotify.com/album/7swyGza0lOXnnkfSupULM5",
+   "played_at": "2026-12-07T15:28:13.921Z"
+  },
+  {
+   "name": "Sea of Love - 2006 Remaster",
+   "artist": "The Honeydrippers",
+   "album": "The Honeydrippers, Vol. 1 (Expanded)",
+   "year": 1984,
+   "image": "https://i.scdn.co/image/ab67616d00001e024275ec095a72b84743934fce",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734275ec095a72b84743934fce",
+   "url": "https://open.spotify.com/track/0VMGij4wSGBM5pSTcqjxeD",
+   "album_url": "https://open.spotify.com/album/0fwGgCBAMQ0ItsxR7yBE8O",
+   "played_at": "2026-12-07T15:23:28.924Z"
+  },
+  {
+   "name": "Click Click Boom",
+   "artist": "Saliva",
+   "album": "Every Six Seconds",
+   "year": 2001,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c72cc4087da2190116857f37",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c72cc4087da2190116857f37",
+   "url": "https://open.spotify.com/track/2CGDxXXYbkPOyRXHzQbqkT",
+   "album_url": "https://open.spotify.com/album/6gF0b1XROfpwz5bLHM1dRe",
+   "played_at": "2026-12-07T15:20:24.602Z"
+  },
+  {
+   "name": "Use My Voice",
+   "artist": "Evanescence",
+   "album": "The Bitter Truth",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e0240e5add4105560830fa644f6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27340e5add4105560830fa644f6",
+   "url": "https://open.spotify.com/track/1Buo891X2sWO0mFEr0VAmm",
+   "album_url": "https://open.spotify.com/album/5KbvYEF5b17V0ofM46iOVY",
+   "played_at": "2026-12-07T15:16:11.717Z"
+  },
+  {
+   "name": "Jackson",
+   "artist": "Joaquin Phoenix, Reese Witherspoon",
+   "album": "Walk The Line (Original Motion Picture Soundtrack)",
+   "year": 2005,
+   "image": "https://i.scdn.co/image/ab67616d00001e020ff166bfd4a462cc7f4068a6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730ff166bfd4a462cc7f4068a6",
+   "url": "https://open.spotify.com/track/2QiHR2oLg8Eqj1QgBvUnUM",
+   "album_url": "https://open.spotify.com/album/6ICcWbsZxt5fVG02IbZuZg",
+   "played_at": "2026-12-07T15:12:09.831Z"
+  },
   {
    "name": "Stairway to Heaven - Remaster",
    "artist": "Led Zeppelin",
@@ -460,83 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/39C5FuZ8C8M0QI8CrMsPkR",
    "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
    "played_at": "2026-12-04T14:07:22.022Z"
-  },
-  {
-   "name": "Solsbury Hill",
-   "artist": "Peter Gabriel",
-   "album": "Peter Gabriel 1: Car (Remastered Version)",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e0258f54aa9cab1beffa7b806c1",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27358f54aa9cab1beffa7b806c1",
-   "url": "https://open.spotify.com/track/1CM1wOqD2AIjt2MWd31LV2",
-   "album_url": "https://open.spotify.com/album/4jd6oC0It60c1J3GpXCv6M",
-   "played_at": "2026-12-04T13:59:33.845Z"
-  },
-  {
-   "name": "Get Mine",
-   "artist": "Saving Escape",
-   "album": "Get Mine",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02730eac18e294e49eab51a34e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273730eac18e294e49eab51a34e",
-   "url": "https://open.spotify.com/track/08gbLPbnnIg00c9l4yleXD",
-   "album_url": "https://open.spotify.com/album/2DAfvJsZK92xQzXzAMtD5Q",
-   "played_at": "2026-12-04T13:55:12.039Z"
-  },
-  {
-   "name": "Are You Gonna Be My Girl",
-   "artist": "Jet",
-   "album": "Get Born (Deluxe Edition)",
-   "year": 2003,
-   "image": "https://i.scdn.co/image/ab67616d00001e0201fe3e94ab830a543d8f6a93",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27301fe3e94ab830a543d8f6a93",
-   "url": "https://open.spotify.com/track/72zZfHPYx43shcP3eKkYi5",
-   "album_url": "https://open.spotify.com/album/6svS1vGX5qyK9mhz8ijzxs",
-   "played_at": "2026-12-04T13:50:03.124Z"
-  },
-  {
-   "name": "Dull Knives (Cut Better) - Live from Auditorio Nacional, CDMX",
-   "artist": "The Warning",
-   "album": "Live from Auditorio Nacional, CDMX",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
-   "url": "https://open.spotify.com/track/3ZNEXOjMlvICFMH0GvvdJE",
-   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-   "played_at": "2026-12-04T13:46:28.722Z"
-  },
-  {
-   "name": "Bark at the Moon",
-   "artist": "Ozzy Osbourne",
-   "album": "Bark At The Moon (Expanded Edition)",
-   "year": 1983,
-   "image": "https://i.scdn.co/image/ab67616d00001e02feeaf9a5c2beb414fb2b7090",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273feeaf9a5c2beb414fb2b7090",
-   "url": "https://open.spotify.com/track/2E7W1X4maFFcjHrVrFA7Vs",
-   "album_url": "https://open.spotify.com/album/537qKeG5gbEvKJpQ4Qmszn",
-   "played_at": "2026-12-04T13:43:26.322Z"
-  },
-  {
-   "name": "Teach Your Children",
-   "artist": "Crosby, Stills, Nash & Young",
-   "album": "Deja Vu",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e0206e00756085191abc01e4cf0",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27306e00756085191abc01e4cf0",
-   "url": "https://open.spotify.com/track/29HaKOpeLSYvqdFyEQSRdj",
-   "album_url": "https://open.spotify.com/album/5bHkK1X4WEOzNvRhehvOcb",
-   "played_at": "2026-12-04T13:39:08.737Z"
-  },
-  {
-   "name": "Hold On",
-   "artist": "Wilson Phillips",
-   "album": "Wilson Phillips",
-   "year": 1990,
-   "image": "https://i.scdn.co/image/ab67616d00001e023168e1f416b81862ccc83594",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733168e1f416b81862ccc83594",
-   "url": "https://open.spotify.com/track/4VZDv8sASBS8UruUBGTFdk",
-   "album_url": "https://open.spotify.com/album/1Xi55xFMaymXdSWshmxhw2",
-   "played_at": "2026-12-04T02:33:45.516Z"
   }
  ],
  "top_artists": [
@@ -554,7 +554,7 @@ window.LISTENING = {
   },
   {
    "name": "Aerosmith",
-   "plays": 2611,
+   "plays": 2612,
    "url": "https://open.spotify.com/artist/7Ey4PD4MYsKc5I2dolUwbH",
    "image": "https://i.scdn.co/image/ab67616d00001e02587b26d49596162397b29ec8"
   },
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33122,
+   "plays": 33125,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9812,
+   "plays": 9813,
    "covers": [
     {
      "name": "Amazing",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12071,
+   "plays": 12073,
    "covers": [
     {
      "name": "Material Girl",
@@ -1231,7 +1231,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2730ff166bfd4a462cc7f4068a6",
      "url": "https://open.spotify.com/track/7bh6o0jqTn2Bh0M7vHln6f",
      "album_url": "https://open.spotify.com/album/6ICcWbsZxt5fVG02IbZuZg",
-     "plays": 890
+     "plays": 891
     },
     {
      "name": "My Immortal",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18812,
+   "plays": 18813,
    "covers": [
     {
      "name": "ERROR",
