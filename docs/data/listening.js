@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-07T19:40:07Z",
- "synced": "2026-12-07T19:40:01Z",
+ "generated": "2026-12-07T20:10:09Z",
+ "synced": "2026-12-07T20:10:01Z",
  "totals": {
-  "plays": 125982,
-  "hours": 8566.9,
+  "plays": 125987,
+  "hours": 8567.3,
   "artists": 706,
   "albums": 1540,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Hungry Eyes - From \"Dirty Dancing\" Soundtrack",
+   "artist": "Eric Carmen",
+   "album": "Dirty Dancing (Original Motion Picture Soundtrack)",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ac19c6552524d207aac1277b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ac19c6552524d207aac1277b",
+   "url": "https://open.spotify.com/track/7eafuv44YprITfOdzfVLoU",
+   "album_url": "https://open.spotify.com/album/0mtLFaQ3hL371jsNraRo9g",
+   "played_at": "2026-12-07T20:00:01.570Z"
+  },
+  {
+   "name": "Rhiannon",
+   "artist": "Fleetwood Mac",
+   "album": "Fleetwood Mac",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e024fb043195e8d07e72edc7226",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734fb043195e8d07e72edc7226",
+   "url": "https://open.spotify.com/track/05oETzWbd4SI33qK2gbJfR",
+   "album_url": "https://open.spotify.com/album/5VIQ3VaAoRKOEpJ0fewdvo",
+   "played_at": "2026-12-07T19:55:52.672Z"
+  },
+  {
+   "name": "Six Feet Deep - Live from Auditorio Nacional, CDMX",
+   "artist": "The Warning",
+   "album": "Live from Auditorio Nacional, CDMX",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
+   "url": "https://open.spotify.com/track/54SyANvduVctJjUQAsQiGM",
+   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
+   "played_at": "2026-12-07T19:51:39.373Z"
+  },
+  {
+   "name": "Whole Lotta Rosie",
+   "artist": "AC/DC",
+   "album": "Let There Be Rock",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ff9064748ad3e70d76a55c66",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff9064748ad3e70d76a55c66",
+   "url": "https://open.spotify.com/track/4wYq5wugZDzQiMZQYG4wVB",
+   "album_url": "https://open.spotify.com/album/3JwFNl80WWeXPiKEjIFbqa",
+   "played_at": "2026-12-07T19:48:37.161Z"
+  },
+  {
+   "name": "Funky Cold Medina",
+   "artist": "Tone-Loc",
+   "album": "Loc-ed After Dark",
+   "year": 1989,
+   "image": "https://i.scdn.co/image/ab67616d00001e027d02bf7ee36c4c913636a4f3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2737d02bf7ee36c4c913636a4f3",
+   "url": "https://open.spotify.com/track/5YIF6HSOtHN9HdcE5IPzMe",
+   "album_url": "https://open.spotify.com/album/6xE6A0Vwd2LmopR6Mn8UFG",
+   "played_at": "2026-12-07T19:43:11.875Z"
+  },
   {
    "name": "Give Me One Reason",
    "artist": "Tracy Chapman",
@@ -482,73 +537,18 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6LbbHFEajG9e4m0G3L47c4",
    "album_url": "https://open.spotify.com/album/5cT7ee1sy2oEbFalP4asS4",
    "played_at": "2026-12-06T18:57:06.695Z"
-  },
-  {
-   "name": "Dancing Queen",
-   "artist": "ABBA",
-   "album": "Arrival",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e0270f7a1b35d5165c85b95a0e0",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27370f7a1b35d5165c85b95a0e0",
-   "url": "https://open.spotify.com/track/0GjEhVFGZW8afUYGChu3Rr",
-   "album_url": "https://open.spotify.com/album/1V6a99EbTTIegOhWoPxYI9",
-   "played_at": "2026-12-06T18:53:24.782Z"
-  },
-  {
-   "name": "My Immortal",
-   "artist": "Evanescence",
-   "album": "Fallen",
-   "year": 2003,
-   "image": "https://i.scdn.co/image/ab67616d00001e0225f49ab23f0ec6332efef432",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27325f49ab23f0ec6332efef432",
-   "url": "https://open.spotify.com/track/4UzVcXufOhGUwF56HT7b8M",
-   "album_url": "https://open.spotify.com/album/02w1xMzzdF2OJxTeh1basm",
-   "played_at": "2026-12-06T18:49:33.804Z"
-  },
-  {
-   "name": "You Are So Beautiful",
-   "artist": "Joe Cocker",
-   "album": "I Can Stand A Little Rain",
-   "year": 1974,
-   "image": "https://i.scdn.co/image/ab67616d00001e027e595e624e19b191972d8a7a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2737e595e624e19b191972d8a7a",
-   "url": "https://open.spotify.com/track/1gJOqXpRjz9GeEEwQpcujK",
-   "album_url": "https://open.spotify.com/album/3pZNBYMFG6OSNuajvsdN4Q",
-   "played_at": "2026-12-06T18:45:10.858Z"
-  },
-  {
-   "name": "Folsom Prison Blues",
-   "artist": "Joaquin Phoenix",
-   "album": "Walk The Line (Original Motion Picture Soundtrack)",
-   "year": 2005,
-   "image": "https://i.scdn.co/image/ab67616d00001e020ff166bfd4a462cc7f4068a6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2730ff166bfd4a462cc7f4068a6",
-   "url": "https://open.spotify.com/track/7bh6o0jqTn2Bh0M7vHln6f",
-   "album_url": "https://open.spotify.com/album/6ICcWbsZxt5fVG02IbZuZg",
-   "played_at": "2026-12-06T18:42:30.649Z"
-  },
-  {
-   "name": "Little Deuce Coupe - Remastered 2001",
-   "artist": "The Beach Boys",
-   "album": "Surfer Girl (Remastered)",
-   "year": 1963,
-   "image": "https://i.scdn.co/image/ab67616d00001e023149dcf7671f99b4b52f8b91",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733149dcf7671f99b4b52f8b91",
-   "url": "https://open.spotify.com/track/75WMOzv7195ziyx0qEw1yE",
-   "album_url": "https://open.spotify.com/album/1AhsZr98dNCfhO1XC4Ht7C",
-   "played_at": "2026-12-06T18:39:21.270Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10763,
+   "plays": 10764,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
   {
    "name": "AC/DC",
-   "plays": 4013,
+   "plays": 4014,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28878,
+   "plays": 28880,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33129,
+   "plays": 33131,
    "covers": [
     {
      "name": "Back In Black",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18817,
+   "plays": 18818,
    "covers": [
     {
      "name": "ERROR",
@@ -1441,7 +1441,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
      "url": "https://open.spotify.com/track/3zgbw0cxkS1DQ36O5hGydt",
      "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-     "plays": 499
+     "plays": 500
     },
     {
      "name": "Shot In The Dark",
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "#2590 - Helen Andrews",
+   "show": "The Joe Rogan Experience",
+   "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
+   "release_date": "2026-12-02",
+   "duration_ms": 9238868,
+   "image": "https://i.scdn.co/image/ab67656300005f1f94c1b8296ee7984d17775374",
+   "first_seen": "2026-12-07T02:40:02Z",
+   "progress_ms": 4068415,
+   "last_seen": "2026-12-07T20:10:04Z",
+   "url": "https://open.spotify.com/episode/6wD2Ym7vceIzpCUzKx1SUr",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
+  },
+  {
+   "name": "Vinny Fasline Talks Brain Tumor, Bad Jobs and Breaking Into Comedy",
+   "show": "Adam Carolla Show",
+   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
+   "release_date": "2026-12-07",
+   "duration_ms": 6331533,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
+   "first_seen": "2026-12-07T12:40:02Z",
+   "progress_ms": 6331533,
+   "last_seen": "2026-12-07T20:10:03Z",
+   "url": "https://open.spotify.com/episode/0od5FPhmEfIxW9bnJnxz8a",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
+  },
+  {
    "name": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
    "show": "Odd Lots",
    "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
@@ -1516,32 +1542,6 @@ window.LISTENING = {
    "last_seen": "2026-12-07T18:40:03Z",
    "url": "https://open.spotify.com/episode/7cO3dvrPAO3TftzoiOMZPu",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
-  },
-  {
-   "name": "#2590 - Helen Andrews",
-   "show": "The Joe Rogan Experience",
-   "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
-   "release_date": "2026-12-02",
-   "duration_ms": 9238868,
-   "image": "https://i.scdn.co/image/ab67656300005f1f94c1b8296ee7984d17775374",
-   "first_seen": "2026-12-07T02:40:02Z",
-   "progress_ms": 3937859,
-   "last_seen": "2026-12-07T18:10:02Z",
-   "url": "https://open.spotify.com/episode/6wD2Ym7vceIzpCUzKx1SUr",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
-  },
-  {
-   "name": "Vinny Fasline Talks Brain Tumor, Bad Jobs and Breaking Into Comedy",
-   "show": "Adam Carolla Show",
-   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
-   "release_date": "2026-12-07",
-   "duration_ms": 6331533,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
-   "first_seen": "2026-12-07T12:40:02Z",
-   "progress_ms": 4158588,
-   "last_seen": "2026-12-07T15:10:03Z",
-   "url": "https://open.spotify.com/episode/0od5FPhmEfIxW9bnJnxz8a",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   },
   {
    "name": "How Can Small Businesses Survive in an Amazon World?",
