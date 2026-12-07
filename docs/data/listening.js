@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-07T15:40:07Z",
- "synced": "2026-12-07T15:40:01Z",
+ "generated": "2026-12-07T16:10:08Z",
+ "synced": "2026-12-07T16:10:01Z",
  "totals": {
-  "plays": 125966,
-  "hours": 8565.9,
+  "plays": 125972,
+  "hours": 8566.2,
   "artists": 706,
   "albums": 1540,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "You May Be Right",
+   "artist": "Billy Joel",
+   "album": "The Essential Billy Joel",
+   "year": 2001,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d287ed0734d4fcf11f9a0000",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d287ed0734d4fcf11f9a0000",
+   "url": "https://open.spotify.com/track/4qB3RW5ZifZpAHNXAn3JSf",
+   "album_url": "https://open.spotify.com/album/7r36rel1M4gyBavfcJP6Yz",
+   "played_at": "2026-12-07T15:59:02.296Z"
+  },
+  {
+   "name": "Electric Blues",
+   "artist": "The Rumours",
+   "album": "Suck It",
+   "year": 2020,
+   "image": "https://i.scdn.co/image/ab67616d00001e026eccd72f6088746bbe6505e2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736eccd72f6088746bbe6505e2",
+   "url": "https://open.spotify.com/track/1KhhVk0CgXQm1DYCCVJ2M1",
+   "album_url": "https://open.spotify.com/album/4vRrW6y94BPhKv7PddBJ38",
+   "played_at": "2026-12-07T15:54:45.383Z"
+  },
+  {
+   "name": "Metal Chestnut",
+   "artist": "Slash",
+   "album": "Orgy of the Damned",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e66f735898f62043666589b3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e66f735898f62043666589b3",
+   "url": "https://open.spotify.com/track/0hx19Rxlafp5mpiRa2FEIF",
+   "album_url": "https://open.spotify.com/album/6aTrDhVw5QgXSz2JM4V8hc",
+   "played_at": "2026-12-07T15:50:24.832Z"
+  },
+  {
+   "name": "What You See Is What You Get",
+   "artist": "Stoney, Meat Loaf",
+   "album": "Stoney & Meat Loaf",
+   "year": 1971,
+   "image": "https://i.scdn.co/image/ab67616d00001e02db1d9790d3bd1dccc99bc3b2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273db1d9790d3bd1dccc99bc3b2",
+   "url": "https://open.spotify.com/track/5dOBn5FCKl09AQbaIta9yF",
+   "album_url": "https://open.spotify.com/album/5tLyHXx9ZIee5UJV6hdYKw",
+   "played_at": "2026-12-07T15:47:22.579Z"
+  },
+  {
+   "name": "Going Under",
+   "artist": "Evanescence",
+   "album": "Fallen",
+   "year": 2003,
+   "image": "https://i.scdn.co/image/ab67616d00001e0225f49ab23f0ec6332efef432",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27325f49ab23f0ec6332efef432",
+   "url": "https://open.spotify.com/track/3UygY7qW2cvG9Llkay6i1i",
+   "album_url": "https://open.spotify.com/album/02w1xMzzdF2OJxTeh1basm",
+   "played_at": "2026-12-07T15:45:05.181Z"
+  },
+  {
+   "name": "ZITTI E BUONI",
+   "artist": "Måneskin",
+   "album": "Teatro d'ira - Vol. I",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e025aa05015cfa7bd2943c29b21",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735aa05015cfa7bd2943c29b21",
+   "url": "https://open.spotify.com/track/776AftMmFFAWUIEAb3lHhw",
+   "album_url": "https://open.spotify.com/album/7KF1Ain9mYYlg5M46g0i4A",
+   "played_at": "2026-12-07T15:41:29.670Z"
+  },
   {
    "name": "Kickstart My Heart",
    "artist": "Mötley Crüe",
@@ -471,72 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4sfSGt1c19O2LI7lLn272S",
    "album_url": "https://open.spotify.com/album/6cjHCJvAo9ohp6jsY8QcdQ",
    "played_at": "2026-12-04T14:32:16.309Z"
-  },
-  {
-   "name": "Are You Gonna Go My Way",
-   "artist": "Lenny Kravitz",
-   "album": "Are You Gonna Go My Way",
-   "year": 1993,
-   "image": "https://i.scdn.co/image/ab67616d00001e02542d87e4d1512bf7facb3860",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273542d87e4d1512bf7facb3860",
-   "url": "https://open.spotify.com/track/45Ia1U4KtIjAPPU7Wv1Sea",
-   "album_url": "https://open.spotify.com/album/35LzZH7Fgog8lf1hfcdoMQ",
-   "played_at": "2026-12-04T14:28:17.412Z"
-  },
-  {
-   "name": "Love Alive",
-   "artist": "Heart",
-   "album": "Little Queen",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
-   "url": "https://open.spotify.com/track/5tVYmyLGmwJAdyXOGAKdHI",
-   "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
-   "played_at": "2026-12-04T14:24:44.982Z"
-  },
-  {
-   "name": "Revelation",
-   "artist": "Saving Escape",
-   "album": "Old Soul",
-   "year": 2019,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
-   "url": "https://open.spotify.com/track/3NaoRnjEtJTpqHTCiZPg9W",
-   "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
-   "played_at": "2026-12-04T14:20:22.780Z"
-  },
-  {
-   "name": "Black Hole Sun",
-   "artist": "Soundgarden",
-   "album": "Superunknown (Deluxe Edition)",
-   "year": 1994,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ae6d8e36136353d550b2587d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ae6d8e36136353d550b2587d",
-   "url": "https://open.spotify.com/track/2EoOZnxNgtmZaD8uUmz2nD",
-   "album_url": "https://open.spotify.com/album/29sTacnS0qA9xri6YS8xLA",
-   "played_at": "2026-12-04T14:16:13.589Z"
-  },
-  {
-   "name": "Pull Me Down",
-   "artist": "Saving Escape",
-   "album": "Old Soul",
-   "year": 2019,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
-   "url": "https://open.spotify.com/track/2dxCVBmv3qqNXiUp6QzD8k",
-   "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
-   "played_at": "2026-12-04T14:10:54.387Z"
-  },
-  {
-   "name": "Foreplay / Long Time",
-   "artist": "Boston",
-   "album": "Boston",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e028c1fadcc997a65384f34d694",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
-   "url": "https://open.spotify.com/track/39C5FuZ8C8M0QI8CrMsPkR",
-   "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-   "played_at": "2026-12-04T14:07:22.022Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28876,
+   "plays": 28877,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12073,
+   "plays": 12075,
    "covers": [
     {
      "name": "Material Girl",
@@ -1242,7 +1242,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27325f49ab23f0ec6332efef432",
      "url": "https://open.spotify.com/track/4UzVcXufOhGUwF56HT7b8M",
      "album_url": "https://open.spotify.com/album/02w1xMzzdF2OJxTeh1basm",
-     "plays": 686
+     "plays": 687
     },
     {
      "name": "Americano",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18813,
+   "plays": 18816,
    "covers": [
     {
      "name": "ERROR",
@@ -1474,7 +1474,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2736eccd72f6088746bbe6505e2",
      "url": "https://open.spotify.com/track/4c9i9qIhwRbajZi1L0rY6a",
      "album_url": "https://open.spotify.com/album/4vRrW6y94BPhKv7PddBJ38",
-     "plays": 431
+     "plays": 432
     },
     {
      "name": "VENT'ANNI",
@@ -1485,7 +1485,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2735aa05015cfa7bd2943c29b21",
      "url": "https://open.spotify.com/track/6Vfo6O3hk38vDcSpazNo3p",
      "album_url": "https://open.spotify.com/album/7KF1Ain9mYYlg5M46g0i4A",
-     "plays": 414
+     "plays": 415
     }
    ]
   }
