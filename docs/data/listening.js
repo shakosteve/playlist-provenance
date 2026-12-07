@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-07T22:40:08Z",
- "synced": "2026-12-07T22:40:02Z",
+ "generated": "2026-12-07T23:10:07Z",
+ "synced": "2026-12-07T23:10:02Z",
  "totals": {
-  "plays": 126001,
-  "hours": 8568.3,
+  "plays": 126008,
+  "hours": 8568.8,
   "artists": 706,
   "albums": 1540,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Fortunate Son",
+   "artist": "Creedence Clearwater Revival",
+   "album": "Willy And The Poor Boys (Expanded Edition)",
+   "year": 1969,
+   "image": "https://i.scdn.co/image/ab67616d00001e029f39192f9f8ca1c90847b3e5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2739f39192f9f8ca1c90847b3e5",
+   "url": "https://open.spotify.com/track/4BP3uh0hFLFRb5cjsgLqDh",
+   "album_url": "https://open.spotify.com/album/31q47gQszFt0CddSyMksgO",
+   "played_at": "2026-12-07T23:06:17.391Z"
+  },
+  {
+   "name": "Black Hole Sun",
+   "artist": "Soundgarden",
+   "album": "Superunknown (Deluxe Edition)",
+   "year": 1994,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ae6d8e36136353d550b2587d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ae6d8e36136353d550b2587d",
+   "url": "https://open.spotify.com/track/2EoOZnxNgtmZaD8uUmz2nD",
+   "album_url": "https://open.spotify.com/album/29sTacnS0qA9xri6YS8xLA",
+   "played_at": "2026-12-07T23:03:56.114Z"
+  },
+  {
+   "name": "Judith",
+   "artist": "A Perfect Circle",
+   "album": "Mer De Noms",
+   "year": 2000,
+   "image": "https://i.scdn.co/image/ab67616d00001e022d73b494efcb99356f8c7b28",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732d73b494efcb99356f8c7b28",
+   "url": "https://open.spotify.com/track/5KDNFlHAdDJ84fhK27c35X",
+   "album_url": "https://open.spotify.com/album/0GeWd0yUKXHbCXVag1mJvO",
+   "played_at": "2026-12-07T22:58:37.015Z"
+  },
+  {
+   "name": "We've Got Tonight",
+   "artist": "Bob Seger",
+   "album": "Stranger In Town",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ef063cb80508c55eb443a671",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ef063cb80508c55eb443a671",
+   "url": "https://open.spotify.com/track/3mj46XKJ2aEm1z7ZvbwyLi",
+   "album_url": "https://open.spotify.com/album/1vhib5WLHRVdOpRjiTHk15",
+   "played_at": "2026-12-07T22:54:29.257Z"
+  },
+  {
+   "name": "One Left Standing",
+   "artist": "Freeze the Fall",
+   "album": "One Left Standing",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ea5be30d23d5a1502b3b05ee",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ea5be30d23d5a1502b3b05ee",
+   "url": "https://open.spotify.com/track/14wdnM1uS9pekjzbJwHVEQ",
+   "album_url": "https://open.spotify.com/album/7nNRWe3dMjCD6NeRnJiuVy",
+   "played_at": "2026-12-07T22:49:47.450Z"
+  },
+  {
+   "name": "You Shook Me All Night Long",
+   "artist": "AC/DC",
+   "album": "Back In Black",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
+   "url": "https://open.spotify.com/track/2SiXAy7TuUkycRVbbWDEpo",
+   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
+   "played_at": "2026-12-07T22:45:31.861Z"
+  },
+  {
+   "name": "Rhyme or Reason",
+   "artist": "Saving Escape",
+   "album": "Old Soul",
+   "year": 2019,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
+   "url": "https://open.spotify.com/track/7sBi5RImk3idy4kfSkbsMq",
+   "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
+   "played_at": "2026-12-07T22:41:56.055Z"
+  },
   {
    "name": "Supermassive Black Hole",
    "artist": "Muse",
@@ -460,83 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2QiHR2oLg8Eqj1QgBvUnUM",
    "album_url": "https://open.spotify.com/album/6ICcWbsZxt5fVG02IbZuZg",
    "played_at": "2026-12-07T15:12:09.831Z"
-  },
-  {
-   "name": "Stairway to Heaven - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Led Zeppelin IV (Deluxe Edition)",
-   "year": 1971,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c8a11e48c91a982d086afc69",
-   "url": "https://open.spotify.com/track/5CQ30WqJwcep0pYcV4AMNc",
-   "album_url": "https://open.spotify.com/album/44Ig8dzqOkvkGDzaUof9lK",
-   "played_at": "2026-12-07T15:09:19.451Z"
-  },
-  {
-   "name": "Bed of Nails",
-   "artist": "Alice Cooper",
-   "album": "Trash",
-   "year": 1989,
-   "image": "https://i.scdn.co/image/ab67616d00001e0234b292a289c635532da02671",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27334b292a289c635532da02671",
-   "url": "https://open.spotify.com/track/5XeT9fYCeg1jYithrEni7v",
-   "album_url": "https://open.spotify.com/album/033cvSPAuSU5ArRfIgQSDU",
-   "played_at": "2026-12-07T15:01:16.082Z"
-  },
-  {
-   "name": "Just a Gigolo / I Ain't Got Nobody - 45 Version",
-   "artist": "David Lee Roth",
-   "album": "Just a Gigolo/I Ain't Got Nobody (45 Version) / Just a Gigolo/I Ain't Got Nobody [Remix]",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e021015021b32117f9df269539c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731015021b32117f9df269539c",
-   "url": "https://open.spotify.com/track/0QcIphdyZIVgFvW7ijEiPX",
-   "album_url": "https://open.spotify.com/album/46LRDmqWRZ3kiPcZ1LuvSc",
-   "played_at": "2026-12-07T14:56:55.059Z"
-  },
-  {
-   "name": "The Rain Song - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Houses of the Holy (Remaster)",
-   "year": 1973,
-   "image": "https://i.scdn.co/image/ab67616d00001e021aa47e71c4edfeaddb65cd54",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa47e71c4edfeaddb65cd54",
-   "url": "https://open.spotify.com/track/3JLrri1xSCui3bzITDJbkk",
-   "album_url": "https://open.spotify.com/album/0GqpoHJREPp0iuXK3HzrHk",
-   "played_at": "2026-12-07T14:52:35.330Z"
-  },
-  {
-   "name": "DISCIPLE",
-   "artist": "The Warning",
-   "album": "ERROR",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e0209fe21cd518d989e0c31224d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
-   "url": "https://open.spotify.com/track/5wvsoPecGLpTFCFg8qhM2a",
-   "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-   "played_at": "2026-12-07T01:16:00.121Z"
-  },
-  {
-   "name": "Teeth",
-   "artist": "Speed of Light",
-   "album": "Teeth",
-   "year": 2023,
-   "image": "https://i.scdn.co/image/ab67616d00001e0279a64a0006c2462edf6d89a8",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27379a64a0006c2462edf6d89a8",
-   "url": "https://open.spotify.com/track/1TlUfLylZ9wXFTcLhTBihn",
-   "album_url": "https://open.spotify.com/album/5TxqjBnBqavl4BcHfG9uG3",
-   "played_at": "2026-12-07T01:12:19.643Z"
-  },
-  {
-   "name": "Surfin' U.S.A. - Remastered 2001",
-   "artist": "The Beach Boys",
-   "album": "Surfin' USA (Remastered)",
-   "year": 1963,
-   "image": "https://i.scdn.co/image/ab67616d00001e027cb33b8fab5302942e6a78fb",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2737cb33b8fab5302942e6a78fb",
-   "url": "https://open.spotify.com/track/0wz1LjDb9ZNEYwOmDJ3Q4b",
-   "album_url": "https://open.spotify.com/album/6u5tGarzvESDsQiIpC4SlI",
-   "played_at": "2026-12-07T01:09:13.982Z"
   }
  ],
  "top_artists": [
@@ -548,7 +548,7 @@ window.LISTENING = {
   },
   {
    "name": "AC/DC",
-   "plays": 4014,
+   "plays": 4015,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -596,7 +596,7 @@ window.LISTENING = {
   },
   {
    "name": "Saving Escape",
-   "plays": 1694,
+   "plays": 1695,
    "url": "https://open.spotify.com/artist/2VfhnjHV7e3M499VPa1w71",
    "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13"
   }
@@ -633,7 +633,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
    "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
    "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "plays": 1589
+   "plays": 1590
   },
   {
    "name": "Material Girl",
@@ -699,7 +699,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
    "url": "https://open.spotify.com/track/7sBi5RImk3idy4kfSkbsMq",
    "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
-   "plays": 1012
+   "plays": 1013
   },
   {
    "name": "Escape the Mind",
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7112,
+   "plays": 7113,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28886,
+   "plays": 28887,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33134,
+   "plays": 33135,
    "covers": [
     {
      "name": "Back In Black",
@@ -1032,7 +1032,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
      "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
      "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-     "plays": 1589
+     "plays": 1590
     },
     {
      "name": "Rocket - Remastered 2017",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9815,
+   "plays": 9816,
    "covers": [
     {
      "name": "Amazing",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12079,
+   "plays": 12080,
    "covers": [
     {
      "name": "Material Girl",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15876,
+   "plays": 15877,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1336,7 +1336,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
      "url": "https://open.spotify.com/track/7sBi5RImk3idy4kfSkbsMq",
      "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
-     "plays": 1012
+     "plays": 1013
     },
     {
      "name": "Escape the Mind",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18819,
+   "plays": 18820,
    "covers": [
     {
      "name": "ERROR",
