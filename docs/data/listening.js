@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-07T21:10:08Z",
- "synced": "2026-12-07T21:10:02Z",
+ "generated": "2026-12-07T22:10:07Z",
+ "synced": "2026-12-07T22:10:01Z",
  "totals": {
-  "plays": 125994,
-  "hours": 8567.8,
+  "plays": 125997,
+  "hours": 8568.0,
   "artists": 706,
   "albums": 1540,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Magic Man",
+   "artist": "Heart",
+   "album": "Dreamboat Annie",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e028e8c08ca2feb999bb84f05e6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738e8c08ca2feb999bb84f05e6",
+   "url": "https://open.spotify.com/track/4sUlsy0tPv9n5nqrqeA0lE",
+   "album_url": "https://open.spotify.com/album/2N0AgtWbCmVoNUl2GN1opH",
+   "played_at": "2026-12-07T22:09:13.999Z"
+  },
+  {
+   "name": "We Are the Champions",
+   "artist": "Queen",
+   "album": "News Of The World",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e026c74d509c1581f8e0a35391b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736c74d509c1581f8e0a35391b",
+   "url": "https://open.spotify.com/track/0saBeiGcu2dECTvAknHPzL",
+   "album_url": "https://open.spotify.com/album/7hq6mnrJ7CWbemk6B3H8PJ",
+   "played_at": "2026-12-07T22:03:45.186Z"
+  },
   {
    "name": "More Than a Feeling",
    "artist": "Boston",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4yqtwO7MQIIXqoiRBPHAgR",
    "album_url": "https://open.spotify.com/album/7jvcSnCnugLcisBCNBm60s",
    "played_at": "2026-12-06T22:54:55.510Z"
-  },
-  {
-   "name": "Listen To Your Heart",
-   "artist": "Roxette",
-   "album": "Look Sharp!",
-   "year": 1988,
-   "image": "https://i.scdn.co/image/ab67616d00001e0215c293b9489fa5f5fdad4607",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27315c293b9489fa5f5fdad4607",
-   "url": "https://open.spotify.com/track/2MaBAGBIttgv86bYytdx1f",
-   "album_url": "https://open.spotify.com/album/3ZbAooTInchkC9RH7SPKVb",
-   "played_at": "2026-12-06T22:43:08.018Z"
-  },
-  {
-   "name": "Ladies And Gentlemen",
-   "artist": "Saliva",
-   "album": "Blood Stained Love Story",
-   "year": 2007,
-   "image": "https://i.scdn.co/image/ab67616d00001e0251de78c6e6de578bd16769bd",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27351de78c6e6de578bd16769bd",
-   "url": "https://open.spotify.com/track/48ncRBVLgiu8MY7O70VVw5",
-   "album_url": "https://open.spotify.com/album/1JA2ZEDY4s6N08dbLCrbAz",
-   "played_at": "2026-12-06T22:37:37.782Z"
   }
  ],
  "top_artists": [
@@ -584,13 +584,13 @@ window.LISTENING = {
   },
   {
    "name": "Heart",
-   "plays": 1941,
+   "plays": 1942,
    "url": "https://open.spotify.com/artist/34jw2BbxjoYalTp8cJFCPv",
    "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0"
   },
   {
    "name": "Queen",
-   "plays": 1927,
+   "plays": 1929,
    "url": "https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d",
    "image": "https://i.scdn.co/image/ab67616d00001e0207744e2ed983efa3e6620a47"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28882,
+   "plays": 28885,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -971,7 +971,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2738e8c08ca2feb999bb84f05e6",
      "url": "https://open.spotify.com/track/5zH710lFSLtkHbMkslLDjR",
      "album_url": "https://open.spotify.com/album/2N0AgtWbCmVoNUl2GN1opH",
-     "plays": 712
+     "plays": 713
     },
     {
      "name": "Stairway to Heaven - Remaster",
