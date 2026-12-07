@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-07T17:40:08Z",
- "synced": "2026-12-07T17:40:01Z",
+ "generated": "2026-12-07T18:10:07Z",
+ "synced": "2026-12-07T18:10:01Z",
  "totals": {
   "plays": 125979,
   "hours": 8566.7,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "#2590 - Helen Andrews",
+   "show": "The Joe Rogan Experience",
+   "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
+   "release_date": "2026-12-02",
+   "duration_ms": 9238868,
+   "image": "https://i.scdn.co/image/ab67656300005f1f94c1b8296ee7984d17775374",
+   "first_seen": "2026-12-07T02:40:02Z",
+   "progress_ms": 3937859,
+   "last_seen": "2026-12-07T18:10:02Z",
+   "url": "https://open.spotify.com/episode/6wD2Ym7vceIzpCUzKx1SUr",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
+  },
+  {
    "name": "Vinny Fasline Talks Brain Tumor, Bad Jobs and Breaking Into Comedy",
    "show": "Adam Carolla Show",
    "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
@@ -1516,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-12-07T06:10:02Z",
    "url": "https://open.spotify.com/episode/7cO3dvrPAO3TftzoiOMZPu",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
-  },
-  {
-   "name": "#2590 - Helen Andrews",
-   "show": "The Joe Rogan Experience",
-   "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
-   "release_date": "2026-12-02",
-   "duration_ms": 9238868,
-   "image": "https://i.scdn.co/image/ab67656300005f1f94c1b8296ee7984d17775374",
-   "first_seen": "2026-12-07T02:40:02Z",
-   "progress_ms": 3925014,
-   "last_seen": "2026-12-07T05:10:02Z",
-   "url": "https://open.spotify.com/episode/6wD2Ym7vceIzpCUzKx1SUr",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
   },
   {
    "name": "How Can Small Businesses Survive in an Amazon World?",
