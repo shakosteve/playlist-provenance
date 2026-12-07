@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-07T03:40:08Z",
- "synced": "2026-12-07T03:40:01Z",
+ "generated": "2026-12-07T04:40:08Z",
+ "synced": "2026-12-07T04:40:01Z",
  "totals": {
   "plays": 125955,
   "hours": 8565.0,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Ezra Klein on Bottlenecks and the AI Boom",
+   "show": "Odd Lots",
+   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
+   "release_date": "2026-12-03",
+   "duration_ms": 3732453,
+   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
+   "first_seen": "2026-12-07T04:10:02Z",
+   "progress_ms": 1804286,
+   "last_seen": "2026-12-07T04:40:02Z",
+   "url": "https://open.spotify.com/episode/7cO3dvrPAO3TftzoiOMZPu",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
+  },
+  {
+   "name": "How Can Small Businesses Survive in an Amazon World?",
+   "show": "The Middle with Jeremy Hobson",
+   "show_uri": "spotify:show:5l5B4IoLnVHnFMLmGSar2f",
+   "release_date": "2026-12-04",
+   "duration_ms": 3014442,
+   "image": "https://i.scdn.co/image/ab67656300005f1f19d19e776567a2d9256782dc",
+   "first_seen": "2026-12-07T04:40:02Z",
+   "progress_ms": 1106246,
+   "last_seen": "2026-12-07T04:40:02Z",
+   "url": "https://open.spotify.com/episode/4dGwZraVAVkLjNdqgrsI9C",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
+  },
+  {
    "name": "#2590 - Helen Andrews",
    "show": "The Joe Rogan Experience",
    "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
@@ -1620,32 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-05T19:10:02Z",
    "url": "https://open.spotify.com/episode/0qsPhXNdAGdTnM5GeQjufp",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
-  },
-  {
-   "name": "The Fincher Debate and How Much AI Is Already Being Used in Hollywood",
-   "show": "The Town with Matthew Belloni",
-   "show_uri": "spotify:show:4uXizLZjslhw7nyDPocta2",
-   "release_date": "2026-12-04",
-   "duration_ms": 2151957,
-   "image": "https://i.scdn.co/image/ab67656300005f1fdfdc9eb48abbe127e26017da",
-   "first_seen": "2026-12-05T15:40:02Z",
-   "progress_ms": 2151957,
-   "last_seen": "2026-12-05T17:10:02Z",
-   "url": "https://open.spotify.com/episode/3HUMmAubbW9u09j1l6wr57",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fdd3837a132fb0b313263e65e"
-  },
-  {
-   "name": "The Fallout of the Jensen Huang Testimony in Congress",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-12-04",
-   "duration_ms": 3103974,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
-   "first_seen": "2026-12-05T12:40:02Z",
-   "progress_ms": 1339543,
-   "last_seen": "2026-12-05T16:10:02Z",
-   "url": "https://open.spotify.com/episode/2CkvqCqYnMytQ30I4m9xL4",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
   }
  ],
  "top_shows": [
