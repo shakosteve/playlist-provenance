@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-07T19:10:07Z",
- "synced": "2026-12-07T19:10:01Z",
+ "generated": "2026-12-07T19:40:07Z",
+ "synced": "2026-12-07T19:40:01Z",
  "totals": {
-  "plays": 125979,
-  "hours": 8566.7,
+  "plays": 125982,
+  "hours": 8566.9,
   "artists": 706,
   "albums": 1540,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Give Me One Reason",
+   "artist": "Tracy Chapman",
+   "album": "New Beginning",
+   "year": 1995,
+   "image": "https://i.scdn.co/image/ab67616d00001e026b38571f15487588ed53032f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736b38571f15487588ed53032f",
+   "url": "https://open.spotify.com/track/4vDBJeeQCbhP9FaPPMsYkY",
+   "album_url": "https://open.spotify.com/album/3XsOzkIBoHsxZ7jP3QF2oB",
+   "played_at": "2026-12-07T19:39:03.204Z"
+  },
+  {
+   "name": "Havana (feat. Young Thug)",
+   "artist": "Camila Cabello, Young Thug",
+   "album": "Camila",
+   "year": 2018,
+   "image": "https://i.scdn.co/image/ab67616d00001e02652c9f55dfbf3cfe1800daea",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273652c9f55dfbf3cfe1800daea",
+   "url": "https://open.spotify.com/track/1rfofaqEpACxVEHIZBJe6W",
+   "album_url": "https://open.spotify.com/album/2vD3zSQr8hNlg0obNel4TE",
+   "played_at": "2026-12-07T19:34:34.369Z"
+  },
+  {
+   "name": "It Takes Two",
+   "artist": "Rob Base & DJ EZ Rock",
+   "album": "It Takes Two",
+   "year": 1988,
+   "image": "https://i.scdn.co/image/ab67616d00001e02503044c032ef206e5fa78b08",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273503044c032ef206e5fa78b08",
+   "url": "https://open.spotify.com/track/0gFB5H3pHN13ERt2FyMuWi",
+   "album_url": "https://open.spotify.com/album/5tocCryeqWvFXn65seo0p6",
+   "played_at": "2026-12-07T19:30:56.610Z"
+  },
   {
    "name": "Roxanne",
    "artist": "The Police",
@@ -504,39 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/75WMOzv7195ziyx0qEw1yE",
    "album_url": "https://open.spotify.com/album/1AhsZr98dNCfhO1XC4Ht7C",
    "played_at": "2026-12-06T18:39:21.270Z"
-  },
-  {
-   "name": "Man I Need (Live) – Spotify Live Room",
-   "artist": "Olivia Dean",
-   "album": "Olivia Dean - Spotify Live Room",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e0283a8582a02ba58639b3fce04",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27383a8582a02ba58639b3fce04",
-   "url": "https://open.spotify.com/track/3yYuSzBhxR4kd4CNtfyHN7",
-   "album_url": "https://open.spotify.com/album/2BH28DBpJbk7fVT7a4IdYX",
-   "played_at": "2026-12-06T18:37:39.990Z"
-  },
-  {
-   "name": "Blaze Of Glory - From \"Young Guns II\" Soundtrack",
-   "artist": "Jon Bon Jovi",
-   "album": "Blaze Of Glory",
-   "year": 1990,
-   "image": "https://i.scdn.co/image/ab67616d00001e02573737443786e4aed4c3cff7",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273573737443786e4aed4c3cff7",
-   "url": "https://open.spotify.com/track/1sUTfgduT0WIQO8kXKXxLC",
-   "album_url": "https://open.spotify.com/album/5QsPmoN7UK8tL5NRtSuC2Y",
-   "played_at": "2026-12-06T18:34:35.471Z"
-  },
-  {
-   "name": "Time Passages",
-   "artist": "Al Stewart",
-   "album": "Time Passages",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e0287cd60f090f08ec6f6051144",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27387cd60f090f08ec6f6051144",
-   "url": "https://open.spotify.com/track/5zVKisBri6JH1fooBhUaVq",
-   "album_url": "https://open.spotify.com/album/5moFY0K48zOBW37SsThYL0",
-   "played_at": "2026-12-06T17:37:58.649Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33128,
+   "plays": 33129,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9814,
+   "plays": 9815,
    "covers": [
     {
      "name": "Amazing",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15874,
+   "plays": 15875,
    "covers": [
     {
      "name": "XXI Century Blood",
