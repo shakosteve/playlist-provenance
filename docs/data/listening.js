@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-07T16:10:08Z",
- "synced": "2026-12-07T16:10:01Z",
+ "generated": "2026-12-07T17:10:07Z",
+ "synced": "2026-12-07T17:10:01Z",
  "totals": {
-  "plays": 125972,
-  "hours": 8566.2,
+  "plays": 125976,
+  "hours": 8566.5,
   "artists": 706,
   "albums": 1540,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Gonna Make You Sweat (Everybody Dance Now) (feat. Freedom Williams)",
+   "artist": "C & C Music Factory, Freedom Williams",
+   "album": "Super Hits",
+   "year": 2000,
+   "image": "https://i.scdn.co/image/ab67616d00001e02bf6cc1130a676e73730f6311",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273bf6cc1130a676e73730f6311",
+   "url": "https://open.spotify.com/track/7eheoW4hxrH51ww2QePVwF",
+   "album_url": "https://open.spotify.com/album/7wlnHCWKkBXBWtYgpaCaz7",
+   "played_at": "2026-12-07T17:04:31.991Z"
+  },
+  {
+   "name": "I Love Playin' with Fire",
+   "artist": "The Rumours",
+   "album": "I Love Playin' with Fire",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e02cf7d0e252938b2eede111d00",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273cf7d0e252938b2eede111d00",
+   "url": "https://open.spotify.com/track/4gZT93314AIdRIRipyI3wT",
+   "album_url": "https://open.spotify.com/album/59UFk4z6tOxats1KHFklEY",
+   "played_at": "2026-12-07T17:00:27.428Z"
+  },
+  {
+   "name": "Holy Diver",
+   "artist": "Dio",
+   "album": "Holy Diver",
+   "year": 1983,
+   "image": "https://i.scdn.co/image/ab67616d00001e022457ab409ae106f8ae1dff89",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732457ab409ae106f8ae1dff89",
+   "url": "https://open.spotify.com/track/57fqmDaokbxZ3TaB0jp39q",
+   "album_url": "https://open.spotify.com/album/2ivNJLSx8Rbvnsvcn01Yt3",
+   "played_at": "2026-12-07T16:57:24.005Z"
+  },
+  {
+   "name": "Du hast",
+   "artist": "Rammstein",
+   "album": "Sehnsucht (Remastered 2023)",
+   "year": 1997,
+   "image": "https://i.scdn.co/image/ab67616d00001e02030cda12ffbebd6561c1c0f0",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273030cda12ffbebd6561c1c0f0",
+   "url": "https://open.spotify.com/track/6XcoiOYiNbIxzpt8WRxq8Z",
+   "album_url": "https://open.spotify.com/album/6hh5ax5BomINXGoi4q7FDP",
+   "played_at": "2026-12-07T16:51:29.732Z"
+  },
   {
    "name": "You May Be Right",
    "artist": "Billy Joel",
@@ -493,50 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2fFnUnsRZ11zSqJoZalmxq",
    "album_url": "https://open.spotify.com/album/0mahHDhPnuYMbo3sXOEW50",
    "played_at": "2026-12-06T00:31:56.701Z"
-  },
-  {
-   "name": "Sesame Street (\"Can You Tell Me How to Get To Sesame Street\")",
-   "artist": "TV Tunesters",
-   "album": "Tv's Greatest Themes: 70's (Deluxe Edition)",
-   "year": 2013,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ef854f2371d80dcd6357e70f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ef854f2371d80dcd6357e70f",
-   "url": "https://open.spotify.com/track/6sPPQ0snEdrB3aTmYmsakS",
-   "album_url": "https://open.spotify.com/album/5QbzjKkT35WrEe8BkI0Ah8",
-   "played_at": "2026-12-05T22:46:09.562Z"
-  },
-  {
-   "name": "Laverne & Shirley - Theme from the TV Series",
-   "artist": "Katie Campbell, Dominik Hauser",
-   "album": "Laverne and Shirley - Theme from the TV Series (Charles Fox, Norman Gimbel)",
-   "year": 2012,
-   "image": "https://i.scdn.co/image/ab67616d00001e0230dc1028477eea8f7aea7e78",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27330dc1028477eea8f7aea7e78",
-   "url": "https://open.spotify.com/track/2wKtsk6eXoTwa5SxqPZRcr",
-   "album_url": "https://open.spotify.com/album/6l2z1XzJdLSa85wJgt9h9F",
-   "played_at": "2026-12-05T22:43:06.455Z"
-  },
-  {
-   "name": "Forty Six & 2",
-   "artist": "TOOL",
-   "album": "Ænima",
-   "year": 1996,
-   "image": "https://i.scdn.co/image/ab67616d00001e0247daa44983fa6079910ed295",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27347daa44983fa6079910ed295",
-   "url": "https://open.spotify.com/track/6AioOohg4bQZFA4jIYQQ2r",
-   "album_url": "https://open.spotify.com/album/6yWMN087PgSimbcVmHLEwG",
-   "played_at": "2026-12-04T15:19:30.737Z"
-  },
-  {
-   "name": "Borderline",
-   "artist": "Madonna",
-   "album": "Borderline",
-   "year": 1984,
-   "image": "https://i.scdn.co/image/ab67616d00001e02562ce96025289488ff8ba4b6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273562ce96025289488ff8ba4b6",
-   "url": "https://open.spotify.com/track/4sfSGt1c19O2LI7lLn272S",
-   "album_url": "https://open.spotify.com/album/6cjHCJvAo9ohp6jsY8QcdQ",
-   "played_at": "2026-12-04T14:32:16.309Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33125,
+   "plays": 33126,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9813,
+   "plays": 9814,
    "covers": [
     {
      "name": "Amazing",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12075,
+   "plays": 12076,
    "covers": [
     {
      "name": "Material Girl",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18816,
+   "plays": 18817,
    "covers": [
     {
      "name": "ERROR",
