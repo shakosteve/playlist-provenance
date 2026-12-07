@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-07T22:10:07Z",
- "synced": "2026-12-07T22:10:01Z",
+ "generated": "2026-12-07T22:40:08Z",
+ "synced": "2026-12-07T22:40:02Z",
  "totals": {
-  "plays": 125997,
-  "hours": 8568.0,
+  "plays": 126001,
+  "hours": 8568.3,
   "artists": 706,
   "albums": 1540,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Supermassive Black Hole",
+   "artist": "Muse",
+   "album": "Black Holes and Revelations",
+   "year": 2006,
+   "image": "https://i.scdn.co/image/ab67616d00001e0228933b808bfb4cbbd0385400",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27328933b808bfb4cbbd0385400",
+   "url": "https://open.spotify.com/track/3lPr8ghNDBLc2uZovNyLs9",
+   "album_url": "https://open.spotify.com/album/0lw68yx3MhKflWFqCsGkIs",
+   "played_at": "2026-12-07T22:29:16.420Z"
+  },
+  {
+   "name": "Nobody's Fool",
+   "artist": "Cinderella",
+   "album": "Night Songs",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e028e591199defaa8a0fcfca286",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738e591199defaa8a0fcfca286",
+   "url": "https://open.spotify.com/track/01Q4wU19hamqnhNjtuvTyI",
+   "album_url": "https://open.spotify.com/album/6Af1uU7Di8q9oHyXpgvrmY",
+   "played_at": "2026-12-07T22:25:42.190Z"
+  },
+  {
+   "name": "MONEY",
+   "artist": "The Warning",
+   "album": "MONEY",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e6814ae84bffc82b6bd756b4",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e6814ae84bffc82b6bd756b4",
+   "url": "https://open.spotify.com/track/6uEwHhQjA253wuQQ6KDMAj",
+   "album_url": "https://open.spotify.com/album/5kVYC2LhvuwUxVhfLQ9i6T",
+   "played_at": "2026-12-07T22:20:54.195Z"
+  },
+  {
+   "name": "Stranglehold",
+   "artist": "Ted Nugent",
+   "album": "Ted Nugent",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e02de2a7bf50b6f6c7a1e7e0dee",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273de2a7bf50b6f6c7a1e7e0dee",
+   "url": "https://open.spotify.com/track/2f0P7iELCvAlV8j6Z3rGDE",
+   "album_url": "https://open.spotify.com/album/71SdSYZuuy7fCWbx0iqtac",
+   "played_at": "2026-12-07T22:17:38.805Z"
+  },
   {
    "name": "Magic Man",
    "artist": "Heart",
@@ -493,56 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0wz1LjDb9ZNEYwOmDJ3Q4b",
    "album_url": "https://open.spotify.com/album/6u5tGarzvESDsQiIpC4SlI",
    "played_at": "2026-12-07T01:09:13.982Z"
-  },
-  {
-   "name": "Carry on Wayward Son",
-   "artist": "Kansas",
-   "album": "Leftoverture (Expanded Edition)",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e021be40e44db112e123e5e8b51",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731be40e44db112e123e5e8b51",
-   "url": "https://open.spotify.com/track/4DMKwE2E2iYDKY01C335Uw",
-   "album_url": "https://open.spotify.com/album/7MejfRSNnrpcLZIxkeZDqR",
-   "played_at": "2026-12-07T01:06:44.157Z"
-  },
-  {
-   "name": "Juke Box Hero",
-   "artist": "Foreigner",
-   "album": "4 (Expanded)",
-   "year": 1981,
-   "image": "https://i.scdn.co/image/ab67616d00001e023cd67ccf241ae843f6da62f3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733cd67ccf241ae843f6da62f3",
-   "url": "https://open.spotify.com/track/00qOE7OjRl0BpYiCiweZB2",
-   "album_url": "https://open.spotify.com/album/2Pw51hAGvWpTA3AYl2WVuu",
-   "played_at": "2026-12-07T00:10:58.819Z"
-  },
-  {
-   "name": "Love the One You're With",
-   "artist": "Crosby, Stills & Nash",
-   "album": "Replay",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e021fce24e5e0896809397a3210",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731fce24e5e0896809397a3210",
-   "url": "https://open.spotify.com/track/6kXGGyEPSRS1g9Ltm70jo9",
-   "album_url": "https://open.spotify.com/album/1ZMa2C7vUFFCqX8xcFuFX3",
-   "played_at": "2026-12-07T00:00:07.803Z"
-  },
-  {
-   "name": "Money for Nothing",
-   "artist": "Dire Straits",
-   "album": "Brothers in Arms",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fb995d2871f084b34afae3b3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fb995d2871f084b34afae3b3",
-   "url": "https://open.spotify.com/track/4yqtwO7MQIIXqoiRBPHAgR",
-   "album_url": "https://open.spotify.com/album/7jvcSnCnugLcisBCNBm60s",
-   "played_at": "2026-12-06T22:54:55.510Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10764,
+   "plays": 10765,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28885,
+   "plays": 28886,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33133,
+   "plays": 33134,
    "covers": [
     {
      "name": "Back In Black",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12078,
+   "plays": 12079,
    "covers": [
     {
      "name": "Material Girl",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18818,
+   "plays": 18819,
    "covers": [
     {
      "name": "ERROR",
