@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-07T17:10:07Z",
- "synced": "2026-12-07T17:10:01Z",
+ "generated": "2026-12-07T17:40:08Z",
+ "synced": "2026-12-07T17:40:01Z",
  "totals": {
-  "plays": 125976,
-  "hours": 8566.5,
+  "plays": 125979,
+  "hours": 8566.7,
   "artists": 706,
   "albums": 1540,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Roxanne",
+   "artist": "The Police",
+   "album": "Outlandos D'Amour (Remastered 2003)",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e022043dd3544a339547d04b436",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732043dd3544a339547d04b436",
+   "url": "https://open.spotify.com/track/3EYOJ48Et32uATr9ZmLnAo",
+   "album_url": "https://open.spotify.com/album/1H9g6j4Wwj6wh6p8YHVtkf",
+   "played_at": "2026-12-07T17:18:10.725Z"
+  },
+  {
+   "name": "Women - Remastered 2017",
+   "artist": "Def Leppard",
+   "album": "Hysteria (Super Deluxe)",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e02222cb38afc3b3b47d9df26aa",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
+   "url": "https://open.spotify.com/track/2q1njJdxOMEClSnuBWGMJa",
+   "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
+   "played_at": "2026-12-07T17:14:58.233Z"
+  },
+  {
+   "name": "Hot for Teacher - 2015 Remaster",
+   "artist": "Van Halen",
+   "album": "1984 (Remastered)",
+   "year": 1984,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b414c63fb435b622238c15ed",
+   "url": "https://open.spotify.com/track/6QDbGdbJ57Mtkflsg42WV5",
+   "album_url": "https://open.spotify.com/album/3REUXdj5OPKhuDTrTtCBU0",
+   "played_at": "2026-12-07T17:09:15.307Z"
+  },
   {
    "name": "Gonna Make You Sweat (Everybody Dance Now) (feat. Freedom Williams)",
    "artist": "C & C Music Factory, Freedom Williams",
@@ -504,39 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5zVKisBri6JH1fooBhUaVq",
    "album_url": "https://open.spotify.com/album/5moFY0K48zOBW37SsThYL0",
    "played_at": "2026-12-06T17:37:58.649Z"
-  },
-  {
-   "name": "Save Me Now",
-   "artist": "Billy Idol",
-   "album": "Kings & Queens Of The Underground",
-   "year": 2014,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f21a536f6ae9d324f29917ed",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f21a536f6ae9d324f29917ed",
-   "url": "https://open.spotify.com/track/2rbH7E6pLeAOsgE5PUIEgT",
-   "album_url": "https://open.spotify.com/album/1WQHG6CYgc5fB9ByTLkskB",
-   "played_at": "2026-12-06T17:31:15.144Z"
-  },
-  {
-   "name": "Once in a Lifetime - 2005 Remaster",
-   "artist": "Talking Heads",
-   "album": "Remain in Light (Deluxe Version)",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e56fa8c916dc6ce419dcf557",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e56fa8c916dc6ce419dcf557",
-   "url": "https://open.spotify.com/track/38Ngied9rBORlAbLYNCl4k",
-   "album_url": "https://open.spotify.com/album/3AQgdwMNCiN7awXch5fAaG",
-   "played_at": "2026-12-06T17:26:42.765Z"
-  },
-  {
-   "name": "The Muppet Show Theme",
-   "artist": "The Muppets, Joanna Newsom",
-   "album": "The Muppets (Original Motion Picture Soundtrack)",
-   "year": 2011,
-   "image": "https://i.scdn.co/image/ab67616d00001e0249975a26b5562064db3a552b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27349975a26b5562064db3a552b",
-   "url": "https://open.spotify.com/track/2fFnUnsRZ11zSqJoZalmxq",
-   "album_url": "https://open.spotify.com/album/0mahHDhPnuYMbo3sXOEW50",
-   "played_at": "2026-12-06T00:31:56.701Z"
   }
  ],
  "top_artists": [
@@ -572,7 +572,7 @@ window.LISTENING = {
   },
   {
    "name": "Van Halen",
-   "plays": 2060,
+   "plays": 2061,
    "url": "https://open.spotify.com/artist/2cnMpRsOVqtPMfq7YiFE6K",
    "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed"
   },
@@ -655,7 +655,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
    "url": "https://open.spotify.com/track/1F1ek5FOLawYoPuZI0GITr",
    "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
-   "plays": 1331
+   "plays": 1332
   },
   {
    "name": "ERROR",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28877,
+   "plays": 28878,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33126,
+   "plays": 33128,
    "covers": [
     {
      "name": "Back In Black",
@@ -1043,7 +1043,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
      "url": "https://open.spotify.com/track/1F1ek5FOLawYoPuZI0GITr",
      "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
-     "plays": 1331
+     "plays": 1332
     },
     {
      "name": "My Kinda Lover - Remastered 2010",
@@ -1076,7 +1076,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273b414c63fb435b622238c15ed",
      "url": "https://open.spotify.com/track/05RgAMGypEvqhNs5hPCbMS",
      "album_url": "https://open.spotify.com/album/3REUXdj5OPKhuDTrTtCBU0",
-     "plays": 697
+     "plays": 698
     },
     {
      "name": "You Give Love A Bad Name",
