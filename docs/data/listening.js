@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-07T13:40:09Z",
- "synced": "2026-12-07T13:40:01Z",
+ "generated": "2026-12-07T15:10:08Z",
+ "synced": "2026-12-07T15:10:01Z",
  "totals": {
-  "plays": 125955,
-  "hours": 8565.0,
+  "plays": 125959,
+  "hours": 8565.4,
   "artists": 706,
   "albums": 1539,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Stairway to Heaven - Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin IV (Deluxe Edition)",
+   "year": 1971,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c8a11e48c91a982d086afc69",
+   "url": "https://open.spotify.com/track/5CQ30WqJwcep0pYcV4AMNc",
+   "album_url": "https://open.spotify.com/album/44Ig8dzqOkvkGDzaUof9lK",
+   "played_at": "2026-12-07T15:09:19.451Z"
+  },
+  {
+   "name": "Bed of Nails",
+   "artist": "Alice Cooper",
+   "album": "Trash",
+   "year": 1989,
+   "image": "https://i.scdn.co/image/ab67616d00001e0234b292a289c635532da02671",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27334b292a289c635532da02671",
+   "url": "https://open.spotify.com/track/5XeT9fYCeg1jYithrEni7v",
+   "album_url": "https://open.spotify.com/album/033cvSPAuSU5ArRfIgQSDU",
+   "played_at": "2026-12-07T15:01:16.082Z"
+  },
+  {
+   "name": "Just a Gigolo / I Ain't Got Nobody - 45 Version",
+   "artist": "David Lee Roth",
+   "album": "Just a Gigolo/I Ain't Got Nobody (45 Version) / Just a Gigolo/I Ain't Got Nobody [Remix]",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e021015021b32117f9df269539c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731015021b32117f9df269539c",
+   "url": "https://open.spotify.com/track/0QcIphdyZIVgFvW7ijEiPX",
+   "album_url": "https://open.spotify.com/album/46LRDmqWRZ3kiPcZ1LuvSc",
+   "played_at": "2026-12-07T14:56:55.059Z"
+  },
+  {
+   "name": "The Rain Song - Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Houses of the Holy (Remaster)",
+   "year": 1973,
+   "image": "https://i.scdn.co/image/ab67616d00001e021aa47e71c4edfeaddb65cd54",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa47e71c4edfeaddb65cd54",
+   "url": "https://open.spotify.com/track/3JLrri1xSCui3bzITDJbkk",
+   "album_url": "https://open.spotify.com/album/0GqpoHJREPp0iuXK3HzrHk",
+   "played_at": "2026-12-07T14:52:35.330Z"
+  },
   {
    "name": "DISCIPLE",
    "artist": "The Warning",
@@ -493,50 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4VZDv8sASBS8UruUBGTFdk",
    "album_url": "https://open.spotify.com/album/1Xi55xFMaymXdSWshmxhw2",
    "played_at": "2026-12-04T02:33:45.516Z"
-  },
-  {
-   "name": "No More Tears",
-   "artist": "Ozzy Osbourne",
-   "album": "No More Tears (Expanded Edition)",
-   "year": 1991,
-   "image": "https://i.scdn.co/image/ab67616d00001e02509342e69eb341df70e5c2e3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273509342e69eb341df70e5c2e3",
-   "url": "https://open.spotify.com/track/7w6PJe5KBPyvuRYxFkPssC",
-   "album_url": "https://open.spotify.com/album/6eh82ojicL8RSJF7GkYTh7",
-   "played_at": "2026-12-04T01:19:03.469Z"
-  },
-  {
-   "name": "Mandolin Rain",
-   "artist": "Bruce Hornsby and the Range",
-   "album": "The Way It Is",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e026cfad72543b5cf95b5864146",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736cfad72543b5cf95b5864146",
-   "url": "https://open.spotify.com/track/3T8Ye4NB0MQhcEcxzMdAuH",
-   "album_url": "https://open.spotify.com/album/243jhZJtyIZtEkrD6vhRLn",
-   "played_at": "2026-12-04T01:11:37.989Z"
-  },
-  {
-   "name": "Carry on Wayward Son",
-   "artist": "Kansas",
-   "album": "Leftoverture (Expanded Edition)",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e021be40e44db112e123e5e8b51",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731be40e44db112e123e5e8b51",
-   "url": "https://open.spotify.com/track/4DMKwE2E2iYDKY01C335Uw",
-   "album_url": "https://open.spotify.com/album/7MejfRSNnrpcLZIxkeZDqR",
-   "played_at": "2026-12-04T01:06:18.629Z"
-  },
-  {
-   "name": "Hot Blooded",
-   "artist": "Foreigner",
-   "album": "Double Vision (Expanded)",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e025627aa0842d6287bbb223cbf",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735627aa0842d6287bbb223cbf",
-   "url": "https://open.spotify.com/track/6xMHglHoafdDFGXS6qfwSH",
-   "album_url": "https://open.spotify.com/album/6lu6DYE0eHHp1gd3QGUYhu",
-   "played_at": "2026-12-03T23:49:36.113Z"
   }
  ],
  "top_artists": [
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2325,
+   "plays": 2327,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28874,
+   "plays": 28876,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -982,7 +982,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273c8a11e48c91a982d086afc69",
      "url": "https://open.spotify.com/track/5CQ30WqJwcep0pYcV4AMNc",
      "album_url": "https://open.spotify.com/album/44Ig8dzqOkvkGDzaUof9lK",
-     "plays": 696
+     "plays": 697
     },
     {
      "name": "Jet Airliner",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33120,
+   "plays": 33122,
    "covers": [
     {
      "name": "Back In Black",
@@ -1109,7 +1109,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27334b292a289c635532da02671",
      "url": "https://open.spotify.com/track/5XcZRgJv3zMhTqCyESjQrF",
      "album_url": "https://open.spotify.com/album/033cvSPAuSU5ArRfIgQSDU",
-     "plays": 515
+     "plays": 516
     }
    ]
   },
@@ -1499,8 +1499,8 @@ window.LISTENING = {
    "duration_ms": 6331533,
    "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
    "first_seen": "2026-12-07T12:40:02Z",
-   "progress_ms": 3614673,
-   "last_seen": "2026-12-07T13:40:02Z",
+   "progress_ms": 4158588,
+   "last_seen": "2026-12-07T15:10:03Z",
    "url": "https://open.spotify.com/episode/0od5FPhmEfIxW9bnJnxz8a",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   },
