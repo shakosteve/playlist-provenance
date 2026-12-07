@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-07T01:40:07Z",
- "synced": "2026-12-07T01:40:01Z",
+ "generated": "2026-12-07T02:40:08Z",
+ "synced": "2026-12-07T02:40:01Z",
  "totals": {
   "plays": 125955,
   "hours": 8565.0,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "#2590 - Helen Andrews",
+   "show": "The Joe Rogan Experience",
+   "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
+   "release_date": "2026-12-02",
+   "duration_ms": 9238868,
+   "image": "https://i.scdn.co/image/ab67656300005f1f94c1b8296ee7984d17775374",
+   "first_seen": "2026-12-07T02:40:02Z",
+   "progress_ms": 34104,
+   "last_seen": "2026-12-07T02:40:02Z",
+   "url": "https://open.spotify.com/episode/6wD2Ym7vceIzpCUzKx1SUr",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
+  },
+  {
    "name": "An Update on Sophie's Free Agency",
    "show": "No Hesitation with Sophie Cunningham & Drew Hanlen",
    "show_uri": "spotify:show:0wBDPmxsp4ivXog31cGmTX",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-05T16:10:02Z",
    "url": "https://open.spotify.com/episode/2CkvqCqYnMytQ30I4m9xL4",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
-  },
-  {
-   "name": "How Should Washington Regulate Frontier A.I.?",
-   "show": "The Powers That Be: Daily",
-   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
-   "release_date": "2026-12-05",
-   "duration_ms": 1568574,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe4280c6368a389cfbd7fa10f",
-   "first_seen": "2026-12-05T14:10:02Z",
-   "progress_ms": 1568574,
-   "last_seen": "2026-12-05T16:10:02Z",
-   "url": "https://open.spotify.com/episode/3X3Hj5zZHLz9Y9lrLFGezA",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
   }
  ],
  "top_shows": [
