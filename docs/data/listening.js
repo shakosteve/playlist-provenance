@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-07T04:40:08Z",
- "synced": "2026-12-07T04:40:01Z",
+ "generated": "2026-12-07T05:10:09Z",
+ "synced": "2026-12-07T05:10:01Z",
  "totals": {
   "plays": 125955,
   "hours": 8565.0,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "#2590 - Helen Andrews",
+   "show": "The Joe Rogan Experience",
+   "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
+   "release_date": "2026-12-02",
+   "duration_ms": 9238868,
+   "image": "https://i.scdn.co/image/ab67656300005f1f94c1b8296ee7984d17775374",
+   "first_seen": "2026-12-07T02:40:02Z",
+   "progress_ms": 3925014,
+   "last_seen": "2026-12-07T05:10:02Z",
+   "url": "https://open.spotify.com/episode/6wD2Ym7vceIzpCUzKx1SUr",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
+  },
+  {
    "name": "Ezra Klein on Bottlenecks and the AI Boom",
    "show": "Odd Lots",
    "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
@@ -1516,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-12-07T04:40:02Z",
    "url": "https://open.spotify.com/episode/4dGwZraVAVkLjNdqgrsI9C",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
-  },
-  {
-   "name": "#2590 - Helen Andrews",
-   "show": "The Joe Rogan Experience",
-   "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
-   "release_date": "2026-12-02",
-   "duration_ms": 9238868,
-   "image": "https://i.scdn.co/image/ab67656300005f1f94c1b8296ee7984d17775374",
-   "first_seen": "2026-12-07T02:40:02Z",
-   "progress_ms": 3523583,
-   "last_seen": "2026-12-07T03:40:02Z",
-   "url": "https://open.spotify.com/episode/6wD2Ym7vceIzpCUzKx1SUr",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
   },
   {
    "name": "An Update on Sophie's Free Agency",
