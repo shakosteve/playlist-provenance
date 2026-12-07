@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-07T20:10:09Z",
- "synced": "2026-12-07T20:10:01Z",
+ "generated": "2026-12-07T20:40:07Z",
+ "synced": "2026-12-07T20:40:01Z",
  "totals": {
-  "plays": 125987,
-  "hours": 8567.3,
+  "plays": 125994,
+  "hours": 8567.8,
   "artists": 706,
   "albums": 1540,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "More Than a Feeling",
+   "artist": "Boston",
+   "album": "Boston",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e028c1fadcc997a65384f34d694",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
+   "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
+   "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
+   "played_at": "2026-12-07T20:29:38.740Z"
+  },
+  {
+   "name": "Slither",
+   "artist": "Velvet Revolver",
+   "album": "Contraband",
+   "year": 2004,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e95d233a9df33d6c9992b449",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e95d233a9df33d6c9992b449",
+   "url": "https://open.spotify.com/track/7kF1iPJTj3VFJX9XokQ80F",
+   "album_url": "https://open.spotify.com/album/64GnrmrpL1fvfF0r1AoZLB",
+   "played_at": "2026-12-07T20:24:53.035Z"
+  },
+  {
+   "name": "Rain On The Scarecrow",
+   "artist": "John Mellencamp",
+   "album": "Scarecrow",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b46e7ea6a6b2fa45caa23393",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b46e7ea6a6b2fa45caa23393",
+   "url": "https://open.spotify.com/track/24iUpyUeGv6AoikfxpRofO",
+   "album_url": "https://open.spotify.com/album/1BYEhfr8qQGNhbqPAbfnxk",
+   "played_at": "2026-12-07T20:20:44.268Z"
+  },
+  {
+   "name": "Teach Your Children",
+   "artist": "Crosby, Stills, Nash & Young",
+   "album": "Deja Vu",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e0206e00756085191abc01e4cf0",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27306e00756085191abc01e4cf0",
+   "url": "https://open.spotify.com/track/29HaKOpeLSYvqdFyEQSRdj",
+   "album_url": "https://open.spotify.com/album/5bHkK1X4WEOzNvRhehvOcb",
+   "played_at": "2026-12-07T20:16:57.522Z"
+  },
+  {
+   "name": "Leaky Little Boat",
+   "artist": "Roger Clyne & The Peacemakers",
+   "album": "Americano",
+   "year": 2004,
+   "image": "https://i.scdn.co/image/ab67616d00001e022b6b176f0dcb55badc2c9458",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732b6b176f0dcb55badc2c9458",
+   "url": "https://open.spotify.com/track/1aStydRWaPMzwjxi5GAnkO",
+   "album_url": "https://open.spotify.com/album/1jbnwCuyLW2PHExqaZpGRJ",
+   "played_at": "2026-12-07T20:14:03.680Z"
+  },
+  {
+   "name": "Take Me Down",
+   "artist": "The Pretty Reckless",
+   "album": "Who You Selling For",
+   "year": 2016,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c8c07abc6bd4f9f815a96872",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c8c07abc6bd4f9f815a96872",
+   "url": "https://open.spotify.com/track/2j219ocVSxgt7eZ3KNw9a6",
+   "album_url": "https://open.spotify.com/album/6q2xelSrpNPLJ4KkKgDkRA",
+   "played_at": "2026-12-07T20:09:32.578Z"
+  },
+  {
+   "name": "Bad Medicine",
+   "artist": "Bon Jovi",
+   "album": "New Jersey (Deluxe Edition)",
+   "year": 1988,
+   "image": "https://i.scdn.co/image/ab67616d00001e02901d0116a03d30a5c45bb99c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273901d0116a03d30a5c45bb99c",
+   "url": "https://open.spotify.com/track/72hcFp4tYkd3dbNA9dZ3Pv",
+   "album_url": "https://open.spotify.com/album/3mcKOl0KNe65BqiBa40WxR",
+   "played_at": "2026-12-07T20:05:18.872Z"
+  },
   {
    "name": "Hungry Eyes - From \"Dirty Dancing\" Soundtrack",
    "artist": "Eric Carmen",
@@ -460,83 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/48ncRBVLgiu8MY7O70VVw5",
    "album_url": "https://open.spotify.com/album/1JA2ZEDY4s6N08dbLCrbAz",
    "played_at": "2026-12-06T22:37:37.782Z"
-  },
-  {
-   "name": "Let Me Take You Home Tonight",
-   "artist": "Boston",
-   "album": "Boston",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e028c1fadcc997a65384f34d694",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
-   "url": "https://open.spotify.com/track/6485cn8SoHq6qPdmeQcw4x",
-   "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-   "played_at": "2026-12-06T22:33:59.985Z"
-  },
-  {
-   "name": "Smooth (feat. Rob Thomas)",
-   "artist": "Santana, Rob Thomas",
-   "album": "Supernatural (Remastered)",
-   "year": 1999,
-   "image": "https://i.scdn.co/image/ab67616d00001e0247eb3ea5a92904c19e102e54",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27347eb3ea5a92904c19e102e54",
-   "url": "https://open.spotify.com/track/0n2SEXB2qoRQg171q7XqeW",
-   "album_url": "https://open.spotify.com/album/10aiDpdFGyfCFEcqpx6XTq",
-   "played_at": "2026-12-06T21:12:34.262Z"
-  },
-  {
-   "name": "Since I've Been Loving You - (Live at MSG 1973) [Remaster]",
-   "artist": "Led Zeppelin",
-   "album": "The Song Remains the Same (Remaster)",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e021ac4670157a26949de3ba875",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731ac4670157a26949de3ba875",
-   "url": "https://open.spotify.com/track/6Xfw7G8EZXh9QIh8faW6q4",
-   "album_url": "https://open.spotify.com/album/0ui4S0TZghkf1d1Wz0oWpk",
-   "played_at": "2026-12-06T21:02:03.187Z"
-  },
-  {
-   "name": "Fever",
-   "artist": "The Sixsters",
-   "album": "I'm Gonna Be",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e020cde6e1513d7528fb789d708",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2730cde6e1513d7528fb789d708",
-   "url": "https://open.spotify.com/track/2UjzN59gFTmybXfT3aeZBh",
-   "album_url": "https://open.spotify.com/album/0Qv3cNebPzkTO8CNcbJLsd",
-   "played_at": "2026-12-06T20:52:10.356Z"
-  },
-  {
-   "name": "Rhyme or Reason",
-   "artist": "Saving Escape",
-   "album": "Old Soul",
-   "year": 2019,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
-   "url": "https://open.spotify.com/track/7sBi5RImk3idy4kfSkbsMq",
-   "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
-   "played_at": "2026-12-06T20:48:48.864Z"
-  },
-  {
-   "name": "Bring It on Home - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Led Zeppelin II (Remaster)",
-   "year": 1969,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f396ea414b735ef23e2ed1a9",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f396ea414b735ef23e2ed1a9",
-   "url": "https://open.spotify.com/track/1rxD34LAtkafrMUHqHIV76",
-   "album_url": "https://open.spotify.com/album/58MQ0PLijVHePUonQlK76Y",
-   "played_at": "2026-12-06T19:01:26.870Z"
-  },
-  {
-   "name": "Pinball Wizard",
-   "artist": "The Who",
-   "album": "Tommy",
-   "year": 1969,
-   "image": "https://i.scdn.co/image/ab67616d00001e0274ecb94bc3e5d851a39a0334",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27374ecb94bc3e5d851a39a0334",
-   "url": "https://open.spotify.com/track/6LbbHFEajG9e4m0G3L47c4",
-   "album_url": "https://open.spotify.com/album/5cT7ee1sy2oEbFalP4asS4",
-   "played_at": "2026-12-06T18:57:06.695Z"
   }
  ],
  "top_artists": [
@@ -677,7 +677,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
    "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
    "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-   "plays": 1120
+   "plays": 1121
   },
   {
    "name": "Leroy",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28880,
+   "plays": 28882,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -938,7 +938,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
      "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
      "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-     "plays": 1120
+     "plays": 1121
     },
     {
      "name": "Barracuda",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33131,
+   "plays": 33133,
    "covers": [
     {
      "name": "Back In Black",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12076,
+   "plays": 12078,
    "covers": [
     {
      "name": "Material Girl",
@@ -1253,7 +1253,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2732b6b176f0dcb55badc2c9458",
      "url": "https://open.spotify.com/track/19sVCFHM39UPba8BagNqW4",
      "album_url": "https://open.spotify.com/album/1jbnwCuyLW2PHExqaZpGRJ",
-     "plays": 539
+     "plays": 540
     },
     {
      "name": "Tall Cool One - 2006 Remaster",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15875,
+   "plays": 15876,
    "covers": [
     {
      "name": "XXI Century Blood",
