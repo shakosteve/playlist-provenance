@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-07T01:10:08Z",
- "synced": "2026-12-07T01:10:02Z",
+ "generated": "2026-12-07T01:40:07Z",
+ "synced": "2026-12-07T01:40:01Z",
  "totals": {
-  "plays": 125953,
-  "hours": 8564.9,
+  "plays": 125955,
+  "hours": 8565.0,
   "artists": 706,
   "albums": 1539,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "DISCIPLE",
+   "artist": "The Warning",
+   "album": "ERROR",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e0209fe21cd518d989e0c31224d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
+   "url": "https://open.spotify.com/track/5wvsoPecGLpTFCFg8qhM2a",
+   "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
+   "played_at": "2026-12-07T01:16:00.121Z"
+  },
+  {
+   "name": "Teeth",
+   "artist": "Speed of Light",
+   "album": "Teeth",
+   "year": 2023,
+   "image": "https://i.scdn.co/image/ab67616d00001e0279a64a0006c2462edf6d89a8",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27379a64a0006c2462edf6d89a8",
+   "url": "https://open.spotify.com/track/1TlUfLylZ9wXFTcLhTBihn",
+   "album_url": "https://open.spotify.com/album/5TxqjBnBqavl4BcHfG9uG3",
+   "played_at": "2026-12-07T01:12:19.643Z"
+  },
   {
    "name": "Surfin' U.S.A. - Remastered 2001",
    "artist": "The Beach Boys",
@@ -515,34 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6xMHglHoafdDFGXS6qfwSH",
    "album_url": "https://open.spotify.com/album/6lu6DYE0eHHp1gd3QGUYhu",
    "played_at": "2026-12-03T23:49:36.113Z"
-  },
-  {
-   "name": "New Religion",
-   "artist": "Return to Dust",
-   "album": "New Religion",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b5a64128299f70fb089f0a81",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b5a64128299f70fb089f0a81",
-   "url": "https://open.spotify.com/track/5ItheWnN7f9EVs7OQ2Bvq1",
-   "album_url": "https://open.spotify.com/album/5DDs6pTK33l5LT0198WmM5",
-   "played_at": "2026-12-03T23:45:07.050Z"
-  },
-  {
-   "name": "Black Velvet",
-   "artist": "Alannah Myles",
-   "album": "Alannah Myles",
-   "year": 1989,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c45bb46127a23d1beeead273",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c45bb46127a23d1beeead273",
-   "url": "https://open.spotify.com/track/3469whchIAwhnlg2Sfuf8Z",
-   "album_url": "https://open.spotify.com/album/552joC0kVpcbJm7LFLqGDm",
-   "played_at": "2026-12-03T23:38:29.328Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10762,
+   "plays": 10763,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -666,7 +666,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
    "url": "https://open.spotify.com/track/5On0z2PZjPf5x7eB2afLEf",
    "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-   "plays": 1323
+   "plays": 1324
   },
   {
    "name": "More Than a Feeling",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18810,
+   "plays": 18812,
    "covers": [
     {
      "name": "ERROR",
@@ -1408,7 +1408,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
      "url": "https://open.spotify.com/track/5On0z2PZjPf5x7eB2afLEf",
      "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-     "plays": 1323
+     "plays": 1324
     },
     {
      "name": "Leroy",
