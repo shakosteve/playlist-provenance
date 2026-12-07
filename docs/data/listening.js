@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-07T11:40:06Z",
- "synced": "2026-12-07T11:40:02Z",
+ "generated": "2026-12-07T12:40:09Z",
+ "synced": "2026-12-07T12:40:01Z",
  "totals": {
   "plays": 125955,
   "hours": 8565.0,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Vinny Fasline Talks Brain Tumor, Bad Jobs and Breaking Into Comedy",
+   "show": "Adam Carolla Show",
+   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
+   "release_date": "2026-12-07",
+   "duration_ms": 6331533,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
+   "first_seen": "2026-12-07T12:40:02Z",
+   "progress_ms": 14891,
+   "last_seen": "2026-12-07T12:40:02Z",
+   "url": "https://open.spotify.com/episode/0od5FPhmEfIxW9bnJnxz8a",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
+  },
+  {
    "name": "Ezra Klein on Bottlenecks and the AI Boom",
    "show": "Odd Lots",
    "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-05T21:40:02Z",
    "url": "https://open.spotify.com/episode/43KgJC7uIOg4JFFyD9JYmu",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fba50e2aeaa4c75e693ad3617"
-  },
-  {
-   "name": "Kremlin accuses UK and France of wanting to prolong Ukraine war",
-   "show": "Newshour",
-   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
-   "release_date": "2026-12-04",
-   "duration_ms": 2519405,
-   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
-   "first_seen": "2026-12-05T16:10:02Z",
-   "progress_ms": 2375840,
-   "last_seen": "2026-12-05T19:10:02Z",
-   "url": "https://open.spotify.com/episode/0qsPhXNdAGdTnM5GeQjufp",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
   }
  ],
  "top_shows": [
