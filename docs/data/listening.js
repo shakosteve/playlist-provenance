@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-07T00:10:08Z",
- "synced": "2026-12-07T00:10:01Z",
+ "generated": "2026-12-07T00:40:07Z",
+ "synced": "2026-12-07T00:40:01Z",
  "totals": {
-  "plays": 125950,
+  "plays": 125951,
   "hours": 8564.7,
   "artists": 706,
   "albums": 1539,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Juke Box Hero",
+   "artist": "Foreigner",
+   "album": "4 (Expanded)",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e023cd67ccf241ae843f6da62f3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733cd67ccf241ae843f6da62f3",
+   "url": "https://open.spotify.com/track/00qOE7OjRl0BpYiCiweZB2",
+   "album_url": "https://open.spotify.com/album/2Pw51hAGvWpTA3AYl2WVuu",
+   "played_at": "2026-12-07T00:10:58.819Z"
+  },
   {
    "name": "Love the One You're With",
    "artist": "Crosby, Stills & Nash",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/00vYs0qZA40Z8AAaN7xmMO",
    "album_url": "https://open.spotify.com/album/7qEP3i0f0zfk6JUFW3SyeN",
    "played_at": "2026-12-03T23:29:14.399Z"
-  },
-  {
-   "name": "Higher Love",
-   "artist": "Steve Winwood",
-   "album": "Back In The High Life",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e028362a7a26eaf279f336f1494",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738362a7a26eaf279f336f1494",
-   "url": "https://open.spotify.com/track/4ZExvJvQXPEeYzGU0N3THi",
-   "album_url": "https://open.spotify.com/album/1VV4tdUYIjRlhKxu1gMw4d",
-   "played_at": "2026-12-03T23:26:09.502Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33119,
+   "plays": 33120,
    "covers": [
     {
      "name": "Back In Black",
