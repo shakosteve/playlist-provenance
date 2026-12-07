@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-07T23:10:07Z",
- "synced": "2026-12-07T23:10:02Z",
+ "generated": "2026-12-07T23:40:08Z",
+ "synced": "2026-12-07T23:40:02Z",
  "totals": {
-  "plays": 126008,
-  "hours": 8568.8,
+  "plays": 126010,
+  "hours": 8568.9,
   "artists": 706,
   "albums": 1540,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "If You Could Read My Mind",
+   "artist": "Gordon Lightfoot",
+   "album": "If You Could Read My Mind",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e028fd7eec31ed567629f4ab420",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738fd7eec31ed567629f4ab420",
+   "url": "https://open.spotify.com/track/57ct8jKi6trntXiRV0NnXi",
+   "album_url": "https://open.spotify.com/album/6bzqUICBtzct7TiQC8if9s",
+   "played_at": "2026-12-07T23:14:21.939Z"
+  },
+  {
+   "name": "Our Mistakes",
+   "artist": "The Warning",
+   "album": "XXI Century Blood",
+   "year": 2017,
+   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
+   "url": "https://open.spotify.com/track/1FY96pASVVaEI32SYk0HHV",
+   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
+   "played_at": "2026-12-07T23:10:32.659Z"
+  },
   {
    "name": "Fortunate Son",
    "artist": "Creedence Clearwater Revival",
@@ -515,34 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2CGDxXXYbkPOyRXHzQbqkT",
    "album_url": "https://open.spotify.com/album/6gF0b1XROfpwz5bLHM1dRe",
    "played_at": "2026-12-07T15:20:24.602Z"
-  },
-  {
-   "name": "Use My Voice",
-   "artist": "Evanescence",
-   "album": "The Bitter Truth",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e0240e5add4105560830fa644f6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27340e5add4105560830fa644f6",
-   "url": "https://open.spotify.com/track/1Buo891X2sWO0mFEr0VAmm",
-   "album_url": "https://open.spotify.com/album/5KbvYEF5b17V0ofM46iOVY",
-   "played_at": "2026-12-07T15:16:11.717Z"
-  },
-  {
-   "name": "Jackson",
-   "artist": "Joaquin Phoenix, Reese Witherspoon",
-   "album": "Walk The Line (Original Motion Picture Soundtrack)",
-   "year": 2005,
-   "image": "https://i.scdn.co/image/ab67616d00001e020ff166bfd4a462cc7f4068a6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2730ff166bfd4a462cc7f4068a6",
-   "url": "https://open.spotify.com/track/2QiHR2oLg8Eqj1QgBvUnUM",
-   "album_url": "https://open.spotify.com/album/6ICcWbsZxt5fVG02IbZuZg",
-   "played_at": "2026-12-07T15:12:09.831Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10765,
+   "plays": 10766,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -611,7 +611,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
    "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
    "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "plays": 3504
+   "plays": 3505
   },
   {
    "name": "Dust to Dust",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28887,
+   "plays": 28888,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15877,
+   "plays": 15878,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1314,7 +1314,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
      "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
      "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-     "plays": 3504
+     "plays": 3505
     },
     {
      "name": "Dust to Dust",
