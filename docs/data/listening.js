@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-07T05:10:09Z",
- "synced": "2026-12-07T05:10:01Z",
+ "generated": "2026-12-07T06:10:23Z",
+ "synced": "2026-12-07T06:10:01Z",
  "totals": {
   "plays": 125955,
   "hours": 8565.0,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Ezra Klein on Bottlenecks and the AI Boom",
+   "show": "Odd Lots",
+   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
+   "release_date": "2026-12-03",
+   "duration_ms": 3732453,
+   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
+   "first_seen": "2026-12-07T04:10:02Z",
+   "progress_ms": 2949040,
+   "last_seen": "2026-12-07T06:10:02Z",
+   "url": "https://open.spotify.com/episode/7cO3dvrPAO3TftzoiOMZPu",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
+  },
+  {
    "name": "#2590 - Helen Andrews",
    "show": "The Joe Rogan Experience",
    "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-07T05:10:02Z",
    "url": "https://open.spotify.com/episode/6wD2Ym7vceIzpCUzKx1SUr",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
-  },
-  {
-   "name": "Ezra Klein on Bottlenecks and the AI Boom",
-   "show": "Odd Lots",
-   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
-   "release_date": "2026-12-03",
-   "duration_ms": 3732453,
-   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
-   "first_seen": "2026-12-07T04:10:02Z",
-   "progress_ms": 1804286,
-   "last_seen": "2026-12-07T04:40:02Z",
-   "url": "https://open.spotify.com/episode/7cO3dvrPAO3TftzoiOMZPu",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
   },
   {
    "name": "How Can Small Businesses Survive in an Amazon World?",
