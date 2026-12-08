@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-08T16:10:08Z",
- "synced": "2026-12-08T16:10:02Z",
+ "generated": "2026-12-08T17:10:06Z",
+ "synced": "2026-12-08T17:10:01Z",
  "totals": {
-  "plays": 126036,
-  "hours": 8570.7,
+  "plays": 126037,
+  "hours": 8570.8,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Man On The Silver Mountain",
+   "artist": "Rainbow",
+   "album": "Ritchie Blackmore's Rainbow",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e023626f32e555553b537a6493f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733626f32e555553b537a6493f",
+   "url": "https://open.spotify.com/track/52bzQkgk8TznulGvKOPQTK",
+   "album_url": "https://open.spotify.com/album/3LXOrVXLXwRiOguE446OZo",
+   "played_at": "2026-12-08T16:58:43.597Z"
+  },
   {
    "name": "Diamonds on the Soles of Her Shoes",
    "artist": "Paul Simon",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2j219ocVSxgt7eZ3KNw9a6",
    "album_url": "https://open.spotify.com/album/6q2xelSrpNPLJ4KkKgDkRA",
    "played_at": "2026-12-07T20:09:32.578Z"
-  },
-  {
-   "name": "Bad Medicine",
-   "artist": "Bon Jovi",
-   "album": "New Jersey (Deluxe Edition)",
-   "year": 1988,
-   "image": "https://i.scdn.co/image/ab67616d00001e02901d0116a03d30a5c45bb99c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273901d0116a03d30a5c45bb99c",
-   "url": "https://open.spotify.com/track/72hcFp4tYkd3dbNA9dZ3Pv",
-   "album_url": "https://open.spotify.com/album/3mcKOl0KNe65BqiBa40WxR",
-   "played_at": "2026-12-07T20:05:18.872Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28894,
+   "plays": 28895,
    "covers": [
     {
      "name": "More Than a Feeling",
