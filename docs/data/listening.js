@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-08T17:40:08Z",
- "synced": "2026-12-08T17:40:02Z",
+ "generated": "2026-12-08T18:10:10Z",
+ "synced": "2026-12-08T18:10:02Z",
  "totals": {
   "plays": 126038,
   "hours": 8570.9,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Another Government Shutdown Looming Ahead?",
+   "show": "RealClearPolitics Podcast",
+   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
+   "release_date": "2026-12-07",
+   "duration_ms": 3163951,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
+   "first_seen": "2026-12-08T01:10:03Z",
+   "progress_ms": 437051,
+   "last_seen": "2026-12-08T18:10:02Z",
+   "url": "https://open.spotify.com/episode/06naO5ozb26gvyDsCua84h",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
+  },
+  {
    "name": "NFL LEGENDS: Vince Wilfork & Ryan Fitzpatrick + Exclusive Interview w/ John Wayne’s Son, Ethan Wayne",
    "show": "Adam Carolla Show",
    "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-08T17:40:02Z",
    "url": "https://open.spotify.com/episode/2efPEjl6JyTOQ88DRgqmDR",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
-  },
-  {
-   "name": "Another Government Shutdown Looming Ahead?",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-12-07",
-   "duration_ms": 3163951,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
-   "first_seen": "2026-12-08T01:10:03Z",
-   "progress_ms": 419969,
-   "last_seen": "2026-12-08T06:10:02Z",
-   "url": "https://open.spotify.com/episode/06naO5ozb26gvyDsCua84h",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
   },
   {
    "name": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
