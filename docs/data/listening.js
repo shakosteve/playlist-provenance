@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-08T22:40:08Z",
- "synced": "2026-12-08T22:40:02Z",
+ "generated": "2026-12-08T23:10:08Z",
+ "synced": "2026-12-08T23:10:02Z",
  "totals": {
-  "plays": 126060,
-  "hours": 8572.4,
+  "plays": 126067,
+  "hours": 8572.8,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Love's Been A Little Bit Hard On Me",
+   "artist": "Juice Newton",
+   "album": "Juice Newton's Greatest Hits",
+   "year": 1988,
+   "image": "https://i.scdn.co/image/ab67616d00001e0299a6a7a4b4fe71d5362d16b7",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27399a6a7a4b4fe71d5362d16b7",
+   "url": "https://open.spotify.com/track/37zpChlZkoFuScXLoiu0WE",
+   "album_url": "https://open.spotify.com/album/0fSvQOkU8rRgcsW6MerdVw",
+   "played_at": "2026-12-08T23:03:46.745Z"
+  },
+  {
+   "name": "Folsom Prison Blues",
+   "artist": "Joaquin Phoenix",
+   "album": "Walk The Line (Original Motion Picture Soundtrack)",
+   "year": 2005,
+   "image": "https://i.scdn.co/image/ab67616d00001e020ff166bfd4a462cc7f4068a6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730ff166bfd4a462cc7f4068a6",
+   "url": "https://open.spotify.com/track/7bh6o0jqTn2Bh0M7vHln6f",
+   "album_url": "https://open.spotify.com/album/6ICcWbsZxt5fVG02IbZuZg",
+   "played_at": "2026-12-08T23:00:30.566Z"
+  },
+  {
+   "name": "DISCIPLE",
+   "artist": "The Warning",
+   "album": "ERROR",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e0209fe21cd518d989e0c31224d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
+   "url": "https://open.spotify.com/track/5wvsoPecGLpTFCFg8qhM2a",
+   "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
+   "played_at": "2026-12-08T22:57:13.370Z"
+  },
+  {
+   "name": "California Dreamin' - Single Version",
+   "artist": "The Mamas & The Papas",
+   "album": "If You Can Believe Your Eyes & Ears",
+   "year": 1966,
+   "image": "https://i.scdn.co/image/ab67616d00001e0208181b9f840a06e7a071cf72",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27308181b9f840a06e7a071cf72",
+   "url": "https://open.spotify.com/track/4s6LhHAV5SEsOV0lC2tjvJ",
+   "album_url": "https://open.spotify.com/album/76oMr4Y2pOtcrvZLc2ZikF",
+   "played_at": "2026-12-08T22:53:32.766Z"
+  },
+  {
+   "name": "You Shook Me All Night Long",
+   "artist": "AC/DC",
+   "album": "Back In Black",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
+   "url": "https://open.spotify.com/track/2SiXAy7TuUkycRVbbWDEpo",
+   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
+   "played_at": "2026-12-08T22:45:36.555Z"
+  },
+  {
+   "name": "Survive - Live from Auditorio Nacional, CDMX",
+   "artist": "The Warning",
+   "album": "Live from Auditorio Nacional, CDMX",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
+   "url": "https://open.spotify.com/track/5T3GENlcRcJH3caFS2tUj0",
+   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
+   "played_at": "2026-12-08T22:42:05.730Z"
+  },
+  {
+   "name": "Wanted Dead Or Alive",
+   "artist": "Bon Jovi",
+   "album": "Slippery When Wet",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e021336b31b6a1799f0de5807ac",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731336b31b6a1799f0de5807ac",
+   "url": "https://open.spotify.com/track/0oerlffJSzhRVvtDfLcp3N",
+   "album_url": "https://open.spotify.com/album/0kBfgEilUFCMIQY5IOjG4t",
+   "played_at": "2026-12-08T22:36:00.805Z"
+  },
   {
    "name": "Too Much Heaven",
    "artist": "Bee Gees",
@@ -460,95 +537,18 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2UjzN59gFTmybXfT3aeZBh",
    "album_url": "https://open.spotify.com/album/0Qv3cNebPzkTO8CNcbJLsd",
    "played_at": "2026-12-08T03:53:36.078Z"
-  },
-  {
-   "name": "You've Got Another Thing Comin'",
-   "artist": "Judas Priest",
-   "album": "Screaming For Vengeance (Expanded Edition)",
-   "year": 1982,
-   "image": "https://i.scdn.co/image/ab67616d00001e02475bd4fb40ba687fbf002c82",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273475bd4fb40ba687fbf002c82",
-   "url": "https://open.spotify.com/track/4f3RDq9nYPBeR1yMSgnmBm",
-   "album_url": "https://open.spotify.com/album/55MZQrenomrTq0aQneC7Pi",
-   "played_at": "2026-12-08T03:50:13.999Z"
-  },
-  {
-   "name": "Black Holes (Don't Hold On)",
-   "artist": "The Warning",
-   "album": "XXI Century Blood",
-   "year": 2017,
-   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
-   "url": "https://open.spotify.com/track/2xRZlk8t0R2GvMQMvJ1HEB",
-   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "played_at": "2026-12-08T03:45:03.341Z"
-  },
-  {
-   "name": "Runaway",
-   "artist": "The Warning",
-   "album": "XXI Century Blood",
-   "year": 2017,
-   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
-   "url": "https://open.spotify.com/track/4bcc5nd8AQOkCloGe07Qtv",
-   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "played_at": "2026-12-08T03:40:00.957Z"
-  },
-  {
-   "name": "Talk Dirty To Me",
-   "artist": "Poison",
-   "album": "Look What The Cat Dragged In - 20th Anniversary Edition",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d007e25f2264718c5a9dde34",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d007e25f2264718c5a9dde34",
-   "url": "https://open.spotify.com/track/08QP0rwnQSbbpGRIuXfrAY",
-   "album_url": "https://open.spotify.com/album/2SkbSj0eZ2H5uqKYEnMmIe",
-   "played_at": "2026-12-08T03:36:01.690Z"
-  },
-  {
-   "name": "Learning To Fly",
-   "artist": "Tom Petty and the Heartbreakers",
-   "album": "Into The Great Wide Open",
-   "year": 1991,
-   "image": "https://i.scdn.co/image/ab67616d00001e0227bd7d234a31296df34b9a64",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27327bd7d234a31296df34b9a64",
-   "url": "https://open.spotify.com/track/17S4XrLvF5jlGvGCJHgF51",
-   "album_url": "https://open.spotify.com/album/42G5ULkCRRl3crJMlg6eKd",
-   "played_at": "2026-12-08T03:32:17.478Z"
-  },
-  {
-   "name": "Billie Jean",
-   "artist": "Michael Jackson",
-   "album": "Thriller 25 Super Deluxe Edition",
-   "year": 2008,
-   "image": "https://i.scdn.co/image/ab67616d00001e024121faee8df82c526cbab2be",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734121faee8df82c526cbab2be",
-   "url": "https://open.spotify.com/track/5ChkMS8OtdzJeqyybCc9R5",
-   "album_url": "https://open.spotify.com/album/1C2h7mLntPSeVYciMRTF4a",
-   "played_at": "2026-12-08T03:28:14.856Z"
-  },
-  {
-   "name": "The Stroke - Remastered 2010",
-   "artist": "Billy Squier",
-   "album": "Don't Say No (Remastered 2010)",
-   "year": 1981,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f4822f8034e697410a14a297",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f4822f8034e697410a14a297",
-   "url": "https://open.spotify.com/track/52KvuGmgcgRdrLMXOtda0E",
-   "album_url": "https://open.spotify.com/album/6TwlLNU5Zd9qGuNgSLeWPt",
-   "played_at": "2026-12-08T03:23:20.701Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10773,
+   "plays": 10775,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
   {
    "name": "AC/DC",
-   "plays": 4016,
+   "plays": 4017,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -633,7 +633,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
    "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
    "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "plays": 1590
+   "plays": 1591
   },
   {
    "name": "Material Girl",
@@ -666,7 +666,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
    "url": "https://open.spotify.com/track/5On0z2PZjPf5x7eB2afLEf",
    "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-   "plays": 1324
+   "plays": 1325
   },
   {
    "name": "More Than a Feeling",
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7115,
+   "plays": 7116,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33147,
+   "plays": 33150,
    "covers": [
     {
      "name": "Back In Black",
@@ -1032,7 +1032,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
      "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
      "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-     "plays": 1590
+     "plays": 1591
     },
     {
      "name": "Rocket - Remastered 2017",
@@ -1087,7 +1087,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2731336b31b6a1799f0de5807ac",
      "url": "https://open.spotify.com/track/0rmGAIH9LNJewFw7nKzZnc",
      "album_url": "https://open.spotify.com/album/0kBfgEilUFCMIQY5IOjG4t",
-     "plays": 688
+     "plays": 689
     },
     {
      "name": "Sharp Dressed Man - 2008 Remaster",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12085,
+   "plays": 12086,
    "covers": [
     {
      "name": "Material Girl",
@@ -1231,7 +1231,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2730ff166bfd4a462cc7f4068a6",
      "url": "https://open.spotify.com/track/7bh6o0jqTn2Bh0M7vHln6f",
      "album_url": "https://open.spotify.com/album/6ICcWbsZxt5fVG02IbZuZg",
-     "plays": 891
+     "plays": 892
     },
     {
      "name": "My Immortal",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18829,
+   "plays": 18831,
    "covers": [
     {
      "name": "ERROR",
@@ -1408,7 +1408,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
      "url": "https://open.spotify.com/track/5On0z2PZjPf5x7eB2afLEf",
      "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-     "plays": 1324
+     "plays": 1325
     },
     {
      "name": "Leroy",
@@ -1441,7 +1441,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
      "url": "https://open.spotify.com/track/3zgbw0cxkS1DQ36O5hGydt",
      "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-     "plays": 501
+     "plays": 502
     },
     {
      "name": "Shot In The Dark",
