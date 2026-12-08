@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-08T11:40:08Z",
- "synced": "2026-12-08T11:40:02Z",
+ "generated": "2026-12-08T13:10:08Z",
+ "synced": "2026-12-08T13:10:01Z",
  "totals": {
   "plays": 126019,
   "hours": 8569.5,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "NFL LEGENDS: Vince Wilfork & Ryan Fitzpatrick + Exclusive Interview w/ John Wayne’s Son, Ethan Wayne",
+   "show": "Adam Carolla Show",
+   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
+   "release_date": "2026-12-08",
+   "duration_ms": 6419722,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
+   "first_seen": "2026-12-08T13:10:02Z",
+   "progress_ms": 1705633,
+   "last_seen": "2026-12-08T13:10:02Z",
+   "url": "https://open.spotify.com/episode/2efPEjl6JyTOQ88DRgqmDR",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
+  },
+  {
    "name": "Another Government Shutdown Looming Ahead?",
    "show": "RealClearPolitics Podcast",
    "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-06T16:40:04Z",
    "url": "https://open.spotify.com/episode/6vvQUT3sv3CVdEOJhO7FPa",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f308e84512e1a6b36da9d49a7"
-  },
-  {
-   "name": "In Moscow's Shadows 274: Lies, Lies, All Lies!",
-   "show": "In Moscow's Shadows",
-   "show_uri": "spotify:show:1NKCazxYstY6o8vhpGQSjF",
-   "release_date": "2026-12-06",
-   "duration_ms": 3150480,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c",
-   "first_seen": "2026-12-06T14:40:02Z",
-   "progress_ms": 3125282,
-   "last_seen": "2026-12-06T16:10:02Z",
-   "url": "https://open.spotify.com/episode/3j3WlU16eXbSnKBuK4lre7",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c"
   }
  ],
  "top_shows": [
