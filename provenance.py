@@ -282,9 +282,16 @@ def fetch(session, url, params=None, retries=4):
 
 def call(session, method, url, params=None, json=None, retries=4, retry_server_errors=True):
     """Any API request, with fetch()'s retries. A 5xx after a POST may mean it worked anyway, so callers adding
-    tracks pass retry_server_errors=False to avoid adding them twice. A 429 is always safe to retry."""
+    tracks pass retry_server_errors=False to avoid adding them twice. A 429 is always safe to retry. A timeout
+    (Spotify accepted the request but didn't answer in 30s, as on 2026-12-07) is retried like a 5xx."""
     for attempt in range(retries + 1):
-        r = session.request(method, url, params=params, json=json, timeout=30)
+        try:
+            r = session.request(method, url, params=params, json=json, timeout=30)
+        except requests.Timeout:
+            if attempt < retries and retry_server_errors:
+                time.sleep(2 ** attempt)
+                continue
+            raise
         if r.status_code == 429 and attempt < retries:
             wait = int(r.headers.get("Retry-After", "5"))
             if wait > 120:
@@ -449,8 +456,9 @@ def sync_shows(session, per_run=8):
                 entry["progress_ms"] = progress
     except RateLimited as e:
         print(f"Show check stopped: {e}")
-    write_atomic(EPISODES, json.dumps(episodes, indent=2, ensure_ascii=False))
-    write_atomic(SHOW_CHECKS, json.dumps(checks, indent=2))
+    finally:  # keep the shows already checked even when a later one fails
+        write_atomic(EPISODES, json.dumps(episodes, indent=2, ensure_ascii=False))
+        write_atomic(SHOW_CHECKS, json.dumps(checks, indent=2))
     return found
 
 
