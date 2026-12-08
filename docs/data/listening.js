@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-08T14:40:06Z",
- "synced": "2026-12-08T14:40:01Z",
+ "generated": "2026-12-08T15:10:08Z",
+ "synced": "2026-12-08T15:10:02Z",
  "totals": {
-  "plays": 126027,
-  "hours": 8570.1,
+  "plays": 126034,
+  "hours": 8570.6,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Inch by Inch",
+   "artist": "Speed of Light",
+   "album": "Inch by Inch",
+   "year": 2026,
+   "image": "https://i.scdn.co/image/ab67616d00001e02501860aef942c7890cccacf1",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273501860aef942c7890cccacf1",
+   "url": "https://open.spotify.com/track/4tafY6eDdO0JYwgvqwpCrZ",
+   "album_url": "https://open.spotify.com/album/3cW21vOzs4xXk47q6lhkO6",
+   "played_at": "2026-12-08T15:07:46.931Z"
+  },
+  {
+   "name": "Take It to the Limit - 2013 Remaster",
+   "artist": "Eagles",
+   "album": "One of These Nights (2013 Remaster)",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e025d0a8e54aba5181c79593b94",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735d0a8e54aba5181c79593b94",
+   "url": "https://open.spotify.com/track/2cWHN0WK52RGAWHgaDamUA",
+   "album_url": "https://open.spotify.com/album/0F77QekrNe8vVAjU2sepja",
+   "played_at": "2026-12-08T15:04:43.641Z"
+  },
+  {
+   "name": "Band On The Run - 2010 Remaster",
+   "artist": "Paul McCartney, Wings",
+   "album": "Band On The Run",
+   "year": 1973,
+   "image": "https://i.scdn.co/image/ab67616d00001e02be7a3a1e2d663eea2918e5a3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273be7a3a1e2d663eea2918e5a3",
+   "url": "https://open.spotify.com/track/1H4idkmruFoJBg1DvUv2tY",
+   "album_url": "https://open.spotify.com/album/257oomaawruFknt5wYCPDh",
+   "played_at": "2026-12-08T14:59:56.140Z"
+  },
+  {
+   "name": "HURT (feat. The Warning)",
+   "artist": "Dead Poet Society, The Warning",
+   "album": "HURT (feat. The Warning)",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e2cfee8fb511b55245409602",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e2cfee8fb511b55245409602",
+   "url": "https://open.spotify.com/track/0JKhtLEsm4Rij2HK6LyLYc",
+   "album_url": "https://open.spotify.com/album/32yohVX75sFAvzlL21f8n3",
+   "played_at": "2026-12-08T14:54:42.523Z"
+  },
+  {
+   "name": "Counterclockwise",
+   "artist": "Roger Clyne & The Peacemakers",
+   "album": "Americano",
+   "year": 2004,
+   "image": "https://i.scdn.co/image/ab67616d00001e022b6b176f0dcb55badc2c9458",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732b6b176f0dcb55badc2c9458",
+   "url": "https://open.spotify.com/track/6a3rnslyp7pXNytzz9eAuR",
+   "album_url": "https://open.spotify.com/album/1jbnwCuyLW2PHExqaZpGRJ",
+   "played_at": "2026-12-08T14:51:08.129Z"
+  },
+  {
+   "name": "Walk Like an Egyptian",
+   "artist": "The Bangles",
+   "album": "Different Light (Expanded Edition)",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e024aaad3bb593721bcaa6827d6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734aaad3bb593721bcaa6827d6",
+   "url": "https://open.spotify.com/track/5L6HNuXN71bfeuKXYtRasF",
+   "album_url": "https://open.spotify.com/album/7qEP3i0f0zfk6JUFW3SyeN",
+   "played_at": "2026-12-08T14:47:14.811Z"
+  },
+  {
+   "name": "Shattered Heart",
+   "artist": "The Warning",
+   "album": "XXI Century Blood",
+   "year": 2017,
+   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
+   "url": "https://open.spotify.com/track/1AASMBle7o3xOuFYciTgIj",
+   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
+   "played_at": "2026-12-08T14:43:51.029Z"
+  },
   {
    "name": "Ramble On - 1990 Remaster",
    "artist": "Led Zeppelin",
@@ -460,89 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/05oETzWbd4SI33qK2gbJfR",
    "album_url": "https://open.spotify.com/album/5VIQ3VaAoRKOEpJ0fewdvo",
    "played_at": "2026-12-07T19:55:52.672Z"
-  },
-  {
-   "name": "Six Feet Deep - Live from Auditorio Nacional, CDMX",
-   "artist": "The Warning",
-   "album": "Live from Auditorio Nacional, CDMX",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
-   "url": "https://open.spotify.com/track/54SyANvduVctJjUQAsQiGM",
-   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-   "played_at": "2026-12-07T19:51:39.373Z"
-  },
-  {
-   "name": "Whole Lotta Rosie",
-   "artist": "AC/DC",
-   "album": "Let There Be Rock",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ff9064748ad3e70d76a55c66",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff9064748ad3e70d76a55c66",
-   "url": "https://open.spotify.com/track/4wYq5wugZDzQiMZQYG4wVB",
-   "album_url": "https://open.spotify.com/album/3JwFNl80WWeXPiKEjIFbqa",
-   "played_at": "2026-12-07T19:48:37.161Z"
-  },
-  {
-   "name": "Funky Cold Medina",
-   "artist": "Tone-Loc",
-   "album": "Loc-ed After Dark",
-   "year": 1989,
-   "image": "https://i.scdn.co/image/ab67616d00001e027d02bf7ee36c4c913636a4f3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2737d02bf7ee36c4c913636a4f3",
-   "url": "https://open.spotify.com/track/5YIF6HSOtHN9HdcE5IPzMe",
-   "album_url": "https://open.spotify.com/album/6xE6A0Vwd2LmopR6Mn8UFG",
-   "played_at": "2026-12-07T19:43:11.875Z"
-  },
-  {
-   "name": "Give Me One Reason",
-   "artist": "Tracy Chapman",
-   "album": "New Beginning",
-   "year": 1995,
-   "image": "https://i.scdn.co/image/ab67616d00001e026b38571f15487588ed53032f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736b38571f15487588ed53032f",
-   "url": "https://open.spotify.com/track/4vDBJeeQCbhP9FaPPMsYkY",
-   "album_url": "https://open.spotify.com/album/3XsOzkIBoHsxZ7jP3QF2oB",
-   "played_at": "2026-12-07T19:39:03.204Z"
-  },
-  {
-   "name": "Havana (feat. Young Thug)",
-   "artist": "Camila Cabello, Young Thug",
-   "album": "Camila",
-   "year": 2018,
-   "image": "https://i.scdn.co/image/ab67616d00001e02652c9f55dfbf3cfe1800daea",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273652c9f55dfbf3cfe1800daea",
-   "url": "https://open.spotify.com/track/1rfofaqEpACxVEHIZBJe6W",
-   "album_url": "https://open.spotify.com/album/2vD3zSQr8hNlg0obNel4TE",
-   "played_at": "2026-12-07T19:34:34.369Z"
-  },
-  {
-   "name": "It Takes Two",
-   "artist": "Rob Base & DJ EZ Rock",
-   "album": "It Takes Two",
-   "year": 1988,
-   "image": "https://i.scdn.co/image/ab67616d00001e02503044c032ef206e5fa78b08",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273503044c032ef206e5fa78b08",
-   "url": "https://open.spotify.com/track/0gFB5H3pHN13ERt2FyMuWi",
-   "album_url": "https://open.spotify.com/album/5tocCryeqWvFXn65seo0p6",
-   "played_at": "2026-12-07T19:30:56.610Z"
-  },
-  {
-   "name": "Roxanne",
-   "artist": "The Police",
-   "album": "Outlandos D'Amour (Remastered 2003)",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e022043dd3544a339547d04b436",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732043dd3544a339547d04b436",
-   "url": "https://open.spotify.com/track/3EYOJ48Et32uATr9ZmLnAo",
-   "album_url": "https://open.spotify.com/album/1H9g6j4Wwj6wh6p8YHVtkf",
-   "played_at": "2026-12-07T17:18:10.725Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10769,
+   "plays": 10770,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -611,7 +611,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
    "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
    "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "plays": 3507
+   "plays": 3508
   },
   {
    "name": "Dust to Dust",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28891,
+   "plays": 28893,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33140,
+   "plays": 33141,
    "covers": [
     {
      "name": "Back In Black",
@@ -1065,7 +1065,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2734aaad3bb593721bcaa6827d6",
      "url": "https://open.spotify.com/track/00vYs0qZA40Z8AAaN7xmMO",
      "album_url": "https://open.spotify.com/album/7qEP3i0f0zfk6JUFW3SyeN",
-     "plays": 700
+     "plays": 701
     },
     {
      "name": "Panama - 2015 Remaster",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12081,
+   "plays": 12082,
    "covers": [
     {
      "name": "Material Girl",
@@ -1253,7 +1253,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2732b6b176f0dcb55badc2c9458",
      "url": "https://open.spotify.com/track/19sVCFHM39UPba8BagNqW4",
      "album_url": "https://open.spotify.com/album/1jbnwCuyLW2PHExqaZpGRJ",
-     "plays": 540
+     "plays": 541
     },
     {
      "name": "Tall Cool One - 2006 Remaster",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15883,
+   "plays": 15884,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1314,7 +1314,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
      "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
      "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-     "plays": 3507
+     "plays": 3508
     },
     {
      "name": "Dust to Dust",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18821,
+   "plays": 18823,
    "covers": [
     {
      "name": "ERROR",
