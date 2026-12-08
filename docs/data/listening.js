@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-08T15:10:08Z",
- "synced": "2026-12-08T15:10:02Z",
+ "generated": "2026-12-08T15:40:08Z",
+ "synced": "2026-12-08T15:40:02Z",
  "totals": {
-  "plays": 126034,
-  "hours": 8570.6,
+  "plays": 126036,
+  "hours": 8570.7,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Diamonds on the Soles of Her Shoes",
+   "artist": "Paul Simon",
+   "album": "Graceland (25th Anniversary Deluxe Edition)",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e5855edffddef46b7feff49b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e5855edffddef46b7feff49b",
+   "url": "https://open.spotify.com/track/71GvlH0VdeClloLIkHrAVu",
+   "album_url": "https://open.spotify.com/album/6WgGWYw6XXQyLTsWt7tXky",
+   "played_at": "2026-12-08T15:17:30.929Z"
+  },
+  {
+   "name": "Dirty Deeds Done Dirt Cheap",
+   "artist": "AC/DC",
+   "album": "Dirty Deeds Done Dirt Cheap",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e02dfce70698f4d925525383c7c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273dfce70698f4d925525383c7c",
+   "url": "https://open.spotify.com/track/2d4e45fmUnguxh6yqC7gNT",
+   "album_url": "https://open.spotify.com/album/76mvVgXOde87B9aOzLXCOI",
+   "played_at": "2026-12-08T15:11:39.722Z"
+  },
   {
    "name": "Inch by Inch",
    "artist": "Speed of Light",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/72hcFp4tYkd3dbNA9dZ3Pv",
    "album_url": "https://open.spotify.com/album/3mcKOl0KNe65BqiBa40WxR",
    "played_at": "2026-12-07T20:05:18.872Z"
-  },
-  {
-   "name": "Hungry Eyes - From \"Dirty Dancing\" Soundtrack",
-   "artist": "Eric Carmen",
-   "album": "Dirty Dancing (Original Motion Picture Soundtrack)",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ac19c6552524d207aac1277b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ac19c6552524d207aac1277b",
-   "url": "https://open.spotify.com/track/7eafuv44YprITfOdzfVLoU",
-   "album_url": "https://open.spotify.com/album/0mtLFaQ3hL371jsNraRo9g",
-   "played_at": "2026-12-07T20:00:01.570Z"
-  },
-  {
-   "name": "Rhiannon",
-   "artist": "Fleetwood Mac",
-   "album": "Fleetwood Mac",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e024fb043195e8d07e72edc7226",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734fb043195e8d07e72edc7226",
-   "url": "https://open.spotify.com/track/05oETzWbd4SI33qK2gbJfR",
-   "album_url": "https://open.spotify.com/album/5VIQ3VaAoRKOEpJ0fewdvo",
-   "played_at": "2026-12-07T19:55:52.672Z"
   }
  ],
  "top_artists": [
@@ -548,7 +548,7 @@ window.LISTENING = {
   },
   {
    "name": "AC/DC",
-   "plays": 4015,
+   "plays": 4016,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28893,
+   "plays": 28894,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33141,
+   "plays": 33142,
    "covers": [
     {
      "name": "Back In Black",
