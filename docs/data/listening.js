@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-08T22:10:07Z",
- "synced": "2026-12-08T22:10:02Z",
+ "generated": "2026-12-08T22:40:08Z",
+ "synced": "2026-12-08T22:40:02Z",
  "totals": {
-  "plays": 126055,
-  "hours": 8572.0,
+  "plays": 126060,
+  "hours": 8572.4,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Too Much Heaven",
+   "artist": "Bee Gees",
+   "album": "Spirits Having Flown",
+   "year": 1979,
+   "image": "https://i.scdn.co/image/ab67616d00001e0244d10bd5b6282b959d695a41",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27344d10bd5b6282b959d695a41",
+   "url": "https://open.spotify.com/track/6T5GTy1l6dRmagqpNPjdoc",
+   "album_url": "https://open.spotify.com/album/6bddpRTD2imtFdhXqr6MKm",
+   "played_at": "2026-12-08T22:30:51.707Z"
+  },
+  {
+   "name": "Escape the Mind Piano Only Bonus",
+   "artist": "The Warning",
+   "album": "ESCAPE THE MIND",
+   "year": 2015,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ebd25082bf514bd05cc4cfd2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
+   "url": "https://open.spotify.com/track/5LkbYOr7GoicN0VEoe8mME",
+   "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
+   "played_at": "2026-12-08T22:25:54.071Z"
+  },
+  {
+   "name": "Owner of a Lonely Heart",
+   "artist": "Yes",
+   "album": "90125 (Deluxe Version)",
+   "year": 1983,
+   "image": "https://i.scdn.co/image/ab67616d00001e022527c93491d39fe7e95b95ac",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732527c93491d39fe7e95b95ac",
+   "url": "https://open.spotify.com/track/0GTK6TesV108Jj5D3MHsYb",
+   "album_url": "https://open.spotify.com/album/6nNlTIiFd3J06W0rJiiwlz",
+   "played_at": "2026-12-08T22:21:40.404Z"
+  },
+  {
+   "name": "Sweet Lovin'",
+   "artist": "Saving Escape",
+   "album": "Sweet Lovin'",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b94ea8e89ca894d33e380801",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b94ea8e89ca894d33e380801",
+   "url": "https://open.spotify.com/track/1zk1dg2bLI5CSgVAkOdCgc",
+   "album_url": "https://open.spotify.com/album/05SKvplbcT8L4inSKn7Z2x",
+   "played_at": "2026-12-08T22:17:11.443Z"
+  },
   {
    "name": "Swingtown",
    "artist": "Steve Miller Band",
@@ -493,56 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/52KvuGmgcgRdrLMXOtda0E",
    "album_url": "https://open.spotify.com/album/6TwlLNU5Zd9qGuNgSLeWPt",
    "played_at": "2026-12-08T03:23:20.701Z"
-  },
-  {
-   "name": "Sir Duke",
-   "artist": "Stevie Wonder",
-   "album": "Songs In The Key Of Life",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e020f1fe539dd4b582349e39e4c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2730f1fe539dd4b582349e39e4c",
-   "url": "https://open.spotify.com/track/5C4Rolkoq8kqcsUibowcOu",
-   "album_url": "https://open.spotify.com/album/4wC0XLEoaivBh8wFbYI6xx",
-   "played_at": "2026-12-08T03:19:42.430Z"
-  },
-  {
-   "name": "If You Could Read My Mind",
-   "artist": "Gordon Lightfoot",
-   "album": "If You Could Read My Mind",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e028fd7eec31ed567629f4ab420",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738fd7eec31ed567629f4ab420",
-   "url": "https://open.spotify.com/track/57ct8jKi6trntXiRV0NnXi",
-   "album_url": "https://open.spotify.com/album/6bzqUICBtzct7TiQC8if9s",
-   "played_at": "2026-12-07T23:14:21.939Z"
-  },
-  {
-   "name": "Our Mistakes",
-   "artist": "The Warning",
-   "album": "XXI Century Blood",
-   "year": 2017,
-   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
-   "url": "https://open.spotify.com/track/1FY96pASVVaEI32SYk0HHV",
-   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "played_at": "2026-12-07T23:10:32.659Z"
-  },
-  {
-   "name": "Fortunate Son",
-   "artist": "Creedence Clearwater Revival",
-   "album": "Willy And The Poor Boys (Expanded Edition)",
-   "year": 1969,
-   "image": "https://i.scdn.co/image/ab67616d00001e029f39192f9f8ca1c90847b3e5",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2739f39192f9f8ca1c90847b3e5",
-   "url": "https://open.spotify.com/track/4BP3uh0hFLFRb5cjsgLqDh",
-   "album_url": "https://open.spotify.com/album/31q47gQszFt0CddSyMksgO",
-   "played_at": "2026-12-07T23:06:17.391Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10772,
+   "plays": 10773,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -596,7 +596,7 @@ window.LISTENING = {
   },
   {
    "name": "Saving Escape",
-   "plays": 1696,
+   "plays": 1698,
    "url": "https://open.spotify.com/artist/2VfhnjHV7e3M499VPa1w71",
    "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13"
   }
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28898,
+   "plays": 28899,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33146,
+   "plays": 33147,
    "covers": [
     {
      "name": "Back In Black",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15885,
+   "plays": 15886,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1358,7 +1358,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
      "url": "https://open.spotify.com/track/2drd2oHqFi0PCW13FXQnDG",
      "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
-     "plays": 522
+     "plays": 523
     },
     {
      "name": "If You Want Blood (You've Got It)",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18827,
+   "plays": 18829,
    "covers": [
     {
      "name": "ERROR",
