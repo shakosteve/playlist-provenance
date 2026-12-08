@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-08T02:40:48Z",
- "synced": "2026-12-08T02:40:08Z",
+ "generated": "2026-12-08T03:40:54Z",
+ "synced": "2026-12-08T03:40:01Z",
  "totals": {
-  "plays": 126010,
-  "hours": 8568.9,
+  "plays": 126015,
+  "hours": 8569.2,
   "artists": 706,
-  "albums": 1540,
+  "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Talk Dirty To Me",
+   "artist": "Poison",
+   "album": "Look What The Cat Dragged In - 20th Anniversary Edition",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d007e25f2264718c5a9dde34",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d007e25f2264718c5a9dde34",
+   "url": "https://open.spotify.com/track/08QP0rwnQSbbpGRIuXfrAY",
+   "album_url": "https://open.spotify.com/album/2SkbSj0eZ2H5uqKYEnMmIe",
+   "played_at": "2026-12-08T03:36:01.690Z"
+  },
+  {
+   "name": "Learning To Fly",
+   "artist": "Tom Petty and the Heartbreakers",
+   "album": "Into The Great Wide Open",
+   "year": 1991,
+   "image": "https://i.scdn.co/image/ab67616d00001e0227bd7d234a31296df34b9a64",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27327bd7d234a31296df34b9a64",
+   "url": "https://open.spotify.com/track/17S4XrLvF5jlGvGCJHgF51",
+   "album_url": "https://open.spotify.com/album/42G5ULkCRRl3crJMlg6eKd",
+   "played_at": "2026-12-08T03:32:17.478Z"
+  },
+  {
+   "name": "Billie Jean",
+   "artist": "Michael Jackson",
+   "album": "Thriller 25 Super Deluxe Edition",
+   "year": 2008,
+   "image": "https://i.scdn.co/image/ab67616d00001e024121faee8df82c526cbab2be",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734121faee8df82c526cbab2be",
+   "url": "https://open.spotify.com/track/5ChkMS8OtdzJeqyybCc9R5",
+   "album_url": "https://open.spotify.com/album/1C2h7mLntPSeVYciMRTF4a",
+   "played_at": "2026-12-08T03:28:14.856Z"
+  },
+  {
+   "name": "The Stroke - Remastered 2010",
+   "artist": "Billy Squier",
+   "album": "Don't Say No (Remastered 2010)",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e02f4822f8034e697410a14a297",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273f4822f8034e697410a14a297",
+   "url": "https://open.spotify.com/track/52KvuGmgcgRdrLMXOtda0E",
+   "album_url": "https://open.spotify.com/album/6TwlLNU5Zd9qGuNgSLeWPt",
+   "played_at": "2026-12-08T03:23:20.701Z"
+  },
+  {
+   "name": "Sir Duke",
+   "artist": "Stevie Wonder",
+   "album": "Songs In The Key Of Life",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e020f1fe539dd4b582349e39e4c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730f1fe539dd4b582349e39e4c",
+   "url": "https://open.spotify.com/track/5C4Rolkoq8kqcsUibowcOu",
+   "album_url": "https://open.spotify.com/album/4wC0XLEoaivBh8wFbYI6xx",
+   "played_at": "2026-12-08T03:19:42.430Z"
+  },
   {
    "name": "If You Could Read My Mind",
    "artist": "Gordon Lightfoot",
@@ -482,61 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/776AftMmFFAWUIEAb3lHhw",
    "album_url": "https://open.spotify.com/album/7KF1Ain9mYYlg5M46g0i4A",
    "played_at": "2026-12-07T15:41:29.670Z"
-  },
-  {
-   "name": "Kickstart My Heart",
-   "artist": "Mötley Crüe",
-   "album": "Dr. Feelgood",
-   "year": 1989,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fc30908354ee3be55dc6feb2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fc30908354ee3be55dc6feb2",
-   "url": "https://open.spotify.com/track/4Yqy0GpeDEXLibWJCZyQew",
-   "album_url": "https://open.spotify.com/album/4MDYr65P5RQb6VHt80T3o8",
-   "played_at": "2026-12-07T15:38:14.318Z"
-  },
-  {
-   "name": "Crazy",
-   "artist": "Aerosmith",
-   "album": "Get A Grip",
-   "year": 1993,
-   "image": "https://i.scdn.co/image/ab67616d00001e0291b246743456e285a20a46ed",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27391b246743456e285a20a46ed",
-   "url": "https://open.spotify.com/track/3QxKpdTB8ZSFn8MGeCCpsQ",
-   "album_url": "https://open.spotify.com/album/180jTzor4W2MQ9HW5h5Fh4",
-   "played_at": "2026-12-07T15:33:31.300Z"
-  },
-  {
-   "name": "Is This Love - 2018 Remaster",
-   "artist": "Whitesnake",
-   "album": "Whitesnake (2018 Remaster)",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e0249113b5921d7a53f49b64bfd",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27349113b5921d7a53f49b64bfd",
-   "url": "https://open.spotify.com/track/6QyWVCLASvvtpKD0KJZs5e",
-   "album_url": "https://open.spotify.com/album/7swyGza0lOXnnkfSupULM5",
-   "played_at": "2026-12-07T15:28:13.921Z"
-  },
-  {
-   "name": "Sea of Love - 2006 Remaster",
-   "artist": "The Honeydrippers",
-   "album": "The Honeydrippers, Vol. 1 (Expanded)",
-   "year": 1984,
-   "image": "https://i.scdn.co/image/ab67616d00001e024275ec095a72b84743934fce",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734275ec095a72b84743934fce",
-   "url": "https://open.spotify.com/track/0VMGij4wSGBM5pSTcqjxeD",
-   "album_url": "https://open.spotify.com/album/0fwGgCBAMQ0ItsxR7yBE8O",
-   "played_at": "2026-12-07T15:23:28.924Z"
-  },
-  {
-   "name": "Click Click Boom",
-   "artist": "Saliva",
-   "album": "Every Six Seconds",
-   "year": 2001,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c72cc4087da2190116857f37",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c72cc4087da2190116857f37",
-   "url": "https://open.spotify.com/track/2CGDxXXYbkPOyRXHzQbqkT",
-   "album_url": "https://open.spotify.com/album/6gF0b1XROfpwz5bLHM1dRe",
-   "played_at": "2026-12-07T15:20:24.602Z"
   }
  ],
  "top_artists": [
@@ -732,7 +732,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273f4822f8034e697410a14a297",
    "url": "https://open.spotify.com/track/6g14FUj5zU9FDRwBi963vS",
    "album_url": "https://open.spotify.com/album/6TwlLNU5Zd9qGuNgSLeWPt",
-   "plays": 891
+   "plays": 892
   }
  ],
  "decades": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28888,
+   "plays": 28889,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33135,
+   "plays": 33137,
    "covers": [
     {
      "name": "Back In Black",
@@ -1054,7 +1054,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273f4822f8034e697410a14a297",
      "url": "https://open.spotify.com/track/6g14FUj5zU9FDRwBi963vS",
      "album_url": "https://open.spotify.com/album/6TwlLNU5Zd9qGuNgSLeWPt",
-     "plays": 891
+     "plays": 892
     },
     {
      "name": "Manic Monday",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9816,
+   "plays": 9817,
    "covers": [
     {
      "name": "Amazing",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12080,
+   "plays": 12081,
    "covers": [
     {
      "name": "Material Girl",
