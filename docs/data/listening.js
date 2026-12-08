@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-08T23:10:08Z",
- "synced": "2026-12-08T23:10:02Z",
+ "generated": "2026-12-08T23:40:08Z",
+ "synced": "2026-12-08T23:40:02Z",
  "totals": {
-  "plays": 126067,
-  "hours": 8572.8,
+  "plays": 126068,
+  "hours": 8572.9,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Riders on the Storm",
+   "artist": "The Doors",
+   "album": "L.A. Woman",
+   "year": 1971,
+   "image": "https://i.scdn.co/image/ab67616d00001e0211d9db4f0db1e2689ca22c3d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27311d9db4f0db1e2689ca22c3d",
+   "url": "https://open.spotify.com/track/14XWXWv5FoCbFzLksawpEe",
+   "album_url": "https://open.spotify.com/album/7IKUTIc9UWuVngyGPtqNHS",
+   "played_at": "2026-12-08T23:16:12.581Z"
+  },
   {
    "name": "Love's Been A Little Bit Hard On Me",
    "artist": "Juice Newton",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/7wBVGv4ZncSobd8fCu0WM1",
    "album_url": "https://open.spotify.com/album/3fGJG29oqHwWqqyV5UGUQa",
    "played_at": "2026-12-08T14:10:33.531Z"
-  },
-  {
-   "name": "Fever",
-   "artist": "The Sixsters",
-   "album": "I'm Gonna Be",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e020cde6e1513d7528fb789d708",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2730cde6e1513d7528fb789d708",
-   "url": "https://open.spotify.com/track/2UjzN59gFTmybXfT3aeZBh",
-   "album_url": "https://open.spotify.com/album/0Qv3cNebPzkTO8CNcbJLsd",
-   "played_at": "2026-12-08T03:53:36.078Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28899,
+   "plays": 28900,
    "covers": [
     {
      "name": "More Than a Feeling",
