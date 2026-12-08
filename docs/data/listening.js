@@ -1,15 +1,103 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-08T13:40:11Z",
- "synced": "2026-12-08T13:40:02Z",
+ "generated": "2026-12-08T14:40:06Z",
+ "synced": "2026-12-08T14:40:01Z",
  "totals": {
-  "plays": 126019,
-  "hours": 8569.5,
+  "plays": 126027,
+  "hours": 8570.1,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Ramble On - 1990 Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin II (1994 Remaster)",
+   "year": 1969,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fc4f17340773c6c3579fea0d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fc4f17340773c6c3579fea0d",
+   "url": "https://open.spotify.com/track/3MODES4TNtygekLl146Dxd",
+   "album_url": "https://open.spotify.com/album/70lQYZtypdCALtFVlQAcvx",
+   "played_at": "2026-12-08T14:39:40.842Z"
+  },
+  {
+   "name": "Rolling in the Deep",
+   "artist": "Adele",
+   "album": "21",
+   "year": 2011,
+   "image": "https://i.scdn.co/image/ab67616d00001e027e7e5dd9d1ab19fcded8a17f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2737e7e5dd9d1ab19fcded8a17f",
+   "url": "https://open.spotify.com/track/1c8gk2PeTE04A1pIDH9YMk",
+   "album_url": "https://open.spotify.com/album/0Lg1uZvI312TPqxNWShFXL",
+   "played_at": "2026-12-08T14:35:17.032Z"
+  },
+  {
+   "name": "Legs (2008 Remaster)",
+   "artist": "ZZ Top",
+   "album": "Eliminator",
+   "year": 1983,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a2b4f98f60e3cacf3866b2e3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a2b4f98f60e3cacf3866b2e3",
+   "url": "https://open.spotify.com/track/11oBg7EA3BgPLWrIx4Rv7D",
+   "album_url": "https://open.spotify.com/album/4KW6YVbF8E3kexYcl0k4IK",
+   "played_at": "2026-12-08T14:31:28.494Z"
+  },
+  {
+   "name": "The One",
+   "artist": "The Warning",
+   "album": "Queen of the Murder Scene",
+   "year": 2018,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e0871bbaad013df7b7e56c2a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
+   "url": "https://open.spotify.com/track/62w3LeX5YDzqztqQK2Wel5",
+   "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
+   "played_at": "2026-12-08T14:26:54.005Z"
+  },
+  {
+   "name": "Barracuda",
+   "artist": "Heart",
+   "album": "Little Queen",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
+   "url": "https://open.spotify.com/track/4KfSdst7rW39C0sfhArdrz",
+   "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
+   "played_at": "2026-12-08T14:22:35.298Z"
+  },
+  {
+   "name": "Hot Blooded",
+   "artist": "Foreigner",
+   "album": "Double Vision (Expanded)",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e025627aa0842d6287bbb223cbf",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735627aa0842d6287bbb223cbf",
+   "url": "https://open.spotify.com/track/6xMHglHoafdDFGXS6qfwSH",
+   "album_url": "https://open.spotify.com/album/6lu6DYE0eHHp1gd3QGUYhu",
+   "played_at": "2026-12-08T14:18:13.296Z"
+  },
+  {
+   "name": "Goin' Crazy (Loco del Calor)",
+   "artist": "David Lee Roth",
+   "album": "Eat 'Em and Smile",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e022b43e9665046dbe3b1a5e34a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732b43e9665046dbe3b1a5e34a",
+   "url": "https://open.spotify.com/track/5dZiQVyXv66lYP2SSm8Ne1",
+   "album_url": "https://open.spotify.com/album/0Ali88C44gQdI065upsgKU",
+   "played_at": "2026-12-08T14:13:44.022Z"
+  },
+  {
+   "name": "Thrill",
+   "artist": "BAND-MAID",
+   "album": "New Beginning",
+   "year": 2015,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c9d078b963bf1205f26eb90b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c9d078b963bf1205f26eb90b",
+   "url": "https://open.spotify.com/track/7wBVGv4ZncSobd8fCu0WM1",
+   "album_url": "https://open.spotify.com/album/3fGJG29oqHwWqqyV5UGUQa",
+   "played_at": "2026-12-08T14:10:33.531Z"
+  },
   {
    "name": "Fever",
    "artist": "The Sixsters",
@@ -449,100 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3EYOJ48Et32uATr9ZmLnAo",
    "album_url": "https://open.spotify.com/album/1H9g6j4Wwj6wh6p8YHVtkf",
    "played_at": "2026-12-07T17:18:10.725Z"
-  },
-  {
-   "name": "Women - Remastered 2017",
-   "artist": "Def Leppard",
-   "album": "Hysteria (Super Deluxe)",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e02222cb38afc3b3b47d9df26aa",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
-   "url": "https://open.spotify.com/track/2q1njJdxOMEClSnuBWGMJa",
-   "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
-   "played_at": "2026-12-07T17:14:58.233Z"
-  },
-  {
-   "name": "Hot for Teacher - 2015 Remaster",
-   "artist": "Van Halen",
-   "album": "1984 (Remastered)",
-   "year": 1984,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b414c63fb435b622238c15ed",
-   "url": "https://open.spotify.com/track/6QDbGdbJ57Mtkflsg42WV5",
-   "album_url": "https://open.spotify.com/album/3REUXdj5OPKhuDTrTtCBU0",
-   "played_at": "2026-12-07T17:09:15.307Z"
-  },
-  {
-   "name": "Gonna Make You Sweat (Everybody Dance Now) (feat. Freedom Williams)",
-   "artist": "C & C Music Factory, Freedom Williams",
-   "album": "Super Hits",
-   "year": 2000,
-   "image": "https://i.scdn.co/image/ab67616d00001e02bf6cc1130a676e73730f6311",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273bf6cc1130a676e73730f6311",
-   "url": "https://open.spotify.com/track/7eheoW4hxrH51ww2QePVwF",
-   "album_url": "https://open.spotify.com/album/7wlnHCWKkBXBWtYgpaCaz7",
-   "played_at": "2026-12-07T17:04:31.991Z"
-  },
-  {
-   "name": "I Love Playin' with Fire",
-   "artist": "The Rumours",
-   "album": "I Love Playin' with Fire",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e02cf7d0e252938b2eede111d00",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273cf7d0e252938b2eede111d00",
-   "url": "https://open.spotify.com/track/4gZT93314AIdRIRipyI3wT",
-   "album_url": "https://open.spotify.com/album/59UFk4z6tOxats1KHFklEY",
-   "played_at": "2026-12-07T17:00:27.428Z"
-  },
-  {
-   "name": "Holy Diver",
-   "artist": "Dio",
-   "album": "Holy Diver",
-   "year": 1983,
-   "image": "https://i.scdn.co/image/ab67616d00001e022457ab409ae106f8ae1dff89",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732457ab409ae106f8ae1dff89",
-   "url": "https://open.spotify.com/track/57fqmDaokbxZ3TaB0jp39q",
-   "album_url": "https://open.spotify.com/album/2ivNJLSx8Rbvnsvcn01Yt3",
-   "played_at": "2026-12-07T16:57:24.005Z"
-  },
-  {
-   "name": "Du hast",
-   "artist": "Rammstein",
-   "album": "Sehnsucht (Remastered 2023)",
-   "year": 1997,
-   "image": "https://i.scdn.co/image/ab67616d00001e02030cda12ffbebd6561c1c0f0",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273030cda12ffbebd6561c1c0f0",
-   "url": "https://open.spotify.com/track/6XcoiOYiNbIxzpt8WRxq8Z",
-   "album_url": "https://open.spotify.com/album/6hh5ax5BomINXGoi4q7FDP",
-   "played_at": "2026-12-07T16:51:29.732Z"
-  },
-  {
-   "name": "You May Be Right",
-   "artist": "Billy Joel",
-   "album": "The Essential Billy Joel",
-   "year": 2001,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d287ed0734d4fcf11f9a0000",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d287ed0734d4fcf11f9a0000",
-   "url": "https://open.spotify.com/track/4qB3RW5ZifZpAHNXAn3JSf",
-   "album_url": "https://open.spotify.com/album/7r36rel1M4gyBavfcJP6Yz",
-   "played_at": "2026-12-07T15:59:02.296Z"
-  },
-  {
-   "name": "Electric Blues",
-   "artist": "The Rumours",
-   "album": "Suck It",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e026eccd72f6088746bbe6505e2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736eccd72f6088746bbe6505e2",
-   "url": "https://open.spotify.com/track/1KhhVk0CgXQm1DYCCVJ2M1",
-   "album_url": "https://open.spotify.com/album/4vRrW6y94BPhKv7PddBJ38",
-   "played_at": "2026-12-07T15:54:45.383Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10768,
+   "plays": 10769,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2327,
+   "plays": 2328,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -584,7 +584,7 @@ window.LISTENING = {
   },
   {
    "name": "Heart",
-   "plays": 1942,
+   "plays": 1943,
    "url": "https://open.spotify.com/artist/34jw2BbxjoYalTp8cJFCPv",
    "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0"
   },
@@ -622,7 +622,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
    "url": "https://open.spotify.com/track/3byoK5Yi2YT9Gcc4xS8qKE",
    "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-   "plays": 1911
+   "plays": 1912
   },
   {
    "name": "Back In Black",
@@ -721,7 +721,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
    "url": "https://open.spotify.com/track/4KfSdst7rW39C0sfhArdrz",
    "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
-   "plays": 916
+   "plays": 917
   },
   {
    "name": "My Kinda Lover - Remastered 2010",
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7113,
+   "plays": 7114,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -855,7 +855,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273fc4f17340773c6c3579fea0d",
      "url": "https://open.spotify.com/track/0hCB0YR03f6AmQaHbwWDe8",
      "album_url": "https://open.spotify.com/album/70lQYZtypdCALtFVlQAcvx",
-     "plays": 440
+     "plays": 441
     },
     {
      "name": "All Along the Watchtower",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28889,
+   "plays": 28891,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -949,7 +949,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
      "url": "https://open.spotify.com/track/4KfSdst7rW39C0sfhArdrz",
      "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
-     "plays": 916
+     "plays": 917
     },
     {
      "name": "Iron Man - 2012 - Remaster",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33138,
+   "plays": 33140,
    "covers": [
     {
      "name": "Back In Black",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15880,
+   "plays": 15883,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1325,7 +1325,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
      "url": "https://open.spotify.com/track/3byoK5Yi2YT9Gcc4xS8qKE",
      "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-     "plays": 1911
+     "plays": 1912
     },
     {
      "name": "Rhyme or Reason",
@@ -1380,7 +1380,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2737e7e5dd9d1ab19fcded8a17f",
      "url": "https://open.spotify.com/track/1c8gk2PeTE04A1pIDH9YMk",
      "album_url": "https://open.spotify.com/album/0Lg1uZvI312TPqxNWShFXL",
-     "plays": 467
+     "plays": 468
     },
     {
      "name": "N.I.B.",
