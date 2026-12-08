@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-08T00:10:07Z",
- "synced": "2026-12-08T00:10:02Z",
+ "generated": "2026-12-08T01:10:10Z",
+ "synced": "2026-12-08T01:10:02Z",
  "totals": {
   "plays": 126010,
   "hours": 8568.9,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Eisenkot tries to bolster coalition ahead of key vote",
+   "show": "Newshour",
+   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
+   "release_date": "2026-12-07",
+   "duration_ms": 2904503,
+   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
+   "first_seen": "2026-12-08T01:10:03Z",
+   "progress_ms": 2904503,
+   "last_seen": "2026-12-08T01:10:03Z",
+   "url": "https://open.spotify.com/episode/5dta6xBiYX2o0Yj3XUXasO",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
+  },
+  {
+   "name": "Another Government Shutdown Looming Ahead?",
+   "show": "RealClearPolitics Podcast",
+   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
+   "release_date": "2026-12-07",
+   "duration_ms": 3163951,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
+   "first_seen": "2026-12-08T01:10:03Z",
+   "progress_ms": 20065,
+   "last_seen": "2026-12-08T01:10:03Z",
+   "url": "https://open.spotify.com/episode/06naO5ozb26gvyDsCua84h",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
+  },
+  {
    "name": "Exclusive interview with President Zelensky: 'Putin hates you'",
    "show": "Ukraine: The Latest",
    "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
@@ -1620,32 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-06T04:10:02Z",
    "url": "https://open.spotify.com/episode/4yvNdKIB575HS98b4C34OP",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "Could the Ukraine War Be About to Spill into Europe? ",
-   "show": "Amanpour",
-   "show_uri": "spotify:show:3sLR8M7JchYmhWuf8QtlyO",
-   "release_date": "2026-12-05",
-   "duration_ms": 2186420,
-   "image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6",
-   "first_seen": "2026-12-06T01:10:02Z",
-   "progress_ms": 1892040,
-   "last_seen": "2026-12-06T03:10:02Z",
-   "url": "https://open.spotify.com/episode/089rhUobQ6EJEoECgR61sA",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6"
-  },
-  {
-   "name": "181. Rings of Power Plays like Community Theater Improv – Season 3, Episode 6",
-   "show": "Exploring Tolkien",
-   "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
-   "release_date": "2026-12-04",
-   "duration_ms": 2849524,
-   "image": "https://i.scdn.co/image/ab67656300005f1febd9a8c05db24dea75041f11",
-   "first_seen": "2026-12-05T17:40:02Z",
-   "progress_ms": 2849524,
-   "last_seen": "2026-12-05T22:40:02Z",
-   "url": "https://open.spotify.com/episode/77aqiznMBfWRhTEGjuLHUw",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
   }
  ],
  "top_shows": [
