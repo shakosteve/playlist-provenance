@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-08T18:40:11Z",
- "synced": "2026-12-08T18:40:03Z",
+ "generated": "2026-12-08T19:40:06Z",
+ "synced": "2026-12-08T19:40:01Z",
  "totals": {
-  "plays": 126038,
-  "hours": 8570.9,
+  "plays": 126045,
+  "hours": 8571.3,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Automatic Sun - Live from Auditorio Nacional, CDMX",
+   "artist": "The Warning",
+   "album": "Live from Auditorio Nacional, CDMX",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
+   "url": "https://open.spotify.com/track/1uAE4zTbb8SllBNx7wf1DS",
+   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
+   "played_at": "2026-12-08T19:31:14.285Z"
+  },
+  {
+   "name": "MARTIRIO",
+   "artist": "The Warning",
+   "album": "MARTIRIO",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02732c6de7441ed29a73e87963",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273732c6de7441ed29a73e87963",
+   "url": "https://open.spotify.com/track/2W0IAUsjR26coSOvppEpKx",
+   "album_url": "https://open.spotify.com/album/6oyeToNU5s7ZGttwTZ8EDF",
+   "played_at": "2026-12-08T19:27:21.210Z"
+  },
+  {
+   "name": "Mr. Tambourine Man",
+   "artist": "The Byrds",
+   "album": "Mr. Tambourine Man",
+   "year": 1965,
+   "image": "https://i.scdn.co/image/ab67616d00001e02576fccf9a91d9f7c808b8abd",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273576fccf9a91d9f7c808b8abd",
+   "url": "https://open.spotify.com/track/2HCaIYjkvWSZzaSKUoOh3d",
+   "album_url": "https://open.spotify.com/album/0pkrqPjeq9K5KD0hFqAKNa",
+   "played_at": "2026-12-08T19:23:16.549Z"
+  },
+  {
+   "name": "Cyst",
+   "artist": "Matilda Marigolds",
+   "album": "Union",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d579a612650cec9eb67574e9",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d579a612650cec9eb67574e9",
+   "url": "https://open.spotify.com/track/0kVw4vDxMgQ8WXJHseGNos",
+   "album_url": "https://open.spotify.com/album/7ofKUTF17SEsGsAuaMhbj7",
+   "played_at": "2026-12-08T19:20:46.543Z"
+  },
+  {
+   "name": "Ladies And Gentlemen",
+   "artist": "Saliva",
+   "album": "Blood Stained Love Story",
+   "year": 2007,
+   "image": "https://i.scdn.co/image/ab67616d00001e0251de78c6e6de578bd16769bd",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27351de78c6e6de578bd16769bd",
+   "url": "https://open.spotify.com/track/48ncRBVLgiu8MY7O70VVw5",
+   "album_url": "https://open.spotify.com/album/1JA2ZEDY4s6N08dbLCrbAz",
+   "played_at": "2026-12-08T19:16:25.961Z"
+  },
+  {
+   "name": "I'm A Believer - Radio Edit",
+   "artist": "Smash Mouth",
+   "album": "Smash Mouth",
+   "year": 2001,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e271723e2054ba24d0b06075",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e271723e2054ba24d0b06075",
+   "url": "https://open.spotify.com/track/1RC5Mb0VhnlhnMlFDnrvE0",
+   "album_url": "https://open.spotify.com/album/0E0q3hPeALlDvoDvYztYeH",
+   "played_at": "2026-12-08T19:12:48.139Z"
+  },
+  {
+   "name": "Weatherman",
+   "artist": "Saving Escape",
+   "album": "Old Soul",
+   "year": 2019,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
+   "url": "https://open.spotify.com/track/0ZyPLbtDjjCG9Sieby9WM2",
+   "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
+   "played_at": "2026-12-08T19:09:44.239Z"
+  },
   {
    "name": "Name",
    "artist": "The Goo Goo Dolls",
@@ -460,89 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2f0P7iELCvAlV8j6Z3rGDE",
    "album_url": "https://open.spotify.com/album/71SdSYZuuy7fCWbx0iqtac",
    "played_at": "2026-12-07T22:17:38.805Z"
-  },
-  {
-   "name": "Magic Man",
-   "artist": "Heart",
-   "album": "Dreamboat Annie",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e028e8c08ca2feb999bb84f05e6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738e8c08ca2feb999bb84f05e6",
-   "url": "https://open.spotify.com/track/4sUlsy0tPv9n5nqrqeA0lE",
-   "album_url": "https://open.spotify.com/album/2N0AgtWbCmVoNUl2GN1opH",
-   "played_at": "2026-12-07T22:09:13.999Z"
-  },
-  {
-   "name": "We Are the Champions",
-   "artist": "Queen",
-   "album": "News Of The World",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e026c74d509c1581f8e0a35391b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736c74d509c1581f8e0a35391b",
-   "url": "https://open.spotify.com/track/0saBeiGcu2dECTvAknHPzL",
-   "album_url": "https://open.spotify.com/album/7hq6mnrJ7CWbemk6B3H8PJ",
-   "played_at": "2026-12-07T22:03:45.186Z"
-  },
-  {
-   "name": "More Than a Feeling",
-   "artist": "Boston",
-   "album": "Boston",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e028c1fadcc997a65384f34d694",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
-   "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
-   "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-   "played_at": "2026-12-07T20:29:38.740Z"
-  },
-  {
-   "name": "Slither",
-   "artist": "Velvet Revolver",
-   "album": "Contraband",
-   "year": 2004,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e95d233a9df33d6c9992b449",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e95d233a9df33d6c9992b449",
-   "url": "https://open.spotify.com/track/7kF1iPJTj3VFJX9XokQ80F",
-   "album_url": "https://open.spotify.com/album/64GnrmrpL1fvfF0r1AoZLB",
-   "played_at": "2026-12-07T20:24:53.035Z"
-  },
-  {
-   "name": "Rain On The Scarecrow",
-   "artist": "John Mellencamp",
-   "album": "Scarecrow",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b46e7ea6a6b2fa45caa23393",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b46e7ea6a6b2fa45caa23393",
-   "url": "https://open.spotify.com/track/24iUpyUeGv6AoikfxpRofO",
-   "album_url": "https://open.spotify.com/album/1BYEhfr8qQGNhbqPAbfnxk",
-   "played_at": "2026-12-07T20:20:44.268Z"
-  },
-  {
-   "name": "Teach Your Children",
-   "artist": "Crosby, Stills, Nash & Young",
-   "album": "Deja Vu",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e0206e00756085191abc01e4cf0",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27306e00756085191abc01e4cf0",
-   "url": "https://open.spotify.com/track/29HaKOpeLSYvqdFyEQSRdj",
-   "album_url": "https://open.spotify.com/album/5bHkK1X4WEOzNvRhehvOcb",
-   "played_at": "2026-12-07T20:16:57.522Z"
-  },
-  {
-   "name": "Leaky Little Boat",
-   "artist": "Roger Clyne & The Peacemakers",
-   "album": "Americano",
-   "year": 2004,
-   "image": "https://i.scdn.co/image/ab67616d00001e022b6b176f0dcb55badc2c9458",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732b6b176f0dcb55badc2c9458",
-   "url": "https://open.spotify.com/track/1aStydRWaPMzwjxi5GAnkO",
-   "album_url": "https://open.spotify.com/album/1jbnwCuyLW2PHExqaZpGRJ",
-   "played_at": "2026-12-07T20:14:03.680Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10770,
+   "plays": 10772,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -596,7 +596,7 @@ window.LISTENING = {
   },
   {
    "name": "Saving Escape",
-   "plays": 1695,
+   "plays": 1696,
    "url": "https://open.spotify.com/artist/2VfhnjHV7e3M499VPa1w71",
    "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13"
   }
@@ -688,7 +688,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273d579a612650cec9eb67574e9",
    "url": "https://open.spotify.com/track/6DWK2Ob0jEsqalt4mbiaLj",
    "album_url": "https://open.spotify.com/album/7ofKUTF17SEsGsAuaMhbj7",
-   "plays": 1069
+   "plays": 1070
   },
   {
    "name": "Rhyme or Reason",
@@ -699,7 +699,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
    "url": "https://open.spotify.com/track/7sBi5RImk3idy4kfSkbsMq",
    "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
-   "plays": 1013
+   "plays": 1014
   },
   {
    "name": "Escape the Mind",
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7114,
+   "plays": 7115,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12082,
+   "plays": 12084,
    "covers": [
     {
      "name": "Material Girl",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15884,
+   "plays": 15885,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1336,7 +1336,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
      "url": "https://open.spotify.com/track/7sBi5RImk3idy4kfSkbsMq",
      "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
-     "plays": 1013
+     "plays": 1014
     },
     {
      "name": "Escape the Mind",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18823,
+   "plays": 18826,
    "covers": [
     {
      "name": "ERROR",
@@ -1419,7 +1419,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273d579a612650cec9eb67574e9",
      "url": "https://open.spotify.com/track/6DWK2Ob0jEsqalt4mbiaLj",
      "album_url": "https://open.spotify.com/album/7ofKUTF17SEsGsAuaMhbj7",
-     "plays": 1069
+     "plays": 1070
     },
     {
      "name": "Broken Bells",
@@ -1441,7 +1441,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
      "url": "https://open.spotify.com/track/3zgbw0cxkS1DQ36O5hGydt",
      "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-     "plays": 500
+     "plays": 501
     },
     {
      "name": "Shot In The Dark",
