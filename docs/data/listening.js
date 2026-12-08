@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-08T01:10:10Z",
- "synced": "2026-12-08T01:10:02Z",
+ "generated": "2026-12-08T01:40:07Z",
+ "synced": "2026-12-08T01:40:01Z",
  "totals": {
   "plays": 126010,
   "hours": 8568.9,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Kennedy vs. Dave Portnoy: Is Michigan Stealing UCLA’s Coach?",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2026-12-07",
+   "duration_ms": 542848,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe9490576624594dae038a66c",
+   "first_seen": "2026-12-08T01:40:03Z",
+   "progress_ms": 542848,
+   "last_seen": "2026-12-08T01:40:03Z",
+   "url": "https://open.spotify.com/episode/1fAea0WTpEbnvK0CoBJZUR",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
+  {
+   "name": "Exclusive interview with President Zelensky: 'Putin hates you'",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-07",
+   "duration_ms": 3140127,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd7a12f855279cc34f58e49d0",
+   "first_seen": "2026-12-08T00:10:02Z",
+   "progress_ms": 411182,
+   "last_seen": "2026-12-08T01:40:02Z",
+   "url": "https://open.spotify.com/episode/0ORbi07vIY4EAtXY13Ri0Y",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
    "name": "Eisenkot tries to bolster coalition ahead of key vote",
    "show": "Newshour",
    "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
@@ -1516,19 +1542,6 @@ window.LISTENING = {
    "last_seen": "2026-12-08T01:10:03Z",
    "url": "https://open.spotify.com/episode/06naO5ozb26gvyDsCua84h",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
-  },
-  {
-   "name": "Exclusive interview with President Zelensky: 'Putin hates you'",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-07",
-   "duration_ms": 3140127,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd7a12f855279cc34f58e49d0",
-   "first_seen": "2026-12-08T00:10:02Z",
-   "progress_ms": 138914,
-   "last_seen": "2026-12-08T00:10:02Z",
-   "url": "https://open.spotify.com/episode/0ORbi07vIY4EAtXY13Ri0Y",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   },
   {
    "name": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-06T16:10:02Z",
    "url": "https://open.spotify.com/episode/3j3WlU16eXbSnKBuK4lre7",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c"
-  },
-  {
-   "name": "Why Is the AR-15 America’s Favorite Rifle, and Can States Regulate Them ‘Up the Wazoo’?",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-04",
-   "duration_ms": 1984026,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2026-12-06T01:40:02Z",
-   "progress_ms": 2029551,
-   "last_seen": "2026-12-06T04:10:02Z",
-   "url": "https://open.spotify.com/episode/4yvNdKIB575HS98b4C34OP",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   }
  ],
  "top_shows": [
