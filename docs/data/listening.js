@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-07T23:40:08Z",
- "synced": "2026-12-07T23:40:02Z",
+ "generated": "2026-12-08T00:10:07Z",
+ "synced": "2026-12-08T00:10:02Z",
  "totals": {
   "plays": 126010,
   "hours": 8568.9,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Exclusive interview with President Zelensky: 'Putin hates you'",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-07",
+   "duration_ms": 3140127,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd7a12f855279cc34f58e49d0",
+   "first_seen": "2026-12-08T00:10:02Z",
+   "progress_ms": 138914,
+   "last_seen": "2026-12-08T00:10:02Z",
+   "url": "https://open.spotify.com/episode/0ORbi07vIY4EAtXY13Ri0Y",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
    "name": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
    "show": "Odd Lots",
    "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-05T22:40:02Z",
    "url": "https://open.spotify.com/episode/77aqiznMBfWRhTEGjuLHUw",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
-  },
-  {
-   "name": "How Warren Buffett actually got rich",
-   "show": "Planet Money",
-   "show_uri": "spotify:show:4FYpq3lSeQMAhqNI81O0Cn",
-   "release_date": "2026-12-04",
-   "duration_ms": 1222713,
-   "image": "https://i.scdn.co/image/ab67656300005f1f77c36b64c1481e849252a456",
-   "first_seen": "2026-12-05T21:40:02Z",
-   "progress_ms": 1000320,
-   "last_seen": "2026-12-05T21:40:02Z",
-   "url": "https://open.spotify.com/episode/41jLMxfvXn2LueMhN7dG3Z",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fba50e2aeaa4c75e693ad3617"
   }
  ],
  "top_shows": [
