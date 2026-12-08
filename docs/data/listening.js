@@ -1,15 +1,103 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-08T19:40:06Z",
- "synced": "2026-12-08T19:40:01Z",
+ "generated": "2026-12-08T20:10:08Z",
+ "synced": "2026-12-08T20:10:02Z",
  "totals": {
-  "plays": 126045,
-  "hours": 8571.3,
+  "plays": 126053,
+  "hours": 8571.9,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Da Ya Think I'm Sexy?",
+   "artist": "Rod Stewart",
+   "album": "Blondes Have More Fun",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d6806ddfc58bbaa0cb3e9fa5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d6806ddfc58bbaa0cb3e9fa5",
+   "url": "https://open.spotify.com/track/4z7maGZkAonDlXlwo8q69f",
+   "album_url": "https://open.spotify.com/album/38tXOrjXUUfQWWV2DRwMio",
+   "played_at": "2026-12-08T20:07:50.810Z"
+  },
+  {
+   "name": "Crazy Little Thing Called Love",
+   "artist": "Queen",
+   "album": "The Game",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a4e6eac83c0fe38bf682f643",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a4e6eac83c0fe38bf682f643",
+   "url": "https://open.spotify.com/track/7uON6DWIjXgmLQIfGsWXpV",
+   "album_url": "https://open.spotify.com/album/6l8tOdUItDC01Qmb91Lo8W",
+   "played_at": "2026-12-08T20:02:18.932Z"
+  },
+  {
+   "name": "Kashmir",
+   "artist": "Lez Zeppelin",
+   "album": "Lez Zeppelin",
+   "year": 2007,
+   "image": "https://i.scdn.co/image/ab67616d00001e024cd0de706733b5d8adb2fc3c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734cd0de706733b5d8adb2fc3c",
+   "url": "https://open.spotify.com/track/2oXhx1rlq7onrInYYC8IDO",
+   "album_url": "https://open.spotify.com/album/5ol7zB4NfApisnuFDXoecx",
+   "played_at": "2026-12-08T19:59:30.481Z"
+  },
+  {
+   "name": "Head Over Heels - Dave Bascombe 7\" N.Mix",
+   "artist": "Tears For Fears, Dave Bascombe",
+   "album": "Songs From The Big Chair (Deluxe)",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e0206b6bd6a604768e044abbd38",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27306b6bd6a604768e044abbd38",
+   "url": "https://open.spotify.com/track/5lwQGZYF4BXOzFtXc5zk8q",
+   "album_url": "https://open.spotify.com/album/06J93pgtDCUw6bsAQINhCs",
+   "played_at": "2026-12-08T19:50:47.317Z"
+  },
+  {
+   "name": "Go Your Own Way - 2004 Remaster",
+   "artist": "Fleetwood Mac",
+   "album": "Rumours (Super Deluxe)",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e52a59a28efa4773dd2bfe1b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e52a59a28efa4773dd2bfe1b",
+   "url": "https://open.spotify.com/track/4xh7W7tlNMIczFhupCPniY",
+   "album_url": "https://open.spotify.com/album/0BwWUstDMUbgq2NYONRqlu",
+   "played_at": "2026-12-08T19:46:29.547Z"
+  },
+  {
+   "name": "Erotica",
+   "artist": "Madonna",
+   "album": "Erotica",
+   "year": 1992,
+   "image": "https://i.scdn.co/image/ab67616d00001e02bc3f5b9fac4dd2324757257c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273bc3f5b9fac4dd2324757257c",
+   "url": "https://open.spotify.com/track/1eUBaizmRytNQuc55EyqWN",
+   "album_url": "https://open.spotify.com/album/0iK9cBzawSgH4iQcPiPpFD",
+   "played_at": "2026-12-08T19:42:45.468Z"
+  },
+  {
+   "name": "Heaven Is A Place On Earth - Promo 7\" Edit",
+   "artist": "Belinda Carlisle",
+   "album": "Heaven On Earth (Deluxe Edition)",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e023d7a9b3dd60f47955a0cb234",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733d7a9b3dd60f47955a0cb234",
+   "url": "https://open.spotify.com/track/3EvpaRZkKWxsgDIO2zMH7g",
+   "album_url": "https://open.spotify.com/album/34SBayfOPJb9ztyCTvS3no",
+   "played_at": "2026-12-08T19:38:11.199Z"
+  },
+  {
+   "name": "Pain on a Chain",
+   "artist": "Speed of Light",
+   "album": "Pain on a Chain",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e02bd490c93ab6b22836881027a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273bd490c93ab6b22836881027a",
+   "url": "https://open.spotify.com/track/2J3Om9weznMixCXGaM9lCm",
+   "album_url": "https://open.spotify.com/album/665P8jG1v3RyOv0qK9Zidu",
+   "played_at": "2026-12-08T19:34:16.979Z"
+  },
   {
    "name": "Automatic Sun - Live from Auditorio Nacional, CDMX",
    "artist": "The Warning",
@@ -449,94 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5KDNFlHAdDJ84fhK27c35X",
    "album_url": "https://open.spotify.com/album/0GeWd0yUKXHbCXVag1mJvO",
    "played_at": "2026-12-07T22:58:37.015Z"
-  },
-  {
-   "name": "We've Got Tonight",
-   "artist": "Bob Seger",
-   "album": "Stranger In Town",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ef063cb80508c55eb443a671",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ef063cb80508c55eb443a671",
-   "url": "https://open.spotify.com/track/3mj46XKJ2aEm1z7ZvbwyLi",
-   "album_url": "https://open.spotify.com/album/1vhib5WLHRVdOpRjiTHk15",
-   "played_at": "2026-12-07T22:54:29.257Z"
-  },
-  {
-   "name": "One Left Standing",
-   "artist": "Freeze the Fall",
-   "album": "One Left Standing",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ea5be30d23d5a1502b3b05ee",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ea5be30d23d5a1502b3b05ee",
-   "url": "https://open.spotify.com/track/14wdnM1uS9pekjzbJwHVEQ",
-   "album_url": "https://open.spotify.com/album/7nNRWe3dMjCD6NeRnJiuVy",
-   "played_at": "2026-12-07T22:49:47.450Z"
-  },
-  {
-   "name": "You Shook Me All Night Long",
-   "artist": "AC/DC",
-   "album": "Back In Black",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
-   "url": "https://open.spotify.com/track/2SiXAy7TuUkycRVbbWDEpo",
-   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "played_at": "2026-12-07T22:45:31.861Z"
-  },
-  {
-   "name": "Rhyme or Reason",
-   "artist": "Saving Escape",
-   "album": "Old Soul",
-   "year": 2019,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
-   "url": "https://open.spotify.com/track/7sBi5RImk3idy4kfSkbsMq",
-   "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
-   "played_at": "2026-12-07T22:41:56.055Z"
-  },
-  {
-   "name": "Supermassive Black Hole",
-   "artist": "Muse",
-   "album": "Black Holes and Revelations",
-   "year": 2006,
-   "image": "https://i.scdn.co/image/ab67616d00001e0228933b808bfb4cbbd0385400",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27328933b808bfb4cbbd0385400",
-   "url": "https://open.spotify.com/track/3lPr8ghNDBLc2uZovNyLs9",
-   "album_url": "https://open.spotify.com/album/0lw68yx3MhKflWFqCsGkIs",
-   "played_at": "2026-12-07T22:29:16.420Z"
-  },
-  {
-   "name": "Nobody's Fool",
-   "artist": "Cinderella",
-   "album": "Night Songs",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e028e591199defaa8a0fcfca286",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738e591199defaa8a0fcfca286",
-   "url": "https://open.spotify.com/track/01Q4wU19hamqnhNjtuvTyI",
-   "album_url": "https://open.spotify.com/album/6Af1uU7Di8q9oHyXpgvrmY",
-   "played_at": "2026-12-07T22:25:42.190Z"
-  },
-  {
-   "name": "MONEY",
-   "artist": "The Warning",
-   "album": "MONEY",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e6814ae84bffc82b6bd756b4",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e6814ae84bffc82b6bd756b4",
-   "url": "https://open.spotify.com/track/6uEwHhQjA253wuQQ6KDMAj",
-   "album_url": "https://open.spotify.com/album/5kVYC2LhvuwUxVhfLQ9i6T",
-   "played_at": "2026-12-07T22:20:54.195Z"
-  },
-  {
-   "name": "Stranglehold",
-   "artist": "Ted Nugent",
-   "album": "Ted Nugent",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e02de2a7bf50b6f6c7a1e7e0dee",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273de2a7bf50b6f6c7a1e7e0dee",
-   "url": "https://open.spotify.com/track/2f0P7iELCvAlV8j6Z3rGDE",
-   "album_url": "https://open.spotify.com/album/71SdSYZuuy7fCWbx0iqtac",
-   "played_at": "2026-12-07T22:17:38.805Z"
   }
  ],
  "top_artists": [
@@ -566,7 +566,7 @@ window.LISTENING = {
   },
   {
    "name": "Madonna",
-   "plays": 2118,
+   "plays": 2119,
    "url": "https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW",
    "image": "https://i.scdn.co/image/ab67616d00001e026b44fa8f5415cc4c945117be"
   },
@@ -590,7 +590,7 @@ window.LISTENING = {
   },
   {
    "name": "Queen",
-   "plays": 1929,
+   "plays": 1930,
    "url": "https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d",
    "image": "https://i.scdn.co/image/ab67616d00001e0207744e2ed983efa3e6620a47"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28895,
+   "plays": 28897,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33142,
+   "plays": 33145,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9818,
+   "plays": 9819,
    "covers": [
     {
      "name": "Amazing",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12084,
+   "plays": 12085,
    "covers": [
     {
      "name": "Material Girl",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18826,
+   "plays": 18827,
    "covers": [
     {
      "name": "ERROR",
