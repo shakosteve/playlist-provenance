@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-08T03:40:54Z",
- "synced": "2026-12-08T03:40:01Z",
+ "generated": "2026-12-08T04:10:09Z",
+ "synced": "2026-12-08T04:10:01Z",
  "totals": {
-  "plays": 126015,
-  "hours": 8569.2,
+  "plays": 126019,
+  "hours": 8569.5,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Fever",
+   "artist": "The Sixsters",
+   "album": "I'm Gonna Be",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e020cde6e1513d7528fb789d708",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730cde6e1513d7528fb789d708",
+   "url": "https://open.spotify.com/track/2UjzN59gFTmybXfT3aeZBh",
+   "album_url": "https://open.spotify.com/album/0Qv3cNebPzkTO8CNcbJLsd",
+   "played_at": "2026-12-08T03:53:36.078Z"
+  },
+  {
+   "name": "You've Got Another Thing Comin'",
+   "artist": "Judas Priest",
+   "album": "Screaming For Vengeance (Expanded Edition)",
+   "year": 1982,
+   "image": "https://i.scdn.co/image/ab67616d00001e02475bd4fb40ba687fbf002c82",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273475bd4fb40ba687fbf002c82",
+   "url": "https://open.spotify.com/track/4f3RDq9nYPBeR1yMSgnmBm",
+   "album_url": "https://open.spotify.com/album/55MZQrenomrTq0aQneC7Pi",
+   "played_at": "2026-12-08T03:50:13.999Z"
+  },
+  {
+   "name": "Black Holes (Don't Hold On)",
+   "artist": "The Warning",
+   "album": "XXI Century Blood",
+   "year": 2017,
+   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
+   "url": "https://open.spotify.com/track/2xRZlk8t0R2GvMQMvJ1HEB",
+   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
+   "played_at": "2026-12-08T03:45:03.341Z"
+  },
+  {
+   "name": "Runaway",
+   "artist": "The Warning",
+   "album": "XXI Century Blood",
+   "year": 2017,
+   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
+   "url": "https://open.spotify.com/track/4bcc5nd8AQOkCloGe07Qtv",
+   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
+   "played_at": "2026-12-08T03:40:00.957Z"
+  },
   {
    "name": "Talk Dirty To Me",
    "artist": "Poison",
@@ -493,56 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1KhhVk0CgXQm1DYCCVJ2M1",
    "album_url": "https://open.spotify.com/album/4vRrW6y94BPhKv7PddBJ38",
    "played_at": "2026-12-07T15:54:45.383Z"
-  },
-  {
-   "name": "Metal Chestnut",
-   "artist": "Slash",
-   "album": "Orgy of the Damned",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e66f735898f62043666589b3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e66f735898f62043666589b3",
-   "url": "https://open.spotify.com/track/0hx19Rxlafp5mpiRa2FEIF",
-   "album_url": "https://open.spotify.com/album/6aTrDhVw5QgXSz2JM4V8hc",
-   "played_at": "2026-12-07T15:50:24.832Z"
-  },
-  {
-   "name": "What You See Is What You Get",
-   "artist": "Stoney, Meat Loaf",
-   "album": "Stoney & Meat Loaf",
-   "year": 1971,
-   "image": "https://i.scdn.co/image/ab67616d00001e02db1d9790d3bd1dccc99bc3b2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273db1d9790d3bd1dccc99bc3b2",
-   "url": "https://open.spotify.com/track/5dOBn5FCKl09AQbaIta9yF",
-   "album_url": "https://open.spotify.com/album/5tLyHXx9ZIee5UJV6hdYKw",
-   "played_at": "2026-12-07T15:47:22.579Z"
-  },
-  {
-   "name": "Going Under",
-   "artist": "Evanescence",
-   "album": "Fallen",
-   "year": 2003,
-   "image": "https://i.scdn.co/image/ab67616d00001e0225f49ab23f0ec6332efef432",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27325f49ab23f0ec6332efef432",
-   "url": "https://open.spotify.com/track/3UygY7qW2cvG9Llkay6i1i",
-   "album_url": "https://open.spotify.com/album/02w1xMzzdF2OJxTeh1basm",
-   "played_at": "2026-12-07T15:45:05.181Z"
-  },
-  {
-   "name": "ZITTI E BUONI",
-   "artist": "Måneskin",
-   "album": "Teatro d'ira - Vol. I",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e025aa05015cfa7bd2943c29b21",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735aa05015cfa7bd2943c29b21",
-   "url": "https://open.spotify.com/track/776AftMmFFAWUIEAb3lHhw",
-   "album_url": "https://open.spotify.com/album/7KF1Ain9mYYlg5M46g0i4A",
-   "played_at": "2026-12-07T15:41:29.670Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10766,
+   "plays": 10768,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -611,7 +611,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
    "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
    "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "plays": 3505
+   "plays": 3507
   },
   {
    "name": "Dust to Dust",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33137,
+   "plays": 33138,
    "covers": [
     {
      "name": "Back In Black",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15878,
+   "plays": 15880,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1314,7 +1314,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
      "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
      "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-     "plays": 3505
+     "plays": 3507
     },
     {
      "name": "Dust to Dust",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18820,
+   "plays": 18821,
    "covers": [
     {
      "name": "ERROR",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Another Government Shutdown Looming Ahead?",
+   "show": "RealClearPolitics Podcast",
+   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
+   "release_date": "2026-12-07",
+   "duration_ms": 3163951,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
+   "first_seen": "2026-12-08T01:10:03Z",
+   "progress_ms": 419689,
+   "last_seen": "2026-12-08T04:10:02Z",
+   "url": "https://open.spotify.com/episode/06naO5ozb26gvyDsCua84h",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
+  },
+  {
    "name": "Exclusive interview with President Zelensky: 'Putin hates you'",
    "show": "Ukraine: The Latest",
    "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
@@ -1529,19 +1542,6 @@ window.LISTENING = {
    "last_seen": "2026-12-08T01:10:03Z",
    "url": "https://open.spotify.com/episode/5dta6xBiYX2o0Yj3XUXasO",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
-  },
-  {
-   "name": "Another Government Shutdown Looming Ahead?",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-12-07",
-   "duration_ms": 3163951,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
-   "first_seen": "2026-12-08T01:10:03Z",
-   "progress_ms": 20065,
-   "last_seen": "2026-12-08T01:10:03Z",
-   "url": "https://open.spotify.com/episode/06naO5ozb26gvyDsCua84h",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
   },
   {
    "name": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
