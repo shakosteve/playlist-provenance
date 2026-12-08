@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-08T17:10:06Z",
- "synced": "2026-12-08T17:10:01Z",
+ "generated": "2026-12-08T17:40:08Z",
+ "synced": "2026-12-08T17:40:02Z",
  "totals": {
-  "plays": 126037,
-  "hours": 8570.8,
+  "plays": 126038,
+  "hours": 8570.9,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Name",
+   "artist": "The Goo Goo Dolls",
+   "album": "A Boy Named Goo",
+   "year": 1995,
+   "image": "https://i.scdn.co/image/ab67616d00001e027db048b350136b3116ad02d4",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2737db048b350136b3116ad02d4",
+   "url": "https://open.spotify.com/track/1G8jae4jD8mwkXdodqHsBM",
+   "album_url": "https://open.spotify.com/album/1JjGR7DtSA3aRpG99KbhxJ",
+   "played_at": "2026-12-08T17:31:36.148Z"
+  },
   {
    "name": "Man On The Silver Mountain",
    "artist": "Rainbow",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1aStydRWaPMzwjxi5GAnkO",
    "album_url": "https://open.spotify.com/album/1jbnwCuyLW2PHExqaZpGRJ",
    "played_at": "2026-12-07T20:14:03.680Z"
-  },
-  {
-   "name": "Take Me Down",
-   "artist": "The Pretty Reckless",
-   "album": "Who You Selling For",
-   "year": 2016,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c8c07abc6bd4f9f815a96872",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c8c07abc6bd4f9f815a96872",
-   "url": "https://open.spotify.com/track/2j219ocVSxgt7eZ3KNw9a6",
-   "album_url": "https://open.spotify.com/album/6q2xelSrpNPLJ4KkKgDkRA",
-   "played_at": "2026-12-07T20:09:32.578Z"
   }
  ],
  "top_artists": [
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9817,
+   "plays": 9818,
    "covers": [
     {
      "name": "Amazing",
@@ -1499,8 +1499,8 @@ window.LISTENING = {
    "duration_ms": 6419722,
    "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
    "first_seen": "2026-12-08T13:10:02Z",
-   "progress_ms": 5008244,
-   "last_seen": "2026-12-08T16:10:03Z",
+   "progress_ms": 5479857,
+   "last_seen": "2026-12-08T17:40:02Z",
    "url": "https://open.spotify.com/episode/2efPEjl6JyTOQ88DRgqmDR",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   },
