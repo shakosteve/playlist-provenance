@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-08T20:10:08Z",
- "synced": "2026-12-08T20:10:02Z",
+ "generated": "2026-12-08T20:40:09Z",
+ "synced": "2026-12-08T20:40:02Z",
  "totals": {
-  "plays": 126053,
-  "hours": 8571.9,
+  "plays": 126055,
+  "hours": 8572.0,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Swingtown",
+   "artist": "Steve Miller Band",
+   "album": "Greatest Hits 1974-78",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273632b907273dba6a6062fb780",
+   "url": "https://open.spotify.com/track/4F01HOLdVKrIfH6LwOi07f",
+   "album_url": "https://open.spotify.com/album/5hLazW5a3Ysgy3dncwGgUn",
+   "played_at": "2026-12-08T20:15:12.981Z"
+  },
+  {
+   "name": "Centerfield",
+   "artist": "John Fogerty",
+   "album": "Centerfield (25th Anniversary)",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e02f2aaa0b785e5a7644ba31e08",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273f2aaa0b785e5a7644ba31e08",
+   "url": "https://open.spotify.com/track/5f7KV4oOHZylrpa5XKFu6G",
+   "album_url": "https://open.spotify.com/album/7wLd9KZsIrtpcRCVOjq7v8",
+   "played_at": "2026-12-08T20:11:42.613Z"
+  },
   {
    "name": "Da Ya Think I'm Sexy?",
    "artist": "Rod Stewart",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4BP3uh0hFLFRb5cjsgLqDh",
    "album_url": "https://open.spotify.com/album/31q47gQszFt0CddSyMksgO",
    "played_at": "2026-12-07T23:06:17.391Z"
-  },
-  {
-   "name": "Black Hole Sun",
-   "artist": "Soundgarden",
-   "album": "Superunknown (Deluxe Edition)",
-   "year": 1994,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ae6d8e36136353d550b2587d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ae6d8e36136353d550b2587d",
-   "url": "https://open.spotify.com/track/2EoOZnxNgtmZaD8uUmz2nD",
-   "album_url": "https://open.spotify.com/album/29sTacnS0qA9xri6YS8xLA",
-   "played_at": "2026-12-07T23:03:56.114Z"
-  },
-  {
-   "name": "Judith",
-   "artist": "A Perfect Circle",
-   "album": "Mer De Noms",
-   "year": 2000,
-   "image": "https://i.scdn.co/image/ab67616d00001e022d73b494efcb99356f8c7b28",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732d73b494efcb99356f8c7b28",
-   "url": "https://open.spotify.com/track/5KDNFlHAdDJ84fhK27c35X",
-   "album_url": "https://open.spotify.com/album/0GeWd0yUKXHbCXVag1mJvO",
-   "played_at": "2026-12-07T22:58:37.015Z"
   }
  ],
  "top_artists": [
@@ -578,7 +578,7 @@ window.LISTENING = {
   },
   {
    "name": "Steve Miller Band",
-   "plays": 1972,
+   "plays": 1973,
    "url": "https://open.spotify.com/artist/6QtGlUje9TIkLrgPZrESuk",
    "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28897,
+   "plays": 28898,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -993,7 +993,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273632b907273dba6a6062fb780",
      "url": "https://open.spotify.com/track/2zI3bUYn2pcF27of6i2oqK",
      "album_url": "https://open.spotify.com/album/5hLazW5a3Ysgy3dncwGgUn",
-     "plays": 668
+     "plays": 669
     },
     {
      "name": "Take It Easy - 2013 Remaster",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33145,
+   "plays": 33146,
    "covers": [
     {
      "name": "Back In Black",
