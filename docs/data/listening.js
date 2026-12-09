@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-09T14:40:08Z",
- "synced": "2026-12-09T14:40:01Z",
+ "generated": "2026-12-09T15:10:07Z",
+ "synced": "2026-12-09T15:10:02Z",
  "totals": {
-  "plays": 126094,
-  "hours": 8574.8,
+  "plays": 126100,
+  "hours": 8575.3,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "KISS Tried To Kill Me",
+   "artist": "Black Spiders",
+   "album": "Sons Of The North",
+   "year": 2011,
+   "image": "https://i.scdn.co/image/ab67616d00001e026724fae9bc203a9d4defd736",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736724fae9bc203a9d4defd736",
+   "url": "https://open.spotify.com/track/6rav9LnbGplsfHHw0I6kv0",
+   "album_url": "https://open.spotify.com/album/7KDzhHeTeAjmBFO3ixlMGm",
+   "played_at": "2026-12-09T15:08:41.619Z"
+  },
+  {
+   "name": "Bring It on Home - Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin II (Remaster)",
+   "year": 1969,
+   "image": "https://i.scdn.co/image/ab67616d00001e02f396ea414b735ef23e2ed1a9",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273f396ea414b735ef23e2ed1a9",
+   "url": "https://open.spotify.com/track/1rxD34LAtkafrMUHqHIV76",
+   "album_url": "https://open.spotify.com/album/58MQ0PLijVHePUonQlK76Y",
+   "played_at": "2026-12-09T15:04:14.911Z"
+  },
+  {
+   "name": "Smoking Gun",
+   "artist": "Jackie Evancho",
+   "album": "Smoking Gun",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e029b00a3a62d6125cbdce08575",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2739b00a3a62d6125cbdce08575",
+   "url": "https://open.spotify.com/track/7EGTm5wU1WWPWIO4GBWq2P",
+   "album_url": "https://open.spotify.com/album/1nfnX7vJQcGK0SBWcOr7mv",
+   "played_at": "2026-12-09T14:59:54.675Z"
+  },
+  {
+   "name": "Judith",
+   "artist": "A Perfect Circle",
+   "album": "Mer De Noms",
+   "year": 2000,
+   "image": "https://i.scdn.co/image/ab67616d00001e022d73b494efcb99356f8c7b28",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732d73b494efcb99356f8c7b28",
+   "url": "https://open.spotify.com/track/5KDNFlHAdDJ84fhK27c35X",
+   "album_url": "https://open.spotify.com/album/0GeWd0yUKXHbCXVag1mJvO",
+   "played_at": "2026-12-09T14:55:52.641Z"
+  },
+  {
+   "name": "Iron Man - 2012 - Remaster",
+   "artist": "Black Sabbath",
+   "album": "Paranoid (Remaster)",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d5fccf9ce08b6a1e7d12a222",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fccf9ce08b6a1e7d12a222",
+   "url": "https://open.spotify.com/track/3IOQZRcEkplCXg6LofKqE9",
+   "album_url": "https://open.spotify.com/album/6r7LZXAVueS5DqdrvXJJK7",
+   "played_at": "2026-12-09T14:51:44.862Z"
+  },
+  {
+   "name": "Year of the Cat",
+   "artist": "Al Stewart",
+   "album": "Year of the Cat",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e0225eb343e664ce94ca551b076",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27325eb343e664ce94ca551b076",
+   "url": "https://open.spotify.com/track/7MTX3vevnm41xuEoPxWT3j",
+   "album_url": "https://open.spotify.com/album/2JxEUrs4GzHQdkV6qQayz5",
+   "played_at": "2026-12-09T14:45:49.011Z"
+  },
   {
    "name": "Shot In The Dark",
    "artist": "AC/DC",
@@ -471,72 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2oXhx1rlq7onrInYYC8IDO",
    "album_url": "https://open.spotify.com/album/5ol7zB4NfApisnuFDXoecx",
    "played_at": "2026-12-08T19:59:30.481Z"
-  },
-  {
-   "name": "Head Over Heels - Dave Bascombe 7\" N.Mix",
-   "artist": "Tears For Fears, Dave Bascombe",
-   "album": "Songs From The Big Chair (Deluxe)",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e0206b6bd6a604768e044abbd38",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27306b6bd6a604768e044abbd38",
-   "url": "https://open.spotify.com/track/5lwQGZYF4BXOzFtXc5zk8q",
-   "album_url": "https://open.spotify.com/album/06J93pgtDCUw6bsAQINhCs",
-   "played_at": "2026-12-08T19:50:47.317Z"
-  },
-  {
-   "name": "Go Your Own Way - 2004 Remaster",
-   "artist": "Fleetwood Mac",
-   "album": "Rumours (Super Deluxe)",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e52a59a28efa4773dd2bfe1b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e52a59a28efa4773dd2bfe1b",
-   "url": "https://open.spotify.com/track/4xh7W7tlNMIczFhupCPniY",
-   "album_url": "https://open.spotify.com/album/0BwWUstDMUbgq2NYONRqlu",
-   "played_at": "2026-12-08T19:46:29.547Z"
-  },
-  {
-   "name": "Erotica",
-   "artist": "Madonna",
-   "album": "Erotica",
-   "year": 1992,
-   "image": "https://i.scdn.co/image/ab67616d00001e02bc3f5b9fac4dd2324757257c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273bc3f5b9fac4dd2324757257c",
-   "url": "https://open.spotify.com/track/1eUBaizmRytNQuc55EyqWN",
-   "album_url": "https://open.spotify.com/album/0iK9cBzawSgH4iQcPiPpFD",
-   "played_at": "2026-12-08T19:42:45.468Z"
-  },
-  {
-   "name": "Heaven Is A Place On Earth - Promo 7\" Edit",
-   "artist": "Belinda Carlisle",
-   "album": "Heaven On Earth (Deluxe Edition)",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e023d7a9b3dd60f47955a0cb234",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733d7a9b3dd60f47955a0cb234",
-   "url": "https://open.spotify.com/track/3EvpaRZkKWxsgDIO2zMH7g",
-   "album_url": "https://open.spotify.com/album/34SBayfOPJb9ztyCTvS3no",
-   "played_at": "2026-12-08T19:38:11.199Z"
-  },
-  {
-   "name": "Pain on a Chain",
-   "artist": "Speed of Light",
-   "album": "Pain on a Chain",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02bd490c93ab6b22836881027a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273bd490c93ab6b22836881027a",
-   "url": "https://open.spotify.com/track/2J3Om9weznMixCXGaM9lCm",
-   "album_url": "https://open.spotify.com/album/665P8jG1v3RyOv0qK9Zidu",
-   "played_at": "2026-12-08T19:34:16.979Z"
-  },
-  {
-   "name": "Automatic Sun - Live from Auditorio Nacional, CDMX",
-   "artist": "The Warning",
-   "album": "Live from Auditorio Nacional, CDMX",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
-   "url": "https://open.spotify.com/track/1uAE4zTbb8SllBNx7wf1DS",
-   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-   "played_at": "2026-12-08T19:31:14.285Z"
   }
  ],
  "top_artists": [
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2328,
+   "plays": 2329,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7116,
+   "plays": 7117,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28904,
+   "plays": 28906,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -960,7 +960,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fccf9ce08b6a1e7d12a222",
      "url": "https://open.spotify.com/track/3IOQZRcEkplCXg6LofKqE9",
      "album_url": "https://open.spotify.com/album/6r7LZXAVueS5DqdrvXJJK7",
-     "plays": 721
+     "plays": 722
     },
     {
      "name": "Crazy On You",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12088,
+   "plays": 12089,
    "covers": [
     {
      "name": "Material Girl",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15890,
+   "plays": 15891,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18837,
+   "plays": 18838,
    "covers": [
     {
      "name": "ERROR",
