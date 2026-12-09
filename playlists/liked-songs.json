@@ -7,7 +7,7 @@
   "public": false,
   "followers": null,
   "snapshot_id": null,
-  "fetched": "2026-12-02T17:10:15Z",
+  "fetched": "2026-12-09T06:10:21Z",
   "tracks": [
     {
       "uri": "spotify:track:5bLt019S9PrNBfFOmDqiuB",
@@ -2633,7 +2633,7 @@
       "duration_ms": 226706,
       "isrc": "DEA629260150",
       "added_at": "2024-10-08T23:26:48Z",
-      "release_date": "1984",
+      "release_date": "1984-09-27",
       "explicit": false,
       "is_local": false
     },
