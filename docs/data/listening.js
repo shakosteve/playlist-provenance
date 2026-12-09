@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-09T18:40:14Z",
- "synced": "2026-12-09T18:40:03Z",
+ "generated": "2026-12-09T19:10:09Z",
+ "synced": "2026-12-09T19:10:02Z",
  "totals": {
   "plays": 126111,
   "hours": 8576.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Alexandria Ocasio-Cortez Announces Her Bid for the Senate",
+   "show": "RealClearPolitics Podcast",
+   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
+   "release_date": "2026-12-08",
+   "duration_ms": 3062857,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
+   "first_seen": "2026-12-09T03:40:02Z",
+   "progress_ms": 3062857,
+   "last_seen": "2026-12-09T19:10:03Z",
+   "url": "https://open.spotify.com/episode/1O5BpGccOeIbY5HtopXO8E",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
+  },
+  {
    "name": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
    "show": "Odd Lots",
    "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
@@ -1516,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-12-09T18:40:04Z",
    "url": "https://open.spotify.com/episode/4HVDaXMmvFYOvipLmPRRPI",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "Alexandria Ocasio-Cortez Announces Her Bid for the Senate",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-12-08",
-   "duration_ms": 3062857,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
-   "first_seen": "2026-12-09T03:40:02Z",
-   "progress_ms": 2918323,
-   "last_seen": "2026-12-09T18:10:02Z",
-   "url": "https://open.spotify.com/episode/1O5BpGccOeIbY5HtopXO8E",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
   },
   {
    "name": "The 'Humongous' Ramifications of the Jensen Huang Hearings in DC",
