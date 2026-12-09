@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-09T03:40:08Z",
- "synced": "2026-12-09T03:40:02Z",
+ "generated": "2026-12-09T04:10:08Z",
+ "synced": "2026-12-09T04:10:02Z",
  "totals": {
   "plays": 126091,
   "hours": 8574.6,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Inside a private briefing with President Zelensky",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-08",
+   "duration_ms": 2684760,
+   "image": "https://i.scdn.co/image/ab67656300005f1ff0c88e322843d3ed3683393f",
+   "first_seen": "2026-12-09T04:10:02Z",
+   "progress_ms": 491506,
+   "last_seen": "2026-12-09T04:10:02Z",
+   "url": "https://open.spotify.com/episode/4HVDaXMmvFYOvipLmPRRPI",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
    "name": "Alexandria Ocasio-Cortez Announces Her Bid for the Senate",
    "show": "RealClearPolitics Podcast",
    "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-07T04:40:02Z",
    "url": "https://open.spotify.com/episode/4dGwZraVAVkLjNdqgrsI9C",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
-  },
-  {
-   "name": "An Update on Sophie's Free Agency",
-   "show": "No Hesitation with Sophie Cunningham & Drew Hanlen",
-   "show_uri": "spotify:show:0wBDPmxsp4ivXog31cGmTX",
-   "release_date": "2026-12-03",
-   "duration_ms": 2731885,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe7347614007aaeab776b33e2",
-   "first_seen": "2026-12-06T15:40:02Z",
-   "progress_ms": 2731885,
-   "last_seen": "2026-12-06T18:10:02Z",
-   "url": "https://open.spotify.com/episode/0JN7xOjzxaf5vJmuAd2PSf",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1ff71d281479683178fec972fc"
   }
  ],
  "top_shows": [
