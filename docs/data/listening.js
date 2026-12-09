@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-09T17:40:07Z",
- "synced": "2026-12-09T17:40:01Z",
+ "generated": "2026-12-09T18:10:09Z",
+ "synced": "2026-12-09T18:10:02Z",
  "totals": {
   "plays": 126111,
   "hours": 8576.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Alexandria Ocasio-Cortez Announces Her Bid for the Senate",
+   "show": "RealClearPolitics Podcast",
+   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
+   "release_date": "2026-12-08",
+   "duration_ms": 3062857,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
+   "first_seen": "2026-12-09T03:40:02Z",
+   "progress_ms": 2918323,
+   "last_seen": "2026-12-09T18:10:02Z",
+   "url": "https://open.spotify.com/episode/1O5BpGccOeIbY5HtopXO8E",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
+  },
+  {
    "name": "Inside a private briefing with President Zelensky",
    "show": "Ukraine: The Latest",
    "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
@@ -1516,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-12-09T16:10:03Z",
    "url": "https://open.spotify.com/episode/40VYHUexG4jl5plrmy08JB",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
-  },
-  {
-   "name": "Alexandria Ocasio-Cortez Announces Her Bid for the Senate",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-12-08",
-   "duration_ms": 3062857,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
-   "first_seen": "2026-12-09T03:40:02Z",
-   "progress_ms": 1539280,
-   "last_seen": "2026-12-09T04:40:02Z",
-   "url": "https://open.spotify.com/episode/1O5BpGccOeIbY5HtopXO8E",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
   },
   {
    "name": "NFL LEGENDS: Vince Wilfork & Ryan Fitzpatrick + Exclusive Interview w/ John Wayne’s Son, Ethan Wayne",
