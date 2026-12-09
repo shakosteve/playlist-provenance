@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-09T03:10:07Z",
- "synced": "2026-12-09T03:10:01Z",
+ "generated": "2026-12-09T03:40:08Z",
+ "synced": "2026-12-09T03:40:02Z",
  "totals": {
-  "plays": 126086,
-  "hours": 8574.2,
+  "plays": 126091,
+  "hours": 8574.6,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Believe It or Not (Theme from \"Greatest American Hero\")",
+   "artist": "Joey Scarbury",
+   "album": "America's Greatest Hero",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b165a48e700759fd7a05b971",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b165a48e700759fd7a05b971",
+   "url": "https://open.spotify.com/track/375ntCG12wzCyfzclwYFwG",
+   "album_url": "https://open.spotify.com/album/5jB7KIzjiExzi01MF8NXCQ",
+   "played_at": "2026-12-09T03:28:39.969Z"
+  },
+  {
+   "name": "Panama - 2015 Remaster",
+   "artist": "Van Halen",
+   "album": "1984 (Remastered)",
+   "year": 1984,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b414c63fb435b622238c15ed",
+   "url": "https://open.spotify.com/track/05RgAMGypEvqhNs5hPCbMS",
+   "album_url": "https://open.spotify.com/album/3REUXdj5OPKhuDTrTtCBU0",
+   "played_at": "2026-12-09T03:25:24.019Z"
+  },
+  {
+   "name": "Survive",
+   "artist": "The Warning",
+   "album": "XXI Century Blood",
+   "year": 2017,
+   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
+   "url": "https://open.spotify.com/track/1eJbsnmix2Y3k3ymp6R5Rs",
+   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
+   "played_at": "2026-12-09T03:21:53.490Z"
+  },
+  {
+   "name": "Yankee Rose",
+   "artist": "David Lee Roth",
+   "album": "Eat 'Em and Smile",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e022b43e9665046dbe3b1a5e34a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732b43e9665046dbe3b1a5e34a",
+   "url": "https://open.spotify.com/track/5Fh5nmTu6TEk0ze8QAU7og",
+   "album_url": "https://open.spotify.com/album/0Ali88C44gQdI065upsgKU",
+   "played_at": "2026-12-09T03:16:44.453Z"
+  },
+  {
+   "name": "Hotel California - 2013 Remaster",
+   "artist": "Eagles",
+   "album": "Hotel California (2013 Remaster)",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e024637341b9f507521afa9a778",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734637341b9f507521afa9a778",
+   "url": "https://open.spotify.com/track/40riOy7x9W7GXjyGp4pjAv",
+   "album_url": "https://open.spotify.com/album/2widuo17g5CEC66IbzveRu",
+   "played_at": "2026-12-09T03:12:49.296Z"
+  },
   {
    "name": "Stayin Alive",
    "artist": "Bee Gees",
@@ -482,67 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0kVw4vDxMgQ8WXJHseGNos",
    "album_url": "https://open.spotify.com/album/7ofKUTF17SEsGsAuaMhbj7",
    "played_at": "2026-12-08T19:20:46.543Z"
-  },
-  {
-   "name": "Ladies And Gentlemen",
-   "artist": "Saliva",
-   "album": "Blood Stained Love Story",
-   "year": 2007,
-   "image": "https://i.scdn.co/image/ab67616d00001e0251de78c6e6de578bd16769bd",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27351de78c6e6de578bd16769bd",
-   "url": "https://open.spotify.com/track/48ncRBVLgiu8MY7O70VVw5",
-   "album_url": "https://open.spotify.com/album/1JA2ZEDY4s6N08dbLCrbAz",
-   "played_at": "2026-12-08T19:16:25.961Z"
-  },
-  {
-   "name": "I'm A Believer - Radio Edit",
-   "artist": "Smash Mouth",
-   "album": "Smash Mouth",
-   "year": 2001,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e271723e2054ba24d0b06075",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e271723e2054ba24d0b06075",
-   "url": "https://open.spotify.com/track/1RC5Mb0VhnlhnMlFDnrvE0",
-   "album_url": "https://open.spotify.com/album/0E0q3hPeALlDvoDvYztYeH",
-   "played_at": "2026-12-08T19:12:48.139Z"
-  },
-  {
-   "name": "Weatherman",
-   "artist": "Saving Escape",
-   "album": "Old Soul",
-   "year": 2019,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
-   "url": "https://open.spotify.com/track/0ZyPLbtDjjCG9Sieby9WM2",
-   "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
-   "played_at": "2026-12-08T19:09:44.239Z"
-  },
-  {
-   "name": "Name",
-   "artist": "The Goo Goo Dolls",
-   "album": "A Boy Named Goo",
-   "year": 1995,
-   "image": "https://i.scdn.co/image/ab67616d00001e027db048b350136b3116ad02d4",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2737db048b350136b3116ad02d4",
-   "url": "https://open.spotify.com/track/1G8jae4jD8mwkXdodqHsBM",
-   "album_url": "https://open.spotify.com/album/1JjGR7DtSA3aRpG99KbhxJ",
-   "played_at": "2026-12-08T17:31:36.148Z"
-  },
-  {
-   "name": "Man On The Silver Mountain",
-   "artist": "Rainbow",
-   "album": "Ritchie Blackmore's Rainbow",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e023626f32e555553b537a6493f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733626f32e555553b537a6493f",
-   "url": "https://open.spotify.com/track/52bzQkgk8TznulGvKOPQTK",
-   "album_url": "https://open.spotify.com/album/3LXOrVXLXwRiOguE446OZo",
-   "played_at": "2026-12-08T16:58:43.597Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10777,
+   "plays": 10778,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -572,7 +572,7 @@ window.LISTENING = {
   },
   {
    "name": "Van Halen",
-   "plays": 2061,
+   "plays": 2062,
    "url": "https://open.spotify.com/artist/2cnMpRsOVqtPMfq7YiFE6K",
    "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed"
   },
@@ -611,7 +611,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
    "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
    "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "plays": 3509
+   "plays": 3510
   },
   {
    "name": "Dust to Dust",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28903,
+   "plays": 28904,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33153,
+   "plays": 33156,
    "covers": [
     {
      "name": "Back In Black",
@@ -1076,7 +1076,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273b414c63fb435b622238c15ed",
      "url": "https://open.spotify.com/track/05RgAMGypEvqhNs5hPCbMS",
      "album_url": "https://open.spotify.com/album/3REUXdj5OPKhuDTrTtCBU0",
-     "plays": 698
+     "plays": 699
     },
     {
      "name": "You Give Love A Bad Name",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15889,
+   "plays": 15890,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1314,7 +1314,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
      "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
      "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-     "plays": 3509
+     "plays": 3510
     },
     {
      "name": "Dust to Dust",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Alexandria Ocasio-Cortez Announces Her Bid for the Senate",
+   "show": "RealClearPolitics Podcast",
+   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
+   "release_date": "2026-12-08",
+   "duration_ms": 3062857,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
+   "first_seen": "2026-12-09T03:40:02Z",
+   "progress_ms": 551301,
+   "last_seen": "2026-12-09T03:40:02Z",
+   "url": "https://open.spotify.com/episode/1O5BpGccOeIbY5HtopXO8E",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
+  },
+  {
    "name": "NFL LEGENDS: Vince Wilfork & Ryan Fitzpatrick + Exclusive Interview w/ John Wayne’s Son, Ethan Wayne",
    "show": "Adam Carolla Show",
    "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-06T18:10:02Z",
    "url": "https://open.spotify.com/episode/0JN7xOjzxaf5vJmuAd2PSf",
    "show_image": "https://i.scdn.co/image/ab67656300005f1ff71d281479683178fec972fc"
-  },
-  {
-   "name": "040 - Dwarves of Our Lives",
-   "show": "The Rings of Power Wrap-up",
-   "show_uri": "spotify:show:6D6NcEveliOPgaimYYzJbI",
-   "release_date": "2026-12-04",
-   "duration_ms": 5749848,
-   "image": "https://i.scdn.co/image/ab67656300005f1f308e84512e1a6b36da9d49a7",
-   "first_seen": "2026-12-06T02:10:02Z",
-   "progress_ms": 283821,
-   "last_seen": "2026-12-06T16:40:04Z",
-   "url": "https://open.spotify.com/episode/6vvQUT3sv3CVdEOJhO7FPa",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f308e84512e1a6b36da9d49a7"
   }
  ],
  "top_shows": [
@@ -1824,7 +1824,7 @@ window.LISTENING = {
     "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
     "url": "https://open.spotify.com/track/1eJbsnmix2Y3k3ymp6R5Rs",
     "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-    "plays": 293,
+    "plays": 294,
     "total": 27,
     "run_back": 21,
     "went_back": 4,
