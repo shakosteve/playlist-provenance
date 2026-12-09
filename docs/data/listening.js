@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-09T13:40:10Z",
- "synced": "2026-12-09T13:40:02Z",
+ "generated": "2026-12-09T14:40:08Z",
+ "synced": "2026-12-09T14:40:01Z",
  "totals": {
-  "plays": 126091,
-  "hours": 8574.6,
+  "plays": 126094,
+  "hours": 8574.8,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Shot In The Dark",
+   "artist": "AC/DC",
+   "album": "POWER UP",
+   "year": 2020,
+   "image": "https://i.scdn.co/image/ab67616d00001e026ee202215547101d947d4b9f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736ee202215547101d947d4b9f",
+   "url": "https://open.spotify.com/track/0sfdiwck2xr4PteGOdyOfz",
+   "album_url": "https://open.spotify.com/album/3bTNxJYk2bwdWBMtrjBxb0",
+   "played_at": "2026-12-09T14:39:08.516Z"
+  },
+  {
+   "name": "Back In The High Life Again",
+   "artist": "Steve Winwood",
+   "album": "Back In The High Life",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e028362a7a26eaf279f336f1494",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738362a7a26eaf279f336f1494",
+   "url": "https://open.spotify.com/track/1Bj6YgjjPbEb4jhQ50T8tJ",
+   "album_url": "https://open.spotify.com/album/1VV4tdUYIjRlhKxu1gMw4d",
+   "played_at": "2026-12-09T14:36:02.914Z"
+  },
+  {
+   "name": "Against The Wind",
+   "artist": "Bob Seger",
+   "album": "Against The Wind",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e0299b37676fbae815424b4b1a4",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27399b37676fbae815424b4b1a4",
+   "url": "https://open.spotify.com/track/1SWmFiFSIBoDbQJjNKC7SR",
+   "album_url": "https://open.spotify.com/album/2Go2GZ8qMznHdAoLO1cG4W",
+   "played_at": "2026-12-09T14:30:26.585Z"
+  },
   {
    "name": "Believe It or Not (Theme from \"Greatest American Hero\")",
    "artist": "Joey Scarbury",
@@ -504,39 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1uAE4zTbb8SllBNx7wf1DS",
    "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
    "played_at": "2026-12-08T19:31:14.285Z"
-  },
-  {
-   "name": "MARTIRIO",
-   "artist": "The Warning",
-   "album": "MARTIRIO",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02732c6de7441ed29a73e87963",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273732c6de7441ed29a73e87963",
-   "url": "https://open.spotify.com/track/2W0IAUsjR26coSOvppEpKx",
-   "album_url": "https://open.spotify.com/album/6oyeToNU5s7ZGttwTZ8EDF",
-   "played_at": "2026-12-08T19:27:21.210Z"
-  },
-  {
-   "name": "Mr. Tambourine Man",
-   "artist": "The Byrds",
-   "album": "Mr. Tambourine Man",
-   "year": 1965,
-   "image": "https://i.scdn.co/image/ab67616d00001e02576fccf9a91d9f7c808b8abd",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273576fccf9a91d9f7c808b8abd",
-   "url": "https://open.spotify.com/track/2HCaIYjkvWSZzaSKUoOh3d",
-   "album_url": "https://open.spotify.com/album/0pkrqPjeq9K5KD0hFqAKNa",
-   "played_at": "2026-12-08T19:23:16.549Z"
-  },
-  {
-   "name": "Cyst",
-   "artist": "Matilda Marigolds",
-   "album": "Union",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d579a612650cec9eb67574e9",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d579a612650cec9eb67574e9",
-   "url": "https://open.spotify.com/track/0kVw4vDxMgQ8WXJHseGNos",
-   "album_url": "https://open.spotify.com/album/7ofKUTF17SEsGsAuaMhbj7",
-   "played_at": "2026-12-08T19:20:46.543Z"
   }
  ],
  "top_artists": [
@@ -548,7 +548,7 @@ window.LISTENING = {
   },
   {
    "name": "AC/DC",
-   "plays": 4017,
+   "plays": 4018,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33156,
+   "plays": 33158,
    "covers": [
     {
      "name": "Back In Black",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18836,
+   "plays": 18837,
    "covers": [
     {
      "name": "ERROR",
@@ -1452,7 +1452,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2736ee202215547101d947d4b9f",
      "url": "https://open.spotify.com/track/0sfdiwck2xr4PteGOdyOfz",
      "album_url": "https://open.spotify.com/album/3bTNxJYk2bwdWBMtrjBxb0",
-     "plays": 478
+     "plays": 479
     },
     {
      "name": "The Barbarians",
