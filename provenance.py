@@ -2192,6 +2192,39 @@ def read_log(since):
     return [(t, lines) for t, lines in runs if t and t.astimezone() >= since]
 
 
+# Processes that restart Windows for an update; any other deliberate restart is the owner's (or an app's).
+UPDATE_PROCESSES = {"trustedinstaller.exe", "mousocoreworker.exe", "usoclient.exe", "musnotification.exe",
+                    "musnotificationux.exe", "wuauclt.exe"}
+
+
+def planned_shutdowns(since):
+    """Deliberate restarts and shutdowns since `since`, from Windows System event 1074, which Windows logs for
+    every restart or shutdown that something asked for (Windows Update, the Start menu, shutdown.exe), never for a
+    crash or power cut. As [{"at", "kind", "by"}], oldest first; [] off Windows or if the log can't be read."""
+    if os.name != "nt":
+        return []
+    ms = int((datetime.now().astimezone() - since).total_seconds() * 1000) + 60_000
+    try:
+        out = subprocess.run(["wevtutil", "qe", "System", "/f:xml",
+                              f"/q:*[System[(EventID=1074) and TimeCreated[timediff(@SystemTime) <= {ms}]]]"],
+                             capture_output=True, text=True, timeout=30,
+                             creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0)).stdout
+    except (OSError, subprocess.SubprocessError):
+        return []
+    found = []
+    for event in re.findall(r"<Event .*?</Event>", out or "", re.S):
+        when = re.search(r"SystemTime='([^']+)'", event)
+        data = dict(re.findall(r"<Data Name='(param\d)'>([^<]*)</Data>", event))
+        if not when:
+            continue
+        at = datetime.fromisoformat(when.group(1)[:19] + "+00:00").astimezone()  # "2026-12-09T08:16:32.27Z"
+        process = data.get("param1", "").split(" (")[0].rsplit("\\", 1)[-1].lower()  # "C:\...\X.exe (PC)"
+        by = ("Windows Update" if process in UPDATE_PROCESSES else
+              "you" if process in ("explorer.exe", "shutdown.exe", "winlogon.exe", "") else process.removesuffix(".exe"))
+        found.append({"at": at, "kind": "shut down" if "power off" in data.get("param5", "") else "restarted", "by": by})
+    return sorted(found, key=lambda s: s["at"])
+
+
 def report(force=False, dry_run=False):
     """Email a daily summary: the last 24 hours of scheduled runs, listening, and import progress.
 
@@ -2405,8 +2438,33 @@ def report_data(now, recap_month=False):
                                "are being blocked.")
     published =sum(1 for line in log if line.startswith("Published to GitHub"))
     expected = 48
+    # Runs missed while the PC restarted on purpose (Windows Update, or the owner) aren't a problem: the task runs
+    # only while the owner is signed in, so it resumes at the next sign-in. Each gap between runs (or from the start
+    # of the window) that contains a deliberate restart or shutdown is noted instead of flagged. A first run after
+    # it that found 50 new plays may have lost some, since recently-played returns only the last 50.
+    restarts = []
+    shutdowns = planned_shutdowns(since) if len(runs) < expected else []
+    times = [since] + [t.astimezone() for t, _ in runs]
+    for i, (before, after) in enumerate(zip(times, times[1:])):
+        slots = (after - before) / timedelta(minutes=30)
+        missed = round(slots) - 1 if i else int(slots)  # from the window's start, a run may be just before it
+        why = [s for s in shutdowns if before <= s["at"] <= after] if missed > 0 else []
+        if why:
+            s = why[0]
+            who = ("You " + ("shut down" if s["kind"] == "shut down" else "restarted") + " the PC" if s["by"] == "you" else
+                   f"The PC {s['kind']} " + ("for Windows Update" if s["by"] == "Windows Update" else f"(started by {s['by']})"))
+            capped = any(l.startswith("50 new play(s)") for l in runs[i][1])
+            restarts.append({"missed": missed, "text":
+                f"{who} at {at(s['at'])}, so {missed} scheduled run{'s were' if missed != 1 else ' was'} skipped until "
+                f"{at(after)}, after sign-in; "
+                + ("that run found 50 new plays, the most Spotify returns, so some plays may be missing."
+                   if capped else "that run caught up.")})
+    explained = sum(r["missed"] for r in restarts)
+    short = len(runs) + explained < expected - 4
+    problems += [r["text"] for r in restarts if "may be missing" in r["text"]]  # flagged, not just noted
+    restarts = [r["text"] for r in restarts if "may be missing" not in r["text"]]
     status = "bad" if any("Traceback" in l or "rror" in l for l in problems) else \
-             "warn" if problems or len(runs) < expected - 4 else "ok"
+             "warn" if problems or short else "ok"
 
     # Spotify rejecting the refresh token (revoked, or the app's secret changed) stops every sync until it's fixed.
     # Only nag while the latest run still fails, so a one-off hiccup that recovered doesn't.
@@ -2437,13 +2495,13 @@ def report_data(now, recap_month=False):
         subject = f"The Listening Booth: {len(plays)} plays · {top_tracks[0]['name']} on top"
     else:
         subject = "The Listening Booth: a quiet day"
-    if len(runs) < expected - 4:
+    if short:
         subject += f" · only {len(runs)} of {expected} runs"
     return {"now": now, "subject": subject, "status": status, "runs": len(runs), "expected": expected,
             "last_run": runs[-1][0] if runs else None, "problems": problems[:12], "plays": len(plays),
             "minutes": minutes, "artist_count": len(artists), "podcasts": podcasts[:6],
             "top_tracks": top_tracks, "top_artists": sorted(artists.values(), key=lambda a: -a["plays"])[:5],
-            "on_this_day": on_this_day, "import": imported, "published": published, "site": site_url(), "reauth": reauth, "playlists": playlists, "network": network,
+            "on_this_day": on_this_day, "import": imported, "published": published, "site": site_url(), "reauth": reauth, "playlists": playlists, "network": network, "restarts": restarts,
             "unavailable_url": f"{repo_url()}/blob/main/{UNAVAILABLE.relative_to(ROOT).as_posix()}" if repo_url() else None,
             "playable_again": playable_again, "unplayable_recap": recap,
             "totals": {"plays": len(all_plays), "since": all_plays[0]["local"].year if all_plays else None}}
@@ -2481,7 +2539,7 @@ def report_text(r):
            f"Scheduled runs in the last 24 hours: {r['runs']} of {r['expected']}"
            + (f", last at {r['last_run']:%I:%M %p}".replace(" 0", " ") if r["last_run"] else " - is the task still enabled?"),
            f"Published to the site {r['published']} time{'s' if r['published'] != 1 else ''}"
-           + (f": {r['site']}" if r["site"] else "")] + ([r["network"]] if r["network"] else [])
+           + (f": {r['site']}" if r["site"] else "")] + r["restarts"] + ([r["network"]] if r["network"] else [])
     if r["reauth"]:
         summary, steps = reauth_note(r["reauth"])
         out += ["", "ACTION NEEDED: sign in to Spotify again", summary] + [f"  {i}. {s}" for i, s in enumerate(steps, 1)]
@@ -2599,6 +2657,7 @@ def report_html(r):
         f'<tr><td class="px" style="padding:20px 28px 0;"><div style="{FONT}background:{tint};border-left:4px solid {color};'
         f'border-radius:6px;padding:12px 16px;"><div style="font-size:16px;font-weight:700;color:{color};">{h(headline)}</div>'
         f'<div style="font-size:14px;color:{INK};margin-top:2px;">{h(runs)}</div>'
+        + "".join(f'<div style="font-size:13px;color:{MUTED};margin-top:4px;">{h(t)}</div>' for t in r["restarts"])
         + (f'<div style="font-size:13px;color:{MUTED};margin-top:4px;">{h(r["network"])}</div>' if r["network"] else "")
         + '</div></td></tr>']
     if r["reauth"]:
