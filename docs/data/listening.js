@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-09T20:10:06Z",
- "synced": "2026-12-09T20:10:02Z",
+ "generated": "2026-12-09T20:40:07Z",
+ "synced": "2026-12-09T20:40:02Z",
  "totals": {
-  "plays": 126113,
-  "hours": 8576.2,
+  "plays": 126118,
+  "hours": 8576.6,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Dream of the Archer",
+   "artist": "Heart",
+   "album": "Little Queen",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
+   "url": "https://open.spotify.com/track/0zSz0RvCWnYxOyh4JF2Az9",
+   "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
+   "played_at": "2026-12-09T20:29:06.109Z"
+  },
+  {
+   "name": "Mexican Moon",
+   "artist": "Concrete Blonde",
+   "album": "Mexican Moon",
+   "year": 1993,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c787b18e75b8f9cde01b548d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c787b18e75b8f9cde01b548d",
+   "url": "https://open.spotify.com/track/0wGXmuLI1BxPngWHVGmCaz",
+   "album_url": "https://open.spotify.com/album/1ID2r3PEzWEVGpvqljPtzO",
+   "played_at": "2026-12-09T20:24:35.381Z"
+  },
+  {
+   "name": "Look What The Cat Dragged In",
+   "artist": "Poison",
+   "album": "Look What The Cat Dragged In - 20th Anniversary Edition",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d007e25f2264718c5a9dde34",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d007e25f2264718c5a9dde34",
+   "url": "https://open.spotify.com/track/5DmRCfszmaz7osOPCmAHVI",
+   "album_url": "https://open.spotify.com/album/2SkbSj0eZ2H5uqKYEnMmIe",
+   "played_at": "2026-12-09T20:19:31.945Z"
+  },
+  {
+   "name": "Whole Lotta Love - 1990 Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin II (1994 Remaster)",
+   "year": 1969,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fc4f17340773c6c3579fea0d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fc4f17340773c6c3579fea0d",
+   "url": "https://open.spotify.com/track/0hCB0YR03f6AmQaHbwWDe8",
+   "album_url": "https://open.spotify.com/album/70lQYZtypdCALtFVlQAcvx",
+   "played_at": "2026-12-09T20:16:20.521Z"
+  },
+  {
+   "name": "Summer Of '69",
+   "artist": "Bryan Adams",
+   "album": "Reckless (30th Anniversary / Deluxe Edition)",
+   "year": 1984,
+   "image": "https://i.scdn.co/image/ab67616d00001e02cf1fee2a55e98e22bf358512",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273cf1fee2a55e98e22bf358512",
+   "url": "https://open.spotify.com/track/0GONea6G2XdnHWjNZd6zt3",
+   "album_url": "https://open.spotify.com/album/2o2G49EPi4lua5zgxUKhLL",
+   "played_at": "2026-12-09T20:10:46.128Z"
+  },
   {
    "name": "N.I.B.",
    "artist": "Black Sabbath",
@@ -482,61 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/54SyANvduVctJjUQAsQiGM",
    "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
    "played_at": "2026-12-09T00:35:57.016Z"
-  },
-  {
-   "name": "Everybody Wants You",
-   "artist": "Billy Squier",
-   "album": "Absolute Hits",
-   "year": 2005,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fddbed2db48c40dbb2b6a093",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fddbed2db48c40dbb2b6a093",
-   "url": "https://open.spotify.com/track/2Z9B8sd6HgEfCWqvOfhFD0",
-   "album_url": "https://open.spotify.com/album/36vJNbcqq5tRLh8yHwjsBG",
-   "played_at": "2026-12-09T00:32:54.439Z"
-  },
-  {
-   "name": "Riders on the Storm",
-   "artist": "The Doors",
-   "album": "L.A. Woman",
-   "year": 1971,
-   "image": "https://i.scdn.co/image/ab67616d00001e0211d9db4f0db1e2689ca22c3d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27311d9db4f0db1e2689ca22c3d",
-   "url": "https://open.spotify.com/track/14XWXWv5FoCbFzLksawpEe",
-   "album_url": "https://open.spotify.com/album/7IKUTIc9UWuVngyGPtqNHS",
-   "played_at": "2026-12-09T00:24:31.982Z"
-  },
-  {
-   "name": "Love's Been A Little Bit Hard On Me",
-   "artist": "Juice Newton",
-   "album": "Juice Newton's Greatest Hits",
-   "year": 1988,
-   "image": "https://i.scdn.co/image/ab67616d00001e0299a6a7a4b4fe71d5362d16b7",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27399a6a7a4b4fe71d5362d16b7",
-   "url": "https://open.spotify.com/track/37zpChlZkoFuScXLoiu0WE",
-   "album_url": "https://open.spotify.com/album/0fSvQOkU8rRgcsW6MerdVw",
-   "played_at": "2026-12-08T23:03:46.745Z"
-  },
-  {
-   "name": "Folsom Prison Blues",
-   "artist": "Joaquin Phoenix",
-   "album": "Walk The Line (Original Motion Picture Soundtrack)",
-   "year": 2005,
-   "image": "https://i.scdn.co/image/ab67616d00001e020ff166bfd4a462cc7f4068a6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2730ff166bfd4a462cc7f4068a6",
-   "url": "https://open.spotify.com/track/7bh6o0jqTn2Bh0M7vHln6f",
-   "album_url": "https://open.spotify.com/album/6ICcWbsZxt5fVG02IbZuZg",
-   "played_at": "2026-12-08T23:00:30.566Z"
-  },
-  {
-   "name": "DISCIPLE",
-   "artist": "The Warning",
-   "album": "ERROR",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e0209fe21cd518d989e0c31224d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
-   "url": "https://open.spotify.com/track/5wvsoPecGLpTFCFg8qhM2a",
-   "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-   "played_at": "2026-12-08T22:57:13.370Z"
   }
  ],
  "top_artists": [
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2330,
+   "plays": 2331,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -584,7 +584,7 @@ window.LISTENING = {
   },
   {
    "name": "Heart",
-   "plays": 1943,
+   "plays": 1944,
    "url": "https://open.spotify.com/artist/34jw2BbxjoYalTp8cJFCPv",
    "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0"
   },
@@ -721,7 +721,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
    "url": "https://open.spotify.com/track/4KfSdst7rW39C0sfhArdrz",
    "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
-   "plays": 917
+   "plays": 918
   },
   {
    "name": "My Kinda Lover - Remastered 2010",
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7117,
+   "plays": 7118,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -855,7 +855,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273fc4f17340773c6c3579fea0d",
      "url": "https://open.spotify.com/track/0hCB0YR03f6AmQaHbwWDe8",
      "album_url": "https://open.spotify.com/album/70lQYZtypdCALtFVlQAcvx",
-     "plays": 441
+     "plays": 442
     },
     {
      "name": "All Along the Watchtower",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28907,
+   "plays": 28908,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -949,7 +949,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
      "url": "https://open.spotify.com/track/4KfSdst7rW39C0sfhArdrz",
      "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
-     "plays": 917
+     "plays": 918
     },
     {
      "name": "Iron Man - 2012 - Remaster",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33161,
+   "plays": 33163,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9823,
+   "plays": 9824,
    "covers": [
     {
      "name": "Amazing",
