@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-09T02:40:08Z",
- "synced": "2026-12-09T02:40:02Z",
+ "generated": "2026-12-09T03:10:07Z",
+ "synced": "2026-12-09T03:10:01Z",
  "totals": {
-  "plays": 126079,
-  "hours": 8573.7,
+  "plays": 126086,
+  "hours": 8574.2,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Stayin Alive",
+   "artist": "Bee Gees",
+   "album": "How Can You Mend A Broken Heart",
+   "year": 2020,
+   "image": "https://i.scdn.co/image/ab67616d00001e02bdcea025a483b9642f17a9f8",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273bdcea025a483b9642f17a9f8",
+   "url": "https://open.spotify.com/track/5ubvP9oKmxLUVq506fgLhk",
+   "album_url": "https://open.spotify.com/album/4vAhQeeWkSjVn0p5GAaLBx",
+   "played_at": "2026-12-09T03:06:17.394Z"
+  },
+  {
+   "name": "Séance",
+   "artist": "Speed of Light",
+   "album": "Séance",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e43f6681a9e6e990b63be5cb",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e43f6681a9e6e990b63be5cb",
+   "url": "https://open.spotify.com/track/6xQ8uphGxXzJDUziFapHZZ",
+   "album_url": "https://open.spotify.com/album/0JwzG7MVtzubfIOf0L445q",
+   "played_at": "2026-12-09T03:01:31.563Z"
+  },
+  {
+   "name": "All That She Wants",
+   "artist": "Ace of Base",
+   "album": "The Sign",
+   "year": 1993,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fda5556cb6981c3113df6175",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fda5556cb6981c3113df6175",
+   "url": "https://open.spotify.com/track/6kWJvPfC4DgUpRsXKNa9z9",
+   "album_url": "https://open.spotify.com/album/5UwIyIyFzkM7wKeGtRJPgB",
+   "played_at": "2026-12-09T02:57:35.093Z"
+  },
+  {
+   "name": "Mr. Bojangles - Remastered 2001",
+   "artist": "Nitty Gritty Dirt Band",
+   "album": "Certified Hits (Remastered)",
+   "year": 2001,
+   "image": "https://i.scdn.co/image/ab67616d00001e026b83cabfed67cdd0016b0191",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736b83cabfed67cdd0016b0191",
+   "url": "https://open.spotify.com/track/3cq6mwsjgygbwRIi9wVPGv",
+   "album_url": "https://open.spotify.com/album/2ZJcwgKQMSLyQAfBJsWfbD",
+   "played_at": "2026-12-09T02:54:03.380Z"
+  },
+  {
+   "name": "Poison",
+   "artist": "Alice Cooper",
+   "album": "Trash",
+   "year": 1989,
+   "image": "https://i.scdn.co/image/ab67616d00001e0234b292a289c635532da02671",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27334b292a289c635532da02671",
+   "url": "https://open.spotify.com/track/5XcZRgJv3zMhTqCyESjQrF",
+   "album_url": "https://open.spotify.com/album/033cvSPAuSU5ArRfIgQSDU",
+   "played_at": "2026-12-09T02:50:27.576Z"
+  },
+  {
+   "name": "Wild World",
+   "artist": "Yusuf / Cat Stevens",
+   "album": "Tea For The Tillerman (Remastered 2020)",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e7248738c2f7ce3b5584b15d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e7248738c2f7ce3b5584b15d",
+   "url": "https://open.spotify.com/track/7mjSHL2Eb0kAwiKbvNNyD9",
+   "album_url": "https://open.spotify.com/album/44VxbAytHpVi3Rq8hRhild",
+   "played_at": "2026-12-09T02:45:57.294Z"
+  },
+  {
+   "name": "Going to California",
+   "artist": "Amy Lee",
+   "album": "Recover, Vol. 1",
+   "year": 2016,
+   "image": "https://i.scdn.co/image/ab67616d00001e0247a3ab6a2fc38395411a8dab",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27347a3ab6a2fc38395411a8dab",
+   "url": "https://open.spotify.com/track/7eXlWnLU8UUmocqeQQIPho",
+   "album_url": "https://open.spotify.com/album/2SHC88IMd9ZALI986uJhJH",
+   "played_at": "2026-12-09T02:42:36.279Z"
+  },
   {
    "name": "Talk Dirty To Me",
    "artist": "Poison",
@@ -460,83 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/52bzQkgk8TznulGvKOPQTK",
    "album_url": "https://open.spotify.com/album/3LXOrVXLXwRiOguE446OZo",
    "played_at": "2026-12-08T16:58:43.597Z"
-  },
-  {
-   "name": "Diamonds on the Soles of Her Shoes",
-   "artist": "Paul Simon",
-   "album": "Graceland (25th Anniversary Deluxe Edition)",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e5855edffddef46b7feff49b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e5855edffddef46b7feff49b",
-   "url": "https://open.spotify.com/track/71GvlH0VdeClloLIkHrAVu",
-   "album_url": "https://open.spotify.com/album/6WgGWYw6XXQyLTsWt7tXky",
-   "played_at": "2026-12-08T15:17:30.929Z"
-  },
-  {
-   "name": "Dirty Deeds Done Dirt Cheap",
-   "artist": "AC/DC",
-   "album": "Dirty Deeds Done Dirt Cheap",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e02dfce70698f4d925525383c7c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273dfce70698f4d925525383c7c",
-   "url": "https://open.spotify.com/track/2d4e45fmUnguxh6yqC7gNT",
-   "album_url": "https://open.spotify.com/album/76mvVgXOde87B9aOzLXCOI",
-   "played_at": "2026-12-08T15:11:39.722Z"
-  },
-  {
-   "name": "Inch by Inch",
-   "artist": "Speed of Light",
-   "album": "Inch by Inch",
-   "year": 2026,
-   "image": "https://i.scdn.co/image/ab67616d00001e02501860aef942c7890cccacf1",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273501860aef942c7890cccacf1",
-   "url": "https://open.spotify.com/track/4tafY6eDdO0JYwgvqwpCrZ",
-   "album_url": "https://open.spotify.com/album/3cW21vOzs4xXk47q6lhkO6",
-   "played_at": "2026-12-08T15:07:46.931Z"
-  },
-  {
-   "name": "Take It to the Limit - 2013 Remaster",
-   "artist": "Eagles",
-   "album": "One of These Nights (2013 Remaster)",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e025d0a8e54aba5181c79593b94",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735d0a8e54aba5181c79593b94",
-   "url": "https://open.spotify.com/track/2cWHN0WK52RGAWHgaDamUA",
-   "album_url": "https://open.spotify.com/album/0F77QekrNe8vVAjU2sepja",
-   "played_at": "2026-12-08T15:04:43.641Z"
-  },
-  {
-   "name": "Band On The Run - 2010 Remaster",
-   "artist": "Paul McCartney, Wings",
-   "album": "Band On The Run",
-   "year": 1973,
-   "image": "https://i.scdn.co/image/ab67616d00001e02be7a3a1e2d663eea2918e5a3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273be7a3a1e2d663eea2918e5a3",
-   "url": "https://open.spotify.com/track/1H4idkmruFoJBg1DvUv2tY",
-   "album_url": "https://open.spotify.com/album/257oomaawruFknt5wYCPDh",
-   "played_at": "2026-12-08T14:59:56.140Z"
-  },
-  {
-   "name": "HURT (feat. The Warning)",
-   "artist": "Dead Poet Society, The Warning",
-   "album": "HURT (feat. The Warning)",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e2cfee8fb511b55245409602",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e2cfee8fb511b55245409602",
-   "url": "https://open.spotify.com/track/0JKhtLEsm4Rij2HK6LyLYc",
-   "album_url": "https://open.spotify.com/album/32yohVX75sFAvzlL21f8n3",
-   "played_at": "2026-12-08T14:54:42.523Z"
-  },
-  {
-   "name": "Counterclockwise",
-   "artist": "Roger Clyne & The Peacemakers",
-   "album": "Americano",
-   "year": 2004,
-   "image": "https://i.scdn.co/image/ab67616d00001e022b6b176f0dcb55badc2c9458",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732b6b176f0dcb55badc2c9458",
-   "url": "https://open.spotify.com/track/6a3rnslyp7pXNytzz9eAuR",
-   "album_url": "https://open.spotify.com/album/1jbnwCuyLW2PHExqaZpGRJ",
-   "played_at": "2026-12-08T14:51:08.129Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28902,
+   "plays": 28903,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33152,
+   "plays": 33153,
    "covers": [
     {
      "name": "Back In Black",
@@ -1109,13 +1109,13 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27334b292a289c635532da02671",
      "url": "https://open.spotify.com/track/5XcZRgJv3zMhTqCyESjQrF",
      "album_url": "https://open.spotify.com/album/033cvSPAuSU5ArRfIgQSDU",
-     "plays": 516
+     "plays": 517
     }
    ]
   },
   {
    "decade": 1990,
-   "plays": 9820,
+   "plays": 9821,
    "covers": [
     {
      "name": "Amazing",
@@ -1170,7 +1170,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273fda5556cb6981c3113df6175",
      "url": "https://open.spotify.com/track/0hrBpAOgrt8RXigk83LLNE",
      "album_url": "https://open.spotify.com/album/5UwIyIyFzkM7wKeGtRJPgB",
-     "plays": 444
+     "plays": 445
     },
     {
      "name": "Walkin' On The Sun",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12087,
+   "plays": 12088,
    "covers": [
     {
      "name": "Material Girl",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15888,
+   "plays": 15889,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18834,
+   "plays": 18836,
    "covers": [
     {
      "name": "ERROR",
