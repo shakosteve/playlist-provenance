@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-09T15:40:06Z",
- "synced": "2026-12-09T15:40:02Z",
+ "generated": "2026-12-09T16:10:08Z",
+ "synced": "2026-12-09T16:10:02Z",
  "totals": {
-  "plays": 126108,
-  "hours": 8575.8,
+  "plays": 126111,
+  "hours": 8576.1,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Holy Diver",
+   "artist": "Dio",
+   "album": "Holy Diver",
+   "year": 1983,
+   "image": "https://i.scdn.co/image/ab67616d00001e022457ab409ae106f8ae1dff89",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732457ab409ae106f8ae1dff89",
+   "url": "https://open.spotify.com/track/57fqmDaokbxZ3TaB0jp39q",
+   "album_url": "https://open.spotify.com/album/2ivNJLSx8Rbvnsvcn01Yt3",
+   "played_at": "2026-12-09T15:54:33.227Z"
+  },
+  {
+   "name": "Fabienk",
+   "artist": "Angine de Poitrine",
+   "album": "Vol.II",
+   "year": 2026,
+   "image": "https://i.scdn.co/image/ab67616d00001e024821b77fd92093513d7634b5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734821b77fd92093513d7634b5",
+   "url": "https://open.spotify.com/track/1KVkzkmFBx4A8bCma6ruKA",
+   "album_url": "https://open.spotify.com/album/3FqqIeynZXFBcyLS9FlWMo",
+   "played_at": "2026-12-09T15:48:39.111Z"
+  },
+  {
+   "name": "Saltwater",
+   "artist": "Matilda Marigolds",
+   "album": "Union",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d579a612650cec9eb67574e9",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d579a612650cec9eb67574e9",
+   "url": "https://open.spotify.com/track/08kKeLPf4vP33cYltNoMGH",
+   "album_url": "https://open.spotify.com/album/7ofKUTF17SEsGsAuaMhbj7",
+   "played_at": "2026-12-09T15:42:07.323Z"
+  },
   {
    "name": "Over the Hills and Far Away - Remaster",
    "artist": "Led Zeppelin",
@@ -504,39 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2SiXAy7TuUkycRVbbWDEpo",
    "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
    "played_at": "2026-12-08T22:45:36.555Z"
-  },
-  {
-   "name": "Survive - Live from Auditorio Nacional, CDMX",
-   "artist": "The Warning",
-   "album": "Live from Auditorio Nacional, CDMX",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
-   "url": "https://open.spotify.com/track/5T3GENlcRcJH3caFS2tUj0",
-   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-   "played_at": "2026-12-08T22:42:05.730Z"
-  },
-  {
-   "name": "Wanted Dead Or Alive",
-   "artist": "Bon Jovi",
-   "album": "Slippery When Wet",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e021336b31b6a1799f0de5807ac",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731336b31b6a1799f0de5807ac",
-   "url": "https://open.spotify.com/track/0oerlffJSzhRVvtDfLcp3N",
-   "album_url": "https://open.spotify.com/album/0kBfgEilUFCMIQY5IOjG4t",
-   "played_at": "2026-12-08T22:36:00.805Z"
-  },
-  {
-   "name": "Too Much Heaven",
-   "artist": "Bee Gees",
-   "album": "Spirits Having Flown",
-   "year": 1979,
-   "image": "https://i.scdn.co/image/ab67616d00001e0244d10bd5b6282b959d695a41",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27344d10bd5b6282b959d695a41",
-   "url": "https://open.spotify.com/track/6T5GTy1l6dRmagqpNPjdoc",
-   "album_url": "https://open.spotify.com/album/6bddpRTD2imtFdhXqr6MKm",
-   "played_at": "2026-12-08T22:30:51.707Z"
   }
  ],
  "top_artists": [
@@ -688,7 +688,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273d579a612650cec9eb67574e9",
    "url": "https://open.spotify.com/track/6DWK2Ob0jEsqalt4mbiaLj",
    "album_url": "https://open.spotify.com/album/7ofKUTF17SEsGsAuaMhbj7",
-   "plays": 1070
+   "plays": 1071
   },
   {
    "name": "Rhyme or Reason",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33159,
+   "plays": 33160,
    "covers": [
     {
      "name": "Back In Black",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18840,
+   "plays": 18842,
    "covers": [
     {
      "name": "ERROR",
@@ -1419,7 +1419,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273d579a612650cec9eb67574e9",
      "url": "https://open.spotify.com/track/6DWK2Ob0jEsqalt4mbiaLj",
      "album_url": "https://open.spotify.com/album/7ofKUTF17SEsGsAuaMhbj7",
-     "plays": 1070
+     "plays": 1071
     },
     {
      "name": "Broken Bells",
@@ -1499,8 +1499,8 @@ window.LISTENING = {
    "duration_ms": 2588813,
    "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
    "first_seen": "2026-12-09T13:40:02Z",
-   "progress_ms": 1964839,
-   "last_seen": "2026-12-09T13:40:02Z",
+   "progress_ms": 2862917,
+   "last_seen": "2026-12-09T16:10:03Z",
    "url": "https://open.spotify.com/episode/40VYHUexG4jl5plrmy08JB",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
   },
