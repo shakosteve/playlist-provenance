@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-09T00:40:07Z",
- "synced": "2026-12-09T00:40:02Z",
+ "generated": "2026-12-09T02:10:10Z",
+ "synced": "2026-12-09T02:10:02Z",
  "totals": {
-  "plays": 126071,
+  "plays": 126072,
   "hours": 8573.2,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Nobody's Fool",
+   "artist": "Cinderella",
+   "album": "Night Songs",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e028e591199defaa8a0fcfca286",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738e591199defaa8a0fcfca286",
+   "url": "https://open.spotify.com/track/01Q4wU19hamqnhNjtuvTyI",
+   "album_url": "https://open.spotify.com/album/6Af1uU7Di8q9oHyXpgvrmY",
+   "played_at": "2026-12-09T02:08:28.471Z"
+  },
   {
    "name": "Six Feet Deep - Live from Auditorio Nacional, CDMX",
    "artist": "The Warning",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4KfSdst7rW39C0sfhArdrz",
    "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
    "played_at": "2026-12-08T14:22:35.298Z"
-  },
-  {
-   "name": "Hot Blooded",
-   "artist": "Foreigner",
-   "album": "Double Vision (Expanded)",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e025627aa0842d6287bbb223cbf",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735627aa0842d6287bbb223cbf",
-   "url": "https://open.spotify.com/track/6xMHglHoafdDFGXS6qfwSH",
-   "album_url": "https://open.spotify.com/album/6lu6DYE0eHHp1gd3QGUYhu",
-   "played_at": "2026-12-08T14:18:13.296Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33150,
+   "plays": 33151,
    "covers": [
     {
      "name": "Back In Black",
