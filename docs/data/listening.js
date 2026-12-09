@@ -1,15 +1,103 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-09T15:10:07Z",
- "synced": "2026-12-09T15:10:02Z",
+ "generated": "2026-12-09T15:40:06Z",
+ "synced": "2026-12-09T15:40:02Z",
  "totals": {
-  "plays": 126100,
-  "hours": 8575.3,
+  "plays": 126108,
+  "hours": 8575.8,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Over the Hills and Far Away - Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Houses of the Holy (Remaster)",
+   "year": 1973,
+   "image": "https://i.scdn.co/image/ab67616d00001e021aa47e71c4edfeaddb65cd54",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa47e71c4edfeaddb65cd54",
+   "url": "https://open.spotify.com/track/2eDdFHgqNJltzlvlZFVDWd",
+   "album_url": "https://open.spotify.com/album/0GqpoHJREPp0iuXK3HzrHk",
+   "played_at": "2026-12-09T15:36:44.426Z"
+  },
+  {
+   "name": "The Sign",
+   "artist": "Ace of Base",
+   "album": "The Sign",
+   "year": 1993,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fda5556cb6981c3113df6175",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fda5556cb6981c3113df6175",
+   "url": "https://open.spotify.com/track/0hrBpAOgrt8RXigk83LLNE",
+   "album_url": "https://open.spotify.com/album/5UwIyIyFzkM7wKeGtRJPgB",
+   "played_at": "2026-12-09T15:31:53.051Z"
+  },
+  {
+   "name": "Z",
+   "artist": "The Warning",
+   "album": "ERROR",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e0209fe21cd518d989e0c31224d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
+   "url": "https://open.spotify.com/track/4L8rZacefAFsbYBI6iqQgz",
+   "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
+   "played_at": "2026-12-09T15:28:41.472Z"
+  },
+  {
+   "name": "Danger Zone - From \"Top Gun\" Original Soundtrack",
+   "artist": "Kenny Loggins",
+   "album": "Yesterday, Today, Tomorrow - The Greatest Hits Of Kenny Loggins",
+   "year": 1997,
+   "image": "https://i.scdn.co/image/ab67616d00001e0219db9ac54c80a898a179f0f1",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27319db9ac54c80a898a179f0f1",
+   "url": "https://open.spotify.com/track/34x6hEJgGAOQvmlMql5Ige",
+   "album_url": "https://open.spotify.com/album/3uN87hwClF0hult2cxMbAW",
+   "played_at": "2026-12-09T15:25:38.207Z"
+  },
+  {
+   "name": "Bad News",
+   "artist": "NOAPOLOGY",
+   "album": "Uncovered",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e2128ce797b85ee7de274abb",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e2128ce797b85ee7de274abb",
+   "url": "https://open.spotify.com/track/6WXnv6IZK6ogP6ZJnmQbwr",
+   "album_url": "https://open.spotify.com/album/3xhloSIytfKpvaWWrMHjOs",
+   "played_at": "2026-12-09T15:22:02.542Z"
+  },
+  {
+   "name": "Opposites Attract",
+   "artist": "Paula Abdul",
+   "album": "Forever Your Girl",
+   "year": 1988,
+   "image": "https://i.scdn.co/image/ab67616d00001e02cb3cea7439a97660b3aedb8c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273cb3cea7439a97660b3aedb8c",
+   "url": "https://open.spotify.com/track/7z38bideBRvGAgjXe2SECm",
+   "album_url": "https://open.spotify.com/album/7zduRJgS6v79QmNUhKGozu",
+   "played_at": "2026-12-09T15:19:00.006Z"
+  },
+  {
+   "name": "I Don't Care (Yo No Sé)",
+   "artist": "Los Dug Dug's",
+   "album": "Smog",
+   "year": 2015,
+   "image": "https://i.scdn.co/image/ab67616d00001e0293db80d5075e7e4ea1e51dd5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27393db80d5075e7e4ea1e51dd5",
+   "url": "https://open.spotify.com/track/0JWTYPafwH0RvnHiS7IwH5",
+   "album_url": "https://open.spotify.com/album/1QQZWTHIDvquxXLSqCaq9L",
+   "played_at": "2026-12-09T15:14:34.219Z"
+  },
+  {
+   "name": "Dynamite",
+   "artist": "Brenda Lee",
+   "album": "The Definitive Collection",
+   "year": 2006,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a651b174fe0434e77cb41357",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a651b174fe0434e77cb41357",
+   "url": "https://open.spotify.com/track/12k4dpdvNrecNlItPsEkws",
+   "album_url": "https://open.spotify.com/album/6MnONrtVA0THe98hL9FKQp",
+   "played_at": "2026-12-09T15:10:45.007Z"
+  },
   {
    "name": "KISS Tried To Kill Me",
    "artist": "Black Spiders",
@@ -449,100 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6T5GTy1l6dRmagqpNPjdoc",
    "album_url": "https://open.spotify.com/album/6bddpRTD2imtFdhXqr6MKm",
    "played_at": "2026-12-08T22:30:51.707Z"
-  },
-  {
-   "name": "Escape the Mind Piano Only Bonus",
-   "artist": "The Warning",
-   "album": "ESCAPE THE MIND",
-   "year": 2015,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ebd25082bf514bd05cc4cfd2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
-   "url": "https://open.spotify.com/track/5LkbYOr7GoicN0VEoe8mME",
-   "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
-   "played_at": "2026-12-08T22:25:54.071Z"
-  },
-  {
-   "name": "Owner of a Lonely Heart",
-   "artist": "Yes",
-   "album": "90125 (Deluxe Version)",
-   "year": 1983,
-   "image": "https://i.scdn.co/image/ab67616d00001e022527c93491d39fe7e95b95ac",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732527c93491d39fe7e95b95ac",
-   "url": "https://open.spotify.com/track/0GTK6TesV108Jj5D3MHsYb",
-   "album_url": "https://open.spotify.com/album/6nNlTIiFd3J06W0rJiiwlz",
-   "played_at": "2026-12-08T22:21:40.404Z"
-  },
-  {
-   "name": "Sweet Lovin'",
-   "artist": "Saving Escape",
-   "album": "Sweet Lovin'",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b94ea8e89ca894d33e380801",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b94ea8e89ca894d33e380801",
-   "url": "https://open.spotify.com/track/1zk1dg2bLI5CSgVAkOdCgc",
-   "album_url": "https://open.spotify.com/album/05SKvplbcT8L4inSKn7Z2x",
-   "played_at": "2026-12-08T22:17:11.443Z"
-  },
-  {
-   "name": "Swingtown",
-   "artist": "Steve Miller Band",
-   "album": "Greatest Hits 1974-78",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273632b907273dba6a6062fb780",
-   "url": "https://open.spotify.com/track/4F01HOLdVKrIfH6LwOi07f",
-   "album_url": "https://open.spotify.com/album/5hLazW5a3Ysgy3dncwGgUn",
-   "played_at": "2026-12-08T20:15:12.981Z"
-  },
-  {
-   "name": "Centerfield",
-   "artist": "John Fogerty",
-   "album": "Centerfield (25th Anniversary)",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f2aaa0b785e5a7644ba31e08",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f2aaa0b785e5a7644ba31e08",
-   "url": "https://open.spotify.com/track/5f7KV4oOHZylrpa5XKFu6G",
-   "album_url": "https://open.spotify.com/album/7wLd9KZsIrtpcRCVOjq7v8",
-   "played_at": "2026-12-08T20:11:42.613Z"
-  },
-  {
-   "name": "Da Ya Think I'm Sexy?",
-   "artist": "Rod Stewart",
-   "album": "Blondes Have More Fun",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d6806ddfc58bbaa0cb3e9fa5",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d6806ddfc58bbaa0cb3e9fa5",
-   "url": "https://open.spotify.com/track/4z7maGZkAonDlXlwo8q69f",
-   "album_url": "https://open.spotify.com/album/38tXOrjXUUfQWWV2DRwMio",
-   "played_at": "2026-12-08T20:07:50.810Z"
-  },
-  {
-   "name": "Crazy Little Thing Called Love",
-   "artist": "Queen",
-   "album": "The Game",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a4e6eac83c0fe38bf682f643",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a4e6eac83c0fe38bf682f643",
-   "url": "https://open.spotify.com/track/7uON6DWIjXgmLQIfGsWXpV",
-   "album_url": "https://open.spotify.com/album/6l8tOdUItDC01Qmb91Lo8W",
-   "played_at": "2026-12-08T20:02:18.932Z"
-  },
-  {
-   "name": "Kashmir",
-   "artist": "Lez Zeppelin",
-   "album": "Lez Zeppelin",
-   "year": 2007,
-   "image": "https://i.scdn.co/image/ab67616d00001e024cd0de706733b5d8adb2fc3c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734cd0de706733b5d8adb2fc3c",
-   "url": "https://open.spotify.com/track/2oXhx1rlq7onrInYYC8IDO",
-   "album_url": "https://open.spotify.com/album/5ol7zB4NfApisnuFDXoecx",
-   "played_at": "2026-12-08T19:59:30.481Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10778,
+   "plays": 10779,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2329,
+   "plays": 2330,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -666,7 +666,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
    "url": "https://open.spotify.com/track/5On0z2PZjPf5x7eB2afLEf",
    "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-   "plays": 1325
+   "plays": 1326
   },
   {
    "name": "More Than a Feeling",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28906,
+   "plays": 28907,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33158,
+   "plays": 33159,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9821,
+   "plays": 9823,
    "covers": [
     {
      "name": "Amazing",
@@ -1170,7 +1170,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273fda5556cb6981c3113df6175",
      "url": "https://open.spotify.com/track/0hrBpAOgrt8RXigk83LLNE",
      "album_url": "https://open.spotify.com/album/5UwIyIyFzkM7wKeGtRJPgB",
-     "plays": 445
+     "plays": 446
     },
     {
      "name": "Walkin' On The Sun",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12089,
+   "plays": 12090,
    "covers": [
     {
      "name": "Material Girl",
@@ -1297,13 +1297,13 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273a651b174fe0434e77cb41357",
      "url": "https://open.spotify.com/track/12k4dpdvNrecNlItPsEkws",
      "album_url": "https://open.spotify.com/album/6MnONrtVA0THe98hL9FKQp",
-     "plays": 250
+     "plays": 251
     }
    ]
   },
   {
    "decade": 2010,
-   "plays": 15891,
+   "plays": 15892,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18838,
+   "plays": 18840,
    "covers": [
     {
      "name": "ERROR",
@@ -1408,7 +1408,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
      "url": "https://open.spotify.com/track/5On0z2PZjPf5x7eB2afLEf",
      "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-     "plays": 1325
+     "plays": 1326
     },
     {
      "name": "Leroy",
