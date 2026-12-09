@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-09T21:10:08Z",
- "synced": "2026-12-09T21:10:02Z",
+ "generated": "2026-12-09T22:10:09Z",
+ "synced": "2026-12-09T22:10:02Z",
  "totals": {
   "plays": 126118,
   "hours": 8576.6,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Taylor Swift Pregnancy Rumors: Kennedy Draws the Line",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2026-12-09",
+   "duration_ms": 935296,
+   "image": "https://i.scdn.co/image/ab67656300005f1f55c36173f18401646047aade",
+   "first_seen": "2026-12-09T22:10:02Z",
+   "progress_ms": 77987,
+   "last_seen": "2026-12-09T22:10:02Z",
+   "url": "https://open.spotify.com/episode/0pxTlt7MpFeMmeViYW0ltM",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
+  {
    "name": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
    "show": "Odd Lots",
    "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-07T20:10:03Z",
    "url": "https://open.spotify.com/episode/0od5FPhmEfIxW9bnJnxz8a",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
-  },
-  {
-   "name": "Ezra Klein on Bottlenecks and the AI Boom",
-   "show": "Odd Lots",
-   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
-   "release_date": "2026-12-03",
-   "duration_ms": 3732453,
-   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
-   "first_seen": "2026-12-07T04:10:02Z",
-   "progress_ms": 3946108,
-   "last_seen": "2026-12-07T18:40:03Z",
-   "url": "https://open.spotify.com/episode/7cO3dvrPAO3TftzoiOMZPu",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
   }
  ],
  "top_shows": [
