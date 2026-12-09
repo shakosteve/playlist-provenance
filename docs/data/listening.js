@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-08T23:40:08Z",
- "synced": "2026-12-08T23:40:02Z",
+ "generated": "2026-12-09T00:40:07Z",
+ "synced": "2026-12-09T00:40:02Z",
  "totals": {
-  "plays": 126068,
-  "hours": 8572.9,
+  "plays": 126071,
+  "hours": 8573.2,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Six Feet Deep - Live from Auditorio Nacional, CDMX",
+   "artist": "The Warning",
+   "album": "Live from Auditorio Nacional, CDMX",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
+   "url": "https://open.spotify.com/track/54SyANvduVctJjUQAsQiGM",
+   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
+   "played_at": "2026-12-09T00:35:57.016Z"
+  },
+  {
+   "name": "Everybody Wants You",
+   "artist": "Billy Squier",
+   "album": "Absolute Hits",
+   "year": 2005,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fddbed2db48c40dbb2b6a093",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fddbed2db48c40dbb2b6a093",
+   "url": "https://open.spotify.com/track/2Z9B8sd6HgEfCWqvOfhFD0",
+   "album_url": "https://open.spotify.com/album/36vJNbcqq5tRLh8yHwjsBG",
+   "played_at": "2026-12-09T00:32:54.439Z"
+  },
   {
    "name": "Riders on the Storm",
    "artist": "The Doors",
@@ -19,7 +41,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27311d9db4f0db1e2689ca22c3d",
    "url": "https://open.spotify.com/track/14XWXWv5FoCbFzLksawpEe",
    "album_url": "https://open.spotify.com/album/7IKUTIc9UWuVngyGPtqNHS",
-   "played_at": "2026-12-08T23:16:12.581Z"
+   "played_at": "2026-12-09T00:24:31.982Z"
   },
   {
    "name": "Love's Been A Little Bit Hard On Me",
@@ -515,34 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6xMHglHoafdDFGXS6qfwSH",
    "album_url": "https://open.spotify.com/album/6lu6DYE0eHHp1gd3QGUYhu",
    "played_at": "2026-12-08T14:18:13.296Z"
-  },
-  {
-   "name": "Goin' Crazy (Loco del Calor)",
-   "artist": "David Lee Roth",
-   "album": "Eat 'Em and Smile",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e022b43e9665046dbe3b1a5e34a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732b43e9665046dbe3b1a5e34a",
-   "url": "https://open.spotify.com/track/5dZiQVyXv66lYP2SSm8Ne1",
-   "album_url": "https://open.spotify.com/album/0Ali88C44gQdI065upsgKU",
-   "played_at": "2026-12-08T14:13:44.022Z"
-  },
-  {
-   "name": "Thrill",
-   "artist": "BAND-MAID",
-   "album": "New Beginning",
-   "year": 2015,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c9d078b963bf1205f26eb90b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c9d078b963bf1205f26eb90b",
-   "url": "https://open.spotify.com/track/7wBVGv4ZncSobd8fCu0WM1",
-   "album_url": "https://open.spotify.com/album/3fGJG29oqHwWqqyV5UGUQa",
-   "played_at": "2026-12-08T14:10:33.531Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10775,
+   "plays": 10776,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28900,
+   "plays": 28901,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12086,
+   "plays": 12087,
    "covers": [
     {
      "name": "Material Girl",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18831,
+   "plays": 18832,
    "covers": [
     {
      "name": "ERROR",
@@ -1441,7 +1441,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
      "url": "https://open.spotify.com/track/3zgbw0cxkS1DQ36O5hGydt",
      "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-     "plays": 502
+     "plays": 503
     },
     {
      "name": "Shot In The Dark",
