@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-09T22:40:07Z",
- "synced": "2026-12-09T22:40:02Z",
+ "generated": "2026-12-09T23:10:06Z",
+ "synced": "2026-12-09T23:10:02Z",
  "totals": {
   "plays": 126118,
   "hours": 8576.6,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Ukraine President Volodymyr Zelensky Asses His Options",
+   "show": "RealClearPolitics Podcast",
+   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
+   "release_date": "2026-12-09",
+   "duration_ms": 3001495,
+   "image": "https://i.scdn.co/image/ab67656300005f1f2958dc19f49211c6a1b7f59e",
+   "first_seen": "2026-12-09T22:40:02Z",
+   "progress_ms": 3001495,
+   "last_seen": "2026-12-09T23:10:02Z",
+   "url": "https://open.spotify.com/episode/56zdE0jSMT0LgoAxKlJQJ3",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
+  },
+  {
    "name": "#2590 - Helen Andrews",
    "show": "The Joe Rogan Experience",
    "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-09T22:40:02Z",
    "url": "https://open.spotify.com/episode/6wD2Ym7vceIzpCUzKx1SUr",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
-  },
-  {
-   "name": "Ukraine President Volodymyr Zelensky Asses His Options",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-12-09",
-   "duration_ms": 3001495,
-   "image": "https://i.scdn.co/image/ab67656300005f1f2958dc19f49211c6a1b7f59e",
-   "first_seen": "2026-12-09T22:40:02Z",
-   "progress_ms": 811241,
-   "last_seen": "2026-12-09T22:40:02Z",
-   "url": "https://open.spotify.com/episode/56zdE0jSMT0LgoAxKlJQJ3",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
   },
   {
    "name": "Taylor Swift Pregnancy Rumors: Kennedy Draws the Line",
