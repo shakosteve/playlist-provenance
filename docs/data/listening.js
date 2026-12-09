@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-09T20:40:07Z",
- "synced": "2026-12-09T20:40:02Z",
+ "generated": "2026-12-09T21:10:08Z",
+ "synced": "2026-12-09T21:10:02Z",
  "totals": {
   "plays": 126118,
   "hours": 8576.6,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
+   "show": "Odd Lots",
+   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
+   "release_date": "2026-12-07",
+   "duration_ms": 2978429,
+   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
+   "first_seen": "2026-12-07T19:10:02Z",
+   "progress_ms": 1123886,
+   "last_seen": "2026-12-09T21:10:03Z",
+   "url": "https://open.spotify.com/episode/6IW1HBHNaP6hViFujjykxp",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
+  },
+  {
    "name": "Alexandria Ocasio-Cortez Announces Her Bid for the Senate",
    "show": "RealClearPolitics Podcast",
    "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-09T19:10:03Z",
    "url": "https://open.spotify.com/episode/1O5BpGccOeIbY5HtopXO8E",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
-  },
-  {
-   "name": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
-   "show": "Odd Lots",
-   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
-   "release_date": "2026-12-07",
-   "duration_ms": 2978429,
-   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
-   "first_seen": "2026-12-07T19:10:02Z",
-   "progress_ms": 1121536,
-   "last_seen": "2026-12-09T18:40:04Z",
-   "url": "https://open.spotify.com/episode/6IW1HBHNaP6hViFujjykxp",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
   },
   {
    "name": "Inside a private briefing with President Zelensky",
