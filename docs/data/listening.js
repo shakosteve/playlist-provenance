@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-09T19:10:09Z",
- "synced": "2026-12-09T19:10:02Z",
+ "generated": "2026-12-09T20:10:06Z",
+ "synced": "2026-12-09T20:10:02Z",
  "totals": {
-  "plays": 126111,
-  "hours": 8576.1,
+  "plays": 126113,
+  "hours": 8576.2,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "N.I.B.",
+   "artist": "Black Sabbath",
+   "album": "The Ultimate Collection",
+   "year": 2017,
+   "image": "https://i.scdn.co/image/ab67616d00001e02012d727b175d4a91c792fb4c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273012d727b175d4a91c792fb4c",
+   "url": "https://open.spotify.com/track/2GnVuaoKSkB6Xa07l1BBg8",
+   "album_url": "https://open.spotify.com/album/6TcPqftScGmR0aEgIb43Vv",
+   "played_at": "2026-12-09T20:07:09.526Z"
+  },
+  {
+   "name": "Givin the Dog a Bone",
+   "artist": "AC/DC",
+   "album": "Back In Black",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
+   "url": "https://open.spotify.com/track/6rAy2MsMUabbqu2VygrblP",
+   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
+   "played_at": "2026-12-09T20:01:04.512Z"
+  },
   {
    "name": "Holy Diver",
    "artist": "Dio",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5wvsoPecGLpTFCFg8qhM2a",
    "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
    "played_at": "2026-12-08T22:57:13.370Z"
-  },
-  {
-   "name": "California Dreamin' - Single Version",
-   "artist": "The Mamas & The Papas",
-   "album": "If You Can Believe Your Eyes & Ears",
-   "year": 1966,
-   "image": "https://i.scdn.co/image/ab67616d00001e0208181b9f840a06e7a071cf72",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27308181b9f840a06e7a071cf72",
-   "url": "https://open.spotify.com/track/4s6LhHAV5SEsOV0lC2tjvJ",
-   "album_url": "https://open.spotify.com/album/76oMr4Y2pOtcrvZLc2ZikF",
-   "played_at": "2026-12-08T22:53:32.766Z"
-  },
-  {
-   "name": "You Shook Me All Night Long",
-   "artist": "AC/DC",
-   "album": "Back In Black",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
-   "url": "https://open.spotify.com/track/2SiXAy7TuUkycRVbbWDEpo",
-   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "played_at": "2026-12-08T22:45:36.555Z"
   }
  ],
  "top_artists": [
@@ -548,7 +548,7 @@ window.LISTENING = {
   },
   {
    "name": "AC/DC",
-   "plays": 4018,
+   "plays": 4019,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -633,7 +633,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
    "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
    "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "plays": 1591
+   "plays": 1592
   },
   {
    "name": "Material Girl",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33160,
+   "plays": 33161,
    "covers": [
     {
      "name": "Back In Black",
@@ -1032,7 +1032,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
      "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
      "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-     "plays": 1591
+     "plays": 1592
     },
     {
      "name": "Rocket - Remastered 2017",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15892,
+   "plays": 15893,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1391,7 +1391,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273012d727b175d4a91c792fb4c",
      "url": "https://open.spotify.com/track/2GnVuaoKSkB6Xa07l1BBg8",
      "album_url": "https://open.spotify.com/album/6TcPqftScGmR0aEgIb43Vv",
-     "plays": 395
+     "plays": 396
     }
    ]
   },
