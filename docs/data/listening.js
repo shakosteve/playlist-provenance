@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-09T07:10:08Z",
- "synced": "2026-12-09T07:10:02Z",
+ "generated": "2026-12-09T13:40:10Z",
+ "synced": "2026-12-09T13:40:02Z",
  "totals": {
   "plays": 126091,
   "hours": 8574.6,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "The 'Humongous' Ramifications of the Jensen Huang Hearings in DC",
+   "show": "Odd Lots",
+   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
+   "release_date": "2026-12-09",
+   "duration_ms": 2588813,
+   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
+   "first_seen": "2026-12-09T13:40:02Z",
+   "progress_ms": 1964839,
+   "last_seen": "2026-12-09T13:40:02Z",
+   "url": "https://open.spotify.com/episode/40VYHUexG4jl5plrmy08JB",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
+  },
+  {
    "name": "Inside a private briefing with President Zelensky",
    "show": "Ukraine: The Latest",
    "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-07T18:40:03Z",
    "url": "https://open.spotify.com/episode/7cO3dvrPAO3TftzoiOMZPu",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
-  },
-  {
-   "name": "How Can Small Businesses Survive in an Amazon World?",
-   "show": "The Middle with Jeremy Hobson",
-   "show_uri": "spotify:show:5l5B4IoLnVHnFMLmGSar2f",
-   "release_date": "2026-12-04",
-   "duration_ms": 3014442,
-   "image": "https://i.scdn.co/image/ab67656300005f1f19d19e776567a2d9256782dc",
-   "first_seen": "2026-12-07T04:40:02Z",
-   "progress_ms": 1106246,
-   "last_seen": "2026-12-07T04:40:02Z",
-   "url": "https://open.spotify.com/episode/4dGwZraVAVkLjNdqgrsI9C",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
   }
  ],
  "top_shows": [
