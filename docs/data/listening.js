@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-10T14:10:10Z",
- "synced": "2026-12-10T14:10:02Z",
+ "generated": "2026-12-10T14:40:07Z",
+ "synced": "2026-12-10T14:40:01Z",
  "totals": {
-  "plays": 126118,
-  "hours": 8576.6,
+  "plays": 126123,
+  "hours": 8577.0,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "How Many More Times - 1993 Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin",
+   "year": 1969,
+   "image": "https://i.scdn.co/image/ab67616d00001e026f2f499c1df1f210c9b34b32",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736f2f499c1df1f210c9b34b32",
+   "url": "https://open.spotify.com/track/5VBzIn9cBH4BNa1c6Zilba",
+   "album_url": "https://open.spotify.com/album/3ycjBixZf7S3WpC5WZhhUK",
+   "played_at": "2026-12-10T14:37:08.711Z"
+  },
+  {
+   "name": "I'm Alright - Theme from \"Caddyshack\"",
+   "artist": "Kenny Loggins",
+   "album": "Yesterday, Today, Tomorrow - The Greatest Hits Of Kenny Loggins",
+   "year": 1997,
+   "image": "https://i.scdn.co/image/ab67616d00001e0219db9ac54c80a898a179f0f1",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27319db9ac54c80a898a179f0f1",
+   "url": "https://open.spotify.com/track/7vJnM5FUcOV3xAKJHSSUWj",
+   "album_url": "https://open.spotify.com/album/3uN87hwClF0hult2cxMbAW",
+   "played_at": "2026-12-10T14:28:40.317Z"
+  },
+  {
+   "name": "Don't Look Back",
+   "artist": "Boston",
+   "album": "Don't Look Back",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e0280aee3216dbae96c8d21c452",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27380aee3216dbae96c8d21c452",
+   "url": "https://open.spotify.com/track/4QySZtWymRGNgrwxZOODKF",
+   "album_url": "https://open.spotify.com/album/2bJalk1WMed8Z2CZca2zKp",
+   "played_at": "2026-12-10T14:24:53.501Z"
+  },
+  {
+   "name": "Fight Like A Girl - feat. K.Flay",
+   "artist": "Evanescence, K.Flay",
+   "album": "Fight Like A Girl (feat. K.Flay)",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025012a1ef3e0ad33ebda9eab5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735012a1ef3e0ad33ebda9eab5",
+   "url": "https://open.spotify.com/track/6TUYOU8S2s5l8zgdHeVsjZ",
+   "album_url": "https://open.spotify.com/album/38tIdig9WXv884CFCXuyuG",
+   "played_at": "2026-12-10T14:18:52.520Z"
+  },
+  {
+   "name": "CHOKE",
+   "artist": "The Warning",
+   "album": "CHOKE",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02650bab17f0b4dd6b4452103d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273650bab17f0b4dd6b4452103d",
+   "url": "https://open.spotify.com/track/4u7RK85A85XeymVXiwtv0a",
+   "album_url": "https://open.spotify.com/album/3zOPNnVojU3wnPUzRcEoLJ",
+   "played_at": "2026-12-10T14:15:46.121Z"
+  },
   {
    "name": "Dream of the Archer",
    "artist": "Heart",
@@ -482,67 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0LdkRYiS3semGItm03H3gm",
    "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
    "played_at": "2026-12-09T02:26:35.588Z"
-  },
-  {
-   "name": "Let Me Take You Home Tonight",
-   "artist": "Boston",
-   "album": "Boston",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e028c1fadcc997a65384f34d694",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
-   "url": "https://open.spotify.com/track/6485cn8SoHq6qPdmeQcw4x",
-   "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-   "played_at": "2026-12-09T02:22:06.492Z"
-  },
-  {
-   "name": "Groove Is in the Heart",
-   "artist": "Deee-Lite",
-   "album": "World Clique",
-   "year": 1990,
-   "image": "https://i.scdn.co/image/ab67616d00001e02cbcb5083c56df2a557625bca",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273cbcb5083c56df2a557625bca",
-   "url": "https://open.spotify.com/track/2He3NOyqtLNE3RQPpeDdSb",
-   "album_url": "https://open.spotify.com/album/4sTAgYLZy5zwqR3kT1g0oh",
-   "played_at": "2026-12-09T02:17:19.289Z"
-  },
-  {
-   "name": "The Way You Make Me Feel - 2012 Remaster",
-   "artist": "Michael Jackson",
-   "album": "Bad 25th Anniversary",
-   "year": 2012,
-   "image": "https://i.scdn.co/image/ab67616d00001e02605223665713cdf285ee0c81",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273605223665713cdf285ee0c81",
-   "url": "https://open.spotify.com/track/0sKlV58cODrjxGFOyf9IXY",
-   "album_url": "https://open.spotify.com/album/24TAupSNVWSAHL0R7n71vm",
-   "played_at": "2026-12-09T02:13:27.034Z"
-  },
-  {
-   "name": "Nobody's Fool",
-   "artist": "Cinderella",
-   "album": "Night Songs",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e028e591199defaa8a0fcfca286",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738e591199defaa8a0fcfca286",
-   "url": "https://open.spotify.com/track/01Q4wU19hamqnhNjtuvTyI",
-   "album_url": "https://open.spotify.com/album/6Af1uU7Di8q9oHyXpgvrmY",
-   "played_at": "2026-12-09T02:08:28.471Z"
-  },
-  {
-   "name": "Six Feet Deep - Live from Auditorio Nacional, CDMX",
-   "artist": "The Warning",
-   "album": "Live from Auditorio Nacional, CDMX",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
-   "url": "https://open.spotify.com/track/54SyANvduVctJjUQAsQiGM",
-   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-   "played_at": "2026-12-09T00:35:57.016Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10779,
+   "plays": 10780,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2331,
+   "plays": 2332,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7118,
+   "plays": 7119,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -844,7 +844,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2736f2f499c1df1f210c9b34b32",
      "url": "https://open.spotify.com/track/3Zr81qUZEhR4vPeUFUsBB0",
      "album_url": "https://open.spotify.com/album/3ycjBixZf7S3WpC5WZhhUK",
-     "plays": 511
+     "plays": 512
     },
     {
      "name": "Whole Lotta Love - 1990 Remaster",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28908,
+   "plays": 28909,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9824,
+   "plays": 9825,
    "covers": [
     {
      "name": "Amazing",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18842,
+   "plays": 18844,
    "covers": [
     {
      "name": "ERROR",
@@ -1854,7 +1854,7 @@ window.LISTENING = {
     "image_large": "https://i.scdn.co/image/ab67616d0000b273650bab17f0b4dd6b4452103d",
     "url": "https://open.spotify.com/track/4u7RK85A85XeymVXiwtv0a",
     "album_url": "https://open.spotify.com/album/3zOPNnVojU3wnPUzRcEoLJ",
-    "plays": 229,
+    "plays": 230,
     "total": 24,
     "run_back": 16,
     "went_back": 6,
