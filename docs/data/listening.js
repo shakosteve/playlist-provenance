@@ -1,15 +1,103 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-10T18:40:07Z",
- "synced": "2026-12-10T18:40:02Z",
+ "generated": "2026-12-10T19:40:08Z",
+ "synced": "2026-12-10T19:40:02Z",
  "totals": {
-  "plays": 126150,
-  "hours": 8578.9,
+  "plays": 126158,
+  "hours": 8579.4,
   "artists": 706,
-  "albums": 1541,
+  "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Indigo Road",
+   "artist": "Saving Escape",
+   "album": "Indigo Road",
+   "year": 2018,
+   "image": "https://i.scdn.co/image/ab67616d00001e025f0007595ebde962c273643d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735f0007595ebde962c273643d",
+   "url": "https://open.spotify.com/track/5jn7lab9S35mHTiQH8t8ij",
+   "album_url": "https://open.spotify.com/album/0wyHVHRcLGpLaOyuTmysOl",
+   "played_at": "2026-12-10T19:37:02.338Z"
+  },
+  {
+   "name": "Tom Sawyer",
+   "artist": "Rush",
+   "album": "Moving Pictures (2011 Remaster)",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e0272833c1ae3343cbfb4617073",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27372833c1ae3343cbfb4617073",
+   "url": "https://open.spotify.com/track/3QZ7uX97s82HFYSmQUAN1D",
+   "album_url": "https://open.spotify.com/album/2xg7iIKoSqaDNpDbJnyCjY",
+   "played_at": "2026-12-10T19:33:25.148Z"
+  },
+  {
+   "name": "Goin' Crazy (Loco del Calor)",
+   "artist": "David Lee Roth",
+   "album": "Eat 'Em and Smile",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e022b43e9665046dbe3b1a5e34a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732b43e9665046dbe3b1a5e34a",
+   "url": "https://open.spotify.com/track/5dZiQVyXv66lYP2SSm8Ne1",
+   "album_url": "https://open.spotify.com/album/0Ali88C44gQdI065upsgKU",
+   "played_at": "2026-12-10T19:28:47.714Z"
+  },
+  {
+   "name": "Take on Me",
+   "artist": "a-ha",
+   "album": "Hunting High and Low",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e8dd4db47e7177c63b0b7d53",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e8dd4db47e7177c63b0b7d53",
+   "url": "https://open.spotify.com/track/2WfaOiMkCvy7F5fcp2zZ8L",
+   "album_url": "https://open.spotify.com/album/1ER3B6zev5JEAaqhnyyfbf",
+   "played_at": "2026-12-10T19:25:37.150Z"
+  },
+  {
+   "name": "Bark at the Moon",
+   "artist": "Ozzy Osbourne",
+   "album": "Bark At The Moon (Expanded Edition)",
+   "year": 1983,
+   "image": "https://i.scdn.co/image/ab67616d00001e02feeaf9a5c2beb414fb2b7090",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273feeaf9a5c2beb414fb2b7090",
+   "url": "https://open.spotify.com/track/2E7W1X4maFFcjHrVrFA7Vs",
+   "album_url": "https://open.spotify.com/album/537qKeG5gbEvKJpQ4Qmszn",
+   "played_at": "2026-12-10T19:21:51.353Z"
+  },
+  {
+   "name": "Eternal Love",
+   "artist": "The Warning",
+   "album": "ESCAPE THE MIND",
+   "year": 2015,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ebd25082bf514bd05cc4cfd2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
+   "url": "https://open.spotify.com/track/53sRcXJjU8aS7cDoHCu8bv",
+   "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
+   "played_at": "2026-12-10T19:17:33.654Z"
+  },
+  {
+   "name": "Afterlife (from the Netflix Series \"Devil May Cry\")",
+   "artist": "Evanescence",
+   "album": "Afterlife (from the Netflix Series \"Devil May Cry\")",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e020fbc201add7acc724b32d62f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730fbc201add7acc724b32d62f",
+   "url": "https://open.spotify.com/track/3GAqddcV0nwMHQI5RfMXoI",
+   "album_url": "https://open.spotify.com/album/4pwZVViuVYftrIiZa0ROjY",
+   "played_at": "2026-12-10T19:14:03.729Z"
+  },
+  {
+   "name": "Breakfast In America",
+   "artist": "Supertramp",
+   "album": "Breakfast In America",
+   "year": 1979,
+   "image": "https://i.scdn.co/image/ab67616d00001e0272513233916c9ec4c819c3f0",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27372513233916c9ec4c819c3f0",
+   "url": "https://open.spotify.com/track/4uKop5eqeLow56qacdfO1P",
+   "album_url": "https://open.spotify.com/album/7i75GRwJbhDDiLi2uQHTtZ",
+   "played_at": "2026-12-10T19:09:53.250Z"
+  },
   {
    "name": "Here I Go Again - Cover",
    "artist": "Violet Orlandi, Sershen&Zaritskaya",
@@ -449,100 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/57fqmDaokbxZ3TaB0jp39q",
    "album_url": "https://open.spotify.com/album/2ivNJLSx8Rbvnsvcn01Yt3",
    "played_at": "2026-12-09T15:54:33.227Z"
-  },
-  {
-   "name": "Fabienk",
-   "artist": "Angine de Poitrine",
-   "album": "Vol.II",
-   "year": 2026,
-   "image": "https://i.scdn.co/image/ab67616d00001e024821b77fd92093513d7634b5",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734821b77fd92093513d7634b5",
-   "url": "https://open.spotify.com/track/1KVkzkmFBx4A8bCma6ruKA",
-   "album_url": "https://open.spotify.com/album/3FqqIeynZXFBcyLS9FlWMo",
-   "played_at": "2026-12-09T15:48:39.111Z"
-  },
-  {
-   "name": "Saltwater",
-   "artist": "Matilda Marigolds",
-   "album": "Union",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d579a612650cec9eb67574e9",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d579a612650cec9eb67574e9",
-   "url": "https://open.spotify.com/track/08kKeLPf4vP33cYltNoMGH",
-   "album_url": "https://open.spotify.com/album/7ofKUTF17SEsGsAuaMhbj7",
-   "played_at": "2026-12-09T15:42:07.323Z"
-  },
-  {
-   "name": "Over the Hills and Far Away - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Houses of the Holy (Remaster)",
-   "year": 1973,
-   "image": "https://i.scdn.co/image/ab67616d00001e021aa47e71c4edfeaddb65cd54",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa47e71c4edfeaddb65cd54",
-   "url": "https://open.spotify.com/track/2eDdFHgqNJltzlvlZFVDWd",
-   "album_url": "https://open.spotify.com/album/0GqpoHJREPp0iuXK3HzrHk",
-   "played_at": "2026-12-09T15:36:44.426Z"
-  },
-  {
-   "name": "The Sign",
-   "artist": "Ace of Base",
-   "album": "The Sign",
-   "year": 1993,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fda5556cb6981c3113df6175",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fda5556cb6981c3113df6175",
-   "url": "https://open.spotify.com/track/0hrBpAOgrt8RXigk83LLNE",
-   "album_url": "https://open.spotify.com/album/5UwIyIyFzkM7wKeGtRJPgB",
-   "played_at": "2026-12-09T15:31:53.051Z"
-  },
-  {
-   "name": "Z",
-   "artist": "The Warning",
-   "album": "ERROR",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e0209fe21cd518d989e0c31224d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
-   "url": "https://open.spotify.com/track/4L8rZacefAFsbYBI6iqQgz",
-   "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-   "played_at": "2026-12-09T15:28:41.472Z"
-  },
-  {
-   "name": "Danger Zone - From \"Top Gun\" Original Soundtrack",
-   "artist": "Kenny Loggins",
-   "album": "Yesterday, Today, Tomorrow - The Greatest Hits Of Kenny Loggins",
-   "year": 1997,
-   "image": "https://i.scdn.co/image/ab67616d00001e0219db9ac54c80a898a179f0f1",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27319db9ac54c80a898a179f0f1",
-   "url": "https://open.spotify.com/track/34x6hEJgGAOQvmlMql5Ige",
-   "album_url": "https://open.spotify.com/album/3uN87hwClF0hult2cxMbAW",
-   "played_at": "2026-12-09T15:25:38.207Z"
-  },
-  {
-   "name": "Bad News",
-   "artist": "NOAPOLOGY",
-   "album": "Uncovered",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e2128ce797b85ee7de274abb",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e2128ce797b85ee7de274abb",
-   "url": "https://open.spotify.com/track/6WXnv6IZK6ogP6ZJnmQbwr",
-   "album_url": "https://open.spotify.com/album/3xhloSIytfKpvaWWrMHjOs",
-   "played_at": "2026-12-09T15:22:02.542Z"
-  },
-  {
-   "name": "Opposites Attract",
-   "artist": "Paula Abdul",
-   "album": "Forever Your Girl",
-   "year": 1988,
-   "image": "https://i.scdn.co/image/ab67616d00001e02cb3cea7439a97660b3aedb8c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273cb3cea7439a97660b3aedb8c",
-   "url": "https://open.spotify.com/track/7z38bideBRvGAgjXe2SECm",
-   "album_url": "https://open.spotify.com/album/7zduRJgS6v79QmNUhKGozu",
-   "played_at": "2026-12-09T15:19:00.006Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10783,
+   "plays": 10784,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -596,7 +596,7 @@ window.LISTENING = {
   },
   {
    "name": "Saving Escape",
-   "plays": 1698,
+   "plays": 1699,
    "url": "https://open.spotify.com/artist/2VfhnjHV7e3M499VPa1w71",
    "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13"
   }
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28916,
+   "plays": 28917,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33168,
+   "plays": 33172,
    "covers": [
     {
      "name": "Back In Black",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15896,
+   "plays": 15898,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1358,7 +1358,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
      "url": "https://open.spotify.com/track/2drd2oHqFi0PCW13FXQnDG",
      "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
-     "plays": 523
+     "plays": 524
     },
     {
      "name": "If You Want Blood (You've Got It)",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18851,
+   "plays": 18852,
    "covers": [
     {
      "name": "ERROR",
