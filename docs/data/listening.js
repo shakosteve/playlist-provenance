@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-10T12:40:08Z",
- "synced": "2026-12-10T12:40:02Z",
+ "generated": "2026-12-10T13:10:10Z",
+ "synced": "2026-12-10T13:10:02Z",
  "totals": {
   "plays": 126118,
   "hours": 8576.6,
@@ -1499,10 +1499,23 @@ window.LISTENING = {
    "duration_ms": 1404630,
    "image": "https://i.scdn.co/image/ab67656300005f1f7cfdecbf3fd39c3c4e693d39",
    "first_seen": "2026-12-10T12:40:02Z",
-   "progress_ms": 1404630,
-   "last_seen": "2026-12-10T12:40:02Z",
+   "progress_ms": 1686320,
+   "last_seen": "2026-12-10T13:10:03Z",
    "url": "https://open.spotify.com/episode/0EObBnzeGL4pXqfmJxt37O",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
+  },
+  {
+   "name": "Steve-O Talks Mortality & How He Was Paid Per Stunt On Jackass",
+   "show": "Adam Carolla Show",
+   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
+   "release_date": "2026-12-09",
+   "duration_ms": 6515905,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
+   "first_seen": "2026-12-10T13:10:03Z",
+   "progress_ms": 938344,
+   "last_seen": "2026-12-10T13:10:03Z",
+   "url": "https://open.spotify.com/episode/4M12s8mnq4bAV3i27cNig7",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   },
   {
    "name": "Taylor Swift Pregnancy Rumors: Kennedy Draws the Line",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-08T05:10:02Z",
    "url": "https://open.spotify.com/episode/0ORbi07vIY4EAtXY13Ri0Y",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "Kennedy vs. Dave Portnoy: Is Michigan Stealing UCLA’s Coach?",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-12-07",
-   "duration_ms": 542848,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe9490576624594dae038a66c",
-   "first_seen": "2026-12-08T01:40:03Z",
-   "progress_ms": 542848,
-   "last_seen": "2026-12-08T01:40:03Z",
-   "url": "https://open.spotify.com/episode/1fAea0WTpEbnvK0CoBJZUR",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
   }
  ],
  "top_shows": [
