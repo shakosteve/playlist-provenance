@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-10T22:40:08Z",
- "synced": "2026-12-10T22:40:02Z",
+ "generated": "2026-12-10T23:10:10Z",
+ "synced": "2026-12-10T23:10:02Z",
  "totals": {
-  "plays": 126166,
-  "hours": 8579.9,
+  "plays": 126167,
+  "hours": 8580.0,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Vogue",
+   "artist": "Madonna",
+   "album": "The Immaculate Collection",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e275f1fbda1c7bc82f9c386b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e275f1fbda1c7bc82f9c386b",
+   "url": "https://open.spotify.com/track/7j5TIXPi0cCbSSqItmbyZy",
+   "album_url": "https://open.spotify.com/album/5MzwGwnO9gkh0z6Nl4FF8h",
+   "played_at": "2026-12-10T22:44:45.121Z"
+  },
   {
    "name": "Get Mine",
    "artist": "Saving Escape",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6TUYOU8S2s5l8zgdHeVsjZ",
    "album_url": "https://open.spotify.com/album/38tIdig9WXv884CFCXuyuG",
    "played_at": "2026-12-10T14:18:52.520Z"
-  },
-  {
-   "name": "CHOKE",
-   "artist": "The Warning",
-   "album": "CHOKE",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02650bab17f0b4dd6b4452103d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273650bab17f0b4dd6b4452103d",
-   "url": "https://open.spotify.com/track/4u7RK85A85XeymVXiwtv0a",
-   "album_url": "https://open.spotify.com/album/3zOPNnVojU3wnPUzRcEoLJ",
-   "played_at": "2026-12-10T14:15:46.121Z"
   }
  ],
  "top_artists": [
@@ -566,7 +566,7 @@ window.LISTENING = {
   },
   {
    "name": "Madonna",
-   "plays": 2119,
+   "plays": 2120,
    "url": "https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW",
    "image": "https://i.scdn.co/image/ab67616d00001e026b44fa8f5415cc4c945117be"
   },
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9828,
+   "plays": 9829,
    "covers": [
     {
      "name": "Amazing",
@@ -1499,8 +1499,8 @@ window.LISTENING = {
    "duration_ms": 6567340,
    "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
    "first_seen": "2026-12-10T18:40:02Z",
-   "progress_ms": 2938747,
-   "last_seen": "2026-12-10T22:10:02Z",
+   "progress_ms": 4402406,
+   "last_seen": "2026-12-10T23:10:04Z",
    "url": "https://open.spotify.com/episode/228fhovjGWV2AEaKcFNoDk",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   },
