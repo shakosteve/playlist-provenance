@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-10T19:40:08Z",
- "synced": "2026-12-10T19:40:02Z",
+ "generated": "2026-12-10T20:10:08Z",
+ "synced": "2026-12-10T20:10:02Z",
  "totals": {
-  "plays": 126158,
-  "hours": 8579.4,
+  "plays": 126163,
+  "hours": 8579.7,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Six Feet Deep - Live from Auditorio Nacional, CDMX",
+   "artist": "The Warning",
+   "album": "Live from Auditorio Nacional, CDMX",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
+   "url": "https://open.spotify.com/track/54SyANvduVctJjUQAsQiGM",
+   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
+   "played_at": "2026-12-10T19:57:17.209Z"
+  },
+  {
+   "name": "End Of The Line",
+   "artist": "Traveling Wilburys",
+   "album": "The Traveling Wilburys, Vol. 1",
+   "year": 1988,
+   "image": "https://i.scdn.co/image/ab67616d00001e023689e500e90daf0c4e9cb37f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733689e500e90daf0c4e9cb37f",
+   "url": "https://open.spotify.com/track/2cReSKmcyhe6lw8QSj5AYD",
+   "album_url": "https://open.spotify.com/album/4zcvamWINofMEwG74kvQl1",
+   "played_at": "2026-12-10T19:54:14.918Z"
+  },
+  {
+   "name": "Heaven Is A Place On Earth - Promo 7\" Edit",
+   "artist": "Belinda Carlisle",
+   "album": "Heaven On Earth (Deluxe Edition)",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e023d7a9b3dd60f47955a0cb234",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733d7a9b3dd60f47955a0cb234",
+   "url": "https://open.spotify.com/track/3EvpaRZkKWxsgDIO2zMH7g",
+   "album_url": "https://open.spotify.com/album/34SBayfOPJb9ztyCTvS3no",
+   "played_at": "2026-12-10T19:50:44.851Z"
+  },
+  {
+   "name": "Don't Know Why",
+   "artist": "Norah Jones",
+   "album": "Come Away With Me (Super Deluxe Edition)",
+   "year": 2002,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c648a42b5dad72c8aafceeec",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c648a42b5dad72c8aafceeec",
+   "url": "https://open.spotify.com/track/1zNXF2svmdlNxfS5XeNUgr",
+   "album_url": "https://open.spotify.com/album/3ArSFkv4OQOosOvYTrZNIl",
+   "played_at": "2026-12-10T19:46:50.654Z"
+  },
+  {
+   "name": "Babe I'm Gonna Leave You - 1990 Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin",
+   "year": 1969,
+   "image": "https://i.scdn.co/image/ab67616d00001e026f2f499c1df1f210c9b34b32",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736f2f499c1df1f210c9b34b32",
+   "url": "https://open.spotify.com/track/4OMu5a8sFpcRCPCcsoEaov",
+   "album_url": "https://open.spotify.com/album/3ycjBixZf7S3WpC5WZhhUK",
+   "played_at": "2026-12-10T19:43:43.949Z"
+  },
   {
    "name": "Indigo Road",
    "artist": "Saving Escape",
@@ -482,67 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5DmRCfszmaz7osOPCmAHVI",
    "album_url": "https://open.spotify.com/album/2SkbSj0eZ2H5uqKYEnMmIe",
    "played_at": "2026-12-09T20:19:31.945Z"
-  },
-  {
-   "name": "Whole Lotta Love - 1990 Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Led Zeppelin II (1994 Remaster)",
-   "year": 1969,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fc4f17340773c6c3579fea0d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fc4f17340773c6c3579fea0d",
-   "url": "https://open.spotify.com/track/0hCB0YR03f6AmQaHbwWDe8",
-   "album_url": "https://open.spotify.com/album/70lQYZtypdCALtFVlQAcvx",
-   "played_at": "2026-12-09T20:16:20.521Z"
-  },
-  {
-   "name": "Summer Of '69",
-   "artist": "Bryan Adams",
-   "album": "Reckless (30th Anniversary / Deluxe Edition)",
-   "year": 1984,
-   "image": "https://i.scdn.co/image/ab67616d00001e02cf1fee2a55e98e22bf358512",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273cf1fee2a55e98e22bf358512",
-   "url": "https://open.spotify.com/track/0GONea6G2XdnHWjNZd6zt3",
-   "album_url": "https://open.spotify.com/album/2o2G49EPi4lua5zgxUKhLL",
-   "played_at": "2026-12-09T20:10:46.128Z"
-  },
-  {
-   "name": "N.I.B.",
-   "artist": "Black Sabbath",
-   "album": "The Ultimate Collection",
-   "year": 2017,
-   "image": "https://i.scdn.co/image/ab67616d00001e02012d727b175d4a91c792fb4c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273012d727b175d4a91c792fb4c",
-   "url": "https://open.spotify.com/track/2GnVuaoKSkB6Xa07l1BBg8",
-   "album_url": "https://open.spotify.com/album/6TcPqftScGmR0aEgIb43Vv",
-   "played_at": "2026-12-09T20:07:09.526Z"
-  },
-  {
-   "name": "Givin the Dog a Bone",
-   "artist": "AC/DC",
-   "album": "Back In Black",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
-   "url": "https://open.spotify.com/track/6rAy2MsMUabbqu2VygrblP",
-   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "played_at": "2026-12-09T20:01:04.512Z"
-  },
-  {
-   "name": "Holy Diver",
-   "artist": "Dio",
-   "album": "Holy Diver",
-   "year": 1983,
-   "image": "https://i.scdn.co/image/ab67616d00001e022457ab409ae106f8ae1dff89",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732457ab409ae106f8ae1dff89",
-   "url": "https://open.spotify.com/track/57fqmDaokbxZ3TaB0jp39q",
-   "album_url": "https://open.spotify.com/album/2ivNJLSx8Rbvnsvcn01Yt3",
-   "played_at": "2026-12-09T15:54:33.227Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10784,
+   "plays": 10785,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2332,
+   "plays": 2333,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7120,
+   "plays": 7121,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -844,7 +844,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2736f2f499c1df1f210c9b34b32",
      "url": "https://open.spotify.com/track/3Zr81qUZEhR4vPeUFUsBB0",
      "album_url": "https://open.spotify.com/album/3ycjBixZf7S3WpC5WZhhUK",
-     "plays": 512
+     "plays": 513
     },
     {
      "name": "Whole Lotta Love - 1990 Remaster",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33172,
+   "plays": 33174,
    "covers": [
     {
      "name": "Back In Black",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12091,
+   "plays": 12092,
    "covers": [
     {
      "name": "Material Girl",
@@ -1275,7 +1275,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273c648a42b5dad72c8aafceeec",
      "url": "https://open.spotify.com/track/1zNXF2svmdlNxfS5XeNUgr",
      "album_url": "https://open.spotify.com/album/3ArSFkv4OQOosOvYTrZNIl",
-     "plays": 255
+     "plays": 256
     },
     {
      "name": "Superstition - Single Version",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18852,
+   "plays": 18853,
    "covers": [
     {
      "name": "ERROR",
@@ -1441,7 +1441,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
      "url": "https://open.spotify.com/track/3zgbw0cxkS1DQ36O5hGydt",
      "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-     "plays": 503
+     "plays": 504
     },
     {
      "name": "Shot In The Dark",
