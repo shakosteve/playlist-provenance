@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-10T13:10:10Z",
- "synced": "2026-12-10T13:10:02Z",
+ "generated": "2026-12-10T13:40:07Z",
+ "synced": "2026-12-10T13:40:02Z",
  "totals": {
   "plays": 126118,
   "hours": 8576.6,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Steve-O Talks Mortality & How He Was Paid Per Stunt On Jackass",
+   "show": "Adam Carolla Show",
+   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
+   "release_date": "2026-12-09",
+   "duration_ms": 6515905,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
+   "first_seen": "2026-12-10T13:10:03Z",
+   "progress_ms": 2828178,
+   "last_seen": "2026-12-10T13:40:02Z",
+   "url": "https://open.spotify.com/episode/4M12s8mnq4bAV3i27cNig7",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
+  },
+  {
    "name": "Is the Singularity Here?",
    "show": "The Powers That Be: Daily",
    "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-10T13:10:03Z",
    "url": "https://open.spotify.com/episode/0EObBnzeGL4pXqfmJxt37O",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
-  },
-  {
-   "name": "Steve-O Talks Mortality & How He Was Paid Per Stunt On Jackass",
-   "show": "Adam Carolla Show",
-   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
-   "release_date": "2026-12-09",
-   "duration_ms": 6515905,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
-   "first_seen": "2026-12-10T13:10:03Z",
-   "progress_ms": 938344,
-   "last_seen": "2026-12-10T13:10:03Z",
-   "url": "https://open.spotify.com/episode/4M12s8mnq4bAV3i27cNig7",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   },
   {
    "name": "Taylor Swift Pregnancy Rumors: Kennedy Draws the Line",
