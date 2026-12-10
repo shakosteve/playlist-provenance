@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-10T16:10:06Z",
- "synced": "2026-12-10T16:10:01Z",
+ "generated": "2026-12-10T17:10:08Z",
+ "synced": "2026-12-10T17:10:02Z",
  "totals": {
-  "plays": 126143,
-  "hours": 8578.3,
+  "plays": 126145,
+  "hours": 8578.5,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Crazy Train",
+   "artist": "Ozzy Osbourne",
+   "album": "Blizzard Of Ozz (40th Anniversary Expanded Edition)",
+   "year": 2020,
+   "image": "https://i.scdn.co/image/ab67616d00001e024936b5b7caeb7524e50fd8cb",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734936b5b7caeb7524e50fd8cb",
+   "url": "https://open.spotify.com/track/7ACxUo21jtTHzy7ZEV56vU",
+   "album_url": "https://open.spotify.com/album/4qUMByJ3Pk94BFnCmGaUPS",
+   "played_at": "2026-12-10T17:09:44.520Z"
+  },
+  {
+   "name": "Sabbath Bloody Sabbath",
+   "artist": "Black Sabbath",
+   "album": "The Ultimate Collection",
+   "year": 2017,
+   "image": "https://i.scdn.co/image/ab67616d00001e02012d727b175d4a91c792fb4c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273012d727b175d4a91c792fb4c",
+   "url": "https://open.spotify.com/track/10sWvaY5yelQYHEvKfce4x",
+   "album_url": "https://open.spotify.com/album/6TcPqftScGmR0aEgIb43Vv",
+   "played_at": "2026-12-10T17:04:50.805Z"
+  },
   {
    "name": "S!CK",
    "artist": "The Warning",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/7EGTm5wU1WWPWIO4GBWq2P",
    "album_url": "https://open.spotify.com/album/1nfnX7vJQcGK0SBWcOr7mv",
    "played_at": "2026-12-09T14:59:54.675Z"
-  },
-  {
-   "name": "Judith",
-   "artist": "A Perfect Circle",
-   "album": "Mer De Noms",
-   "year": 2000,
-   "image": "https://i.scdn.co/image/ab67616d00001e022d73b494efcb99356f8c7b28",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732d73b494efcb99356f8c7b28",
-   "url": "https://open.spotify.com/track/5KDNFlHAdDJ84fhK27c35X",
-   "album_url": "https://open.spotify.com/album/0GeWd0yUKXHbCXVag1mJvO",
-   "played_at": "2026-12-09T14:55:52.641Z"
-  },
-  {
-   "name": "Iron Man - 2012 - Remaster",
-   "artist": "Black Sabbath",
-   "album": "Paranoid (Remaster)",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d5fccf9ce08b6a1e7d12a222",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fccf9ce08b6a1e7d12a222",
-   "url": "https://open.spotify.com/track/3IOQZRcEkplCXg6LofKqE9",
-   "album_url": "https://open.spotify.com/album/6r7LZXAVueS5DqdrvXJJK7",
-   "played_at": "2026-12-09T14:51:44.862Z"
   }
  ],
  "top_artists": [
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15895,
+   "plays": 15896,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1391,13 +1391,13 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273012d727b175d4a91c792fb4c",
      "url": "https://open.spotify.com/track/2GnVuaoKSkB6Xa07l1BBg8",
      "album_url": "https://open.spotify.com/album/6TcPqftScGmR0aEgIb43Vv",
-     "plays": 396
+     "plays": 397
     }
    ]
   },
   {
    "decade": 2020,
-   "plays": 18849,
+   "plays": 18850,
    "covers": [
     {
      "name": "ERROR",
