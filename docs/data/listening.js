@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-09T23:10:06Z",
- "synced": "2026-12-09T23:10:02Z",
+ "generated": "2026-12-10T00:40:10Z",
+ "synced": "2026-12-10T00:40:02Z",
  "totals": {
   "plays": 126118,
   "hours": 8576.6,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Taylor Swift Pregnancy Rumors: Kennedy Draws the Line",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2026-12-09",
+   "duration_ms": 935296,
+   "image": "https://i.scdn.co/image/ab67656300005f1f55c36173f18401646047aade",
+   "first_seen": "2026-12-09T22:10:02Z",
+   "progress_ms": 935296,
+   "last_seen": "2026-12-10T00:40:04Z",
+   "url": "https://open.spotify.com/episode/0pxTlt7MpFeMmeViYW0ltM",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
+  {
    "name": "Ukraine President Volodymyr Zelensky Asses His Options",
    "show": "RealClearPolitics Podcast",
    "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
@@ -1516,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-12-09T22:40:02Z",
    "url": "https://open.spotify.com/episode/6wD2Ym7vceIzpCUzKx1SUr",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
-  },
-  {
-   "name": "Taylor Swift Pregnancy Rumors: Kennedy Draws the Line",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-12-09",
-   "duration_ms": 935296,
-   "image": "https://i.scdn.co/image/ab67656300005f1f55c36173f18401646047aade",
-   "first_seen": "2026-12-09T22:10:02Z",
-   "progress_ms": 77987,
-   "last_seen": "2026-12-09T22:10:02Z",
-   "url": "https://open.spotify.com/episode/0pxTlt7MpFeMmeViYW0ltM",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
   },
   {
    "name": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
