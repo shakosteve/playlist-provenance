@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-10T18:10:11Z",
- "synced": "2026-12-10T18:10:02Z",
+ "generated": "2026-12-10T18:40:07Z",
+ "synced": "2026-12-10T18:40:02Z",
  "totals": {
   "plays": 126150,
   "hours": 8578.9,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Fauci is a FOOT FREAK?! + Mamdani’s CRINGEWORTHY “Tax the Rich” Event",
+   "show": "Adam Carolla Show",
+   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
+   "release_date": "2026-12-10",
+   "duration_ms": 6567340,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
+   "first_seen": "2026-12-10T18:40:02Z",
+   "progress_ms": 1372712,
+   "last_seen": "2026-12-10T18:40:02Z",
+   "url": "https://open.spotify.com/episode/228fhovjGWV2AEaKcFNoDk",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
+  },
+  {
    "name": "Steve-O Talks Mortality & How He Was Paid Per Stunt On Jackass",
    "show": "Adam Carolla Show",
    "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-08T18:40:04Z",
    "url": "https://open.spotify.com/episode/06naO5ozb26gvyDsCua84h",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
-  },
-  {
-   "name": "Exclusive interview with President Zelensky: 'Putin hates you'",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-07",
-   "duration_ms": 3140127,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd7a12f855279cc34f58e49d0",
-   "first_seen": "2026-12-08T00:10:02Z",
-   "progress_ms": 3355674,
-   "last_seen": "2026-12-08T05:10:02Z",
-   "url": "https://open.spotify.com/episode/0ORbi07vIY4EAtXY13Ri0Y",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   }
  ],
  "top_shows": [
