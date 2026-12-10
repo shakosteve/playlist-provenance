@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-10T23:10:10Z",
- "synced": "2026-12-10T23:10:02Z",
+ "generated": "2026-12-10T23:40:07Z",
+ "synced": "2026-12-10T23:40:02Z",
  "totals": {
-  "plays": 126167,
-  "hours": 8580.0,
+  "plays": 126168,
+  "hours": 8580.1,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "The Chain - 2004 Remaster",
+   "artist": "Fleetwood Mac",
+   "album": "Rumours (Super Deluxe)",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e52a59a28efa4773dd2bfe1b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e52a59a28efa4773dd2bfe1b",
+   "url": "https://open.spotify.com/track/5e9TFTbltYBg2xThimr0rU",
+   "album_url": "https://open.spotify.com/album/0BwWUstDMUbgq2NYONRqlu",
+   "played_at": "2026-12-10T23:39:08.716Z"
+  },
   {
    "name": "Vogue",
    "artist": "Madonna",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4QySZtWymRGNgrwxZOODKF",
    "album_url": "https://open.spotify.com/album/2bJalk1WMed8Z2CZca2zKp",
    "played_at": "2026-12-10T14:24:53.501Z"
-  },
-  {
-   "name": "Fight Like A Girl - feat. K.Flay",
-   "artist": "Evanescence, K.Flay",
-   "album": "Fight Like A Girl (feat. K.Flay)",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e025012a1ef3e0ad33ebda9eab5",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735012a1ef3e0ad33ebda9eab5",
-   "url": "https://open.spotify.com/track/6TUYOU8S2s5l8zgdHeVsjZ",
-   "album_url": "https://open.spotify.com/album/38tIdig9WXv884CFCXuyuG",
-   "played_at": "2026-12-10T14:18:52.520Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28917,
+   "plays": 28918,
    "covers": [
     {
      "name": "More Than a Feeling",
