@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-10T22:10:08Z",
- "synced": "2026-12-10T22:10:02Z",
+ "generated": "2026-12-10T22:40:08Z",
+ "synced": "2026-12-10T22:40:02Z",
  "totals": {
-  "plays": 126164,
-  "hours": 8579.7,
+  "plays": 126166,
+  "hours": 8579.9,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Get Mine",
+   "artist": "Saving Escape",
+   "album": "Get Mine",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02730eac18e294e49eab51a34e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273730eac18e294e49eab51a34e",
+   "url": "https://open.spotify.com/track/08gbLPbnnIg00c9l4yleXD",
+   "album_url": "https://open.spotify.com/album/2DAfvJsZK92xQzXzAMtD5Q",
+   "played_at": "2026-12-10T22:39:27.592Z"
+  },
+  {
+   "name": "Legs (2008 Remaster)",
+   "artist": "ZZ Top",
+   "album": "Eliminator",
+   "year": 1983,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a2b4f98f60e3cacf3866b2e3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a2b4f98f60e3cacf3866b2e3",
+   "url": "https://open.spotify.com/track/11oBg7EA3BgPLWrIx4Rv7D",
+   "album_url": "https://open.spotify.com/album/4KW6YVbF8E3kexYcl0k4IK",
+   "played_at": "2026-12-10T22:34:18.726Z"
+  },
   {
    "name": "You Shook Me All Night Long",
    "artist": "AC/DC",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4u7RK85A85XeymVXiwtv0a",
    "album_url": "https://open.spotify.com/album/3zOPNnVojU3wnPUzRcEoLJ",
    "played_at": "2026-12-10T14:15:46.121Z"
-  },
-  {
-   "name": "Dream of the Archer",
-   "artist": "Heart",
-   "album": "Little Queen",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
-   "url": "https://open.spotify.com/track/0zSz0RvCWnYxOyh4JF2Az9",
-   "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
-   "played_at": "2026-12-09T20:29:06.109Z"
-  },
-  {
-   "name": "Mexican Moon",
-   "artist": "Concrete Blonde",
-   "album": "Mexican Moon",
-   "year": 1993,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c787b18e75b8f9cde01b548d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c787b18e75b8f9cde01b548d",
-   "url": "https://open.spotify.com/track/0wGXmuLI1BxPngWHVGmCaz",
-   "album_url": "https://open.spotify.com/album/1ID2r3PEzWEVGpvqljPtzO",
-   "played_at": "2026-12-09T20:24:35.381Z"
   }
  ],
  "top_artists": [
@@ -596,7 +596,7 @@ window.LISTENING = {
   },
   {
    "name": "Saving Escape",
-   "plays": 1699,
+   "plays": 1700,
    "url": "https://open.spotify.com/artist/2VfhnjHV7e3M499VPa1w71",
    "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13"
   }
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33175,
+   "plays": 33176,
    "covers": [
     {
      "name": "Back In Black",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18853,
+   "plays": 18854,
    "covers": [
     {
      "name": "ERROR",
