@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-10T21:40:07Z",
- "synced": "2026-12-10T21:40:02Z",
+ "generated": "2026-12-10T22:10:08Z",
+ "synced": "2026-12-10T22:10:02Z",
  "totals": {
-  "plays": 126163,
+  "plays": 126164,
   "hours": 8579.7,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "You Shook Me All Night Long",
+   "artist": "AC/DC",
+   "album": "Back In Black",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
+   "url": "https://open.spotify.com/track/2SiXAy7TuUkycRVbbWDEpo",
+   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
+   "played_at": "2026-12-10T20:50:19.287Z"
+  },
   {
    "name": "Six Feet Deep - Live from Auditorio Nacional, CDMX",
    "artist": "The Warning",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0wGXmuLI1BxPngWHVGmCaz",
    "album_url": "https://open.spotify.com/album/1ID2r3PEzWEVGpvqljPtzO",
    "played_at": "2026-12-09T20:24:35.381Z"
-  },
-  {
-   "name": "Look What The Cat Dragged In",
-   "artist": "Poison",
-   "album": "Look What The Cat Dragged In - 20th Anniversary Edition",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d007e25f2264718c5a9dde34",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d007e25f2264718c5a9dde34",
-   "url": "https://open.spotify.com/track/5DmRCfszmaz7osOPCmAHVI",
-   "album_url": "https://open.spotify.com/album/2SkbSj0eZ2H5uqKYEnMmIe",
-   "played_at": "2026-12-09T20:19:31.945Z"
   }
  ],
  "top_artists": [
@@ -548,7 +548,7 @@ window.LISTENING = {
   },
   {
    "name": "AC/DC",
-   "plays": 4020,
+   "plays": 4021,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -633,7 +633,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
    "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
    "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "plays": 1593
+   "plays": 1594
   },
   {
    "name": "Material Girl",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33174,
+   "plays": 33175,
    "covers": [
     {
      "name": "Back In Black",
@@ -1032,7 +1032,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
      "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
      "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-     "plays": 1593
+     "plays": 1594
     },
     {
      "name": "Rocket - Remastered 2017",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Fauci is a FOOT FREAK?! + Mamdani’s CRINGEWORTHY “Tax the Rich” Event",
+   "show": "Adam Carolla Show",
+   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
+   "release_date": "2026-12-10",
+   "duration_ms": 6567340,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
+   "first_seen": "2026-12-10T18:40:02Z",
+   "progress_ms": 2938747,
+   "last_seen": "2026-12-10T22:10:02Z",
+   "url": "https://open.spotify.com/episode/228fhovjGWV2AEaKcFNoDk",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
+  },
+  {
    "name": "Steve-O Talks Mortality & How He Was Paid Per Stunt On Jackass",
    "show": "Adam Carolla Show",
    "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
@@ -1502,19 +1515,6 @@ window.LISTENING = {
    "progress_ms": 6683534,
    "last_seen": "2026-12-10T20:40:02Z",
    "url": "https://open.spotify.com/episode/4M12s8mnq4bAV3i27cNig7",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
-  },
-  {
-   "name": "Fauci is a FOOT FREAK?! + Mamdani’s CRINGEWORTHY “Tax the Rich” Event",
-   "show": "Adam Carolla Show",
-   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
-   "release_date": "2026-12-10",
-   "duration_ms": 6567340,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
-   "first_seen": "2026-12-10T18:40:02Z",
-   "progress_ms": 2253694,
-   "last_seen": "2026-12-10T20:40:02Z",
-   "url": "https://open.spotify.com/episode/228fhovjGWV2AEaKcFNoDk",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   },
   {
