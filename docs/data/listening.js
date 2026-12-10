@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-10T15:40:09Z",
- "synced": "2026-12-10T15:40:01Z",
+ "generated": "2026-12-10T16:10:06Z",
+ "synced": "2026-12-10T16:10:01Z",
  "totals": {
-  "plays": 126138,
-  "hours": 8578.0,
+  "plays": 126143,
+  "hours": 8578.3,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "S!CK",
+   "artist": "The Warning",
+   "album": "S!CK",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a503dfcd0fa6d1f6988dce27",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a503dfcd0fa6d1f6988dce27",
+   "url": "https://open.spotify.com/track/5ofXHXnmlZ4zqFWCo6oGOB",
+   "album_url": "https://open.spotify.com/album/2NFOsuWL7fH1UpFGTWeHcs",
+   "played_at": "2026-12-10T15:57:15.003Z"
+  },
+  {
+   "name": "Little Wing",
+   "artist": "Jimi Hendrix",
+   "album": "Axis: Bold As Love",
+   "year": 1967,
+   "image": "https://i.scdn.co/image/ab67616d00001e0219dcd95d28b63d10164327f2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27319dcd95d28b63d10164327f2",
+   "url": "https://open.spotify.com/track/1Eolhana7nKHYpcYpdVcT5",
+   "album_url": "https://open.spotify.com/album/3uFZf8rykoHo7XMIQVYW6r",
+   "played_at": "2026-12-10T15:54:01.609Z"
+  },
+  {
+   "name": "Oh Well feat. Chris Stapleton",
+   "artist": "Slash, Chris Stapleton",
+   "album": "Oh Well feat. Chris Stapleton",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a288a30f4133154538ea5d3d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a288a30f4133154538ea5d3d",
+   "url": "https://open.spotify.com/track/6xvriZfsi9MZ8TAE2wqY2z",
+   "album_url": "https://open.spotify.com/album/0Rl9omLw3rdkK7OiSnHGAG",
+   "played_at": "2026-12-10T15:51:35.390Z"
+  },
+  {
+   "name": "Kiss Me Deadly",
+   "artist": "Lita Ford",
+   "album": "Lita",
+   "year": 1988,
+   "image": "https://i.scdn.co/image/ab67616d00001e022dbf0cc843a4a0fe8c8f5482",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732dbf0cc843a4a0fe8c8f5482",
+   "url": "https://open.spotify.com/track/0kFM6t9htbB53Dg8frGDGh",
+   "album_url": "https://open.spotify.com/album/5nfd1bXqze24U3EZXP1Qlk",
+   "played_at": "2026-12-10T15:47:01.408Z"
+  },
+  {
+   "name": "Are You Gonna Go My Way",
+   "artist": "Lenny Kravitz",
+   "album": "Are You Gonna Go My Way",
+   "year": 1993,
+   "image": "https://i.scdn.co/image/ab67616d00001e02542d87e4d1512bf7facb3860",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273542d87e4d1512bf7facb3860",
+   "url": "https://open.spotify.com/track/45Ia1U4KtIjAPPU7Wv1Sea",
+   "album_url": "https://open.spotify.com/album/35LzZH7Fgog8lf1hfcdoMQ",
+   "played_at": "2026-12-10T15:42:59.204Z"
+  },
   {
    "name": "Barbara Ann - Single Version / Remastered 2001",
    "artist": "The Beach Boys",
@@ -482,67 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3IOQZRcEkplCXg6LofKqE9",
    "album_url": "https://open.spotify.com/album/6r7LZXAVueS5DqdrvXJJK7",
    "played_at": "2026-12-09T14:51:44.862Z"
-  },
-  {
-   "name": "Year of the Cat",
-   "artist": "Al Stewart",
-   "album": "Year of the Cat",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e0225eb343e664ce94ca551b076",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27325eb343e664ce94ca551b076",
-   "url": "https://open.spotify.com/track/7MTX3vevnm41xuEoPxWT3j",
-   "album_url": "https://open.spotify.com/album/2JxEUrs4GzHQdkV6qQayz5",
-   "played_at": "2026-12-09T14:45:49.011Z"
-  },
-  {
-   "name": "Shot In The Dark",
-   "artist": "AC/DC",
-   "album": "POWER UP",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e026ee202215547101d947d4b9f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736ee202215547101d947d4b9f",
-   "url": "https://open.spotify.com/track/0sfdiwck2xr4PteGOdyOfz",
-   "album_url": "https://open.spotify.com/album/3bTNxJYk2bwdWBMtrjBxb0",
-   "played_at": "2026-12-09T14:39:08.516Z"
-  },
-  {
-   "name": "Back In The High Life Again",
-   "artist": "Steve Winwood",
-   "album": "Back In The High Life",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e028362a7a26eaf279f336f1494",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738362a7a26eaf279f336f1494",
-   "url": "https://open.spotify.com/track/1Bj6YgjjPbEb4jhQ50T8tJ",
-   "album_url": "https://open.spotify.com/album/1VV4tdUYIjRlhKxu1gMw4d",
-   "played_at": "2026-12-09T14:36:02.914Z"
-  },
-  {
-   "name": "Against The Wind",
-   "artist": "Bob Seger",
-   "album": "Against The Wind",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e0299b37676fbae815424b4b1a4",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27399b37676fbae815424b4b1a4",
-   "url": "https://open.spotify.com/track/1SWmFiFSIBoDbQJjNKC7SR",
-   "album_url": "https://open.spotify.com/album/2Go2GZ8qMznHdAoLO1cG4W",
-   "played_at": "2026-12-09T14:30:26.585Z"
-  },
-  {
-   "name": "Believe It or Not (Theme from \"Greatest American Hero\")",
-   "artist": "Joey Scarbury",
-   "album": "America's Greatest Hero",
-   "year": 1981,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b165a48e700759fd7a05b971",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b165a48e700759fd7a05b971",
-   "url": "https://open.spotify.com/track/375ntCG12wzCyfzclwYFwG",
-   "album_url": "https://open.spotify.com/album/5jB7KIzjiExzi01MF8NXCQ",
-   "played_at": "2026-12-09T03:28:39.969Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10782,
+   "plays": 10783,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7119,
+   "plays": 7120,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33166,
+   "plays": 33167,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9826,
+   "plays": 9827,
    "covers": [
     {
      "name": "Amazing",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18847,
+   "plays": 18849,
    "covers": [
     {
      "name": "ERROR",
