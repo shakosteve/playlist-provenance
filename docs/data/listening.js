@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-10T14:40:07Z",
- "synced": "2026-12-10T14:40:01Z",
+ "generated": "2026-12-10T15:10:09Z",
+ "synced": "2026-12-10T15:10:02Z",
  "totals": {
-  "plays": 126123,
-  "hours": 8577.0,
+  "plays": 126130,
+  "hours": 8577.5,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Is This Love - 2018 Remaster",
+   "artist": "Whitesnake",
+   "album": "Whitesnake (2018 Remaster)",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e0249113b5921d7a53f49b64bfd",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27349113b5921d7a53f49b64bfd",
+   "url": "https://open.spotify.com/track/6QyWVCLASvvtpKD0KJZs5e",
+   "album_url": "https://open.spotify.com/album/7swyGza0lOXnnkfSupULM5",
+   "played_at": "2026-12-10T15:09:28.406Z"
+  },
+  {
+   "name": "Wildfire",
+   "artist": "The Warning",
+   "album": "XXI Century Blood",
+   "year": 2017,
+   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
+   "url": "https://open.spotify.com/track/5z8BrKpxvNqcsSQKzwYODJ",
+   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
+   "played_at": "2026-12-10T15:04:43.508Z"
+  },
+  {
+   "name": "Highway Tune",
+   "artist": "Greta Van Fleet",
+   "album": "From The Fires",
+   "year": 2017,
+   "image": "https://i.scdn.co/image/ab67616d00001e0257b7f789d328c205b4d15893",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27357b7f789d328c205b4d15893",
+   "url": "https://open.spotify.com/track/7aOor99o8NNLZYElOXlBG1",
+   "album_url": "https://open.spotify.com/album/6uSnHSIBGKUiW1uKQLYZ7w",
+   "played_at": "2026-12-10T15:01:10.708Z"
+  },
+  {
+   "name": "War Pigs / Luke's Wall - 2012 - Remaster",
+   "artist": "Black Sabbath",
+   "album": "Paranoid (Remaster)",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d5fccf9ce08b6a1e7d12a222",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fccf9ce08b6a1e7d12a222",
+   "url": "https://open.spotify.com/track/2rd9ETlulTbz6BYZcdvIE1",
+   "album_url": "https://open.spotify.com/album/6r7LZXAVueS5DqdrvXJJK7",
+   "played_at": "2026-12-10T14:58:09.611Z"
+  },
+  {
+   "name": "Me and Bobby McGee",
+   "artist": "Janis Joplin",
+   "album": "Pearl (Legacy Edition)",
+   "year": 1971,
+   "image": "https://i.scdn.co/image/ab67616d00001e026f8c26346723dd0531696bed",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736f8c26346723dd0531696bed",
+   "url": "https://open.spotify.com/track/1IqFh00G2kvvMm8pRMpehA",
+   "album_url": "https://open.spotify.com/album/3j7nicLAWXM0Fb08q9XGyf",
+   "played_at": "2026-12-10T14:50:14.706Z"
+  },
+  {
+   "name": "Everything’s Falling",
+   "artist": "The Warning",
+   "album": "Everything’s Falling",
+   "year": 2026,
+   "image": "https://i.scdn.co/image/ab67616d00001e023d3a5263cbb23d7b8866a08c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733d3a5263cbb23d7b8866a08c",
+   "url": "https://open.spotify.com/track/4GVXHZ4QJe1lOvtfLsIORd",
+   "album_url": "https://open.spotify.com/album/0YJACBRXuL7jthY9RBtlS5",
+   "played_at": "2026-12-10T14:45:42.908Z"
+  },
+  {
+   "name": "You Should Be Dancing",
+   "artist": "Bee Gees",
+   "album": "Children Of The World",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e0245b4e9481e0846c16553a048",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27345b4e9481e0846c16553a048",
+   "url": "https://open.spotify.com/track/2xiOdusRnZezQok1RgLNeS",
+   "album_url": "https://open.spotify.com/album/4V8z8vZUCyYUBlUI9CfSbY",
+   "played_at": "2026-12-10T14:41:52.808Z"
+  },
   {
    "name": "How Many More Times - 1993 Remaster",
    "artist": "Led Zeppelin",
@@ -460,89 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3cq6mwsjgygbwRIi9wVPGv",
    "album_url": "https://open.spotify.com/album/2ZJcwgKQMSLyQAfBJsWfbD",
    "played_at": "2026-12-09T02:54:03.380Z"
-  },
-  {
-   "name": "Poison",
-   "artist": "Alice Cooper",
-   "album": "Trash",
-   "year": 1989,
-   "image": "https://i.scdn.co/image/ab67616d00001e0234b292a289c635532da02671",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27334b292a289c635532da02671",
-   "url": "https://open.spotify.com/track/5XcZRgJv3zMhTqCyESjQrF",
-   "album_url": "https://open.spotify.com/album/033cvSPAuSU5ArRfIgQSDU",
-   "played_at": "2026-12-09T02:50:27.576Z"
-  },
-  {
-   "name": "Wild World",
-   "artist": "Yusuf / Cat Stevens",
-   "album": "Tea For The Tillerman (Remastered 2020)",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e7248738c2f7ce3b5584b15d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e7248738c2f7ce3b5584b15d",
-   "url": "https://open.spotify.com/track/7mjSHL2Eb0kAwiKbvNNyD9",
-   "album_url": "https://open.spotify.com/album/44VxbAytHpVi3Rq8hRhild",
-   "played_at": "2026-12-09T02:45:57.294Z"
-  },
-  {
-   "name": "Going to California",
-   "artist": "Amy Lee",
-   "album": "Recover, Vol. 1",
-   "year": 2016,
-   "image": "https://i.scdn.co/image/ab67616d00001e0247a3ab6a2fc38395411a8dab",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27347a3ab6a2fc38395411a8dab",
-   "url": "https://open.spotify.com/track/7eXlWnLU8UUmocqeQQIPho",
-   "album_url": "https://open.spotify.com/album/2SHC88IMd9ZALI986uJhJH",
-   "played_at": "2026-12-09T02:42:36.279Z"
-  },
-  {
-   "name": "Talk Dirty To Me",
-   "artist": "Poison",
-   "album": "Look What The Cat Dragged In - 20th Anniversary Edition",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d007e25f2264718c5a9dde34",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d007e25f2264718c5a9dde34",
-   "url": "https://open.spotify.com/track/08QP0rwnQSbbpGRIuXfrAY",
-   "album_url": "https://open.spotify.com/album/2SkbSj0eZ2H5uqKYEnMmIe",
-   "played_at": "2026-12-09T02:39:12.492Z"
-  },
-  {
-   "name": "When Your Heroes Fall",
-   "artist": "Eskobar",
-   "album": "Chapter 2",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e024fb039f2c287bb1e78b35755",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734fb039f2c287bb1e78b35755",
-   "url": "https://open.spotify.com/track/19e4LmDxmVdlDFO9baGXFA",
-   "album_url": "https://open.spotify.com/album/5GutrnBQeZVSjxD8gZp1NC",
-   "played_at": "2026-12-09T02:35:28.281Z"
-  },
-  {
-   "name": "Oubliette",
-   "artist": "Freeze the Fall",
-   "album": "Oubliette",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fa8d757a857de3f51bbcfd6a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fa8d757a857de3f51bbcfd6a",
-   "url": "https://open.spotify.com/track/21yMSodGqrS6nZyexAy3t1",
-   "album_url": "https://open.spotify.com/album/6TCEBF0TNbc5PmkZn1C5DW",
-   "played_at": "2026-12-09T02:30:45.227Z"
-  },
-  {
-   "name": "Show Me the Light",
-   "artist": "The Warning",
-   "album": "XXI Century Blood",
-   "year": 2017,
-   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
-   "url": "https://open.spotify.com/track/0LdkRYiS3semGItm03H3gm",
-   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "played_at": "2026-12-09T02:26:35.588Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10780,
+   "plays": 10782,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -611,7 +611,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
    "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
    "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "plays": 3510
+   "plays": 3511
   },
   {
    "name": "Dust to Dust",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28909,
+   "plays": 28912,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -960,7 +960,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fccf9ce08b6a1e7d12a222",
      "url": "https://open.spotify.com/track/3IOQZRcEkplCXg6LofKqE9",
      "album_url": "https://open.spotify.com/album/6r7LZXAVueS5DqdrvXJJK7",
-     "plays": 722
+     "plays": 723
     },
     {
      "name": "Crazy On You",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33163,
+   "plays": 33164,
    "covers": [
     {
      "name": "Back In Black",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15893,
+   "plays": 15895,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1314,7 +1314,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
      "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
      "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-     "plays": 3510
+     "plays": 3511
     },
     {
      "name": "Dust to Dust",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18844,
+   "plays": 18845,
    "covers": [
     {
      "name": "ERROR",
