@@ -1,15 +1,103 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-10T15:10:09Z",
- "synced": "2026-12-10T15:10:02Z",
+ "generated": "2026-12-10T15:40:09Z",
+ "synced": "2026-12-10T15:40:01Z",
  "totals": {
-  "plays": 126130,
-  "hours": 8577.5,
+  "plays": 126138,
+  "hours": 8578.0,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Barbara Ann - Single Version / Remastered 2001",
+   "artist": "The Beach Boys",
+   "album": "The Very Best Of The Beach Boys: Sounds Of Summer",
+   "year": 2003,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c5634c0532097e175199f07e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c5634c0532097e175199f07e",
+   "url": "https://open.spotify.com/track/2pw36KAhXcFPmYaPHmuMNd",
+   "album_url": "https://open.spotify.com/album/47VjIh8rgyMJJHNR98w0Kw",
+   "played_at": "2026-12-10T15:39:26.606Z"
+  },
+  {
+   "name": "Lola (2020 Stereo Remaster)",
+   "artist": "The Kinks",
+   "album": "Lola Versus Powerman and the Moneygoround, Pt. 1",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e02da0e0c87f57499b479e7da59",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273da0e0c87f57499b479e7da59",
+   "url": "https://open.spotify.com/track/4Tjs8b6jL1s18sjURJtswp",
+   "album_url": "https://open.spotify.com/album/6cv47fKkAyi9Lm5wwud4It",
+   "played_at": "2026-12-10T15:37:18.102Z"
+  },
+  {
+   "name": "Tin Man",
+   "artist": "America",
+   "album": "Holiday",
+   "year": 1974,
+   "image": "https://i.scdn.co/image/ab67616d00001e026f1376d1c0ec3fcd2e366cba",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736f1376d1c0ec3fcd2e366cba",
+   "url": "https://open.spotify.com/track/4uTTd2SlalZoG0zVgI63kH",
+   "album_url": "https://open.spotify.com/album/4jOItHaJyNyXJxz8toGytx",
+   "played_at": "2026-12-10T15:33:15.506Z"
+  },
+  {
+   "name": "Can I Get It",
+   "artist": "Adele",
+   "album": "30",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c6b577e4c4a6d326354a89f7",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c6b577e4c4a6d326354a89f7",
+   "url": "https://open.spotify.com/track/6w8ZPYdnGajyfPddTWdthN",
+   "album_url": "https://open.spotify.com/album/21jF5jlMtzo94wbxmJ18aa",
+   "played_at": "2026-12-10T15:29:45.277Z"
+  },
+  {
+   "name": "Love Walks In",
+   "artist": "Van Halen",
+   "album": "5150",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e0281e66f0aa00989cbe6030d57",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27381e66f0aa00989cbe6030d57",
+   "url": "https://open.spotify.com/track/6FRQGRdhueJGTKiYnirDNy",
+   "album_url": "https://open.spotify.com/album/5Ew5vOg3PYyT9QUPCrdIZq",
+   "played_at": "2026-12-10T15:26:14.382Z"
+  },
+  {
+   "name": "Sweet Dreams (Are Made of This) - 2005 Remaster",
+   "artist": "Eurythmics, Annie Lennox, Dave Stewart",
+   "album": "Sweet Dreams (Are Made Of This)",
+   "year": 1983,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b3994c94dfb241923664bb4d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b3994c94dfb241923664bb4d",
+   "url": "https://open.spotify.com/track/1TfqLAPs4K3s2rJMoCokcS",
+   "album_url": "https://open.spotify.com/album/5jNDWA19BJbE24x1UUJGRY",
+   "played_at": "2026-12-10T15:21:02.898Z"
+  },
+  {
+   "name": "Time After Time",
+   "artist": "Ozzy Osbourne",
+   "album": "No More Tears (Expanded Edition)",
+   "year": 1991,
+   "image": "https://i.scdn.co/image/ab67616d00001e02509342e69eb341df70e5c2e3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273509342e69eb341df70e5c2e3",
+   "url": "https://open.spotify.com/track/1U7WBCkBxc7bGeP6v5juEq",
+   "album_url": "https://open.spotify.com/album/6eh82ojicL8RSJF7GkYTh7",
+   "played_at": "2026-12-10T15:17:25.478Z"
+  },
+  {
+   "name": "Leroy",
+   "artist": "Matilda Marigolds",
+   "album": "Union",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d579a612650cec9eb67574e9",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d579a612650cec9eb67574e9",
+   "url": "https://open.spotify.com/track/4c0bxhOxnQht1td6vGDJiY",
+   "album_url": "https://open.spotify.com/album/7ofKUTF17SEsGsAuaMhbj7",
+   "played_at": "2026-12-10T15:13:04.633Z"
+  },
   {
    "name": "Is This Love - 2018 Remaster",
    "artist": "Whitesnake",
@@ -449,94 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/375ntCG12wzCyfzclwYFwG",
    "album_url": "https://open.spotify.com/album/5jB7KIzjiExzi01MF8NXCQ",
    "played_at": "2026-12-09T03:28:39.969Z"
-  },
-  {
-   "name": "Panama - 2015 Remaster",
-   "artist": "Van Halen",
-   "album": "1984 (Remastered)",
-   "year": 1984,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b414c63fb435b622238c15ed",
-   "url": "https://open.spotify.com/track/05RgAMGypEvqhNs5hPCbMS",
-   "album_url": "https://open.spotify.com/album/3REUXdj5OPKhuDTrTtCBU0",
-   "played_at": "2026-12-09T03:25:24.019Z"
-  },
-  {
-   "name": "Survive",
-   "artist": "The Warning",
-   "album": "XXI Century Blood",
-   "year": 2017,
-   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
-   "url": "https://open.spotify.com/track/1eJbsnmix2Y3k3ymp6R5Rs",
-   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "played_at": "2026-12-09T03:21:53.490Z"
-  },
-  {
-   "name": "Yankee Rose",
-   "artist": "David Lee Roth",
-   "album": "Eat 'Em and Smile",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e022b43e9665046dbe3b1a5e34a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732b43e9665046dbe3b1a5e34a",
-   "url": "https://open.spotify.com/track/5Fh5nmTu6TEk0ze8QAU7og",
-   "album_url": "https://open.spotify.com/album/0Ali88C44gQdI065upsgKU",
-   "played_at": "2026-12-09T03:16:44.453Z"
-  },
-  {
-   "name": "Hotel California - 2013 Remaster",
-   "artist": "Eagles",
-   "album": "Hotel California (2013 Remaster)",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e024637341b9f507521afa9a778",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734637341b9f507521afa9a778",
-   "url": "https://open.spotify.com/track/40riOy7x9W7GXjyGp4pjAv",
-   "album_url": "https://open.spotify.com/album/2widuo17g5CEC66IbzveRu",
-   "played_at": "2026-12-09T03:12:49.296Z"
-  },
-  {
-   "name": "Stayin Alive",
-   "artist": "Bee Gees",
-   "album": "How Can You Mend A Broken Heart",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e02bdcea025a483b9642f17a9f8",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273bdcea025a483b9642f17a9f8",
-   "url": "https://open.spotify.com/track/5ubvP9oKmxLUVq506fgLhk",
-   "album_url": "https://open.spotify.com/album/4vAhQeeWkSjVn0p5GAaLBx",
-   "played_at": "2026-12-09T03:06:17.394Z"
-  },
-  {
-   "name": "Séance",
-   "artist": "Speed of Light",
-   "album": "Séance",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e43f6681a9e6e990b63be5cb",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e43f6681a9e6e990b63be5cb",
-   "url": "https://open.spotify.com/track/6xQ8uphGxXzJDUziFapHZZ",
-   "album_url": "https://open.spotify.com/album/0JwzG7MVtzubfIOf0L445q",
-   "played_at": "2026-12-09T03:01:31.563Z"
-  },
-  {
-   "name": "All That She Wants",
-   "artist": "Ace of Base",
-   "album": "The Sign",
-   "year": 1993,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fda5556cb6981c3113df6175",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fda5556cb6981c3113df6175",
-   "url": "https://open.spotify.com/track/6kWJvPfC4DgUpRsXKNa9z9",
-   "album_url": "https://open.spotify.com/album/5UwIyIyFzkM7wKeGtRJPgB",
-   "played_at": "2026-12-09T02:57:35.093Z"
-  },
-  {
-   "name": "Mr. Bojangles - Remastered 2001",
-   "artist": "Nitty Gritty Dirt Band",
-   "album": "Certified Hits (Remastered)",
-   "year": 2001,
-   "image": "https://i.scdn.co/image/ab67616d00001e026b83cabfed67cdd0016b0191",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736b83cabfed67cdd0016b0191",
-   "url": "https://open.spotify.com/track/3cq6mwsjgygbwRIi9wVPGv",
-   "album_url": "https://open.spotify.com/album/2ZJcwgKQMSLyQAfBJsWfbD",
-   "played_at": "2026-12-09T02:54:03.380Z"
   }
  ],
  "top_artists": [
@@ -572,7 +572,7 @@ window.LISTENING = {
   },
   {
    "name": "Van Halen",
-   "plays": 2062,
+   "plays": 2063,
    "url": "https://open.spotify.com/artist/2cnMpRsOVqtPMfq7YiFE6K",
    "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed"
   },
@@ -688,7 +688,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273d579a612650cec9eb67574e9",
    "url": "https://open.spotify.com/track/6DWK2Ob0jEsqalt4mbiaLj",
    "album_url": "https://open.spotify.com/album/7ofKUTF17SEsGsAuaMhbj7",
-   "plays": 1071
+   "plays": 1072
   },
   {
    "name": "Rhyme or Reason",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28912,
+   "plays": 28914,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33164,
+   "plays": 33166,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9825,
+   "plays": 9826,
    "covers": [
     {
      "name": "Amazing",
@@ -1137,7 +1137,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273509342e69eb341df70e5c2e3",
      "url": "https://open.spotify.com/track/0S3gpZzlT9Hb7CCSV2owX7",
      "album_url": "https://open.spotify.com/album/6eh82ojicL8RSJF7GkYTh7",
-     "plays": 539
+     "plays": 540
     },
     {
      "name": "Janie's Got A Gun",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12090,
+   "plays": 12091,
    "covers": [
     {
      "name": "Material Girl",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18845,
+   "plays": 18847,
    "covers": [
     {
      "name": "ERROR",
@@ -1419,7 +1419,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273d579a612650cec9eb67574e9",
      "url": "https://open.spotify.com/track/6DWK2Ob0jEsqalt4mbiaLj",
      "album_url": "https://open.spotify.com/album/7ofKUTF17SEsGsAuaMhbj7",
-     "plays": 1071
+     "plays": 1072
     },
     {
      "name": "Broken Bells",
@@ -1499,8 +1499,8 @@ window.LISTENING = {
    "duration_ms": 6515905,
    "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
    "first_seen": "2026-12-10T13:10:03Z",
-   "progress_ms": 4628237,
-   "last_seen": "2026-12-10T14:10:03Z",
+   "progress_ms": 4728414,
+   "last_seen": "2026-12-10T15:40:03Z",
    "url": "https://open.spotify.com/episode/4M12s8mnq4bAV3i27cNig7",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   },
