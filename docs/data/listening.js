@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-10T20:10:08Z",
- "synced": "2026-12-10T20:10:02Z",
+ "generated": "2026-12-10T20:40:09Z",
+ "synced": "2026-12-10T20:40:01Z",
  "totals": {
   "plays": 126163,
   "hours": 8579.7,
@@ -1492,19 +1492,6 @@ window.LISTENING = {
  ],
  "episodes": [
   {
-   "name": "Fauci is a FOOT FREAK?! + Mamdani’s CRINGEWORTHY “Tax the Rich” Event",
-   "show": "Adam Carolla Show",
-   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
-   "release_date": "2026-12-10",
-   "duration_ms": 6567340,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
-   "first_seen": "2026-12-10T18:40:02Z",
-   "progress_ms": 1372712,
-   "last_seen": "2026-12-10T18:40:02Z",
-   "url": "https://open.spotify.com/episode/228fhovjGWV2AEaKcFNoDk",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
-  },
-  {
    "name": "Steve-O Talks Mortality & How He Was Paid Per Stunt On Jackass",
    "show": "Adam Carolla Show",
    "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
@@ -1512,9 +1499,22 @@ window.LISTENING = {
    "duration_ms": 6515905,
    "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
    "first_seen": "2026-12-10T13:10:03Z",
-   "progress_ms": 6313880,
-   "last_seen": "2026-12-10T18:10:03Z",
+   "progress_ms": 6683534,
+   "last_seen": "2026-12-10T20:40:02Z",
    "url": "https://open.spotify.com/episode/4M12s8mnq4bAV3i27cNig7",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
+  },
+  {
+   "name": "Fauci is a FOOT FREAK?! + Mamdani’s CRINGEWORTHY “Tax the Rich” Event",
+   "show": "Adam Carolla Show",
+   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
+   "release_date": "2026-12-10",
+   "duration_ms": 6567340,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
+   "first_seen": "2026-12-10T18:40:02Z",
+   "progress_ms": 2253694,
+   "last_seen": "2026-12-10T20:40:02Z",
+   "url": "https://open.spotify.com/episode/228fhovjGWV2AEaKcFNoDk",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   },
   {
