@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-10T11:40:06Z",
- "synced": "2026-12-10T11:40:02Z",
+ "generated": "2026-12-10T12:40:08Z",
+ "synced": "2026-12-10T12:40:02Z",
  "totals": {
   "plays": 126118,
   "hours": 8576.6,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Is the Singularity Here?",
+   "show": "The Powers That Be: Daily",
+   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
+   "release_date": "2026-12-10",
+   "duration_ms": 1404630,
+   "image": "https://i.scdn.co/image/ab67656300005f1f7cfdecbf3fd39c3c4e693d39",
+   "first_seen": "2026-12-10T12:40:02Z",
+   "progress_ms": 1404630,
+   "last_seen": "2026-12-10T12:40:02Z",
+   "url": "https://open.spotify.com/episode/0EObBnzeGL4pXqfmJxt37O",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
+  },
+  {
    "name": "Taylor Swift Pregnancy Rumors: Kennedy Draws the Line",
    "show": "Kennedy Saves the World",
    "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-08T01:40:03Z",
    "url": "https://open.spotify.com/episode/1fAea0WTpEbnvK0CoBJZUR",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "Eisenkot tries to bolster coalition ahead of key vote",
-   "show": "Newshour",
-   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
-   "release_date": "2026-12-07",
-   "duration_ms": 2904503,
-   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
-   "first_seen": "2026-12-08T01:10:03Z",
-   "progress_ms": 2904503,
-   "last_seen": "2026-12-08T01:10:03Z",
-   "url": "https://open.spotify.com/episode/5dta6xBiYX2o0Yj3XUXasO",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
   }
  ],
  "top_shows": [
