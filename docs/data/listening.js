@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-10T17:10:08Z",
- "synced": "2026-12-10T17:10:02Z",
+ "generated": "2026-12-10T17:40:09Z",
+ "synced": "2026-12-10T17:40:02Z",
  "totals": {
-  "plays": 126145,
-  "hours": 8578.5,
+  "plays": 126150,
+  "hours": 8578.9,
   "artists": 706,
   "albums": 1541,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Here I Go Again - Cover",
+   "artist": "Violet Orlandi, Sershen&Zaritskaya",
+   "album": "Ruining Classics (Vol. 3)",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e023b4362147e2b0595d512033e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733b4362147e2b0595d512033e",
+   "url": "https://open.spotify.com/track/6Flq0WsZo430Q9yr5606L7",
+   "album_url": "https://open.spotify.com/album/1HQjquKVJ3gWSwyVaPSyBB",
+   "played_at": "2026-12-10T17:30:26.686Z"
+  },
+  {
+   "name": "Givin the Dog a Bone",
+   "artist": "AC/DC",
+   "album": "Back In Black",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
+   "url": "https://open.spotify.com/track/6rAy2MsMUabbqu2VygrblP",
+   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
+   "played_at": "2026-12-10T17:25:48.585Z"
+  },
+  {
+   "name": "Mainstreet",
+   "artist": "Bob Seger",
+   "album": "Night Moves",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e02676a8230a422123e8012557e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273676a8230a422123e8012557e",
+   "url": "https://open.spotify.com/track/0XVR94voJPToKX1XoOw0ot",
+   "album_url": "https://open.spotify.com/album/5QkOpsZupEPLq186YOrBNe",
+   "played_at": "2026-12-10T17:22:15.608Z"
+  },
+  {
+   "name": "More Than a Feeling",
+   "artist": "Boston",
+   "album": "Boston",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e028c1fadcc997a65384f34d694",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
+   "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
+   "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
+   "played_at": "2026-12-10T17:18:32.014Z"
+  },
+  {
+   "name": "Uncle Tom's Cabin",
+   "artist": "Warrant",
+   "album": "Cherry Pie",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ca00891c544ffcab44bf7a34",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ca00891c544ffcab44bf7a34",
+   "url": "https://open.spotify.com/track/3WW3g2scq0m7ZY5JCxrdWw",
+   "album_url": "https://open.spotify.com/album/4LgsHyufRmmcB1HIqTES19",
+   "played_at": "2026-12-10T17:13:46.372Z"
+  },
   {
    "name": "Crazy Train",
    "artist": "Ozzy Osbourne",
@@ -482,61 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/7z38bideBRvGAgjXe2SECm",
    "album_url": "https://open.spotify.com/album/7zduRJgS6v79QmNUhKGozu",
    "played_at": "2026-12-09T15:19:00.006Z"
-  },
-  {
-   "name": "I Don't Care (Yo No Sé)",
-   "artist": "Los Dug Dug's",
-   "album": "Smog",
-   "year": 2015,
-   "image": "https://i.scdn.co/image/ab67616d00001e0293db80d5075e7e4ea1e51dd5",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27393db80d5075e7e4ea1e51dd5",
-   "url": "https://open.spotify.com/track/0JWTYPafwH0RvnHiS7IwH5",
-   "album_url": "https://open.spotify.com/album/1QQZWTHIDvquxXLSqCaq9L",
-   "played_at": "2026-12-09T15:14:34.219Z"
-  },
-  {
-   "name": "Dynamite",
-   "artist": "Brenda Lee",
-   "album": "The Definitive Collection",
-   "year": 2006,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a651b174fe0434e77cb41357",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a651b174fe0434e77cb41357",
-   "url": "https://open.spotify.com/track/12k4dpdvNrecNlItPsEkws",
-   "album_url": "https://open.spotify.com/album/6MnONrtVA0THe98hL9FKQp",
-   "played_at": "2026-12-09T15:10:45.007Z"
-  },
-  {
-   "name": "KISS Tried To Kill Me",
-   "artist": "Black Spiders",
-   "album": "Sons Of The North",
-   "year": 2011,
-   "image": "https://i.scdn.co/image/ab67616d00001e026724fae9bc203a9d4defd736",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736724fae9bc203a9d4defd736",
-   "url": "https://open.spotify.com/track/6rav9LnbGplsfHHw0I6kv0",
-   "album_url": "https://open.spotify.com/album/7KDzhHeTeAjmBFO3ixlMGm",
-   "played_at": "2026-12-09T15:08:41.619Z"
-  },
-  {
-   "name": "Bring It on Home - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Led Zeppelin II (Remaster)",
-   "year": 1969,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f396ea414b735ef23e2ed1a9",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f396ea414b735ef23e2ed1a9",
-   "url": "https://open.spotify.com/track/1rxD34LAtkafrMUHqHIV76",
-   "album_url": "https://open.spotify.com/album/58MQ0PLijVHePUonQlK76Y",
-   "played_at": "2026-12-09T15:04:14.911Z"
-  },
-  {
-   "name": "Smoking Gun",
-   "artist": "Jackie Evancho",
-   "album": "Smoking Gun",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e029b00a3a62d6125cbdce08575",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2739b00a3a62d6125cbdce08575",
-   "url": "https://open.spotify.com/track/7EGTm5wU1WWPWIO4GBWq2P",
-   "album_url": "https://open.spotify.com/album/1nfnX7vJQcGK0SBWcOr7mv",
-   "played_at": "2026-12-09T14:59:54.675Z"
   }
  ],
  "top_artists": [
@@ -548,7 +548,7 @@ window.LISTENING = {
   },
   {
    "name": "AC/DC",
-   "plays": 4019,
+   "plays": 4020,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -633,7 +633,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
    "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
    "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "plays": 1592
+   "plays": 1593
   },
   {
    "name": "Material Girl",
@@ -677,7 +677,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
    "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
    "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-   "plays": 1122
+   "plays": 1123
   },
   {
    "name": "Leroy",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28914,
+   "plays": 28916,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -938,7 +938,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
      "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
      "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-     "plays": 1122
+     "plays": 1123
     },
     {
      "name": "Barracuda",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33167,
+   "plays": 33168,
    "covers": [
     {
      "name": "Back In Black",
@@ -1032,7 +1032,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
      "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
      "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-     "plays": 1592
+     "plays": 1593
     },
     {
      "name": "Rocket - Remastered 2017",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9827,
+   "plays": 9828,
    "covers": [
     {
      "name": "Amazing",
@@ -1159,7 +1159,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ca00891c544ffcab44bf7a34",
      "url": "https://open.spotify.com/track/3WW3g2scq0m7ZY5JCxrdWw",
      "album_url": "https://open.spotify.com/album/4LgsHyufRmmcB1HIqTES19",
-     "plays": 496
+     "plays": 497
     },
     {
      "name": "The Sign",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18850,
+   "plays": 18851,
    "covers": [
     {
      "name": "ERROR",
