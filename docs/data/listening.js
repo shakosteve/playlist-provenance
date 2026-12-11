@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-11T01:40:08Z",
- "synced": "2026-12-11T01:40:02Z",
+ "generated": "2026-12-11T03:10:08Z",
+ "synced": "2026-12-11T03:10:02Z",
  "totals": {
   "plays": 126170,
   "hours": 8580.3,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Sophie on What Happens in Vegas…",
+   "show": "No Hesitation with Sophie Cunningham & Drew Hanlen",
+   "show_uri": "spotify:show:0wBDPmxsp4ivXog31cGmTX",
+   "release_date": "2026-12-10",
+   "duration_ms": 2839640,
+   "image": "https://i.scdn.co/image/ab67656300005f1fdcb891e4c1108eef4ee18e1f",
+   "first_seen": "2026-12-11T03:10:02Z",
+   "progress_ms": 521567,
+   "last_seen": "2026-12-11T03:10:02Z",
+   "url": "https://open.spotify.com/episode/5a1v0WNrK5oRqQqAgupQ3I",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1ff71d281479683178fec972fc"
+  },
+  {
    "name": "Fauci is a FOOT FREAK?! + Mamdani’s CRINGEWORTHY “Tax the Rich” Event",
    "show": "Adam Carolla Show",
    "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-09T16:10:03Z",
    "url": "https://open.spotify.com/episode/40VYHUexG4jl5plrmy08JB",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
-  },
-  {
-   "name": "NFL LEGENDS: Vince Wilfork & Ryan Fitzpatrick + Exclusive Interview w/ John Wayne’s Son, Ethan Wayne",
-   "show": "Adam Carolla Show",
-   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
-   "release_date": "2026-12-08",
-   "duration_ms": 6419722,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
-   "first_seen": "2026-12-08T13:10:02Z",
-   "progress_ms": 6419722,
-   "last_seen": "2026-12-08T18:40:05Z",
-   "url": "https://open.spotify.com/episode/2efPEjl6JyTOQ88DRgqmDR",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   }
  ],
  "top_shows": [
