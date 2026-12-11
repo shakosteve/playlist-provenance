@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-11T01:10:08Z",
- "synced": "2026-12-11T01:10:02Z",
+ "generated": "2026-12-11T01:40:08Z",
+ "synced": "2026-12-11T01:40:02Z",
  "totals": {
   "plays": 126170,
   "hours": 8580.3,
@@ -1499,10 +1499,23 @@ window.LISTENING = {
    "duration_ms": 6567340,
    "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
    "first_seen": "2026-12-10T18:40:02Z",
-   "progress_ms": 5987766,
-   "last_seen": "2026-12-11T01:10:02Z",
+   "progress_ms": 6792886,
+   "last_seen": "2026-12-11T01:40:03Z",
    "url": "https://open.spotify.com/episode/228fhovjGWV2AEaKcFNoDk",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
+  },
+  {
+   "name": "The Federal Reserve Raises Rates, Despite Donald Trump’s Objections",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-10",
+   "duration_ms": 1465051,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2026-12-11T01:40:02Z",
+   "progress_ms": 846718,
+   "last_seen": "2026-12-11T01:40:02Z",
+   "url": "https://open.spotify.com/episode/0cujYF84AmXZO8GCVyzyce",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   },
   {
    "name": "Steve-O Talks Mortality & How He Was Paid Per Stunt On Jackass",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-08T18:40:05Z",
    "url": "https://open.spotify.com/episode/2efPEjl6JyTOQ88DRgqmDR",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
-  },
-  {
-   "name": "Another Government Shutdown Looming Ahead?",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-12-07",
-   "duration_ms": 3163951,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
-   "first_seen": "2026-12-08T01:10:03Z",
-   "progress_ms": 437387,
-   "last_seen": "2026-12-08T18:40:04Z",
-   "url": "https://open.spotify.com/episode/06naO5ozb26gvyDsCua84h",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
   }
  ],
  "top_shows": [
