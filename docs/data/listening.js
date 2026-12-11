@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-11T11:10:08Z",
- "synced": "2026-12-11T11:10:02Z",
+ "generated": "2026-12-11T12:10:08Z",
+ "synced": "2026-12-11T12:10:02Z",
  "totals": {
-  "plays": 126170,
-  "hours": 8580.3,
+  "plays": 126171,
+  "hours": 8580.4,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Glitch",
+   "artist": "Freeze the Fall",
+   "album": "Glitch",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e02309c17ed3cfd2645414d755d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273309c17ed3cfd2645414d755d",
+   "url": "https://open.spotify.com/track/7nVvFUMdzAzxok6QO4I6B5",
+   "album_url": "https://open.spotify.com/album/4Uinxyppo7XgR1VyMYxMSV",
+   "played_at": "2026-12-11T12:07:13.891Z"
+  },
   {
    "name": "No More Tears",
    "artist": "Ozzy Osbourne",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5VBzIn9cBH4BNa1c6Zilba",
    "album_url": "https://open.spotify.com/album/3ycjBixZf7S3WpC5WZhhUK",
    "played_at": "2026-12-10T14:37:08.711Z"
-  },
-  {
-   "name": "I'm Alright - Theme from \"Caddyshack\"",
-   "artist": "Kenny Loggins",
-   "album": "Yesterday, Today, Tomorrow - The Greatest Hits Of Kenny Loggins",
-   "year": 1997,
-   "image": "https://i.scdn.co/image/ab67616d00001e0219db9ac54c80a898a179f0f1",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27319db9ac54c80a898a179f0f1",
-   "url": "https://open.spotify.com/track/7vJnM5FUcOV3xAKJHSSUWj",
-   "album_url": "https://open.spotify.com/album/3uN87hwClF0hult2cxMbAW",
-   "played_at": "2026-12-10T14:28:40.317Z"
   }
  ],
  "top_artists": [
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18854,
+   "plays": 18855,
    "covers": [
     {
      "name": "ERROR",
