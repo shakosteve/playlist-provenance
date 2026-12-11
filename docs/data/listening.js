@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-11T14:40:09Z",
- "synced": "2026-12-11T14:40:02Z",
+ "generated": "2026-12-11T15:10:08Z",
+ "synced": "2026-12-11T15:10:02Z",
  "totals": {
-  "plays": 126174,
+  "plays": 126175,
   "hours": 8580.6,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Believe It or Not (Theme from \"Greatest American Hero\")",
+   "artist": "Joey Scarbury",
+   "album": "America's Greatest Hero",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b165a48e700759fd7a05b971",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b165a48e700759fd7a05b971",
+   "url": "https://open.spotify.com/track/375ntCG12wzCyfzclwYFwG",
+   "album_url": "https://open.spotify.com/album/5jB7KIzjiExzi01MF8NXCQ",
+   "played_at": "2026-12-11T15:09:00.693Z"
+  },
   {
    "name": "Dany’s Guitar Solo - Live from Auditorio Nacional, CDMX",
    "artist": "The Warning",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2rd9ETlulTbz6BYZcdvIE1",
    "album_url": "https://open.spotify.com/album/6r7LZXAVueS5DqdrvXJJK7",
    "played_at": "2026-12-10T14:58:09.611Z"
-  },
-  {
-   "name": "Me and Bobby McGee",
-   "artist": "Janis Joplin",
-   "album": "Pearl (Legacy Edition)",
-   "year": 1971,
-   "image": "https://i.scdn.co/image/ab67616d00001e026f8c26346723dd0531696bed",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736f8c26346723dd0531696bed",
-   "url": "https://open.spotify.com/track/1IqFh00G2kvvMm8pRMpehA",
-   "album_url": "https://open.spotify.com/album/3j7nicLAWXM0Fb08q9XGyf",
-   "played_at": "2026-12-10T14:50:14.706Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33177,
+   "plays": 33178,
    "covers": [
     {
      "name": "Back In Black",
