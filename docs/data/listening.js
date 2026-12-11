@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-11T14:10:08Z",
- "synced": "2026-12-11T14:10:01Z",
+ "generated": "2026-12-11T14:40:09Z",
+ "synced": "2026-12-11T14:40:02Z",
  "totals": {
   "plays": 126174,
   "hours": 8580.6,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "#2116 - Beware of the B’s | Part 2",
+   "show": "The Adam and Dr. Drew Show",
+   "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
+   "release_date": "2026-12-11",
+   "duration_ms": 2972395,
+   "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
+   "first_seen": "2026-12-11T13:40:02Z",
+   "progress_ms": 1891961,
+   "last_seen": "2026-12-11T14:40:02Z",
+   "url": "https://open.spotify.com/episode/49skIeMgqICWSWLtiBbge3",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
+  },
+  {
    "name": "#2116 - Feminist Armageddon | Part 1",
    "show": "The Adam and Dr. Drew Show",
    "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
@@ -1502,19 +1515,6 @@ window.LISTENING = {
    "progress_ms": 3543560,
    "last_seen": "2026-12-11T14:10:03Z",
    "url": "https://open.spotify.com/episode/4IjGsxAxWIueEXB0IN6uLi",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
-  },
-  {
-   "name": "#2116 - Beware of the B’s | Part 2",
-   "show": "The Adam and Dr. Drew Show",
-   "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
-   "release_date": "2026-12-11",
-   "duration_ms": 2972395,
-   "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
-   "first_seen": "2026-12-11T13:40:02Z",
-   "progress_ms": 1133267,
-   "last_seen": "2026-12-11T14:10:03Z",
-   "url": "https://open.spotify.com/episode/49skIeMgqICWSWLtiBbge3",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
   },
   {
