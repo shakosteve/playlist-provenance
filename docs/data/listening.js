@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-11T04:40:08Z",
- "synced": "2026-12-11T04:40:02Z",
+ "generated": "2026-12-11T05:10:08Z",
+ "synced": "2026-12-11T05:10:02Z",
  "totals": {
   "plays": 126170,
   "hours": 8580.3,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Putin hits back at Zelensky’s Telegraph interview",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-10",
+   "duration_ms": 1628107,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe89ec43343355a4a3a99adda",
+   "first_seen": "2026-12-11T05:10:02Z",
+   "progress_ms": 1132515,
+   "last_seen": "2026-12-11T05:10:02Z",
+   "url": "https://open.spotify.com/episode/1amia4dn5hm1bQzuxiQeou",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
+   "name": "Ukrainian AI weapon shoots down Russian drone for first time",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-09",
+   "duration_ms": 3421126,
+   "image": "https://i.scdn.co/image/ab67656300005f1fff00fd21e1df343199cbbbcd",
+   "first_seen": "2026-12-11T05:10:02Z",
+   "progress_ms": 13160,
+   "last_seen": "2026-12-11T05:10:02Z",
+   "url": "https://open.spotify.com/episode/48AN3wvGqcsAhz2tMVmvS6",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
    "name": "Teens reinterpret rock classics with just the cello",
    "show": "Minnesota Now",
    "show_uri": "spotify:show:61oEbjIMX0lVNvf0MyrEX8",
@@ -1620,32 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-09T21:10:03Z",
    "url": "https://open.spotify.com/episode/6IW1HBHNaP6hViFujjykxp",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
-  },
-  {
-   "name": "Alexandria Ocasio-Cortez Announces Her Bid for the Senate",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-12-08",
-   "duration_ms": 3062857,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
-   "first_seen": "2026-12-09T03:40:02Z",
-   "progress_ms": 3062857,
-   "last_seen": "2026-12-09T19:10:03Z",
-   "url": "https://open.spotify.com/episode/1O5BpGccOeIbY5HtopXO8E",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
-  },
-  {
-   "name": "Inside a private briefing with President Zelensky",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-08",
-   "duration_ms": 2684760,
-   "image": "https://i.scdn.co/image/ab67656300005f1ff0c88e322843d3ed3683393f",
-   "first_seen": "2026-12-09T04:10:02Z",
-   "progress_ms": 2751745,
-   "last_seen": "2026-12-09T18:40:04Z",
-   "url": "https://open.spotify.com/episode/4HVDaXMmvFYOvipLmPRRPI",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   }
  ],
  "top_shows": [
