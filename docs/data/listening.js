@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-11T05:10:08Z",
- "synced": "2026-12-11T05:10:02Z",
+ "generated": "2026-12-11T06:10:23Z",
+ "synced": "2026-12-11T06:10:01Z",
  "totals": {
   "plays": 126170,
   "hours": 8580.3,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Sophie on What Happens in Vegas…",
+   "show": "No Hesitation with Sophie Cunningham & Drew Hanlen",
+   "show_uri": "spotify:show:0wBDPmxsp4ivXog31cGmTX",
+   "release_date": "2026-12-10",
+   "duration_ms": 2839640,
+   "image": "https://i.scdn.co/image/ab67656300005f1fdcb891e4c1108eef4ee18e1f",
+   "first_seen": "2026-12-11T03:10:02Z",
+   "progress_ms": 2458120,
+   "last_seen": "2026-12-11T06:10:03Z",
+   "url": "https://open.spotify.com/episode/5a1v0WNrK5oRqQqAgupQ3I",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1ff71d281479683178fec972fc"
+  },
+  {
    "name": "Putin hits back at Zelensky’s Telegraph interview",
    "show": "Ukraine: The Latest",
    "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
@@ -1542,19 +1555,6 @@ window.LISTENING = {
    "last_seen": "2026-12-11T04:10:03Z",
    "url": "https://open.spotify.com/episode/0cujYF84AmXZO8GCVyzyce",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "Sophie on What Happens in Vegas…",
-   "show": "No Hesitation with Sophie Cunningham & Drew Hanlen",
-   "show_uri": "spotify:show:0wBDPmxsp4ivXog31cGmTX",
-   "release_date": "2026-12-10",
-   "duration_ms": 2839640,
-   "image": "https://i.scdn.co/image/ab67656300005f1fdcb891e4c1108eef4ee18e1f",
-   "first_seen": "2026-12-11T03:10:02Z",
-   "progress_ms": 2014781,
-   "last_seen": "2026-12-11T04:10:02Z",
-   "url": "https://open.spotify.com/episode/5a1v0WNrK5oRqQqAgupQ3I",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1ff71d281479683178fec972fc"
   },
   {
    "name": "Fauci is a FOOT FREAK?! + Mamdani’s CRINGEWORTHY “Tax the Rich” Event",
