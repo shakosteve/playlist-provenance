@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-11T17:10:08Z",
- "synced": "2026-12-11T17:10:02Z",
+ "generated": "2026-12-11T17:40:07Z",
+ "synced": "2026-12-11T17:40:02Z",
  "totals": {
-  "plays": 126186,
-  "hours": 8581.3,
+  "plays": 126193,
+  "hours": 8581.8,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "I Love Playin' with Fire",
+   "artist": "The Rumours",
+   "album": "I Love Playin' with Fire",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e02cf7d0e252938b2eede111d00",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273cf7d0e252938b2eede111d00",
+   "url": "https://open.spotify.com/track/4gZT93314AIdRIRipyI3wT",
+   "album_url": "https://open.spotify.com/album/59UFk4z6tOxats1KHFklEY",
+   "played_at": "2026-12-11T17:37:00.894Z"
+  },
+  {
+   "name": "Sign Of The Gypsy Queen",
+   "artist": "April Wine",
+   "album": "Nature Of The Beast",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e0273874b22f78daa712b909dce",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27373874b22f78daa712b909dce",
+   "url": "https://open.spotify.com/track/6F1pmXSQ0qt5SsmOqh9Bjg",
+   "album_url": "https://open.spotify.com/album/1efEmTdyntOZvQgtaPdWcU",
+   "played_at": "2026-12-11T17:33:56.981Z"
+  },
+  {
+   "name": "CHOKE",
+   "artist": "The Warning",
+   "album": "CHOKE",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02650bab17f0b4dd6b4452103d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273650bab17f0b4dd6b4452103d",
+   "url": "https://open.spotify.com/track/4u7RK85A85XeymVXiwtv0a",
+   "album_url": "https://open.spotify.com/album/3zOPNnVojU3wnPUzRcEoLJ",
+   "played_at": "2026-12-11T17:29:39.211Z"
+  },
+  {
+   "name": "Can't Find My Way Home - Remastered 2010",
+   "artist": "Blind Faith",
+   "album": "Revolutions: The Very Best Of Steve Winwood (Deluxe)",
+   "year": 2010,
+   "image": "https://i.scdn.co/image/ab67616d00001e028deb197b5d88e7258f9cd37e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738deb197b5d88e7258f9cd37e",
+   "url": "https://open.spotify.com/track/3rTzUQhGvEbPLl3ZxX5HnP",
+   "album_url": "https://open.spotify.com/album/0pHD1Dq4iSwkb6bEvy1B9S",
+   "played_at": "2026-12-11T17:25:46.696Z"
+  },
+  {
+   "name": "Peanuts Theme",
+   "artist": "Television's Greatest Hits Band",
+   "album": "Peanuts Theme",
+   "year": 2012,
+   "image": "https://i.scdn.co/image/ab67616d00001e020c96092a8fe64494a3321945",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730c96092a8fe64494a3321945",
+   "url": "https://open.spotify.com/track/1FSdA7A445AhLvvWsh0IYK",
+   "album_url": "https://open.spotify.com/album/6jqWw29Gv5yPmhHbEeWfIv",
+   "played_at": "2026-12-11T17:22:28.503Z"
+  },
+  {
+   "name": "Over the Hills and Far Away - Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Houses of the Holy (Remaster)",
+   "year": 1973,
+   "image": "https://i.scdn.co/image/ab67616d00001e021aa47e71c4edfeaddb65cd54",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa47e71c4edfeaddb65cd54",
+   "url": "https://open.spotify.com/track/2eDdFHgqNJltzlvlZFVDWd",
+   "album_url": "https://open.spotify.com/album/0GqpoHJREPp0iuXK3HzrHk",
+   "played_at": "2026-12-11T17:20:06.578Z"
+  },
+  {
+   "name": "Amazing",
+   "artist": "Aerosmith",
+   "album": "Get A Grip",
+   "year": 1993,
+   "image": "https://i.scdn.co/image/ab67616d00001e0291b246743456e285a20a46ed",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27391b246743456e285a20a46ed",
+   "url": "https://open.spotify.com/track/60a5c4dDARPsksClcom0OD",
+   "album_url": "https://open.spotify.com/album/180jTzor4W2MQ9HW5h5Fh4",
+   "played_at": "2026-12-11T17:15:15.143Z"
+  },
   {
    "name": "All That She Wants",
    "artist": "Ace of Base",
@@ -460,89 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/7ACxUo21jtTHzy7ZEV56vU",
    "album_url": "https://open.spotify.com/album/4qUMByJ3Pk94BFnCmGaUPS",
    "played_at": "2026-12-10T17:09:44.520Z"
-  },
-  {
-   "name": "Sabbath Bloody Sabbath",
-   "artist": "Black Sabbath",
-   "album": "The Ultimate Collection",
-   "year": 2017,
-   "image": "https://i.scdn.co/image/ab67616d00001e02012d727b175d4a91c792fb4c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273012d727b175d4a91c792fb4c",
-   "url": "https://open.spotify.com/track/10sWvaY5yelQYHEvKfce4x",
-   "album_url": "https://open.spotify.com/album/6TcPqftScGmR0aEgIb43Vv",
-   "played_at": "2026-12-10T17:04:50.805Z"
-  },
-  {
-   "name": "S!CK",
-   "artist": "The Warning",
-   "album": "S!CK",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a503dfcd0fa6d1f6988dce27",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a503dfcd0fa6d1f6988dce27",
-   "url": "https://open.spotify.com/track/5ofXHXnmlZ4zqFWCo6oGOB",
-   "album_url": "https://open.spotify.com/album/2NFOsuWL7fH1UpFGTWeHcs",
-   "played_at": "2026-12-10T15:57:15.003Z"
-  },
-  {
-   "name": "Little Wing",
-   "artist": "Jimi Hendrix",
-   "album": "Axis: Bold As Love",
-   "year": 1967,
-   "image": "https://i.scdn.co/image/ab67616d00001e0219dcd95d28b63d10164327f2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27319dcd95d28b63d10164327f2",
-   "url": "https://open.spotify.com/track/1Eolhana7nKHYpcYpdVcT5",
-   "album_url": "https://open.spotify.com/album/3uFZf8rykoHo7XMIQVYW6r",
-   "played_at": "2026-12-10T15:54:01.609Z"
-  },
-  {
-   "name": "Oh Well feat. Chris Stapleton",
-   "artist": "Slash, Chris Stapleton",
-   "album": "Oh Well feat. Chris Stapleton",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a288a30f4133154538ea5d3d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a288a30f4133154538ea5d3d",
-   "url": "https://open.spotify.com/track/6xvriZfsi9MZ8TAE2wqY2z",
-   "album_url": "https://open.spotify.com/album/0Rl9omLw3rdkK7OiSnHGAG",
-   "played_at": "2026-12-10T15:51:35.390Z"
-  },
-  {
-   "name": "Kiss Me Deadly",
-   "artist": "Lita Ford",
-   "album": "Lita",
-   "year": 1988,
-   "image": "https://i.scdn.co/image/ab67616d00001e022dbf0cc843a4a0fe8c8f5482",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732dbf0cc843a4a0fe8c8f5482",
-   "url": "https://open.spotify.com/track/0kFM6t9htbB53Dg8frGDGh",
-   "album_url": "https://open.spotify.com/album/5nfd1bXqze24U3EZXP1Qlk",
-   "played_at": "2026-12-10T15:47:01.408Z"
-  },
-  {
-   "name": "Are You Gonna Go My Way",
-   "artist": "Lenny Kravitz",
-   "album": "Are You Gonna Go My Way",
-   "year": 1993,
-   "image": "https://i.scdn.co/image/ab67616d00001e02542d87e4d1512bf7facb3860",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273542d87e4d1512bf7facb3860",
-   "url": "https://open.spotify.com/track/45Ia1U4KtIjAPPU7Wv1Sea",
-   "album_url": "https://open.spotify.com/album/35LzZH7Fgog8lf1hfcdoMQ",
-   "played_at": "2026-12-10T15:42:59.204Z"
-  },
-  {
-   "name": "Barbara Ann - Single Version / Remastered 2001",
-   "artist": "The Beach Boys",
-   "album": "The Very Best Of The Beach Boys: Sounds Of Summer",
-   "year": 2003,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c5634c0532097e175199f07e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c5634c0532097e175199f07e",
-   "url": "https://open.spotify.com/track/2pw36KAhXcFPmYaPHmuMNd",
-   "album_url": "https://open.spotify.com/album/47VjIh8rgyMJJHNR98w0Kw",
-   "played_at": "2026-12-10T15:39:26.606Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10786,
+   "plays": 10787,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -554,13 +554,13 @@ window.LISTENING = {
   },
   {
    "name": "Aerosmith",
-   "plays": 2612,
+   "plays": 2613,
    "url": "https://open.spotify.com/artist/7Ey4PD4MYsKc5I2dolUwbH",
    "image": "https://i.scdn.co/image/ab67616d00001e02587b26d49596162397b29ec8"
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2333,
+   "plays": 2334,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28919,
+   "plays": 28920,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33181,
+   "plays": 33182,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9835,
+   "plays": 9836,
    "covers": [
     {
      "name": "Amazing",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15899,
+   "plays": 15901,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18858,
+   "plays": 18860,
    "covers": [
     {
      "name": "ERROR",
@@ -1491,6 +1491,19 @@ window.LISTENING = {
   }
  ],
  "episodes": [
+  {
+   "name": "Car bomb slays Ukrainian general in deadliest assassination for years",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-11",
+   "duration_ms": 2939951,
+   "image": "https://i.scdn.co/image/ab67656300005f1fce0db8310b5404bb1cf7cd2c",
+   "first_seen": "2026-12-11T17:40:02Z",
+   "progress_ms": 176642,
+   "last_seen": "2026-12-11T17:40:02Z",
+   "url": "https://open.spotify.com/episode/42T53mwkigWvfrFQDeCqwz",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
   {
    "name": "#2116 - Beware of the B’s | Part 2",
    "show": "The Adam and Dr. Drew Show",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-10T00:40:04Z",
    "url": "https://open.spotify.com/episode/0pxTlt7MpFeMmeViYW0ltM",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "Ukraine President Volodymyr Zelensky Asses His Options",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-12-09",
-   "duration_ms": 3001495,
-   "image": "https://i.scdn.co/image/ab67656300005f1f2958dc19f49211c6a1b7f59e",
-   "first_seen": "2026-12-09T22:40:02Z",
-   "progress_ms": 3001495,
-   "last_seen": "2026-12-09T23:10:02Z",
-   "url": "https://open.spotify.com/episode/56zdE0jSMT0LgoAxKlJQJ3",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
   }
  ],
  "top_shows": [
@@ -1854,7 +1854,7 @@ window.LISTENING = {
     "image_large": "https://i.scdn.co/image/ab67616d0000b273650bab17f0b4dd6b4452103d",
     "url": "https://open.spotify.com/track/4u7RK85A85XeymVXiwtv0a",
     "album_url": "https://open.spotify.com/album/3zOPNnVojU3wnPUzRcEoLJ",
-    "plays": 230,
+    "plays": 231,
     "total": 24,
     "run_back": 16,
     "went_back": 6,
