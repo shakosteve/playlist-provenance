@@ -1,15 +1,103 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-11T16:40:08Z",
- "synced": "2026-12-11T16:40:02Z",
+ "generated": "2026-12-11T17:10:08Z",
+ "synced": "2026-12-11T17:10:02Z",
  "totals": {
-  "plays": 126178,
-  "hours": 8580.8,
+  "plays": 126186,
+  "hours": 8581.3,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "All That She Wants",
+   "artist": "Ace of Base",
+   "album": "The Sign",
+   "year": 1993,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fda5556cb6981c3113df6175",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fda5556cb6981c3113df6175",
+   "url": "https://open.spotify.com/track/6kWJvPfC4DgUpRsXKNa9z9",
+   "album_url": "https://open.spotify.com/album/5UwIyIyFzkM7wKeGtRJPgB",
+   "played_at": "2026-12-11T17:09:18.654Z"
+  },
+  {
+   "name": "Gettin' Jiggy Wit It",
+   "artist": "Will Smith",
+   "album": "Big Willie Style",
+   "year": 1997,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ddf2f9edabd166c60047e3c4",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ddf2f9edabd166c60047e3c4",
+   "url": "https://open.spotify.com/track/0weAUscowxeqDtpCgtbpgp",
+   "album_url": "https://open.spotify.com/album/2esWeP8Ln1sXA0jbDmi3Zq",
+   "played_at": "2026-12-11T17:05:46.905Z"
+  },
+  {
+   "name": "Juke Box Hero",
+   "artist": "Foreigner",
+   "album": "4 (Expanded)",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e023cd67ccf241ae843f6da62f3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733cd67ccf241ae843f6da62f3",
+   "url": "https://open.spotify.com/track/00qOE7OjRl0BpYiCiweZB2",
+   "album_url": "https://open.spotify.com/album/2Pw51hAGvWpTA3AYl2WVuu",
+   "played_at": "2026-12-11T17:01:58.489Z"
+  },
+  {
+   "name": "Second Chances",
+   "artist": "Gregory Alan Isakov",
+   "album": "The Weatherman",
+   "year": 2013,
+   "image": "https://i.scdn.co/image/ab67616d00001e0233ffa5c45ccea4103c917964",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27333ffa5c45ccea4103c917964",
+   "url": "https://open.spotify.com/track/6Wu19AEKVNs5bJFuhZb4EZ",
+   "album_url": "https://open.spotify.com/album/3IcfYXw7lTtLfG5XWLlSZi",
+   "played_at": "2026-12-11T16:57:38.189Z"
+  },
+  {
+   "name": "Hold On",
+   "artist": "Wilson Phillips",
+   "album": "Wilson Phillips",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e023168e1f416b81862ccc83594",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733168e1f416b81862ccc83594",
+   "url": "https://open.spotify.com/track/4VZDv8sASBS8UruUBGTFdk",
+   "album_url": "https://open.spotify.com/album/1Xi55xFMaymXdSWshmxhw2",
+   "played_at": "2026-12-11T16:53:48.491Z"
+  },
+  {
+   "name": "You're in Love",
+   "artist": "Ratt",
+   "album": "The Essentials: Ratt",
+   "year": 1984,
+   "image": "https://i.scdn.co/image/ab67616d00001e023e6f0c0b02ca72a70f6b9b50",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733e6f0c0b02ca72a70f6b9b50",
+   "url": "https://open.spotify.com/track/191IZHdn5NNTMsb68Dpe6O",
+   "album_url": "https://open.spotify.com/album/0zhBC0ytIvsL8Kvf0xtPMp",
+   "played_at": "2026-12-11T16:49:21.093Z"
+  },
+  {
+   "name": "The Rising",
+   "artist": "Nancy Wilson",
+   "album": "You and Me",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e024ae88005fe5fd668a790ecd9",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734ae88005fe5fd668a790ecd9",
+   "url": "https://open.spotify.com/track/4tO5HLhqVekDZW1Vei8YP0",
+   "album_url": "https://open.spotify.com/album/6MJVXfxXFzYp9kvSaPtEsY",
+   "played_at": "2026-12-11T16:46:05.798Z"
+  },
+  {
+   "name": "Playing with the Boys - From \"Top Gun\" Original Soundtrack",
+   "artist": "Kenny Loggins",
+   "album": "Top Gun - Motion Picture Soundtrack (Special Expanded Edition)",
+   "year": 1999,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b8f8d696810d68ce774e3a2f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b8f8d696810d68ce774e3a2f",
+   "url": "https://open.spotify.com/track/5mQYBoGU3BOAqiFq54b51i",
+   "album_url": "https://open.spotify.com/album/6K8iDZW8jPaoiqSzFFebJA",
+   "played_at": "2026-12-11T16:40:53.789Z"
+  },
   {
    "name": "When Doves Cry",
    "artist": "Prince",
@@ -449,94 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2pw36KAhXcFPmYaPHmuMNd",
    "album_url": "https://open.spotify.com/album/47VjIh8rgyMJJHNR98w0Kw",
    "played_at": "2026-12-10T15:39:26.606Z"
-  },
-  {
-   "name": "Lola (2020 Stereo Remaster)",
-   "artist": "The Kinks",
-   "album": "Lola Versus Powerman and the Moneygoround, Pt. 1",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e02da0e0c87f57499b479e7da59",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273da0e0c87f57499b479e7da59",
-   "url": "https://open.spotify.com/track/4Tjs8b6jL1s18sjURJtswp",
-   "album_url": "https://open.spotify.com/album/6cv47fKkAyi9Lm5wwud4It",
-   "played_at": "2026-12-10T15:37:18.102Z"
-  },
-  {
-   "name": "Tin Man",
-   "artist": "America",
-   "album": "Holiday",
-   "year": 1974,
-   "image": "https://i.scdn.co/image/ab67616d00001e026f1376d1c0ec3fcd2e366cba",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736f1376d1c0ec3fcd2e366cba",
-   "url": "https://open.spotify.com/track/4uTTd2SlalZoG0zVgI63kH",
-   "album_url": "https://open.spotify.com/album/4jOItHaJyNyXJxz8toGytx",
-   "played_at": "2026-12-10T15:33:15.506Z"
-  },
-  {
-   "name": "Can I Get It",
-   "artist": "Adele",
-   "album": "30",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c6b577e4c4a6d326354a89f7",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c6b577e4c4a6d326354a89f7",
-   "url": "https://open.spotify.com/track/6w8ZPYdnGajyfPddTWdthN",
-   "album_url": "https://open.spotify.com/album/21jF5jlMtzo94wbxmJ18aa",
-   "played_at": "2026-12-10T15:29:45.277Z"
-  },
-  {
-   "name": "Love Walks In",
-   "artist": "Van Halen",
-   "album": "5150",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e0281e66f0aa00989cbe6030d57",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27381e66f0aa00989cbe6030d57",
-   "url": "https://open.spotify.com/track/6FRQGRdhueJGTKiYnirDNy",
-   "album_url": "https://open.spotify.com/album/5Ew5vOg3PYyT9QUPCrdIZq",
-   "played_at": "2026-12-10T15:26:14.382Z"
-  },
-  {
-   "name": "Sweet Dreams (Are Made of This) - 2005 Remaster",
-   "artist": "Eurythmics, Annie Lennox, Dave Stewart",
-   "album": "Sweet Dreams (Are Made Of This)",
-   "year": 1983,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b3994c94dfb241923664bb4d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b3994c94dfb241923664bb4d",
-   "url": "https://open.spotify.com/track/1TfqLAPs4K3s2rJMoCokcS",
-   "album_url": "https://open.spotify.com/album/5jNDWA19BJbE24x1UUJGRY",
-   "played_at": "2026-12-10T15:21:02.898Z"
-  },
-  {
-   "name": "Time After Time",
-   "artist": "Ozzy Osbourne",
-   "album": "No More Tears (Expanded Edition)",
-   "year": 1991,
-   "image": "https://i.scdn.co/image/ab67616d00001e02509342e69eb341df70e5c2e3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273509342e69eb341df70e5c2e3",
-   "url": "https://open.spotify.com/track/1U7WBCkBxc7bGeP6v5juEq",
-   "album_url": "https://open.spotify.com/album/6eh82ojicL8RSJF7GkYTh7",
-   "played_at": "2026-12-10T15:17:25.478Z"
-  },
-  {
-   "name": "Leroy",
-   "artist": "Matilda Marigolds",
-   "album": "Union",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d579a612650cec9eb67574e9",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d579a612650cec9eb67574e9",
-   "url": "https://open.spotify.com/track/4c0bxhOxnQht1td6vGDJiY",
-   "album_url": "https://open.spotify.com/album/7ofKUTF17SEsGsAuaMhbj7",
-   "played_at": "2026-12-10T15:13:04.633Z"
-  },
-  {
-   "name": "Is This Love - 2018 Remaster",
-   "artist": "Whitesnake",
-   "album": "Whitesnake (2018 Remaster)",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e0249113b5921d7a53f49b64bfd",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27349113b5921d7a53f49b64bfd",
-   "url": "https://open.spotify.com/track/6QyWVCLASvvtpKD0KJZs5e",
-   "album_url": "https://open.spotify.com/album/7swyGza0lOXnnkfSupULM5",
-   "played_at": "2026-12-10T15:09:28.406Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33179,
+   "plays": 33181,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9831,
+   "plays": 9835,
    "covers": [
     {
      "name": "Amazing",
@@ -1170,7 +1170,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273fda5556cb6981c3113df6175",
      "url": "https://open.spotify.com/track/0hrBpAOgrt8RXigk83LLNE",
      "album_url": "https://open.spotify.com/album/5UwIyIyFzkM7wKeGtRJPgB",
-     "plays": 446
+     "plays": 447
     },
     {
      "name": "Walkin' On The Sun",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15898,
+   "plays": 15899,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18857,
+   "plays": 18858,
    "covers": [
     {
      "name": "ERROR",
