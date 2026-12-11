@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-11T13:10:09Z",
- "synced": "2026-12-11T13:10:02Z",
+ "generated": "2026-12-11T13:40:09Z",
+ "synced": "2026-12-11T13:40:02Z",
  "totals": {
   "plays": 126174,
   "hours": 8580.6,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "#2116 - Beware of the B’s | Part 2",
+   "show": "The Adam and Dr. Drew Show",
+   "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
+   "release_date": "2026-12-11",
+   "duration_ms": 2972395,
+   "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
+   "first_seen": "2026-12-11T13:40:02Z",
+   "progress_ms": 1132987,
+   "last_seen": "2026-12-11T13:40:02Z",
+   "url": "https://open.spotify.com/episode/49skIeMgqICWSWLtiBbge3",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
+  },
+  {
    "name": "#2116 - Feminist Armageddon | Part 1",
    "show": "The Adam and Dr. Drew Show",
    "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-09T23:10:02Z",
    "url": "https://open.spotify.com/episode/56zdE0jSMT0LgoAxKlJQJ3",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
-  },
-  {
-   "name": "#2590 - Helen Andrews",
-   "show": "The Joe Rogan Experience",
-   "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
-   "release_date": "2026-12-02",
-   "duration_ms": 9238868,
-   "image": "https://i.scdn.co/image/ab67656300005f1f94c1b8296ee7984d17775374",
-   "first_seen": "2026-12-07T02:40:02Z",
-   "progress_ms": 4124498,
-   "last_seen": "2026-12-09T22:40:02Z",
-   "url": "https://open.spotify.com/episode/6wD2Ym7vceIzpCUzKx1SUr",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
   }
  ],
  "top_shows": [
