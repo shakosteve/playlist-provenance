@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-11T21:10:10Z",
- "synced": "2026-12-11T21:10:03Z",
+ "generated": "2026-12-11T22:40:09Z",
+ "synced": "2026-12-11T22:40:02Z",
  "totals": {
   "plays": 126193,
   "hours": 8581.8,
@@ -1499,10 +1499,23 @@ window.LISTENING = {
    "duration_ms": 2939951,
    "image": "https://i.scdn.co/image/ab67656300005f1fce0db8310b5404bb1cf7cd2c",
    "first_seen": "2026-12-11T17:40:02Z",
-   "progress_ms": 1624479,
-   "last_seen": "2026-12-11T20:10:03Z",
+   "progress_ms": 1637199,
+   "last_seen": "2026-12-11T22:40:03Z",
    "url": "https://open.spotify.com/episode/42T53mwkigWvfrFQDeCqwz",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
+   "name": "Happy Hour with Martha MacCallum",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2026-12-11",
+   "duration_ms": 1094314,
+   "image": "https://i.scdn.co/image/ab67656300005f1ffc281a41db6abeb8c2930662",
+   "first_seen": "2026-12-11T22:40:03Z",
+   "progress_ms": 592777,
+   "last_seen": "2026-12-11T22:40:03Z",
+   "url": "https://open.spotify.com/episode/3db0R6HIDcd8l9FIt2HKBX",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
   },
   {
    "name": "#2116 - Beware of the B’s | Part 2",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-10T13:10:03Z",
    "url": "https://open.spotify.com/episode/0EObBnzeGL4pXqfmJxt37O",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
-  },
-  {
-   "name": "Taylor Swift Pregnancy Rumors: Kennedy Draws the Line",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-12-09",
-   "duration_ms": 935296,
-   "image": "https://i.scdn.co/image/ab67656300005f1f55c36173f18401646047aade",
-   "first_seen": "2026-12-09T22:10:02Z",
-   "progress_ms": 935296,
-   "last_seen": "2026-12-10T00:40:04Z",
-   "url": "https://open.spotify.com/episode/0pxTlt7MpFeMmeViYW0ltM",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
   }
  ],
  "top_shows": [
