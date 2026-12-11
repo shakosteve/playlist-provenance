@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-11T15:10:08Z",
- "synced": "2026-12-11T15:10:02Z",
+ "generated": "2026-12-11T15:40:10Z",
+ "synced": "2026-12-11T15:40:02Z",
  "totals": {
-  "plays": 126175,
-  "hours": 8580.6,
+  "plays": 126177,
+  "hours": 8580.7,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Good Golly, Miss Molly",
+   "artist": "Little Richard",
+   "album": "Good Golly!",
+   "year": 1969,
+   "image": "https://i.scdn.co/image/ab67616d00001e02cc4c510d6d19a2d03e2fc757",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273cc4c510d6d19a2d03e2fc757",
+   "url": "https://open.spotify.com/track/0ZvgXNstN4o2ZXPomtBYVp",
+   "album_url": "https://open.spotify.com/album/18VnWTsdEcofimkOHcWBAu",
+   "played_at": "2026-12-11T15:14:22.802Z"
+  },
+  {
+   "name": "Roxanne",
+   "artist": "The Police",
+   "album": "Outlandos D'Amour (Remastered 2003)",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e022043dd3544a339547d04b436",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732043dd3544a339547d04b436",
+   "url": "https://open.spotify.com/track/3EYOJ48Et32uATr9ZmLnAo",
+   "album_url": "https://open.spotify.com/album/1H9g6j4Wwj6wh6p8YHVtkf",
+   "played_at": "2026-12-11T15:12:13.199Z"
+  },
   {
    "name": "Believe It or Not (Theme from \"Greatest American Hero\")",
    "artist": "Joey Scarbury",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5z8BrKpxvNqcsSQKzwYODJ",
    "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
    "played_at": "2026-12-10T15:04:43.508Z"
-  },
-  {
-   "name": "Highway Tune",
-   "artist": "Greta Van Fleet",
-   "album": "From The Fires",
-   "year": 2017,
-   "image": "https://i.scdn.co/image/ab67616d00001e0257b7f789d328c205b4d15893",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27357b7f789d328c205b4d15893",
-   "url": "https://open.spotify.com/track/7aOor99o8NNLZYElOXlBG1",
-   "album_url": "https://open.spotify.com/album/6uSnHSIBGKUiW1uKQLYZ7w",
-   "played_at": "2026-12-10T15:01:10.708Z"
-  },
-  {
-   "name": "War Pigs / Luke's Wall - 2012 - Remaster",
-   "artist": "Black Sabbath",
-   "album": "Paranoid (Remaster)",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d5fccf9ce08b6a1e7d12a222",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fccf9ce08b6a1e7d12a222",
-   "url": "https://open.spotify.com/track/2rd9ETlulTbz6BYZcdvIE1",
-   "album_url": "https://open.spotify.com/album/6r7LZXAVueS5DqdrvXJJK7",
-   "played_at": "2026-12-10T14:58:09.611Z"
   }
  ],
  "top_artists": [
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7121,
+   "plays": 7122,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28918,
+   "plays": 28919,
    "covers": [
     {
      "name": "More Than a Feeling",
