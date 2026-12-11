@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-11T15:40:10Z",
- "synced": "2026-12-11T15:40:02Z",
+ "generated": "2026-12-11T16:40:08Z",
+ "synced": "2026-12-11T16:40:02Z",
  "totals": {
-  "plays": 126177,
-  "hours": 8580.7,
+  "plays": 126178,
+  "hours": 8580.8,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "When Doves Cry",
+   "artist": "Prince",
+   "album": "Purple Rain",
+   "year": 1984,
+   "image": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738a2ce3f148f57584269c3782",
+   "url": "https://open.spotify.com/track/6sby78fghipoXHQLeeZFFH",
+   "album_url": "https://open.spotify.com/album/2umoqwMrmjBBPeaqgYu6J9",
+   "played_at": "2026-12-11T16:36:53.996Z"
+  },
   {
    "name": "Good Golly, Miss Molly",
    "artist": "Little Richard",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6QyWVCLASvvtpKD0KJZs5e",
    "album_url": "https://open.spotify.com/album/7swyGza0lOXnnkfSupULM5",
    "played_at": "2026-12-10T15:09:28.406Z"
-  },
-  {
-   "name": "Wildfire",
-   "artist": "The Warning",
-   "album": "XXI Century Blood",
-   "year": 2017,
-   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
-   "url": "https://open.spotify.com/track/5z8BrKpxvNqcsSQKzwYODJ",
-   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "played_at": "2026-12-10T15:04:43.508Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33178,
+   "plays": 33179,
    "covers": [
     {
      "name": "Back In Black",
@@ -1499,8 +1499,8 @@ window.LISTENING = {
    "duration_ms": 2972395,
    "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
    "first_seen": "2026-12-11T13:40:02Z",
-   "progress_ms": 1891961,
-   "last_seen": "2026-12-11T14:40:02Z",
+   "progress_ms": 2972395,
+   "last_seen": "2026-12-11T16:40:03Z",
    "url": "https://open.spotify.com/episode/49skIeMgqICWSWLtiBbge3",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
   },
