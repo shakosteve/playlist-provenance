@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-11T04:10:08Z",
- "synced": "2026-12-11T04:10:02Z",
+ "generated": "2026-12-11T04:40:08Z",
+ "synced": "2026-12-11T04:40:02Z",
  "totals": {
   "plays": 126170,
   "hours": 8580.3,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Teens reinterpret rock classics with just the cello",
+   "show": "Minnesota Now",
+   "show_uri": "spotify:show:61oEbjIMX0lVNvf0MyrEX8",
+   "release_date": "2026-12-10",
+   "duration_ms": 662178,
+   "image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343",
+   "first_seen": "2026-12-11T04:40:02Z",
+   "progress_ms": 662178,
+   "last_seen": "2026-12-11T04:40:02Z",
+   "url": "https://open.spotify.com/episode/7hwTWZelcqfNmRDRnK3bxU",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
+  },
+  {
    "name": "The Federal Reserve Raises Rates, Despite Donald Trump’s Objections",
    "show": "WSJ Opinion: Potomac Watch",
    "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-09T18:40:04Z",
    "url": "https://open.spotify.com/episode/4HVDaXMmvFYOvipLmPRRPI",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "The 'Humongous' Ramifications of the Jensen Huang Hearings in DC",
-   "show": "Odd Lots",
-   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
-   "release_date": "2026-12-09",
-   "duration_ms": 2588813,
-   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
-   "first_seen": "2026-12-09T13:40:02Z",
-   "progress_ms": 2862917,
-   "last_seen": "2026-12-09T16:10:03Z",
-   "url": "https://open.spotify.com/episode/40VYHUexG4jl5plrmy08JB",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
   }
  ],
  "top_shows": [
