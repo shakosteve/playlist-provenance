@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-11T12:10:08Z",
- "synced": "2026-12-11T12:10:02Z",
+ "generated": "2026-12-11T12:40:08Z",
+ "synced": "2026-12-11T12:40:02Z",
  "totals": {
-  "plays": 126171,
-  "hours": 8580.4,
+  "plays": 126174,
+  "hours": 8580.6,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Dany’s Guitar Solo - Live from Auditorio Nacional, CDMX",
+   "artist": "The Warning",
+   "album": "Live from Auditorio Nacional, CDMX",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
+   "url": "https://open.spotify.com/track/7buuAwgtMcwqZTUYSqGNDK",
+   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
+   "played_at": "2026-12-11T12:18:06.253Z"
+  },
+  {
+   "name": "Video Killed the Radio Star",
+   "artist": "SOPHIE GREY.",
+   "album": "Video Killed the Radio Star",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e02862130cb3fa8842d34b65004",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273862130cb3fa8842d34b65004",
+   "url": "https://open.spotify.com/track/7JxN5xsIgKDmoMPGDBPUBh",
+   "album_url": "https://open.spotify.com/album/7DsEUh835bLktcP9fANDIW",
+   "played_at": "2026-12-11T12:13:50.475Z"
+  },
+  {
+   "name": "Keep Your Hands to Yourself",
+   "artist": "The Georgia Satellites",
+   "album": "Georgia Satellites",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e026c63e782b91ba2fe04f40fe6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736c63e782b91ba2fe04f40fe6",
+   "url": "https://open.spotify.com/track/5tORtBzHUAnNrIw5Ql3kHZ",
+   "album_url": "https://open.spotify.com/album/0obHqsEpkaCWGWGjxcdXel",
+   "played_at": "2026-12-11T12:10:39.256Z"
+  },
   {
    "name": "Glitch",
    "artist": "Freeze the Fall",
@@ -504,45 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1IqFh00G2kvvMm8pRMpehA",
    "album_url": "https://open.spotify.com/album/3j7nicLAWXM0Fb08q9XGyf",
    "played_at": "2026-12-10T14:50:14.706Z"
-  },
-  {
-   "name": "Everything’s Falling",
-   "artist": "The Warning",
-   "album": "Everything’s Falling",
-   "year": 2026,
-   "image": "https://i.scdn.co/image/ab67616d00001e023d3a5263cbb23d7b8866a08c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733d3a5263cbb23d7b8866a08c",
-   "url": "https://open.spotify.com/track/4GVXHZ4QJe1lOvtfLsIORd",
-   "album_url": "https://open.spotify.com/album/0YJACBRXuL7jthY9RBtlS5",
-   "played_at": "2026-12-10T14:45:42.908Z"
-  },
-  {
-   "name": "You Should Be Dancing",
-   "artist": "Bee Gees",
-   "album": "Children Of The World",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e0245b4e9481e0846c16553a048",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27345b4e9481e0846c16553a048",
-   "url": "https://open.spotify.com/track/2xiOdusRnZezQok1RgLNeS",
-   "album_url": "https://open.spotify.com/album/4V8z8vZUCyYUBlUI9CfSbY",
-   "played_at": "2026-12-10T14:41:52.808Z"
-  },
-  {
-   "name": "How Many More Times - 1993 Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Led Zeppelin",
-   "year": 1969,
-   "image": "https://i.scdn.co/image/ab67616d00001e026f2f499c1df1f210c9b34b32",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736f2f499c1df1f210c9b34b32",
-   "url": "https://open.spotify.com/track/5VBzIn9cBH4BNa1c6Zilba",
-   "album_url": "https://open.spotify.com/album/3ycjBixZf7S3WpC5WZhhUK",
-   "played_at": "2026-12-10T14:37:08.711Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10785,
+   "plays": 10786,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33176,
+   "plays": 33177,
    "covers": [
     {
      "name": "Back In Black",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18855,
+   "plays": 18857,
    "covers": [
     {
      "name": "ERROR",
@@ -1441,7 +1441,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
      "url": "https://open.spotify.com/track/3zgbw0cxkS1DQ36O5hGydt",
      "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-     "plays": 504
+     "plays": 505
     },
     {
      "name": "Shot In The Dark",
@@ -1491,6 +1491,19 @@ window.LISTENING = {
   }
  ],
  "episodes": [
+  {
+   "name": "#2116 - Feminist Armageddon | Part 1",
+   "show": "The Adam and Dr. Drew Show",
+   "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
+   "release_date": "2026-12-09",
+   "duration_ms": 3447849,
+   "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
+   "first_seen": "2026-12-11T12:40:02Z",
+   "progress_ms": 1189528,
+   "last_seen": "2026-12-11T12:40:02Z",
+   "url": "https://open.spotify.com/episode/4IjGsxAxWIueEXB0IN6uLi",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
+  },
   {
    "name": "Sophie on What Happens in Vegas…",
    "show": "No Hesitation with Sophie Cunningham & Drew Hanlen",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-09T22:40:02Z",
    "url": "https://open.spotify.com/episode/6wD2Ym7vceIzpCUzKx1SUr",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
-  },
-  {
-   "name": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
-   "show": "Odd Lots",
-   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
-   "release_date": "2026-12-07",
-   "duration_ms": 2978429,
-   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
-   "first_seen": "2026-12-07T19:10:02Z",
-   "progress_ms": 1123886,
-   "last_seen": "2026-12-09T21:10:03Z",
-   "url": "https://open.spotify.com/episode/6IW1HBHNaP6hViFujjykxp",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
   }
  ],
  "top_shows": [
