@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-10T23:40:07Z",
- "synced": "2026-12-10T23:40:02Z",
+ "generated": "2026-12-11T01:10:08Z",
+ "synced": "2026-12-11T01:10:02Z",
  "totals": {
-  "plays": 126168,
-  "hours": 8580.1,
+  "plays": 126170,
+  "hours": 8580.3,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "No More Tears",
+   "artist": "Ozzy Osbourne",
+   "album": "No More Tears (Expanded Edition)",
+   "year": 1991,
+   "image": "https://i.scdn.co/image/ab67616d00001e02509342e69eb341df70e5c2e3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273509342e69eb341df70e5c2e3",
+   "url": "https://open.spotify.com/track/7w6PJe5KBPyvuRYxFkPssC",
+   "album_url": "https://open.spotify.com/album/6eh82ojicL8RSJF7GkYTh7",
+   "played_at": "2026-12-11T01:02:11.743Z"
+  },
   {
    "name": "The Chain - 2004 Remaster",
    "artist": "Fleetwood Mac",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/7vJnM5FUcOV3xAKJHSSUWj",
    "album_url": "https://open.spotify.com/album/3uN87hwClF0hult2cxMbAW",
    "played_at": "2026-12-10T14:28:40.317Z"
-  },
-  {
-   "name": "Don't Look Back",
-   "artist": "Boston",
-   "album": "Don't Look Back",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e0280aee3216dbae96c8d21c452",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27380aee3216dbae96c8d21c452",
-   "url": "https://open.spotify.com/track/4QySZtWymRGNgrwxZOODKF",
-   "album_url": "https://open.spotify.com/album/2bJalk1WMed8Z2CZca2zKp",
-   "played_at": "2026-12-10T14:24:53.501Z"
   }
  ],
  "top_artists": [
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9829,
+   "plays": 9831,
    "covers": [
     {
      "name": "Amazing",
@@ -1137,7 +1137,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273509342e69eb341df70e5c2e3",
      "url": "https://open.spotify.com/track/0S3gpZzlT9Hb7CCSV2owX7",
      "album_url": "https://open.spotify.com/album/6eh82ojicL8RSJF7GkYTh7",
-     "plays": 540
+     "plays": 542
     },
     {
      "name": "Janie's Got A Gun",
@@ -1499,8 +1499,8 @@ window.LISTENING = {
    "duration_ms": 6567340,
    "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
    "first_seen": "2026-12-10T18:40:02Z",
-   "progress_ms": 4402406,
-   "last_seen": "2026-12-10T23:10:04Z",
+   "progress_ms": 5987766,
+   "last_seen": "2026-12-11T01:10:02Z",
    "url": "https://open.spotify.com/episode/228fhovjGWV2AEaKcFNoDk",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   },
