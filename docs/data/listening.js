@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-11T23:10:07Z",
- "synced": "2026-12-11T23:10:02Z",
+ "generated": "2026-12-11T23:40:08Z",
+ "synced": "2026-12-11T23:40:02Z",
  "totals": {
   "plays": 126193,
   "hours": 8581.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "New Polling About 2028 Potential Presidential Candidates",
+   "show": "RealClearPolitics Podcast",
+   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
+   "release_date": "2026-12-11",
+   "duration_ms": 2992770,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
+   "first_seen": "2026-12-11T23:40:02Z",
+   "progress_ms": 1789003,
+   "last_seen": "2026-12-11T23:40:02Z",
+   "url": "https://open.spotify.com/episode/0OIR2eBNpmBXBkFZu1mDKY",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
+  },
+  {
    "name": "Mamdani vs. Amazon",
    "show": "The Journal.",
    "show_uri": "spotify:show:0KxdEdeY2Wb3zr28dMlQva",
@@ -1632,19 +1645,6 @@ window.LISTENING = {
    "progress_ms": 6792886,
    "last_seen": "2026-12-11T01:40:03Z",
    "url": "https://open.spotify.com/episode/228fhovjGWV2AEaKcFNoDk",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
-  },
-  {
-   "name": "Steve-O Talks Mortality & How He Was Paid Per Stunt On Jackass",
-   "show": "Adam Carolla Show",
-   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
-   "release_date": "2026-12-09",
-   "duration_ms": 6515905,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
-   "first_seen": "2026-12-10T13:10:03Z",
-   "progress_ms": 6683534,
-   "last_seen": "2026-12-10T20:40:02Z",
-   "url": "https://open.spotify.com/episode/4M12s8mnq4bAV3i27cNig7",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   }
  ],
