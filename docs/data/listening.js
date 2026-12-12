@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-12T18:10:07Z",
- "synced": "2026-12-12T18:10:02Z",
+ "generated": "2026-12-12T18:40:08Z",
+ "synced": "2026-12-12T18:40:02Z",
  "totals": {
-  "plays": 126217,
-  "hours": 8583.5,
+  "plays": 126223,
+  "hours": 8583.9,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Rolling in the Deep",
+   "artist": "Adele",
+   "album": "21",
+   "year": 2011,
+   "image": "https://i.scdn.co/image/ab67616d00001e027e7e5dd9d1ab19fcded8a17f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2737e7e5dd9d1ab19fcded8a17f",
+   "url": "https://open.spotify.com/track/1c8gk2PeTE04A1pIDH9YMk",
+   "album_url": "https://open.spotify.com/album/0Lg1uZvI312TPqxNWShFXL",
+   "played_at": "2026-12-12T18:33:39.555Z"
+  },
+  {
+   "name": "Yankee Rose",
+   "artist": "David Lee Roth",
+   "album": "Eat 'Em and Smile",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e022b43e9665046dbe3b1a5e34a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732b43e9665046dbe3b1a5e34a",
+   "url": "https://open.spotify.com/track/5Fh5nmTu6TEk0ze8QAU7og",
+   "album_url": "https://open.spotify.com/album/0Ali88C44gQdI065upsgKU",
+   "played_at": "2026-12-12T18:29:50.775Z"
+  },
+  {
+   "name": "Supermassive Black Hole",
+   "artist": "Muse",
+   "album": "Black Holes and Revelations",
+   "year": 2006,
+   "image": "https://i.scdn.co/image/ab67616d00001e0228933b808bfb4cbbd0385400",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27328933b808bfb4cbbd0385400",
+   "url": "https://open.spotify.com/track/3lPr8ghNDBLc2uZovNyLs9",
+   "album_url": "https://open.spotify.com/album/0lw68yx3MhKflWFqCsGkIs",
+   "played_at": "2026-12-12T18:25:54.194Z"
+  },
+  {
+   "name": "If You Could Read My Mind",
+   "artist": "Gordon Lightfoot",
+   "album": "If You Could Read My Mind",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e028fd7eec31ed567629f4ab420",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738fd7eec31ed567629f4ab420",
+   "url": "https://open.spotify.com/track/57ct8jKi6trntXiRV0NnXi",
+   "album_url": "https://open.spotify.com/album/6bzqUICBtzct7TiQC8if9s",
+   "played_at": "2026-12-12T18:22:21.425Z"
+  },
+  {
+   "name": "Fight Like A Girl - feat. K.Flay",
+   "artist": "Evanescence, K.Flay",
+   "album": "Fight Like A Girl (feat. K.Flay)",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025012a1ef3e0ad33ebda9eab5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735012a1ef3e0ad33ebda9eab5",
+   "url": "https://open.spotify.com/track/6TUYOU8S2s5l8zgdHeVsjZ",
+   "album_url": "https://open.spotify.com/album/38tIdig9WXv884CFCXuyuG",
+   "played_at": "2026-12-12T18:18:31.961Z"
+  },
+  {
+   "name": "So Easy (To Fall In Love)",
+   "artist": "Olivia Dean",
+   "album": "The Art of Loving",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2739a336bfb6d40bbd90a507417",
+   "url": "https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397",
+   "album_url": "https://open.spotify.com/album/0l8zYqoUeBYg47Gmevq9HZ",
+   "played_at": "2026-12-12T18:15:25.507Z"
+  },
   {
    "name": "Don't Bring Me Down",
    "artist": "Electric Light Orchestra",
@@ -471,72 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3EYOJ48Et32uATr9ZmLnAo",
    "album_url": "https://open.spotify.com/album/1H9g6j4Wwj6wh6p8YHVtkf",
    "played_at": "2026-12-11T15:12:13.199Z"
-  },
-  {
-   "name": "Believe It or Not (Theme from \"Greatest American Hero\")",
-   "artist": "Joey Scarbury",
-   "album": "America's Greatest Hero",
-   "year": 1981,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b165a48e700759fd7a05b971",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b165a48e700759fd7a05b971",
-   "url": "https://open.spotify.com/track/375ntCG12wzCyfzclwYFwG",
-   "album_url": "https://open.spotify.com/album/5jB7KIzjiExzi01MF8NXCQ",
-   "played_at": "2026-12-11T15:09:00.693Z"
-  },
-  {
-   "name": "Dany’s Guitar Solo - Live from Auditorio Nacional, CDMX",
-   "artist": "The Warning",
-   "album": "Live from Auditorio Nacional, CDMX",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
-   "url": "https://open.spotify.com/track/7buuAwgtMcwqZTUYSqGNDK",
-   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-   "played_at": "2026-12-11T12:18:06.253Z"
-  },
-  {
-   "name": "Video Killed the Radio Star",
-   "artist": "SOPHIE GREY.",
-   "album": "Video Killed the Radio Star",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02862130cb3fa8842d34b65004",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273862130cb3fa8842d34b65004",
-   "url": "https://open.spotify.com/track/7JxN5xsIgKDmoMPGDBPUBh",
-   "album_url": "https://open.spotify.com/album/7DsEUh835bLktcP9fANDIW",
-   "played_at": "2026-12-11T12:13:50.475Z"
-  },
-  {
-   "name": "Keep Your Hands to Yourself",
-   "artist": "The Georgia Satellites",
-   "album": "Georgia Satellites",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e026c63e782b91ba2fe04f40fe6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736c63e782b91ba2fe04f40fe6",
-   "url": "https://open.spotify.com/track/5tORtBzHUAnNrIw5Ql3kHZ",
-   "album_url": "https://open.spotify.com/album/0obHqsEpkaCWGWGjxcdXel",
-   "played_at": "2026-12-11T12:10:39.256Z"
-  },
-  {
-   "name": "Glitch",
-   "artist": "Freeze the Fall",
-   "album": "Glitch",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e02309c17ed3cfd2645414d755d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273309c17ed3cfd2645414d755d",
-   "url": "https://open.spotify.com/track/7nVvFUMdzAzxok6QO4I6B5",
-   "album_url": "https://open.spotify.com/album/4Uinxyppo7XgR1VyMYxMSV",
-   "played_at": "2026-12-11T12:07:13.891Z"
-  },
-  {
-   "name": "No More Tears",
-   "artist": "Ozzy Osbourne",
-   "album": "No More Tears (Expanded Edition)",
-   "year": 1991,
-   "image": "https://i.scdn.co/image/ab67616d00001e02509342e69eb341df70e5c2e3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273509342e69eb341df70e5c2e3",
-   "url": "https://open.spotify.com/track/7w6PJe5KBPyvuRYxFkPssC",
-   "album_url": "https://open.spotify.com/album/6eh82ojicL8RSJF7GkYTh7",
-   "played_at": "2026-12-11T01:02:11.743Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28925,
+   "plays": 28926,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33187,
+   "plays": 33188,
    "covers": [
     {
      "name": "Back In Black",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12096,
+   "plays": 12097,
    "covers": [
     {
      "name": "Material Girl",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15903,
+   "plays": 15904,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1380,7 +1380,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2737e7e5dd9d1ab19fcded8a17f",
      "url": "https://open.spotify.com/track/1c8gk2PeTE04A1pIDH9YMk",
      "album_url": "https://open.spotify.com/album/0Lg1uZvI312TPqxNWShFXL",
-     "plays": 469
+     "plays": 470
     },
     {
      "name": "N.I.B.",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18866,
+   "plays": 18868,
    "covers": [
     {
      "name": "ERROR",
