@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-12T18:40:08Z",
- "synced": "2026-12-12T18:40:02Z",
+ "generated": "2026-12-12T19:10:08Z",
+ "synced": "2026-12-12T19:10:02Z",
  "totals": {
-  "plays": 126223,
-  "hours": 8583.9,
+  "plays": 126229,
+  "hours": 8584.4,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Mr. Bojangles - Remastered 2001",
+   "artist": "Nitty Gritty Dirt Band",
+   "album": "Certified Hits (Remastered)",
+   "year": 2001,
+   "image": "https://i.scdn.co/image/ab67616d00001e026b83cabfed67cdd0016b0191",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736b83cabfed67cdd0016b0191",
+   "url": "https://open.spotify.com/track/3cq6mwsjgygbwRIi9wVPGv",
+   "album_url": "https://open.spotify.com/album/2ZJcwgKQMSLyQAfBJsWfbD",
+   "played_at": "2026-12-12T19:08:00.806Z"
+  },
+  {
+   "name": "ANIMOSITY",
+   "artist": "The Warning",
+   "album": "ERROR",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e0209fe21cd518d989e0c31224d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
+   "url": "https://open.spotify.com/track/3If1A3kmA96TVgxwuAZDB2",
+   "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
+   "played_at": "2026-12-12T19:04:25.006Z"
+  },
+  {
+   "name": "Jump - 2015 Remaster",
+   "artist": "Van Halen",
+   "album": "1984 (Remastered)",
+   "year": 1984,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b414c63fb435b622238c15ed",
+   "url": "https://open.spotify.com/track/7N3PAbqfTjSEU1edb2tY8j",
+   "album_url": "https://open.spotify.com/album/3REUXdj5OPKhuDTrTtCBU0",
+   "played_at": "2026-12-12T19:00:16.858Z"
+  },
+  {
+   "name": "Black Dog - Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin IV (Deluxe Edition)",
+   "year": 1971,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c8a11e48c91a982d086afc69",
+   "url": "https://open.spotify.com/track/3qT4bUD1MaWpGrTwcvguhb",
+   "album_url": "https://open.spotify.com/album/44Ig8dzqOkvkGDzaUof9lK",
+   "played_at": "2026-12-12T18:54:55.311Z"
+  },
+  {
+   "name": "It's My Life",
+   "artist": "No Doubt",
+   "album": "The Singles Collection",
+   "year": 2003,
+   "image": "https://i.scdn.co/image/ab67616d00001e02738fbaa134106eafb7772552",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273738fbaa134106eafb7772552",
+   "url": "https://open.spotify.com/track/2fOxxLz9JVe53itq6pfBak",
+   "album_url": "https://open.spotify.com/album/5fSlrmZPalwAAQDwu6shK2",
+   "played_at": "2026-12-12T18:49:59.530Z"
+  },
+  {
+   "name": "Voodoo Child (Slight Return) - Live",
+   "artist": "Stevie Ray Vaughan",
+   "album": "The Essential Stevie Ray Vaughan And Double Trouble",
+   "year": 2002,
+   "image": "https://i.scdn.co/image/ab67616d00001e02f443c20c8fd9933818965efc",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273f443c20c8fd9933818965efc",
+   "url": "https://open.spotify.com/track/3eZaA3p7lMJjOD3BnKsj1U",
+   "album_url": "https://open.spotify.com/album/4dShhtGUjPunYS95jHOm3r",
+   "played_at": "2026-12-12T18:46:11.468Z"
+  },
   {
    "name": "Rolling in the Deep",
    "artist": "Adele",
@@ -471,78 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4VZDv8sASBS8UruUBGTFdk",
    "album_url": "https://open.spotify.com/album/1Xi55xFMaymXdSWshmxhw2",
    "played_at": "2026-12-11T16:53:48.491Z"
-  },
-  {
-   "name": "You're in Love",
-   "artist": "Ratt",
-   "album": "The Essentials: Ratt",
-   "year": 1984,
-   "image": "https://i.scdn.co/image/ab67616d00001e023e6f0c0b02ca72a70f6b9b50",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733e6f0c0b02ca72a70f6b9b50",
-   "url": "https://open.spotify.com/track/191IZHdn5NNTMsb68Dpe6O",
-   "album_url": "https://open.spotify.com/album/0zhBC0ytIvsL8Kvf0xtPMp",
-   "played_at": "2026-12-11T16:49:21.093Z"
-  },
-  {
-   "name": "The Rising",
-   "artist": "Nancy Wilson",
-   "album": "You and Me",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e024ae88005fe5fd668a790ecd9",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734ae88005fe5fd668a790ecd9",
-   "url": "https://open.spotify.com/track/4tO5HLhqVekDZW1Vei8YP0",
-   "album_url": "https://open.spotify.com/album/6MJVXfxXFzYp9kvSaPtEsY",
-   "played_at": "2026-12-11T16:46:05.798Z"
-  },
-  {
-   "name": "Playing with the Boys - From \"Top Gun\" Original Soundtrack",
-   "artist": "Kenny Loggins",
-   "album": "Top Gun - Motion Picture Soundtrack (Special Expanded Edition)",
-   "year": 1999,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b8f8d696810d68ce774e3a2f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b8f8d696810d68ce774e3a2f",
-   "url": "https://open.spotify.com/track/5mQYBoGU3BOAqiFq54b51i",
-   "album_url": "https://open.spotify.com/album/6K8iDZW8jPaoiqSzFFebJA",
-   "played_at": "2026-12-11T16:40:53.789Z"
-  },
-  {
-   "name": "When Doves Cry",
-   "artist": "Prince",
-   "album": "Purple Rain",
-   "year": 1984,
-   "image": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738a2ce3f148f57584269c3782",
-   "url": "https://open.spotify.com/track/6sby78fghipoXHQLeeZFFH",
-   "album_url": "https://open.spotify.com/album/2umoqwMrmjBBPeaqgYu6J9",
-   "played_at": "2026-12-11T16:36:53.996Z"
-  },
-  {
-   "name": "Good Golly, Miss Molly",
-   "artist": "Little Richard",
-   "album": "Good Golly!",
-   "year": 1969,
-   "image": "https://i.scdn.co/image/ab67616d00001e02cc4c510d6d19a2d03e2fc757",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273cc4c510d6d19a2d03e2fc757",
-   "url": "https://open.spotify.com/track/0ZvgXNstN4o2ZXPomtBYVp",
-   "album_url": "https://open.spotify.com/album/18VnWTsdEcofimkOHcWBAu",
-   "played_at": "2026-12-11T15:14:22.802Z"
-  },
-  {
-   "name": "Roxanne",
-   "artist": "The Police",
-   "album": "Outlandos D'Amour (Remastered 2003)",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e022043dd3544a339547d04b436",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732043dd3544a339547d04b436",
-   "url": "https://open.spotify.com/track/3EYOJ48Et32uATr9ZmLnAo",
-   "album_url": "https://open.spotify.com/album/1H9g6j4Wwj6wh6p8YHVtkf",
-   "played_at": "2026-12-11T15:12:13.199Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10788,
+   "plays": 10789,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2335,
+   "plays": 2336,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -572,7 +572,7 @@ window.LISTENING = {
   },
   {
    "name": "Van Halen",
-   "plays": 2064,
+   "plays": 2065,
    "url": "https://open.spotify.com/artist/2cnMpRsOVqtPMfq7YiFE6K",
    "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed"
   },
@@ -666,7 +666,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
    "url": "https://open.spotify.com/track/5On0z2PZjPf5x7eB2afLEf",
    "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-   "plays": 1327
+   "plays": 1328
   },
   {
    "name": "More Than a Feeling",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28926,
+   "plays": 28927,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -982,7 +982,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273c8a11e48c91a982d086afc69",
      "url": "https://open.spotify.com/track/5CQ30WqJwcep0pYcV4AMNc",
      "album_url": "https://open.spotify.com/album/44Ig8dzqOkvkGDzaUof9lK",
-     "plays": 698
+     "plays": 699
     },
     {
      "name": "Jet Airliner",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33188,
+   "plays": 33189,
    "covers": [
     {
      "name": "Back In Black",
@@ -1057,6 +1057,17 @@ window.LISTENING = {
      "plays": 892
     },
     {
+     "name": "Panama - 2015 Remaster",
+     "artist": "Van Halen",
+     "album": "1984 (Remastered)",
+     "year": 1984,
+     "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed",
+     "image_large": "https://i.scdn.co/image/ab67616d0000b273b414c63fb435b622238c15ed",
+     "url": "https://open.spotify.com/track/05RgAMGypEvqhNs5hPCbMS",
+     "album_url": "https://open.spotify.com/album/3REUXdj5OPKhuDTrTtCBU0",
+     "plays": 701
+    },
+    {
      "name": "Manic Monday",
      "artist": "The Bangles",
      "album": "Different Light (Expanded Edition)",
@@ -1066,17 +1077,6 @@ window.LISTENING = {
      "url": "https://open.spotify.com/track/00vYs0qZA40Z8AAaN7xmMO",
      "album_url": "https://open.spotify.com/album/7qEP3i0f0zfk6JUFW3SyeN",
      "plays": 701
-    },
-    {
-     "name": "Panama - 2015 Remaster",
-     "artist": "Van Halen",
-     "album": "1984 (Remastered)",
-     "year": 1984,
-     "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed",
-     "image_large": "https://i.scdn.co/image/ab67616d0000b273b414c63fb435b622238c15ed",
-     "url": "https://open.spotify.com/track/05RgAMGypEvqhNs5hPCbMS",
-     "album_url": "https://open.spotify.com/album/3REUXdj5OPKhuDTrTtCBU0",
-     "plays": 700
     },
     {
      "name": "You Give Love A Bad Name",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12097,
+   "plays": 12100,
    "covers": [
     {
      "name": "Material Girl",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18868,
+   "plays": 18869,
    "covers": [
     {
      "name": "ERROR",
@@ -1408,7 +1408,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
      "url": "https://open.spotify.com/track/5On0z2PZjPf5x7eB2afLEf",
      "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-     "plays": 1327
+     "plays": 1328
     },
     {
      "name": "Leroy",
