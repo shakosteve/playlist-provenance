@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-12T17:40:09Z",
- "synced": "2026-12-12T17:40:02Z",
+ "generated": "2026-12-12T18:10:07Z",
+ "synced": "2026-12-12T18:10:02Z",
  "totals": {
-  "plays": 126213,
-  "hours": 8583.2,
+  "plays": 126217,
+  "hours": 8583.5,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Don't Bring Me Down",
+   "artist": "Electric Light Orchestra",
+   "album": "Discovery",
+   "year": 1979,
+   "image": "https://i.scdn.co/image/ab67616d00001e0237e78b6638f7737adee73d6f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27337e78b6638f7737adee73d6f",
+   "url": "https://open.spotify.com/track/72ahyckBJfTigJCFCviVN7",
+   "album_url": "https://open.spotify.com/album/1CvVSn2MtKDBR6aWMkNkem",
+   "played_at": "2026-12-12T17:55:03.212Z"
+  },
+  {
+   "name": "Mainstreet",
+   "artist": "Bob Seger",
+   "album": "Night Moves",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e02676a8230a422123e8012557e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273676a8230a422123e8012557e",
+   "url": "https://open.spotify.com/track/0XVR94voJPToKX1XoOw0ot",
+   "album_url": "https://open.spotify.com/album/5QkOpsZupEPLq186YOrBNe",
+   "played_at": "2026-12-12T17:50:59.777Z"
+  },
+  {
+   "name": "Graceland",
+   "artist": "Paul Simon",
+   "album": "Graceland (25th Anniversary Deluxe Edition)",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e5855edffddef46b7feff49b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e5855edffddef46b7feff49b",
+   "url": "https://open.spotify.com/track/51KKQAgYFoJHgVIuJWHdHb",
+   "album_url": "https://open.spotify.com/album/6WgGWYw6XXQyLTsWt7tXky",
+   "played_at": "2026-12-12T17:47:16.078Z"
+  },
+  {
+   "name": "Listen To Your Heart",
+   "artist": "Roxette",
+   "album": "Look Sharp!",
+   "year": 1988,
+   "image": "https://i.scdn.co/image/ab67616d00001e0215c293b9489fa5f5fdad4607",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27315c293b9489fa5f5fdad4607",
+   "url": "https://open.spotify.com/track/2MaBAGBIttgv86bYytdx1f",
+   "album_url": "https://open.spotify.com/album/3ZbAooTInchkC9RH7SPKVb",
+   "played_at": "2026-12-12T17:42:24.378Z"
+  },
   {
    "name": "Pain on a Chain",
    "artist": "Speed of Light",
@@ -493,50 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/7w6PJe5KBPyvuRYxFkPssC",
    "album_url": "https://open.spotify.com/album/6eh82ojicL8RSJF7GkYTh7",
    "played_at": "2026-12-11T01:02:11.743Z"
-  },
-  {
-   "name": "The Chain - 2004 Remaster",
-   "artist": "Fleetwood Mac",
-   "album": "Rumours (Super Deluxe)",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e52a59a28efa4773dd2bfe1b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e52a59a28efa4773dd2bfe1b",
-   "url": "https://open.spotify.com/track/5e9TFTbltYBg2xThimr0rU",
-   "album_url": "https://open.spotify.com/album/0BwWUstDMUbgq2NYONRqlu",
-   "played_at": "2026-12-10T23:39:08.716Z"
-  },
-  {
-   "name": "Vogue",
-   "artist": "Madonna",
-   "album": "The Immaculate Collection",
-   "year": 1990,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e275f1fbda1c7bc82f9c386b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e275f1fbda1c7bc82f9c386b",
-   "url": "https://open.spotify.com/track/7j5TIXPi0cCbSSqItmbyZy",
-   "album_url": "https://open.spotify.com/album/5MzwGwnO9gkh0z6Nl4FF8h",
-   "played_at": "2026-12-10T22:44:45.121Z"
-  },
-  {
-   "name": "Get Mine",
-   "artist": "Saving Escape",
-   "album": "Get Mine",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02730eac18e294e49eab51a34e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273730eac18e294e49eab51a34e",
-   "url": "https://open.spotify.com/track/08gbLPbnnIg00c9l4yleXD",
-   "album_url": "https://open.spotify.com/album/2DAfvJsZK92xQzXzAMtD5Q",
-   "played_at": "2026-12-10T22:39:27.592Z"
-  },
-  {
-   "name": "Legs (2008 Remaster)",
-   "artist": "ZZ Top",
-   "album": "Eliminator",
-   "year": 1983,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a2b4f98f60e3cacf3866b2e3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a2b4f98f60e3cacf3866b2e3",
-   "url": "https://open.spotify.com/track/11oBg7EA3BgPLWrIx4Rv7D",
-   "album_url": "https://open.spotify.com/album/4KW6YVbF8E3kexYcl0k4IK",
-   "played_at": "2026-12-10T22:34:18.726Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28923,
+   "plays": 28925,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33185,
+   "plays": 33187,
    "covers": [
     {
      "name": "Back In Black",
