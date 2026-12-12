@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-12T03:10:09Z",
- "synced": "2026-12-12T03:10:02Z",
+ "generated": "2026-12-12T04:10:07Z",
+ "synced": "2026-12-12T04:10:02Z",
  "totals": {
   "plays": 126193,
   "hours": 8581.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "How Expropriation Is Creating a New Age of State Capitalism",
+   "show": "Odd Lots",
+   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
+   "release_date": "2026-12-11",
+   "duration_ms": 3002592,
+   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
+   "first_seen": "2026-12-12T04:10:02Z",
+   "progress_ms": 1035400,
+   "last_seen": "2026-12-12T04:10:02Z",
+   "url": "https://open.spotify.com/episode/5jLiVt1iV1xxufNuRBihnJ",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
+  },
+  {
    "name": "#2595 - Jessica Jackson & Josh Dubin",
    "show": "The Joe Rogan Experience",
    "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-11T04:40:02Z",
    "url": "https://open.spotify.com/episode/7hwTWZelcqfNmRDRnK3bxU",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
-  },
-  {
-   "name": "The Federal Reserve Raises Rates, Despite Donald Trump’s Objections",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-10",
-   "duration_ms": 1465051,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2026-12-11T01:40:02Z",
-   "progress_ms": 1562000,
-   "last_seen": "2026-12-11T04:10:03Z",
-   "url": "https://open.spotify.com/episode/0cujYF84AmXZO8GCVyzyce",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   }
  ],
  "top_shows": [
