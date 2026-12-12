@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-12T16:40:07Z",
- "synced": "2026-12-12T16:40:02Z",
+ "generated": "2026-12-12T17:10:08Z",
+ "synced": "2026-12-12T17:10:02Z",
  "totals": {
-  "plays": 126200,
-  "hours": 8582.3,
+  "plays": 126206,
+  "hours": 8582.7,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Du hast",
+   "artist": "Rammstein",
+   "album": "Sehnsucht (Remastered 2023)",
+   "year": 1997,
+   "image": "https://i.scdn.co/image/ab67616d00001e02030cda12ffbebd6561c1c0f0",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273030cda12ffbebd6561c1c0f0",
+   "url": "https://open.spotify.com/track/6XcoiOYiNbIxzpt8WRxq8Z",
+   "album_url": "https://open.spotify.com/album/6hh5ax5BomINXGoi4q7FDP",
+   "played_at": "2026-12-12T17:09:22.047Z"
+  },
+  {
+   "name": "Mr. Bojangles - Remastered 2001",
+   "artist": "Nitty Gritty Dirt Band",
+   "album": "Certified Hits (Remastered)",
+   "year": 2001,
+   "image": "https://i.scdn.co/image/ab67616d00001e026b83cabfed67cdd0016b0191",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736b83cabfed67cdd0016b0191",
+   "url": "https://open.spotify.com/track/3cq6mwsjgygbwRIi9wVPGv",
+   "album_url": "https://open.spotify.com/album/2ZJcwgKQMSLyQAfBJsWfbD",
+   "played_at": "2026-12-12T17:05:25.892Z"
+  },
+  {
+   "name": "ANIMOSITY",
+   "artist": "The Warning",
+   "album": "ERROR",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e0209fe21cd518d989e0c31224d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
+   "url": "https://open.spotify.com/track/3If1A3kmA96TVgxwuAZDB2",
+   "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
+   "played_at": "2026-12-12T17:01:50.104Z"
+  },
+  {
+   "name": "Jump - 2015 Remaster",
+   "artist": "Van Halen",
+   "album": "1984 (Remastered)",
+   "year": 1984,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b414c63fb435b622238c15ed",
+   "url": "https://open.spotify.com/track/7N3PAbqfTjSEU1edb2tY8j",
+   "album_url": "https://open.spotify.com/album/3REUXdj5OPKhuDTrTtCBU0",
+   "played_at": "2026-12-12T16:57:43.115Z"
+  },
+  {
+   "name": "Black Dog - Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin IV (Deluxe Edition)",
+   "year": 1971,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c8a11e48c91a982d086afc69",
+   "url": "https://open.spotify.com/track/3qT4bUD1MaWpGrTwcvguhb",
+   "album_url": "https://open.spotify.com/album/44Ig8dzqOkvkGDzaUof9lK",
+   "played_at": "2026-12-12T16:53:41.064Z"
+  },
+  {
+   "name": "It's My Life",
+   "artist": "No Doubt",
+   "album": "The Singles Collection",
+   "year": 2003,
+   "image": "https://i.scdn.co/image/ab67616d00001e02738fbaa134106eafb7772552",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273738fbaa134106eafb7772552",
+   "url": "https://open.spotify.com/track/2fOxxLz9JVe53itq6pfBak",
+   "album_url": "https://open.spotify.com/album/5fSlrmZPalwAAQDwu6shK2",
+   "played_at": "2026-12-12T16:48:45.187Z"
+  },
   {
    "name": "Voodoo Child (Slight Return) - Live",
    "artist": "Stevie Ray Vaughan",
@@ -471,78 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5jn7lab9S35mHTiQH8t8ij",
    "album_url": "https://open.spotify.com/album/0wyHVHRcLGpLaOyuTmysOl",
    "played_at": "2026-12-10T19:37:02.338Z"
-  },
-  {
-   "name": "Tom Sawyer",
-   "artist": "Rush",
-   "album": "Moving Pictures (2011 Remaster)",
-   "year": 1981,
-   "image": "https://i.scdn.co/image/ab67616d00001e0272833c1ae3343cbfb4617073",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27372833c1ae3343cbfb4617073",
-   "url": "https://open.spotify.com/track/3QZ7uX97s82HFYSmQUAN1D",
-   "album_url": "https://open.spotify.com/album/2xg7iIKoSqaDNpDbJnyCjY",
-   "played_at": "2026-12-10T19:33:25.148Z"
-  },
-  {
-   "name": "Goin' Crazy (Loco del Calor)",
-   "artist": "David Lee Roth",
-   "album": "Eat 'Em and Smile",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e022b43e9665046dbe3b1a5e34a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732b43e9665046dbe3b1a5e34a",
-   "url": "https://open.spotify.com/track/5dZiQVyXv66lYP2SSm8Ne1",
-   "album_url": "https://open.spotify.com/album/0Ali88C44gQdI065upsgKU",
-   "played_at": "2026-12-10T19:28:47.714Z"
-  },
-  {
-   "name": "Take on Me",
-   "artist": "a-ha",
-   "album": "Hunting High and Low",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e8dd4db47e7177c63b0b7d53",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e8dd4db47e7177c63b0b7d53",
-   "url": "https://open.spotify.com/track/2WfaOiMkCvy7F5fcp2zZ8L",
-   "album_url": "https://open.spotify.com/album/1ER3B6zev5JEAaqhnyyfbf",
-   "played_at": "2026-12-10T19:25:37.150Z"
-  },
-  {
-   "name": "Bark at the Moon",
-   "artist": "Ozzy Osbourne",
-   "album": "Bark At The Moon (Expanded Edition)",
-   "year": 1983,
-   "image": "https://i.scdn.co/image/ab67616d00001e02feeaf9a5c2beb414fb2b7090",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273feeaf9a5c2beb414fb2b7090",
-   "url": "https://open.spotify.com/track/2E7W1X4maFFcjHrVrFA7Vs",
-   "album_url": "https://open.spotify.com/album/537qKeG5gbEvKJpQ4Qmszn",
-   "played_at": "2026-12-10T19:21:51.353Z"
-  },
-  {
-   "name": "Eternal Love",
-   "artist": "The Warning",
-   "album": "ESCAPE THE MIND",
-   "year": 2015,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ebd25082bf514bd05cc4cfd2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
-   "url": "https://open.spotify.com/track/53sRcXJjU8aS7cDoHCu8bv",
-   "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
-   "played_at": "2026-12-10T19:17:33.654Z"
-  },
-  {
-   "name": "Afterlife (from the Netflix Series \"Devil May Cry\")",
-   "artist": "Evanescence",
-   "album": "Afterlife (from the Netflix Series \"Devil May Cry\")",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e020fbc201add7acc724b32d62f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2730fbc201add7acc724b32d62f",
-   "url": "https://open.spotify.com/track/3GAqddcV0nwMHQI5RfMXoI",
-   "album_url": "https://open.spotify.com/album/4pwZVViuVYftrIiZa0ROjY",
-   "played_at": "2026-12-10T19:14:03.729Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10787,
+   "plays": 10788,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2334,
+   "plays": 2335,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -572,7 +572,7 @@ window.LISTENING = {
   },
   {
    "name": "Van Halen",
-   "plays": 2063,
+   "plays": 2064,
    "url": "https://open.spotify.com/artist/2cnMpRsOVqtPMfq7YiFE6K",
    "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed"
   },
@@ -666,7 +666,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
    "url": "https://open.spotify.com/track/5On0z2PZjPf5x7eB2afLEf",
    "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-   "plays": 1326
+   "plays": 1327
   },
   {
    "name": "More Than a Feeling",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28921,
+   "plays": 28922,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -982,7 +982,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273c8a11e48c91a982d086afc69",
      "url": "https://open.spotify.com/track/5CQ30WqJwcep0pYcV4AMNc",
      "album_url": "https://open.spotify.com/album/44Ig8dzqOkvkGDzaUof9lK",
-     "plays": 697
+     "plays": 698
     },
     {
      "name": "Jet Airliner",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33183,
+   "plays": 33184,
    "covers": [
     {
      "name": "Back In Black",
@@ -1076,7 +1076,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273b414c63fb435b622238c15ed",
      "url": "https://open.spotify.com/track/05RgAMGypEvqhNs5hPCbMS",
      "album_url": "https://open.spotify.com/album/3REUXdj5OPKhuDTrTtCBU0",
-     "plays": 699
+     "plays": 700
     },
     {
      "name": "You Give Love A Bad Name",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9836,
+   "plays": 9837,
    "covers": [
     {
      "name": "Amazing",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12094,
+   "plays": 12096,
    "covers": [
     {
      "name": "Material Girl",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18862,
+   "plays": 18863,
    "covers": [
     {
      "name": "ERROR",
@@ -1408,7 +1408,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
      "url": "https://open.spotify.com/track/5On0z2PZjPf5x7eB2afLEf",
      "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-     "plays": 1326
+     "plays": 1327
     },
     {
      "name": "Leroy",
