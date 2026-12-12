@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-12T15:10:09Z",
- "synced": "2026-12-12T15:10:02Z",
+ "generated": "2026-12-12T16:10:09Z",
+ "synced": "2026-12-12T16:10:02Z",
  "totals": {
-  "plays": 126193,
-  "hours": 8581.8,
+  "plays": 126198,
+  "hours": 8582.1,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Yankee Rose",
+   "artist": "David Lee Roth",
+   "album": "Eat 'Em and Smile",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e022b43e9665046dbe3b1a5e34a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732b43e9665046dbe3b1a5e34a",
+   "url": "https://open.spotify.com/track/5Fh5nmTu6TEk0ze8QAU7og",
+   "album_url": "https://open.spotify.com/album/0Ali88C44gQdI065upsgKU",
+   "played_at": "2026-12-12T16:09:09.147Z"
+  },
+  {
+   "name": "Supermassive Black Hole",
+   "artist": "Muse",
+   "album": "Black Holes and Revelations",
+   "year": 2006,
+   "image": "https://i.scdn.co/image/ab67616d00001e0228933b808bfb4cbbd0385400",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27328933b808bfb4cbbd0385400",
+   "url": "https://open.spotify.com/track/3lPr8ghNDBLc2uZovNyLs9",
+   "album_url": "https://open.spotify.com/album/0lw68yx3MhKflWFqCsGkIs",
+   "played_at": "2026-12-12T16:05:13.855Z"
+  },
+  {
+   "name": "If You Could Read My Mind",
+   "artist": "Gordon Lightfoot",
+   "album": "If You Could Read My Mind",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e028fd7eec31ed567629f4ab420",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738fd7eec31ed567629f4ab420",
+   "url": "https://open.spotify.com/track/57ct8jKi6trntXiRV0NnXi",
+   "album_url": "https://open.spotify.com/album/6bzqUICBtzct7TiQC8if9s",
+   "played_at": "2026-12-12T16:01:40.949Z"
+  },
+  {
+   "name": "Fight Like A Girl - feat. K.Flay",
+   "artist": "Evanescence, K.Flay",
+   "album": "Fight Like A Girl (feat. K.Flay)",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025012a1ef3e0ad33ebda9eab5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735012a1ef3e0ad33ebda9eab5",
+   "url": "https://open.spotify.com/track/6TUYOU8S2s5l8zgdHeVsjZ",
+   "album_url": "https://open.spotify.com/album/38tIdig9WXv884CFCXuyuG",
+   "played_at": "2026-12-12T15:57:51.551Z"
+  },
+  {
+   "name": "So Easy (To Fall In Love)",
+   "artist": "Olivia Dean",
+   "album": "The Art of Loving",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2739a336bfb6d40bbd90a507417",
+   "url": "https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397",
+   "album_url": "https://open.spotify.com/album/0l8zYqoUeBYg47Gmevq9HZ",
+   "played_at": "2026-12-12T15:54:44.943Z"
+  },
   {
    "name": "I Love Playin' with Fire",
    "artist": "The Rumours",
@@ -482,61 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6Flq0WsZo430Q9yr5606L7",
    "album_url": "https://open.spotify.com/album/1HQjquKVJ3gWSwyVaPSyBB",
    "played_at": "2026-12-10T17:30:26.686Z"
-  },
-  {
-   "name": "Givin the Dog a Bone",
-   "artist": "AC/DC",
-   "album": "Back In Black",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
-   "url": "https://open.spotify.com/track/6rAy2MsMUabbqu2VygrblP",
-   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "played_at": "2026-12-10T17:25:48.585Z"
-  },
-  {
-   "name": "Mainstreet",
-   "artist": "Bob Seger",
-   "album": "Night Moves",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e02676a8230a422123e8012557e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273676a8230a422123e8012557e",
-   "url": "https://open.spotify.com/track/0XVR94voJPToKX1XoOw0ot",
-   "album_url": "https://open.spotify.com/album/5QkOpsZupEPLq186YOrBNe",
-   "played_at": "2026-12-10T17:22:15.608Z"
-  },
-  {
-   "name": "More Than a Feeling",
-   "artist": "Boston",
-   "album": "Boston",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e028c1fadcc997a65384f34d694",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
-   "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
-   "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-   "played_at": "2026-12-10T17:18:32.014Z"
-  },
-  {
-   "name": "Uncle Tom's Cabin",
-   "artist": "Warrant",
-   "album": "Cherry Pie",
-   "year": 1990,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ca00891c544ffcab44bf7a34",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ca00891c544ffcab44bf7a34",
-   "url": "https://open.spotify.com/track/3WW3g2scq0m7ZY5JCxrdWw",
-   "album_url": "https://open.spotify.com/album/4LgsHyufRmmcB1HIqTES19",
-   "played_at": "2026-12-10T17:13:46.372Z"
-  },
-  {
-   "name": "Crazy Train",
-   "artist": "Ozzy Osbourne",
-   "album": "Blizzard Of Ozz (40th Anniversary Expanded Edition)",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e024936b5b7caeb7524e50fd8cb",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734936b5b7caeb7524e50fd8cb",
-   "url": "https://open.spotify.com/track/7ACxUo21jtTHzy7ZEV56vU",
-   "album_url": "https://open.spotify.com/album/4qUMByJ3Pk94BFnCmGaUPS",
-   "played_at": "2026-12-10T17:09:44.520Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28920,
+   "plays": 28921,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33182,
+   "plays": 33183,
    "covers": [
     {
      "name": "Back In Black",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12092,
+   "plays": 12093,
    "covers": [
     {
      "name": "Material Girl",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18860,
+   "plays": 18862,
    "covers": [
     {
      "name": "ERROR",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "182. How to Make The One Ring without Ever Touching It – Season 3, Episode 7",
+   "show": "Exploring Tolkien",
+   "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
+   "release_date": "2026-12-08",
+   "duration_ms": 3487003,
+   "image": "https://i.scdn.co/image/ab67656300005f1f5ab2e85f7294b0013f4cc3e5",
+   "first_seen": "2026-12-12T14:40:02Z",
+   "progress_ms": 3419080,
+   "last_seen": "2026-12-12T16:10:04Z",
+   "url": "https://open.spotify.com/episode/4lC95bi3z0ht5iOt6naPLA",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
+  },
+  {
    "name": "Can Republicans Escape Trump’s Legacy? with Danielle Butterfield",
    "show": "The Powers That Be: Daily",
    "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-12T15:10:02Z",
    "url": "https://open.spotify.com/episode/0nsNSSIE8jyBzTdEpytKbr",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
-  },
-  {
-   "name": "182. How to Make The One Ring without Ever Touching It – Season 3, Episode 7",
-   "show": "Exploring Tolkien",
-   "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
-   "release_date": "2026-12-08",
-   "duration_ms": 3487003,
-   "image": "https://i.scdn.co/image/ab67656300005f1f5ab2e85f7294b0013f4cc3e5",
-   "first_seen": "2026-12-12T14:40:02Z",
-   "progress_ms": 2916558,
-   "last_seen": "2026-12-12T15:10:02Z",
-   "url": "https://open.spotify.com/episode/4lC95bi3z0ht5iOt6naPLA",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
   },
   {
    "name": "Why Washington Is Obsessed With ‘The Diplomat’",
