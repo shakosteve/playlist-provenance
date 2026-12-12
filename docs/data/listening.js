@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-12T14:40:09Z",
- "synced": "2026-12-12T14:40:01Z",
+ "generated": "2026-12-12T15:10:09Z",
+ "synced": "2026-12-12T15:10:02Z",
  "totals": {
   "plays": 126193,
   "hours": 8581.8,
@@ -1492,19 +1492,6 @@ window.LISTENING = {
  ],
  "episodes": [
   {
-   "name": "182. How to Make The One Ring without Ever Touching It – Season 3, Episode 7",
-   "show": "Exploring Tolkien",
-   "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
-   "release_date": "2026-12-08",
-   "duration_ms": 3487003,
-   "image": "https://i.scdn.co/image/ab67656300005f1f5ab2e85f7294b0013f4cc3e5",
-   "first_seen": "2026-12-12T14:40:02Z",
-   "progress_ms": 1182399,
-   "last_seen": "2026-12-12T14:40:02Z",
-   "url": "https://open.spotify.com/episode/4lC95bi3z0ht5iOt6naPLA",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
-  },
-  {
    "name": "Can Republicans Escape Trump’s Legacy? with Danielle Butterfield",
    "show": "The Powers That Be: Daily",
    "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
@@ -1512,9 +1499,35 @@ window.LISTENING = {
    "duration_ms": 2282971,
    "image": "https://i.scdn.co/image/ab67656300005f1f8d397fd06840b314b7bf6a7a",
    "first_seen": "2026-12-12T13:40:03Z",
-   "progress_ms": 2282971,
-   "last_seen": "2026-12-12T14:10:02Z",
+   "progress_ms": 2476440,
+   "last_seen": "2026-12-12T15:10:02Z",
    "url": "https://open.spotify.com/episode/0nsNSSIE8jyBzTdEpytKbr",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
+  },
+  {
+   "name": "182. How to Make The One Ring without Ever Touching It – Season 3, Episode 7",
+   "show": "Exploring Tolkien",
+   "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
+   "release_date": "2026-12-08",
+   "duration_ms": 3487003,
+   "image": "https://i.scdn.co/image/ab67656300005f1f5ab2e85f7294b0013f4cc3e5",
+   "first_seen": "2026-12-12T14:40:02Z",
+   "progress_ms": 2916558,
+   "last_seen": "2026-12-12T15:10:02Z",
+   "url": "https://open.spotify.com/episode/4lC95bi3z0ht5iOt6naPLA",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
+  },
+  {
+   "name": "Why Washington Is Obsessed With ‘The Diplomat’",
+   "show": "The Powers That Be: Daily",
+   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
+   "release_date": "2026-12-11",
+   "duration_ms": 2279288,
+   "image": "https://i.scdn.co/image/ab67656300005f1f9a9bde1b4cd0cdfa05a54d72",
+   "first_seen": "2026-12-12T15:10:02Z",
+   "progress_ms": 389760,
+   "last_seen": "2026-12-12T15:10:02Z",
+   "url": "https://open.spotify.com/episode/3EyvEPxGW1wk8aSuHCoYLa",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
   },
   {
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-11T06:10:03Z",
    "url": "https://open.spotify.com/episode/5a1v0WNrK5oRqQqAgupQ3I",
    "show_image": "https://i.scdn.co/image/ab67656300005f1ff71d281479683178fec972fc"
-  },
-  {
-   "name": "Putin hits back at Zelensky’s Telegraph interview",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-10",
-   "duration_ms": 1628107,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe89ec43343355a4a3a99adda",
-   "first_seen": "2026-12-11T05:10:02Z",
-   "progress_ms": 1132515,
-   "last_seen": "2026-12-11T05:10:02Z",
-   "url": "https://open.spotify.com/episode/1amia4dn5hm1bQzuxiQeou",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   }
  ],
  "top_shows": [
