@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-12T16:10:09Z",
- "synced": "2026-12-12T16:10:02Z",
+ "generated": "2026-12-12T16:40:07Z",
+ "synced": "2026-12-12T16:40:02Z",
  "totals": {
-  "plays": 126198,
-  "hours": 8582.1,
+  "plays": 126200,
+  "hours": 8582.3,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Voodoo Child (Slight Return) - Live",
+   "artist": "Stevie Ray Vaughan",
+   "album": "The Essential Stevie Ray Vaughan And Double Trouble",
+   "year": 2002,
+   "image": "https://i.scdn.co/image/ab67616d00001e02f443c20c8fd9933818965efc",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273f443c20c8fd9933818965efc",
+   "url": "https://open.spotify.com/track/3eZaA3p7lMJjOD3BnKsj1U",
+   "album_url": "https://open.spotify.com/album/4dShhtGUjPunYS95jHOm3r",
+   "played_at": "2026-12-12T16:24:50.907Z"
+  },
+  {
+   "name": "Rolling in the Deep",
+   "artist": "Adele",
+   "album": "21",
+   "year": 2011,
+   "image": "https://i.scdn.co/image/ab67616d00001e027e7e5dd9d1ab19fcded8a17f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2737e7e5dd9d1ab19fcded8a17f",
+   "url": "https://open.spotify.com/track/1c8gk2PeTE04A1pIDH9YMk",
+   "album_url": "https://open.spotify.com/album/0Lg1uZvI312TPqxNWShFXL",
+   "played_at": "2026-12-12T16:12:57.682Z"
+  },
   {
    "name": "Yankee Rose",
    "artist": "David Lee Roth",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3GAqddcV0nwMHQI5RfMXoI",
    "album_url": "https://open.spotify.com/album/4pwZVViuVYftrIiZa0ROjY",
    "played_at": "2026-12-10T19:14:03.729Z"
-  },
-  {
-   "name": "Breakfast In America",
-   "artist": "Supertramp",
-   "album": "Breakfast In America",
-   "year": 1979,
-   "image": "https://i.scdn.co/image/ab67616d00001e0272513233916c9ec4c819c3f0",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27372513233916c9ec4c819c3f0",
-   "url": "https://open.spotify.com/track/4uKop5eqeLow56qacdfO1P",
-   "album_url": "https://open.spotify.com/album/7i75GRwJbhDDiLi2uQHTtZ",
-   "played_at": "2026-12-10T19:09:53.250Z"
-  },
-  {
-   "name": "Here I Go Again - Cover",
-   "artist": "Violet Orlandi, Sershen&Zaritskaya",
-   "album": "Ruining Classics (Vol. 3)",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e023b4362147e2b0595d512033e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733b4362147e2b0595d512033e",
-   "url": "https://open.spotify.com/track/6Flq0WsZo430Q9yr5606L7",
-   "album_url": "https://open.spotify.com/album/1HQjquKVJ3gWSwyVaPSyBB",
-   "played_at": "2026-12-10T17:30:26.686Z"
   }
  ],
  "top_artists": [
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12093,
+   "plays": 12094,
    "covers": [
     {
      "name": "Material Girl",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15901,
+   "plays": 15902,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1380,7 +1380,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2737e7e5dd9d1ab19fcded8a17f",
      "url": "https://open.spotify.com/track/1c8gk2PeTE04A1pIDH9YMk",
      "album_url": "https://open.spotify.com/album/0Lg1uZvI312TPqxNWShFXL",
-     "plays": 468
+     "plays": 469
     },
     {
      "name": "N.I.B.",
