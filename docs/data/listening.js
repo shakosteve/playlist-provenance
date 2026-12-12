@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-11T23:40:08Z",
- "synced": "2026-12-11T23:40:02Z",
+ "generated": "2026-12-12T00:10:09Z",
+ "synced": "2026-12-12T00:10:02Z",
  "totals": {
   "plays": 126193,
   "hours": 8581.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Mamdani vs. Amazon",
+   "show": "The Journal.",
+   "show_uri": "spotify:show:0KxdEdeY2Wb3zr28dMlQva",
+   "release_date": "2026-12-11",
+   "duration_ms": 955062,
+   "image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409",
+   "first_seen": "2026-12-11T23:10:02Z",
+   "progress_ms": 955062,
+   "last_seen": "2026-12-12T00:10:03Z",
+   "url": "https://open.spotify.com/episode/0QSRLSCHOogArExL29ab3Y",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409"
+  },
+  {
    "name": "New Polling About 2028 Potential Presidential Candidates",
    "show": "RealClearPolitics Podcast",
    "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-11T23:40:02Z",
    "url": "https://open.spotify.com/episode/0OIR2eBNpmBXBkFZu1mDKY",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
-  },
-  {
-   "name": "Mamdani vs. Amazon",
-   "show": "The Journal.",
-   "show_uri": "spotify:show:0KxdEdeY2Wb3zr28dMlQva",
-   "release_date": "2026-12-11",
-   "duration_ms": 955062,
-   "image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409",
-   "first_seen": "2026-12-11T23:10:02Z",
-   "progress_ms": 947541,
-   "last_seen": "2026-12-11T23:10:02Z",
-   "url": "https://open.spotify.com/episode/0QSRLSCHOogArExL29ab3Y",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409"
   },
   {
    "name": "Car bomb slays Ukrainian general in deadliest assassination for years",
