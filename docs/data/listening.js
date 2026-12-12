@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-12T02:10:09Z",
- "synced": "2026-12-12T02:10:02Z",
+ "generated": "2026-12-12T03:10:09Z",
+ "synced": "2026-12-12T03:10:02Z",
  "totals": {
   "plays": 126193,
   "hours": 8581.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "#2595 - Jessica Jackson & Josh Dubin",
+   "show": "The Joe Rogan Experience",
+   "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
+   "release_date": "2026-12-10",
+   "duration_ms": 9031167,
+   "image": "https://i.scdn.co/image/ab67656300005f1fefae61edd6ce672799c751c2",
+   "first_seen": "2026-12-12T03:10:04Z",
+   "progress_ms": 18309,
+   "last_seen": "2026-12-12T03:10:04Z",
+   "url": "https://open.spotify.com/episode/5tXhFFg1C7IrQ7kCJV1qcB",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
+  },
+  {
    "name": "New Polling About 2028 Potential Presidential Candidates",
    "show": "RealClearPolitics Podcast",
    "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-11T04:10:03Z",
    "url": "https://open.spotify.com/episode/0cujYF84AmXZO8GCVyzyce",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "Fauci is a FOOT FREAK?! + Mamdani’s CRINGEWORTHY “Tax the Rich” Event",
-   "show": "Adam Carolla Show",
-   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
-   "release_date": "2026-12-10",
-   "duration_ms": 6567340,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
-   "first_seen": "2026-12-10T18:40:02Z",
-   "progress_ms": 6792886,
-   "last_seen": "2026-12-11T01:40:03Z",
-   "url": "https://open.spotify.com/episode/228fhovjGWV2AEaKcFNoDk",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   }
  ],
  "top_shows": [
