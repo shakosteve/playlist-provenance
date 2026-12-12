@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-12T14:10:07Z",
- "synced": "2026-12-12T14:10:02Z",
+ "generated": "2026-12-12T14:40:09Z",
+ "synced": "2026-12-12T14:40:01Z",
  "totals": {
   "plays": 126193,
   "hours": 8581.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "182. How to Make The One Ring without Ever Touching It – Season 3, Episode 7",
+   "show": "Exploring Tolkien",
+   "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
+   "release_date": "2026-12-08",
+   "duration_ms": 3487003,
+   "image": "https://i.scdn.co/image/ab67656300005f1f5ab2e85f7294b0013f4cc3e5",
+   "first_seen": "2026-12-12T14:40:02Z",
+   "progress_ms": 1182399,
+   "last_seen": "2026-12-12T14:40:02Z",
+   "url": "https://open.spotify.com/episode/4lC95bi3z0ht5iOt6naPLA",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
+  },
+  {
    "name": "Can Republicans Escape Trump’s Legacy? with Danielle Butterfield",
    "show": "The Powers That Be: Daily",
    "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
@@ -1632,19 +1645,6 @@ window.LISTENING = {
    "progress_ms": 1132515,
    "last_seen": "2026-12-11T05:10:02Z",
    "url": "https://open.spotify.com/episode/1amia4dn5hm1bQzuxiQeou",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "Ukrainian AI weapon shoots down Russian drone for first time",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-09",
-   "duration_ms": 3421126,
-   "image": "https://i.scdn.co/image/ab67656300005f1fff00fd21e1df343199cbbbcd",
-   "first_seen": "2026-12-11T05:10:02Z",
-   "progress_ms": 13160,
-   "last_seen": "2026-12-11T05:10:02Z",
-   "url": "https://open.spotify.com/episode/48AN3wvGqcsAhz2tMVmvS6",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   }
  ],
