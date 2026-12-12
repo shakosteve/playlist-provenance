@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-12T20:40:08Z",
- "synced": "2026-12-12T20:40:02Z",
+ "generated": "2026-12-12T21:40:06Z",
+ "synced": "2026-12-12T21:40:01Z",
  "totals": {
-  "plays": 126229,
-  "hours": 8584.4,
+  "plays": 126230,
+  "hours": 8584.5,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Du hast",
+   "artist": "Rammstein",
+   "album": "Sehnsucht (Remastered 2023)",
+   "year": 1997,
+   "image": "https://i.scdn.co/image/ab67616d00001e02030cda12ffbebd6561c1c0f0",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273030cda12ffbebd6561c1c0f0",
+   "url": "https://open.spotify.com/track/6XcoiOYiNbIxzpt8WRxq8Z",
+   "album_url": "https://open.spotify.com/album/6hh5ax5BomINXGoi4q7FDP",
+   "played_at": "2026-12-12T21:19:32.021Z"
+  },
   {
    "name": "Mr. Bojangles - Remastered 2001",
    "artist": "Nitty Gritty Dirt Band",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6Wu19AEKVNs5bJFuhZb4EZ",
    "album_url": "https://open.spotify.com/album/3IcfYXw7lTtLfG5XWLlSZi",
    "played_at": "2026-12-11T16:57:38.189Z"
-  },
-  {
-   "name": "Hold On",
-   "artist": "Wilson Phillips",
-   "album": "Wilson Phillips",
-   "year": 1990,
-   "image": "https://i.scdn.co/image/ab67616d00001e023168e1f416b81862ccc83594",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733168e1f416b81862ccc83594",
-   "url": "https://open.spotify.com/track/4VZDv8sASBS8UruUBGTFdk",
-   "album_url": "https://open.spotify.com/album/1Xi55xFMaymXdSWshmxhw2",
-   "played_at": "2026-12-11T16:53:48.491Z"
   }
  ],
  "top_artists": [
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9838,
+   "plays": 9839,
    "covers": [
     {
      "name": "Amazing",
