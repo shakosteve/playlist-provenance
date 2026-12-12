@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-12T17:10:08Z",
- "synced": "2026-12-12T17:10:02Z",
+ "generated": "2026-12-12T17:40:09Z",
+ "synced": "2026-12-12T17:40:02Z",
  "totals": {
-  "plays": 126206,
-  "hours": 8582.7,
+  "plays": 126213,
+  "hours": 8583.2,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Pain on a Chain",
+   "artist": "Speed of Light",
+   "album": "Pain on a Chain",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e02bd490c93ab6b22836881027a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273bd490c93ab6b22836881027a",
+   "url": "https://open.spotify.com/track/2J3Om9weznMixCXGaM9lCm",
+   "album_url": "https://open.spotify.com/album/665P8jG1v3RyOv0qK9Zidu",
+   "played_at": "2026-12-12T17:36:55.644Z"
+  },
+  {
+   "name": "Cold as Ice",
+   "artist": "Foreigner",
+   "album": "Foreigner (Expanded)",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e020ef24611a73e7be48f6c2802",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730ef24611a73e7be48f6c2802",
+   "url": "https://open.spotify.com/track/7vidktgNZFQylTgH1GEnMs",
+   "album_url": "https://open.spotify.com/album/1OU7zJvUfgxxPHgkTClt1M",
+   "played_at": "2026-12-12T17:33:53.011Z"
+  },
+  {
+   "name": "Too Good to be True",
+   "artist": "Kacey Musgraves",
+   "album": "Deeper Well",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b598ad81e340f28f8b523c41",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b598ad81e340f28f8b523c41",
+   "url": "https://open.spotify.com/track/27RDQ0TfxzWMlQFuKrPT11",
+   "album_url": "https://open.spotify.com/album/5SxZmGwc4eJuPp6PcO4JgJ",
+   "played_at": "2026-12-12T17:30:29.415Z"
+  },
+  {
+   "name": "Give Me One Reason",
+   "artist": "Tracy Chapman",
+   "album": "New Beginning",
+   "year": 1995,
+   "image": "https://i.scdn.co/image/ab67616d00001e026b38571f15487588ed53032f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736b38571f15487588ed53032f",
+   "url": "https://open.spotify.com/track/4vDBJeeQCbhP9FaPPMsYkY",
+   "album_url": "https://open.spotify.com/album/3XsOzkIBoHsxZ7jP3QF2oB",
+   "played_at": "2026-12-12T17:27:48.903Z"
+  },
+  {
+   "name": "You've Got Another Thing Comin'",
+   "artist": "Judas Priest",
+   "album": "Screaming For Vengeance (Expanded Edition)",
+   "year": 1982,
+   "image": "https://i.scdn.co/image/ab67616d00001e02475bd4fb40ba687fbf002c82",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273475bd4fb40ba687fbf002c82",
+   "url": "https://open.spotify.com/track/4f3RDq9nYPBeR1yMSgnmBm",
+   "album_url": "https://open.spotify.com/album/55MZQrenomrTq0aQneC7Pi",
+   "played_at": "2026-12-12T17:23:20.010Z"
+  },
+  {
+   "name": "Break In",
+   "artist": "Halestorm",
+   "album": "The Strange Case of... (Deluxe)",
+   "year": 2012,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b03ce145dfc370474ce2757a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b03ce145dfc370474ce2757a",
+   "url": "https://open.spotify.com/track/5Q7pjvFqm4Pk0voGgutt5G",
+   "album_url": "https://open.spotify.com/album/4TyrGrbnsOVKOXVut2huz2",
+   "played_at": "2026-12-12T17:18:09.412Z"
+  },
+  {
+   "name": "I Am The Lightning",
+   "artist": "Des Rocs",
+   "album": "Dream Machine",
+   "year": 2023,
+   "image": "https://i.scdn.co/image/ab67616d00001e024669c1c3e972cb4a5f3156ce",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734669c1c3e972cb4a5f3156ce",
+   "url": "https://open.spotify.com/track/3JagwLg4b6kE7javgIXiXE",
+   "album_url": "https://open.spotify.com/album/02iJHr1zEaEUiB3kCuNnB0",
+   "played_at": "2026-12-12T17:13:23.620Z"
+  },
   {
    "name": "Du hast",
    "artist": "Rammstein",
@@ -460,83 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/11oBg7EA3BgPLWrIx4Rv7D",
    "album_url": "https://open.spotify.com/album/4KW6YVbF8E3kexYcl0k4IK",
    "played_at": "2026-12-10T22:34:18.726Z"
-  },
-  {
-   "name": "You Shook Me All Night Long",
-   "artist": "AC/DC",
-   "album": "Back In Black",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
-   "url": "https://open.spotify.com/track/2SiXAy7TuUkycRVbbWDEpo",
-   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "played_at": "2026-12-10T20:50:19.287Z"
-  },
-  {
-   "name": "Six Feet Deep - Live from Auditorio Nacional, CDMX",
-   "artist": "The Warning",
-   "album": "Live from Auditorio Nacional, CDMX",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
-   "url": "https://open.spotify.com/track/54SyANvduVctJjUQAsQiGM",
-   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-   "played_at": "2026-12-10T19:57:17.209Z"
-  },
-  {
-   "name": "End Of The Line",
-   "artist": "Traveling Wilburys",
-   "album": "The Traveling Wilburys, Vol. 1",
-   "year": 1988,
-   "image": "https://i.scdn.co/image/ab67616d00001e023689e500e90daf0c4e9cb37f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733689e500e90daf0c4e9cb37f",
-   "url": "https://open.spotify.com/track/2cReSKmcyhe6lw8QSj5AYD",
-   "album_url": "https://open.spotify.com/album/4zcvamWINofMEwG74kvQl1",
-   "played_at": "2026-12-10T19:54:14.918Z"
-  },
-  {
-   "name": "Heaven Is A Place On Earth - Promo 7\" Edit",
-   "artist": "Belinda Carlisle",
-   "album": "Heaven On Earth (Deluxe Edition)",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e023d7a9b3dd60f47955a0cb234",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733d7a9b3dd60f47955a0cb234",
-   "url": "https://open.spotify.com/track/3EvpaRZkKWxsgDIO2zMH7g",
-   "album_url": "https://open.spotify.com/album/34SBayfOPJb9ztyCTvS3no",
-   "played_at": "2026-12-10T19:50:44.851Z"
-  },
-  {
-   "name": "Don't Know Why",
-   "artist": "Norah Jones",
-   "album": "Come Away With Me (Super Deluxe Edition)",
-   "year": 2002,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c648a42b5dad72c8aafceeec",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c648a42b5dad72c8aafceeec",
-   "url": "https://open.spotify.com/track/1zNXF2svmdlNxfS5XeNUgr",
-   "album_url": "https://open.spotify.com/album/3ArSFkv4OQOosOvYTrZNIl",
-   "played_at": "2026-12-10T19:46:50.654Z"
-  },
-  {
-   "name": "Babe I'm Gonna Leave You - 1990 Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Led Zeppelin",
-   "year": 1969,
-   "image": "https://i.scdn.co/image/ab67616d00001e026f2f499c1df1f210c9b34b32",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736f2f499c1df1f210c9b34b32",
-   "url": "https://open.spotify.com/track/4OMu5a8sFpcRCPCcsoEaov",
-   "album_url": "https://open.spotify.com/album/3ycjBixZf7S3WpC5WZhhUK",
-   "played_at": "2026-12-10T19:43:43.949Z"
-  },
-  {
-   "name": "Indigo Road",
-   "artist": "Saving Escape",
-   "album": "Indigo Road",
-   "year": 2018,
-   "image": "https://i.scdn.co/image/ab67616d00001e025f0007595ebde962c273643d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735f0007595ebde962c273643d",
-   "url": "https://open.spotify.com/track/5jn7lab9S35mHTiQH8t8ij",
-   "album_url": "https://open.spotify.com/album/0wyHVHRcLGpLaOyuTmysOl",
-   "played_at": "2026-12-10T19:37:02.338Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28922,
+   "plays": 28923,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33184,
+   "plays": 33185,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9837,
+   "plays": 9838,
    "covers": [
     {
      "name": "Amazing",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15902,
+   "plays": 15903,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18863,
+   "plays": 18866,
    "covers": [
     {
      "name": "ERROR",
