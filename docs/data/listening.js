@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-12T13:40:10Z",
- "synced": "2026-12-12T13:40:02Z",
+ "generated": "2026-12-12T14:10:07Z",
+ "synced": "2026-12-12T14:10:02Z",
  "totals": {
   "plays": 126193,
   "hours": 8581.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Can Republicans Escape Trump’s Legacy? with Danielle Butterfield",
+   "show": "The Powers That Be: Daily",
+   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
+   "release_date": "2026-12-12",
+   "duration_ms": 2282971,
+   "image": "https://i.scdn.co/image/ab67656300005f1f8d397fd06840b314b7bf6a7a",
+   "first_seen": "2026-12-12T13:40:03Z",
+   "progress_ms": 2282971,
+   "last_seen": "2026-12-12T14:10:02Z",
+   "url": "https://open.spotify.com/episode/0nsNSSIE8jyBzTdEpytKbr",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
+  },
+  {
    "name": "How Expropriation Is Creating a New Age of State Capitalism",
    "show": "Odd Lots",
    "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-12T13:40:04Z",
    "url": "https://open.spotify.com/episode/5jLiVt1iV1xxufNuRBihnJ",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
-  },
-  {
-   "name": "Can Republicans Escape Trump’s Legacy? with Danielle Butterfield",
-   "show": "The Powers That Be: Daily",
-   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
-   "release_date": "2026-12-12",
-   "duration_ms": 2282971,
-   "image": "https://i.scdn.co/image/ab67656300005f1f8d397fd06840b314b7bf6a7a",
-   "first_seen": "2026-12-12T13:40:03Z",
-   "progress_ms": 623299,
-   "last_seen": "2026-12-12T13:40:03Z",
-   "url": "https://open.spotify.com/episode/0nsNSSIE8jyBzTdEpytKbr",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
   },
   {
    "name": "#2595 - Jessica Jackson & Josh Dubin",
