@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-12T00:10:09Z",
- "synced": "2026-12-12T00:10:02Z",
+ "generated": "2026-12-12T00:40:07Z",
+ "synced": "2026-12-12T00:40:01Z",
  "totals": {
   "plays": 126193,
   "hours": 8581.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Happy Hour with Martha MacCallum",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2026-12-11",
+   "duration_ms": 1094314,
+   "image": "https://i.scdn.co/image/ab67656300005f1ffc281a41db6abeb8c2930662",
+   "first_seen": "2026-12-11T22:40:03Z",
+   "progress_ms": 1077529,
+   "last_seen": "2026-12-12T00:40:02Z",
+   "url": "https://open.spotify.com/episode/3db0R6HIDcd8l9FIt2HKBX",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
+  {
    "name": "Mamdani vs. Amazon",
    "show": "The Journal.",
    "show_uri": "spotify:show:0KxdEdeY2Wb3zr28dMlQva",
@@ -1529,19 +1542,6 @@ window.LISTENING = {
    "last_seen": "2026-12-11T22:40:03Z",
    "url": "https://open.spotify.com/episode/42T53mwkigWvfrFQDeCqwz",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "Happy Hour with Martha MacCallum",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-12-11",
-   "duration_ms": 1094314,
-   "image": "https://i.scdn.co/image/ab67656300005f1ffc281a41db6abeb8c2930662",
-   "first_seen": "2026-12-11T22:40:03Z",
-   "progress_ms": 592777,
-   "last_seen": "2026-12-11T22:40:03Z",
-   "url": "https://open.spotify.com/episode/3db0R6HIDcd8l9FIt2HKBX",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
   },
   {
    "name": "#2116 - Beware of the B’s | Part 2",
