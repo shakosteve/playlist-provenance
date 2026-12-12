@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-12T13:10:09Z",
- "synced": "2026-12-12T13:10:02Z",
+ "generated": "2026-12-12T13:40:10Z",
+ "synced": "2026-12-12T13:40:02Z",
  "totals": {
   "plays": 126193,
   "hours": 8581.8,
@@ -1499,10 +1499,23 @@ window.LISTENING = {
    "duration_ms": 3002592,
    "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
    "first_seen": "2026-12-12T04:10:02Z",
-   "progress_ms": 3002592,
-   "last_seen": "2026-12-12T13:10:02Z",
+   "progress_ms": 3333800,
+   "last_seen": "2026-12-12T13:40:04Z",
    "url": "https://open.spotify.com/episode/5jLiVt1iV1xxufNuRBihnJ",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
+  },
+  {
+   "name": "Can Republicans Escape Trump’s Legacy? with Danielle Butterfield",
+   "show": "The Powers That Be: Daily",
+   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
+   "release_date": "2026-12-12",
+   "duration_ms": 2282971,
+   "image": "https://i.scdn.co/image/ab67656300005f1f8d397fd06840b314b7bf6a7a",
+   "first_seen": "2026-12-12T13:40:03Z",
+   "progress_ms": 623299,
+   "last_seen": "2026-12-12T13:40:03Z",
+   "url": "https://open.spotify.com/episode/0nsNSSIE8jyBzTdEpytKbr",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
   },
   {
    "name": "#2595 - Jessica Jackson & Josh Dubin",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-11T05:10:02Z",
    "url": "https://open.spotify.com/episode/48AN3wvGqcsAhz2tMVmvS6",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "Teens reinterpret rock classics with just the cello",
-   "show": "Minnesota Now",
-   "show_uri": "spotify:show:61oEbjIMX0lVNvf0MyrEX8",
-   "release_date": "2026-12-10",
-   "duration_ms": 662178,
-   "image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343",
-   "first_seen": "2026-12-11T04:40:02Z",
-   "progress_ms": 662178,
-   "last_seen": "2026-12-11T04:40:02Z",
-   "url": "https://open.spotify.com/episode/7hwTWZelcqfNmRDRnK3bxU",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
   }
  ],
  "top_shows": [
