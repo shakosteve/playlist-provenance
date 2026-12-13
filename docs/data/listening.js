@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-13T20:10:08Z",
- "synced": "2026-12-13T20:10:02Z",
+ "generated": "2026-12-13T20:40:08Z",
+ "synced": "2026-12-13T20:40:02Z",
  "totals": {
-  "plays": 126230,
-  "hours": 8584.5,
+  "plays": 126235,
+  "hours": 8584.8,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Look What The Cat Dragged In",
+   "artist": "Poison",
+   "album": "Look What The Cat Dragged In - 20th Anniversary Edition",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d007e25f2264718c5a9dde34",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d007e25f2264718c5a9dde34",
+   "url": "https://open.spotify.com/track/5DmRCfszmaz7osOPCmAHVI",
+   "album_url": "https://open.spotify.com/album/2SkbSj0eZ2H5uqKYEnMmIe",
+   "played_at": "2026-12-13T20:37:40.659Z"
+  },
+  {
+   "name": "Have a Drink on Me",
+   "artist": "AC/DC",
+   "album": "Back In Black",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
+   "url": "https://open.spotify.com/track/4dDurgTN3eGyU0ghzFJ0T1",
+   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
+   "played_at": "2026-12-13T20:34:29.259Z"
+  },
+  {
+   "name": "Oh Well - Live",
+   "artist": "Jimmy Page, The Black Crowes",
+   "album": "Live at the Greek",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fa6e624fbe4dbca748770195",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fa6e624fbe4dbca748770195",
+   "url": "https://open.spotify.com/track/7aXIxImquOi2PkaC6n5CFh",
+   "album_url": "https://open.spotify.com/album/27DJov9N9ian0RrcMO1Iak",
+   "played_at": "2026-12-13T20:28:28.614Z"
+  },
+  {
+   "name": "Fade Away",
+   "artist": "The Warning",
+   "album": "ESCAPE THE MIND",
+   "year": 2015,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ebd25082bf514bd05cc4cfd2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
+   "url": "https://open.spotify.com/track/5tn18hld9Kj4H4fuLJ2Wck",
+   "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
+   "played_at": "2026-12-13T20:24:09.562Z"
+  },
+  {
+   "name": "Rain On The Scarecrow",
+   "artist": "John Mellencamp",
+   "album": "Scarecrow",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b46e7ea6a6b2fa45caa23393",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b46e7ea6a6b2fa45caa23393",
+   "url": "https://open.spotify.com/track/24iUpyUeGv6AoikfxpRofO",
+   "album_url": "https://open.spotify.com/album/1BYEhfr8qQGNhbqPAbfnxk",
+   "played_at": "2026-12-13T20:20:49.118Z"
+  },
   {
    "name": "Du hast",
    "artist": "Rammstein",
@@ -482,73 +537,18 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2eDdFHgqNJltzlvlZFVDWd",
    "album_url": "https://open.spotify.com/album/0GqpoHJREPp0iuXK3HzrHk",
    "played_at": "2026-12-11T17:20:06.578Z"
-  },
-  {
-   "name": "Amazing",
-   "artist": "Aerosmith",
-   "album": "Get A Grip",
-   "year": 1993,
-   "image": "https://i.scdn.co/image/ab67616d00001e0291b246743456e285a20a46ed",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27391b246743456e285a20a46ed",
-   "url": "https://open.spotify.com/track/60a5c4dDARPsksClcom0OD",
-   "album_url": "https://open.spotify.com/album/180jTzor4W2MQ9HW5h5Fh4",
-   "played_at": "2026-12-11T17:15:15.143Z"
-  },
-  {
-   "name": "All That She Wants",
-   "artist": "Ace of Base",
-   "album": "The Sign",
-   "year": 1993,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fda5556cb6981c3113df6175",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fda5556cb6981c3113df6175",
-   "url": "https://open.spotify.com/track/6kWJvPfC4DgUpRsXKNa9z9",
-   "album_url": "https://open.spotify.com/album/5UwIyIyFzkM7wKeGtRJPgB",
-   "played_at": "2026-12-11T17:09:18.654Z"
-  },
-  {
-   "name": "Gettin' Jiggy Wit It",
-   "artist": "Will Smith",
-   "album": "Big Willie Style",
-   "year": 1997,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ddf2f9edabd166c60047e3c4",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ddf2f9edabd166c60047e3c4",
-   "url": "https://open.spotify.com/track/0weAUscowxeqDtpCgtbpgp",
-   "album_url": "https://open.spotify.com/album/2esWeP8Ln1sXA0jbDmi3Zq",
-   "played_at": "2026-12-11T17:05:46.905Z"
-  },
-  {
-   "name": "Juke Box Hero",
-   "artist": "Foreigner",
-   "album": "4 (Expanded)",
-   "year": 1981,
-   "image": "https://i.scdn.co/image/ab67616d00001e023cd67ccf241ae843f6da62f3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733cd67ccf241ae843f6da62f3",
-   "url": "https://open.spotify.com/track/00qOE7OjRl0BpYiCiweZB2",
-   "album_url": "https://open.spotify.com/album/2Pw51hAGvWpTA3AYl2WVuu",
-   "played_at": "2026-12-11T17:01:58.489Z"
-  },
-  {
-   "name": "Second Chances",
-   "artist": "Gregory Alan Isakov",
-   "album": "The Weatherman",
-   "year": 2013,
-   "image": "https://i.scdn.co/image/ab67616d00001e0233ffa5c45ccea4103c917964",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27333ffa5c45ccea4103c917964",
-   "url": "https://open.spotify.com/track/6Wu19AEKVNs5bJFuhZb4EZ",
-   "album_url": "https://open.spotify.com/album/3IcfYXw7lTtLfG5XWLlSZi",
-   "played_at": "2026-12-11T16:57:38.189Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10789,
+   "plays": 10790,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
   {
    "name": "AC/DC",
-   "plays": 4021,
+   "plays": 4022,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -633,7 +633,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
    "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
    "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "plays": 1594
+   "plays": 1595
   },
   {
    "name": "Material Girl",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33189,
+   "plays": 33192,
    "covers": [
     {
      "name": "Back In Black",
@@ -1032,7 +1032,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
      "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
      "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-     "plays": 1594
+     "plays": 1595
     },
     {
      "name": "Rocket - Remastered 2017",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15904,
+   "plays": 15905,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1358,7 +1358,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
      "url": "https://open.spotify.com/track/2drd2oHqFi0PCW13FXQnDG",
      "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
-     "plays": 524
+     "plays": 525
     },
     {
      "name": "If You Want Blood (You've Got It)",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18869,
+   "plays": 18870,
    "covers": [
     {
      "name": "ERROR",
