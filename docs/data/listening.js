@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-13T01:10:09Z",
- "synced": "2026-12-13T01:10:02Z",
+ "generated": "2026-12-13T02:10:08Z",
+ "synced": "2026-12-13T02:10:02Z",
  "totals": {
   "plays": 126230,
   "hours": 8584.5,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "183. The Rings of Power’s Plot is all Empty Promises and a Big Joke – Season 3, Episode 8",
+   "show": "Exploring Tolkien",
+   "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
+   "release_date": "2026-12-11",
+   "duration_ms": 4153753,
+   "image": "https://i.scdn.co/image/ab67656300005f1fc5876ad34ca6cdd7ab8d5932",
+   "first_seen": "2026-12-13T00:10:02Z",
+   "progress_ms": 2793240,
+   "last_seen": "2026-12-13T02:10:03Z",
+   "url": "https://open.spotify.com/episode/5QdcSF3gVCxZ7kxR2xZwn6",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
+  },
+  {
+   "name": "Serbia declares three days of mourning following explosion",
+   "show": "Newshour",
+   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
+   "release_date": "2026-12-12",
+   "duration_ms": 2576326,
+   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
+   "first_seen": "2026-12-13T02:10:02Z",
+   "progress_ms": 653120,
+   "last_seen": "2026-12-13T02:10:02Z",
+   "url": "https://open.spotify.com/episode/78yHLdX5SaAgvGwRNBPnyy",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
+  },
+  {
    "name": "Why Washington Is Obsessed With ‘The Diplomat’",
    "show": "The Powers That Be: Daily",
    "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
@@ -1503,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-12-13T01:10:02Z",
    "url": "https://open.spotify.com/episode/3EyvEPxGW1wk8aSuHCoYLa",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
-  },
-  {
-   "name": "183. The Rings of Power’s Plot is all Empty Promises and a Big Joke – Season 3, Episode 8",
-   "show": "Exploring Tolkien",
-   "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
-   "release_date": "2026-12-11",
-   "duration_ms": 4153753,
-   "image": "https://i.scdn.co/image/ab67656300005f1fc5876ad34ca6cdd7ab8d5932",
-   "first_seen": "2026-12-13T00:10:02Z",
-   "progress_ms": 2363945,
-   "last_seen": "2026-12-13T00:40:02Z",
-   "url": "https://open.spotify.com/episode/5QdcSF3gVCxZ7kxR2xZwn6",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
   },
   {
    "name": "182. How to Make The One Ring without Ever Touching It – Season 3, Episode 7",
@@ -1632,19 +1645,6 @@ window.LISTENING = {
    "progress_ms": 2972395,
    "last_seen": "2026-12-11T16:40:03Z",
    "url": "https://open.spotify.com/episode/49skIeMgqICWSWLtiBbge3",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
-  },
-  {
-   "name": "#2116 - Feminist Armageddon | Part 1",
-   "show": "The Adam and Dr. Drew Show",
-   "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
-   "release_date": "2026-12-09",
-   "duration_ms": 3447849,
-   "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
-   "first_seen": "2026-12-11T12:40:02Z",
-   "progress_ms": 3543560,
-   "last_seen": "2026-12-11T14:10:03Z",
-   "url": "https://open.spotify.com/episode/4IjGsxAxWIueEXB0IN6uLi",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
   }
  ],
