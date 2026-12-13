@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-13T20:40:08Z",
- "synced": "2026-12-13T20:40:02Z",
+ "generated": "2026-12-13T21:10:08Z",
+ "synced": "2026-12-13T21:10:02Z",
  "totals": {
-  "plays": 126235,
-  "hours": 8584.8,
+  "plays": 126239,
+  "hours": 8585.2,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Fabienk",
+   "artist": "Angine de Poitrine",
+   "album": "Vol.II",
+   "year": 2026,
+   "image": "https://i.scdn.co/image/ab67616d00001e024821b77fd92093513d7634b5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734821b77fd92093513d7634b5",
+   "url": "https://open.spotify.com/track/1KVkzkmFBx4A8bCma6ruKA",
+   "album_url": "https://open.spotify.com/album/3FqqIeynZXFBcyLS9FlWMo",
+   "played_at": "2026-12-13T21:07:30.717Z"
+  },
+  {
+   "name": "Higher Love",
+   "artist": "Steve Winwood",
+   "album": "Back In The High Life",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e028362a7a26eaf279f336f1494",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738362a7a26eaf279f336f1494",
+   "url": "https://open.spotify.com/track/4ZExvJvQXPEeYzGU0N3THi",
+   "album_url": "https://open.spotify.com/album/1VV4tdUYIjRlhKxu1gMw4d",
+   "played_at": "2026-12-13T20:55:16.818Z"
+  },
+  {
+   "name": "Hotel California - 2013 Remaster",
+   "artist": "Eagles",
+   "album": "Hotel California (2013 Remaster)",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e024637341b9f507521afa9a778",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734637341b9f507521afa9a778",
+   "url": "https://open.spotify.com/track/40riOy7x9W7GXjyGp4pjAv",
+   "album_url": "https://open.spotify.com/album/2widuo17g5CEC66IbzveRu",
+   "played_at": "2026-12-13T20:48:02.279Z"
+  },
+  {
+   "name": "Authority Song",
+   "artist": "John Mellencamp",
+   "album": "Uh-HUH!",
+   "year": 1983,
+   "image": "https://i.scdn.co/image/ab67616d00001e02cd949894aa0df080ed50ff9b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273cd949894aa0df080ed50ff9b",
+   "url": "https://open.spotify.com/track/38Lf9Im0jQhAaKx8ehQM1S",
+   "album_url": "https://open.spotify.com/album/1p4YwrjrP7t6Rfb755yoTQ",
+   "played_at": "2026-12-13T20:41:30.352Z"
+  },
   {
    "name": "Look What The Cat Dragged In",
    "artist": "Poison",
@@ -493,50 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6F1pmXSQ0qt5SsmOqh9Bjg",
    "album_url": "https://open.spotify.com/album/1efEmTdyntOZvQgtaPdWcU",
    "played_at": "2026-12-11T17:33:56.981Z"
-  },
-  {
-   "name": "CHOKE",
-   "artist": "The Warning",
-   "album": "CHOKE",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02650bab17f0b4dd6b4452103d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273650bab17f0b4dd6b4452103d",
-   "url": "https://open.spotify.com/track/4u7RK85A85XeymVXiwtv0a",
-   "album_url": "https://open.spotify.com/album/3zOPNnVojU3wnPUzRcEoLJ",
-   "played_at": "2026-12-11T17:29:39.211Z"
-  },
-  {
-   "name": "Can't Find My Way Home - Remastered 2010",
-   "artist": "Blind Faith",
-   "album": "Revolutions: The Very Best Of Steve Winwood (Deluxe)",
-   "year": 2010,
-   "image": "https://i.scdn.co/image/ab67616d00001e028deb197b5d88e7258f9cd37e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738deb197b5d88e7258f9cd37e",
-   "url": "https://open.spotify.com/track/3rTzUQhGvEbPLl3ZxX5HnP",
-   "album_url": "https://open.spotify.com/album/0pHD1Dq4iSwkb6bEvy1B9S",
-   "played_at": "2026-12-11T17:25:46.696Z"
-  },
-  {
-   "name": "Peanuts Theme",
-   "artist": "Television's Greatest Hits Band",
-   "album": "Peanuts Theme",
-   "year": 2012,
-   "image": "https://i.scdn.co/image/ab67616d00001e020c96092a8fe64494a3321945",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2730c96092a8fe64494a3321945",
-   "url": "https://open.spotify.com/track/1FSdA7A445AhLvvWsh0IYK",
-   "album_url": "https://open.spotify.com/album/6jqWw29Gv5yPmhHbEeWfIv",
-   "played_at": "2026-12-11T17:22:28.503Z"
-  },
-  {
-   "name": "Over the Hills and Far Away - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Houses of the Holy (Remaster)",
-   "year": 1973,
-   "image": "https://i.scdn.co/image/ab67616d00001e021aa47e71c4edfeaddb65cd54",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa47e71c4edfeaddb65cd54",
-   "url": "https://open.spotify.com/track/2eDdFHgqNJltzlvlZFVDWd",
-   "album_url": "https://open.spotify.com/album/0GqpoHJREPp0iuXK3HzrHk",
-   "played_at": "2026-12-11T17:20:06.578Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28927,
+   "plays": 28928,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33192,
+   "plays": 33194,
    "covers": [
     {
      "name": "Back In Black",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18870,
+   "plays": 18871,
    "covers": [
     {
      "name": "ERROR",
