@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-13T05:10:08Z",
- "synced": "2026-12-13T05:10:02Z",
+ "generated": "2026-12-13T05:40:07Z",
+ "synced": "2026-12-13T05:40:02Z",
  "totals": {
   "plays": 126230,
   "hours": 8584.5,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Thomas Friedman: 2027 Will Be a Year for the History Books",
+   "show": "The Middle with Jeremy Hobson",
+   "show_uri": "spotify:show:5l5B4IoLnVHnFMLmGSar2f",
+   "release_date": "2026-12-11",
+   "duration_ms": 2972885,
+   "image": "https://i.scdn.co/image/ab67656300005f1ff6b779b2e135997f534412bb",
+   "first_seen": "2026-12-13T04:10:02Z",
+   "progress_ms": 1512916,
+   "last_seen": "2026-12-13T05:40:02Z",
+   "url": "https://open.spotify.com/episode/5XFiF0KimW0hc1rcbe98eS",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
+  },
+  {
    "name": "Archiving the Earth with Planet Labs CEO Will Marshall",
    "show": "Firing Line with Margaret Hoover",
    "show_uri": "spotify:show:1uBimoCIw9AqeoN2RwlUBq",
@@ -1529,19 +1542,6 @@ window.LISTENING = {
    "last_seen": "2026-12-13T04:40:02Z",
    "url": "https://open.spotify.com/episode/3RZtilKrweuiGtwrPikIEk",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
-  },
-  {
-   "name": "Thomas Friedman: 2027 Will Be a Year for the History Books",
-   "show": "The Middle with Jeremy Hobson",
-   "show_uri": "spotify:show:5l5B4IoLnVHnFMLmGSar2f",
-   "release_date": "2026-12-11",
-   "duration_ms": 2972885,
-   "image": "https://i.scdn.co/image/ab67656300005f1ff6b779b2e135997f534412bb",
-   "first_seen": "2026-12-13T04:10:02Z",
-   "progress_ms": 108250,
-   "last_seen": "2026-12-13T04:10:02Z",
-   "url": "https://open.spotify.com/episode/5XFiF0KimW0hc1rcbe98eS",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
   },
   {
    "name": "Congress Races to Stop a Shutdown, as the GOP Retreats on Food Stamps",
