@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-13T19:40:08Z",
- "synced": "2026-12-13T19:40:02Z",
+ "generated": "2026-12-13T20:10:08Z",
+ "synced": "2026-12-13T20:10:02Z",
  "totals": {
   "plays": 126230,
   "hours": 8584.5,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
+   "show": "Odd Lots",
+   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
+   "release_date": "2026-12-10",
+   "duration_ms": 2653622,
+   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
+   "first_seen": "2026-12-13T20:10:02Z",
+   "progress_ms": 1283710,
+   "last_seen": "2026-12-13T20:10:02Z",
+   "url": "https://open.spotify.com/episode/35vpNmgchRMSy8WtAnnhQ4",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
+  },
+  {
    "name": "Serbian security council meets to discuss munitions blast",
    "show": "Newshour",
    "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-12T16:10:04Z",
    "url": "https://open.spotify.com/episode/4lC95bi3z0ht5iOt6naPLA",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
-  },
-  {
-   "name": "Can Republicans Escape Trump’s Legacy? with Danielle Butterfield",
-   "show": "The Powers That Be: Daily",
-   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
-   "release_date": "2026-12-12",
-   "duration_ms": 2282971,
-   "image": "https://i.scdn.co/image/ab67656300005f1f8d397fd06840b314b7bf6a7a",
-   "first_seen": "2026-12-12T13:40:03Z",
-   "progress_ms": 2476440,
-   "last_seen": "2026-12-12T15:10:02Z",
-   "url": "https://open.spotify.com/episode/0nsNSSIE8jyBzTdEpytKbr",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
   }
  ],
  "top_shows": [
