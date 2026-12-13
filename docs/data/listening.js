@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-13T04:40:08Z",
- "synced": "2026-12-13T04:40:02Z",
+ "generated": "2026-12-13T05:10:08Z",
+ "synced": "2026-12-13T05:10:02Z",
  "totals": {
   "plays": 126230,
   "hours": 8584.5,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Archiving the Earth with Planet Labs CEO Will Marshall",
+   "show": "Firing Line with Margaret Hoover",
+   "show_uri": "spotify:show:1uBimoCIw9AqeoN2RwlUBq",
+   "release_date": "2026-12-12",
+   "duration_ms": 2972004,
+   "image": "https://i.scdn.co/image/ab67656300005f1f836e33e0257047ce378ffcd1",
+   "first_seen": "2026-12-13T02:40:02Z",
+   "progress_ms": 2972004,
+   "last_seen": "2026-12-13T05:10:03Z",
+   "url": "https://open.spotify.com/episode/6Q2GTWXAnr6gdenzQmohLd",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f836e33e0257047ce378ffcd1"
+  },
+  {
    "name": "Huge deadly blast at Serbian explosives factory",
    "show": "Newshour",
    "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
@@ -1542,19 +1555,6 @@ window.LISTENING = {
    "last_seen": "2026-12-13T03:40:02Z",
    "url": "https://open.spotify.com/episode/7l6RMhWGiyWlaMF0gMmd5W",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "Archiving the Earth with Planet Labs CEO Will Marshall",
-   "show": "Firing Line with Margaret Hoover",
-   "show_uri": "spotify:show:1uBimoCIw9AqeoN2RwlUBq",
-   "release_date": "2026-12-12",
-   "duration_ms": 2972004,
-   "image": "https://i.scdn.co/image/ab67656300005f1f836e33e0257047ce378ffcd1",
-   "first_seen": "2026-12-13T02:40:02Z",
-   "progress_ms": 2832853,
-   "last_seen": "2026-12-13T03:10:02Z",
-   "url": "https://open.spotify.com/episode/6Q2GTWXAnr6gdenzQmohLd",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f836e33e0257047ce378ffcd1"
   },
   {
    "name": "183. The Rings of Power’s Plot is all Empty Promises and a Big Joke – Season 3, Episode 8",
