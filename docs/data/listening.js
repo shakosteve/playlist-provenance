@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-13T03:40:10Z",
- "synced": "2026-12-13T03:40:02Z",
+ "generated": "2026-12-13T04:10:07Z",
+ "synced": "2026-12-13T04:10:02Z",
  "totals": {
   "plays": 126230,
   "hours": 8584.5,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Thomas Friedman: 2027 Will Be a Year for the History Books",
+   "show": "The Middle with Jeremy Hobson",
+   "show_uri": "spotify:show:5l5B4IoLnVHnFMLmGSar2f",
+   "release_date": "2026-12-11",
+   "duration_ms": 2972885,
+   "image": "https://i.scdn.co/image/ab67656300005f1ff6b779b2e135997f534412bb",
+   "first_seen": "2026-12-13T04:10:02Z",
+   "progress_ms": 108250,
+   "last_seen": "2026-12-13T04:10:02Z",
+   "url": "https://open.spotify.com/episode/5XFiF0KimW0hc1rcbe98eS",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
+  },
+  {
    "name": "Congress Races to Stop a Shutdown, as the GOP Retreats on Food Stamps",
    "show": "WSJ Opinion: Potomac Watch",
    "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-12T00:40:02Z",
    "url": "https://open.spotify.com/episode/3db0R6HIDcd8l9FIt2HKBX",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "Mamdani vs. Amazon",
-   "show": "The Journal.",
-   "show_uri": "spotify:show:0KxdEdeY2Wb3zr28dMlQva",
-   "release_date": "2026-12-11",
-   "duration_ms": 955062,
-   "image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409",
-   "first_seen": "2026-12-11T23:10:02Z",
-   "progress_ms": 955062,
-   "last_seen": "2026-12-12T00:10:03Z",
-   "url": "https://open.spotify.com/episode/0QSRLSCHOogArExL29ab3Y",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409"
   }
  ],
  "top_shows": [
