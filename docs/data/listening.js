@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-13T12:10:07Z",
- "synced": "2026-12-13T12:10:01Z",
+ "generated": "2026-12-13T12:40:07Z",
+ "synced": "2026-12-13T12:40:01Z",
  "totals": {
   "plays": 126230,
   "hours": 8584.5,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "In Moscow's Shadows 275: Gop-Stop the World (I want to get off)",
+   "show": "In Moscow's Shadows",
+   "show_uri": "spotify:show:1NKCazxYstY6o8vhpGQSjF",
+   "release_date": "2026-12-13",
+   "duration_ms": 2679506,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c",
+   "first_seen": "2026-12-13T12:40:02Z",
+   "progress_ms": 1212604,
+   "last_seen": "2026-12-13T12:40:02Z",
+   "url": "https://open.spotify.com/episode/4X69lCDSgEtZkf1gl78DkE",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c"
+  },
+  {
    "name": "Congress Races to Stop a Shutdown, as the GOP Retreats on Food Stamps",
    "show": "WSJ Opinion: Potomac Watch",
    "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-12T13:40:04Z",
    "url": "https://open.spotify.com/episode/5jLiVt1iV1xxufNuRBihnJ",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
-  },
-  {
-   "name": "#2595 - Jessica Jackson & Josh Dubin",
-   "show": "The Joe Rogan Experience",
-   "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
-   "release_date": "2026-12-10",
-   "duration_ms": 9031167,
-   "image": "https://i.scdn.co/image/ab67656300005f1fefae61edd6ce672799c751c2",
-   "first_seen": "2026-12-12T03:10:04Z",
-   "progress_ms": 18309,
-   "last_seen": "2026-12-12T03:10:04Z",
-   "url": "https://open.spotify.com/episode/5tXhFFg1C7IrQ7kCJV1qcB",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
   }
  ],
  "top_shows": [
