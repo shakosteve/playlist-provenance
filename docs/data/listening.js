@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-13T02:10:08Z",
- "synced": "2026-12-13T02:10:02Z",
+ "generated": "2026-12-13T02:40:06Z",
+ "synced": "2026-12-13T02:40:01Z",
  "totals": {
   "plays": 126230,
   "hours": 8584.5,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Archiving the Earth with Planet Labs CEO Will Marshall",
+   "show": "Firing Line with Margaret Hoover",
+   "show_uri": "spotify:show:1uBimoCIw9AqeoN2RwlUBq",
+   "release_date": "2026-12-12",
+   "duration_ms": 2972004,
+   "image": "https://i.scdn.co/image/ab67656300005f1f836e33e0257047ce378ffcd1",
+   "first_seen": "2026-12-13T02:40:02Z",
+   "progress_ms": 1034871,
+   "last_seen": "2026-12-13T02:40:02Z",
+   "url": "https://open.spotify.com/episode/6Q2GTWXAnr6gdenzQmohLd",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f836e33e0257047ce378ffcd1"
+  },
+  {
    "name": "183. The Rings of Power’s Plot is all Empty Promises and a Big Joke – Season 3, Episode 8",
    "show": "Exploring Tolkien",
    "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-11T22:40:03Z",
    "url": "https://open.spotify.com/episode/42T53mwkigWvfrFQDeCqwz",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "#2116 - Beware of the B’s | Part 2",
-   "show": "The Adam and Dr. Drew Show",
-   "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
-   "release_date": "2026-12-11",
-   "duration_ms": 2972395,
-   "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
-   "first_seen": "2026-12-11T13:40:02Z",
-   "progress_ms": 2972395,
-   "last_seen": "2026-12-11T16:40:03Z",
-   "url": "https://open.spotify.com/episode/49skIeMgqICWSWLtiBbge3",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
   }
  ],
  "top_shows": [
