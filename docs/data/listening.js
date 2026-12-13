@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-13T00:40:09Z",
- "synced": "2026-12-13T00:40:02Z",
+ "generated": "2026-12-13T01:10:09Z",
+ "synced": "2026-12-13T01:10:02Z",
  "totals": {
   "plays": 126230,
   "hours": 8584.5,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Why Washington Is Obsessed With ‘The Diplomat’",
+   "show": "The Powers That Be: Daily",
+   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
+   "release_date": "2026-12-11",
+   "duration_ms": 2279288,
+   "image": "https://i.scdn.co/image/ab67656300005f1f9a9bde1b4cd0cdfa05a54d72",
+   "first_seen": "2026-12-12T15:10:02Z",
+   "progress_ms": 391720,
+   "last_seen": "2026-12-13T01:10:02Z",
+   "url": "https://open.spotify.com/episode/3EyvEPxGW1wk8aSuHCoYLa",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
+  },
+  {
    "name": "183. The Rings of Power’s Plot is all Empty Promises and a Big Joke – Season 3, Episode 8",
    "show": "Exploring Tolkien",
    "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
@@ -1528,19 +1541,6 @@ window.LISTENING = {
    "progress_ms": 2476440,
    "last_seen": "2026-12-12T15:10:02Z",
    "url": "https://open.spotify.com/episode/0nsNSSIE8jyBzTdEpytKbr",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
-  },
-  {
-   "name": "Why Washington Is Obsessed With ‘The Diplomat’",
-   "show": "The Powers That Be: Daily",
-   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
-   "release_date": "2026-12-11",
-   "duration_ms": 2279288,
-   "image": "https://i.scdn.co/image/ab67656300005f1f9a9bde1b4cd0cdfa05a54d72",
-   "first_seen": "2026-12-12T15:10:02Z",
-   "progress_ms": 389760,
-   "last_seen": "2026-12-12T15:10:02Z",
-   "url": "https://open.spotify.com/episode/3EyvEPxGW1wk8aSuHCoYLa",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
   },
   {
