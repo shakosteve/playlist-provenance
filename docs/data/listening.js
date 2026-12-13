@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-13T21:10:08Z",
- "synced": "2026-12-13T21:10:02Z",
+ "generated": "2026-12-13T21:40:08Z",
+ "synced": "2026-12-13T21:40:01Z",
  "totals": {
-  "plays": 126239,
+  "plays": 126240,
   "hours": 8585.2,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Rosanna",
+   "artist": "TOTO",
+   "album": "Toto IV",
+   "year": 1982,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ebd6d20c0082524244ef83df",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd6d20c0082524244ef83df",
+   "url": "https://open.spotify.com/track/37BTh5g05cxBIRYMbw8g2T",
+   "album_url": "https://open.spotify.com/album/62U7xIHcID94o20Of5ea4D",
+   "played_at": "2026-12-13T21:13:01.992Z"
+  },
   {
    "name": "Fabienk",
    "artist": "Angine de Poitrine",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4gZT93314AIdRIRipyI3wT",
    "album_url": "https://open.spotify.com/album/59UFk4z6tOxats1KHFklEY",
    "played_at": "2026-12-11T17:37:00.894Z"
-  },
-  {
-   "name": "Sign Of The Gypsy Queen",
-   "artist": "April Wine",
-   "album": "Nature Of The Beast",
-   "year": 1981,
-   "image": "https://i.scdn.co/image/ab67616d00001e0273874b22f78daa712b909dce",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27373874b22f78daa712b909dce",
-   "url": "https://open.spotify.com/track/6F1pmXSQ0qt5SsmOqh9Bjg",
-   "album_url": "https://open.spotify.com/album/1efEmTdyntOZvQgtaPdWcU",
-   "played_at": "2026-12-11T17:33:56.981Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33194,
+   "plays": 33195,
    "covers": [
     {
      "name": "Back In Black",
@@ -1499,8 +1499,8 @@ window.LISTENING = {
    "duration_ms": 2653622,
    "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
    "first_seen": "2026-12-13T20:10:02Z",
-   "progress_ms": 1283710,
-   "last_seen": "2026-12-13T20:10:02Z",
+   "progress_ms": 1695800,
+   "last_seen": "2026-12-13T21:40:03Z",
    "url": "https://open.spotify.com/episode/35vpNmgchRMSy8WtAnnhQ4",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
   },
@@ -1512,8 +1512,8 @@ window.LISTENING = {
    "duration_ms": 2426436,
    "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
    "first_seen": "2026-12-13T19:40:02Z",
-   "progress_ms": 501051,
-   "last_seen": "2026-12-13T19:40:02Z",
+   "progress_ms": 883600,
+   "last_seen": "2026-12-13T21:40:02Z",
    "url": "https://open.spotify.com/episode/2koZJyWcWMo1oIcaQQ0nAJ",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
   },
