@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-13T04:10:07Z",
- "synced": "2026-12-13T04:10:02Z",
+ "generated": "2026-12-13T04:40:08Z",
+ "synced": "2026-12-13T04:40:02Z",
  "totals": {
   "plays": 126230,
   "hours": 8584.5,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Huge deadly blast at Serbian explosives factory",
+   "show": "Newshour",
+   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
+   "release_date": "2026-12-12",
+   "duration_ms": 2849724,
+   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
+   "first_seen": "2026-12-13T04:40:02Z",
+   "progress_ms": 879000,
+   "last_seen": "2026-12-13T04:40:02Z",
+   "url": "https://open.spotify.com/episode/3CH2iq9nAAyY6iv9Wr4Lpu",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
+  },
+  {
+   "name": "Security researcher exposes world leaders' passports",
+   "show": "Newshour",
+   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
+   "release_date": "2026-12-11",
+   "duration_ms": 2669453,
+   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
+   "first_seen": "2026-12-13T04:40:02Z",
+   "progress_ms": 15537,
+   "last_seen": "2026-12-13T04:40:02Z",
+   "url": "https://open.spotify.com/episode/3RZtilKrweuiGtwrPikIEk",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
+  },
+  {
    "name": "Thomas Friedman: 2027 Will Be a Year for the History Books",
    "show": "The Middle with Jeremy Hobson",
    "show_uri": "spotify:show:5l5B4IoLnVHnFMLmGSar2f",
@@ -1620,32 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-12T03:10:04Z",
    "url": "https://open.spotify.com/episode/5tXhFFg1C7IrQ7kCJV1qcB",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
-  },
-  {
-   "name": "New Polling About 2028 Potential Presidential Candidates",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-12-11",
-   "duration_ms": 2992770,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
-   "first_seen": "2026-12-11T23:40:02Z",
-   "progress_ms": 2992770,
-   "last_seen": "2026-12-12T02:10:02Z",
-   "url": "https://open.spotify.com/episode/0OIR2eBNpmBXBkFZu1mDKY",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
-  },
-  {
-   "name": "Happy Hour with Martha MacCallum",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-12-11",
-   "duration_ms": 1094314,
-   "image": "https://i.scdn.co/image/ab67656300005f1ffc281a41db6abeb8c2930662",
-   "first_seen": "2026-12-11T22:40:03Z",
-   "progress_ms": 1077529,
-   "last_seen": "2026-12-12T00:40:02Z",
-   "url": "https://open.spotify.com/episode/3db0R6HIDcd8l9FIt2HKBX",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
   }
  ],
  "top_shows": [
