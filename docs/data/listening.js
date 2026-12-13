@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-13T22:40:07Z",
- "synced": "2026-12-13T22:40:02Z",
+ "generated": "2026-12-13T23:10:10Z",
+ "synced": "2026-12-13T23:10:03Z",
  "totals": {
-  "plays": 126243,
-  "hours": 8585.4,
+  "plays": 126248,
+  "hours": 8585.8,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Demon Fire",
+   "artist": "AC/DC",
+   "album": "POWER UP",
+   "year": 2020,
+   "image": "https://i.scdn.co/image/ab67616d00001e026ee202215547101d947d4b9f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736ee202215547101d947d4b9f",
+   "url": "https://open.spotify.com/track/6jtUOVRO4p09Z7E35ERRL7",
+   "album_url": "https://open.spotify.com/album/3bTNxJYk2bwdWBMtrjBxb0",
+   "played_at": "2026-12-13T22:56:42.505Z"
+  },
+  {
+   "name": "Legs (2008 Remaster)",
+   "artist": "ZZ Top",
+   "album": "Eliminator",
+   "year": 1983,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a2b4f98f60e3cacf3866b2e3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a2b4f98f60e3cacf3866b2e3",
+   "url": "https://open.spotify.com/track/11oBg7EA3BgPLWrIx4Rv7D",
+   "album_url": "https://open.spotify.com/album/4KW6YVbF8E3kexYcl0k4IK",
+   "played_at": "2026-12-13T22:53:11.559Z"
+  },
+  {
+   "name": "VHS",
+   "artist": "Freeze the Fall",
+   "album": "VHS",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e0241d86dc3e3abbc5447edc351",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27341d86dc3e3abbc5447edc351",
+   "url": "https://open.spotify.com/track/5UBVWzkPAP9uRnhEAMPoyY",
+   "album_url": "https://open.spotify.com/album/55sg7o5JnKuz8gfwjkiyf5",
+   "played_at": "2026-12-13T22:48:37.242Z"
+  },
+  {
+   "name": "P.S.Y.C.H.O.T.I.C.",
+   "artist": "The Warning",
+   "album": "Queen of the Murder Scene",
+   "year": 2018,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e0871bbaad013df7b7e56c2a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
+   "url": "https://open.spotify.com/track/0wRHqRHUXgoOXe6H6XS1sJ",
+   "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
+   "played_at": "2026-12-13T22:45:03.958Z"
+  },
+  {
+   "name": "Ramble On - 1990 Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin II (1994 Remaster)",
+   "year": 1969,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fc4f17340773c6c3579fea0d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fc4f17340773c6c3579fea0d",
+   "url": "https://open.spotify.com/track/3MODES4TNtygekLl146Dxd",
+   "album_url": "https://open.spotify.com/album/70lQYZtypdCALtFVlQAcvx",
+   "played_at": "2026-12-13T22:41:23.956Z"
+  },
   {
    "name": "Pinball Wizard",
    "artist": "The Who",
@@ -482,73 +537,18 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3eZaA3p7lMJjOD3BnKsj1U",
    "album_url": "https://open.spotify.com/album/4dShhtGUjPunYS95jHOm3r",
    "played_at": "2026-12-12T16:24:50.907Z"
-  },
-  {
-   "name": "Rolling in the Deep",
-   "artist": "Adele",
-   "album": "21",
-   "year": 2011,
-   "image": "https://i.scdn.co/image/ab67616d00001e027e7e5dd9d1ab19fcded8a17f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2737e7e5dd9d1ab19fcded8a17f",
-   "url": "https://open.spotify.com/track/1c8gk2PeTE04A1pIDH9YMk",
-   "album_url": "https://open.spotify.com/album/0Lg1uZvI312TPqxNWShFXL",
-   "played_at": "2026-12-12T16:12:57.682Z"
-  },
-  {
-   "name": "Yankee Rose",
-   "artist": "David Lee Roth",
-   "album": "Eat 'Em and Smile",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e022b43e9665046dbe3b1a5e34a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732b43e9665046dbe3b1a5e34a",
-   "url": "https://open.spotify.com/track/5Fh5nmTu6TEk0ze8QAU7og",
-   "album_url": "https://open.spotify.com/album/0Ali88C44gQdI065upsgKU",
-   "played_at": "2026-12-12T16:09:09.147Z"
-  },
-  {
-   "name": "Supermassive Black Hole",
-   "artist": "Muse",
-   "album": "Black Holes and Revelations",
-   "year": 2006,
-   "image": "https://i.scdn.co/image/ab67616d00001e0228933b808bfb4cbbd0385400",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27328933b808bfb4cbbd0385400",
-   "url": "https://open.spotify.com/track/3lPr8ghNDBLc2uZovNyLs9",
-   "album_url": "https://open.spotify.com/album/0lw68yx3MhKflWFqCsGkIs",
-   "played_at": "2026-12-12T16:05:13.855Z"
-  },
-  {
-   "name": "If You Could Read My Mind",
-   "artist": "Gordon Lightfoot",
-   "album": "If You Could Read My Mind",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e028fd7eec31ed567629f4ab420",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738fd7eec31ed567629f4ab420",
-   "url": "https://open.spotify.com/track/57ct8jKi6trntXiRV0NnXi",
-   "album_url": "https://open.spotify.com/album/6bzqUICBtzct7TiQC8if9s",
-   "played_at": "2026-12-12T16:01:40.949Z"
-  },
-  {
-   "name": "Fight Like A Girl - feat. K.Flay",
-   "artist": "Evanescence, K.Flay",
-   "album": "Fight Like A Girl (feat. K.Flay)",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e025012a1ef3e0ad33ebda9eab5",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735012a1ef3e0ad33ebda9eab5",
-   "url": "https://open.spotify.com/track/6TUYOU8S2s5l8zgdHeVsjZ",
-   "album_url": "https://open.spotify.com/album/38tIdig9WXv884CFCXuyuG",
-   "played_at": "2026-12-12T15:57:51.551Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10790,
+   "plays": 10791,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
   {
    "name": "AC/DC",
-   "plays": 4024,
+   "plays": 4025,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2336,
+   "plays": 2337,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -622,7 +622,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
    "url": "https://open.spotify.com/track/3byoK5Yi2YT9Gcc4xS8qKE",
    "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-   "plays": 1912
+   "plays": 1913
   },
   {
    "name": "Back In Black",
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7123,
+   "plays": 7124,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -855,7 +855,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273fc4f17340773c6c3579fea0d",
      "url": "https://open.spotify.com/track/0hCB0YR03f6AmQaHbwWDe8",
      "album_url": "https://open.spotify.com/album/70lQYZtypdCALtFVlQAcvx",
-     "plays": 442
+     "plays": 443
     },
     {
      "name": "All Along the Watchtower",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33195,
+   "plays": 33196,
    "covers": [
     {
      "name": "Back In Black",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15907,
+   "plays": 15908,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1325,7 +1325,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
      "url": "https://open.spotify.com/track/3byoK5Yi2YT9Gcc4xS8qKE",
      "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-     "plays": 1912
+     "plays": 1913
     },
     {
      "name": "Rhyme or Reason",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18871,
+   "plays": 18873,
    "covers": [
     {
      "name": "ERROR",
@@ -1452,7 +1452,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2736ee202215547101d947d4b9f",
      "url": "https://open.spotify.com/track/0sfdiwck2xr4PteGOdyOfz",
      "album_url": "https://open.spotify.com/album/3bTNxJYk2bwdWBMtrjBxb0",
-     "plays": 479
+     "plays": 480
     },
     {
      "name": "The Barbarians",
@@ -1499,8 +1499,8 @@ window.LISTENING = {
    "duration_ms": 2653622,
    "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
    "first_seen": "2026-12-13T20:10:02Z",
-   "progress_ms": 1695800,
-   "last_seen": "2026-12-13T21:40:03Z",
+   "progress_ms": 2399070,
+   "last_seen": "2026-12-13T23:10:03Z",
    "url": "https://open.spotify.com/episode/35vpNmgchRMSy8WtAnnhQ4",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
   },
