@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-13T03:10:08Z",
- "synced": "2026-12-13T03:10:02Z",
+ "generated": "2026-12-13T03:40:10Z",
+ "synced": "2026-12-13T03:40:02Z",
  "totals": {
   "plays": 126230,
   "hours": 8584.5,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Congress Races to Stop a Shutdown, as the GOP Retreats on Food Stamps",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-11",
+   "duration_ms": 1606034,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2026-12-13T03:40:02Z",
+   "progress_ms": 1011247,
+   "last_seen": "2026-12-13T03:40:02Z",
+   "url": "https://open.spotify.com/episode/7l6RMhWGiyWlaMF0gMmd5W",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
    "name": "Archiving the Earth with Planet Labs CEO Will Marshall",
    "show": "Firing Line with Margaret Hoover",
    "show_uri": "spotify:show:1uBimoCIw9AqeoN2RwlUBq",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-12T00:10:03Z",
    "url": "https://open.spotify.com/episode/0QSRLSCHOogArExL29ab3Y",
    "show_image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409"
-  },
-  {
-   "name": "Car bomb slays Ukrainian general in deadliest assassination for years",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-11",
-   "duration_ms": 2939951,
-   "image": "https://i.scdn.co/image/ab67656300005f1fce0db8310b5404bb1cf7cd2c",
-   "first_seen": "2026-12-11T17:40:02Z",
-   "progress_ms": 1637199,
-   "last_seen": "2026-12-11T22:40:03Z",
-   "url": "https://open.spotify.com/episode/42T53mwkigWvfrFQDeCqwz",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   }
  ],
  "top_shows": [
