@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-13T05:40:07Z",
- "synced": "2026-12-13T05:40:02Z",
+ "generated": "2026-12-13T06:10:24Z",
+ "synced": "2026-12-13T06:10:01Z",
  "totals": {
   "plays": 126230,
   "hours": 8584.5,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Congress Races to Stop a Shutdown, as the GOP Retreats on Food Stamps",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-11",
+   "duration_ms": 1606034,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2026-12-13T03:40:02Z",
+   "progress_ms": 1606034,
+   "last_seen": "2026-12-13T06:10:03Z",
+   "url": "https://open.spotify.com/episode/7l6RMhWGiyWlaMF0gMmd5W",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
    "name": "Thomas Friedman: 2027 Will Be a Year for the History Books",
    "show": "The Middle with Jeremy Hobson",
    "show_uri": "spotify:show:5l5B4IoLnVHnFMLmGSar2f",
@@ -1542,19 +1555,6 @@ window.LISTENING = {
    "last_seen": "2026-12-13T04:40:02Z",
    "url": "https://open.spotify.com/episode/3RZtilKrweuiGtwrPikIEk",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
-  },
-  {
-   "name": "Congress Races to Stop a Shutdown, as the GOP Retreats on Food Stamps",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-11",
-   "duration_ms": 1606034,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2026-12-13T03:40:02Z",
-   "progress_ms": 1011247,
-   "last_seen": "2026-12-13T03:40:02Z",
-   "url": "https://open.spotify.com/episode/7l6RMhWGiyWlaMF0gMmd5W",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   },
   {
    "name": "183. The Rings of Power’s Plot is all Empty Promises and a Big Joke – Season 3, Episode 8",
