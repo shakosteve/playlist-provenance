@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-13T21:40:08Z",
- "synced": "2026-12-13T21:40:01Z",
+ "generated": "2026-12-13T22:40:07Z",
+ "synced": "2026-12-13T22:40:02Z",
  "totals": {
-  "plays": 126240,
-  "hours": 8585.2,
+  "plays": 126243,
+  "hours": 8585.4,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Pinball Wizard",
+   "artist": "The Who",
+   "album": "Tommy",
+   "year": 1969,
+   "image": "https://i.scdn.co/image/ab67616d00001e0274ecb94bc3e5d851a39a0334",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27374ecb94bc3e5d851a39a0334",
+   "url": "https://open.spotify.com/track/6LbbHFEajG9e4m0G3L47c4",
+   "album_url": "https://open.spotify.com/album/5cT7ee1sy2oEbFalP4asS4",
+   "played_at": "2026-12-13T22:36:58.641Z"
+  },
+  {
+   "name": "If You Want Blood (You've Got It)",
+   "artist": "AC/DC",
+   "album": "Iron Man 2",
+   "year": 2010,
+   "image": "https://i.scdn.co/image/ab67616d00001e0202df8239ad8626aa7acc144b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27302df8239ad8626aa7acc144b",
+   "url": "https://open.spotify.com/track/1V6kRlJnTC4W319N0BvJag",
+   "album_url": "https://open.spotify.com/album/4ydl8Ci7OsndhI2ALnrpIv",
+   "played_at": "2026-12-13T22:33:57.202Z"
+  },
   {
    "name": "Rosanna",
    "artist": "TOTO",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6TUYOU8S2s5l8zgdHeVsjZ",
    "album_url": "https://open.spotify.com/album/38tIdig9WXv884CFCXuyuG",
    "played_at": "2026-12-12T15:57:51.551Z"
-  },
-  {
-   "name": "So Easy (To Fall In Love)",
-   "artist": "Olivia Dean",
-   "album": "The Art of Loving",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2739a336bfb6d40bbd90a507417",
-   "url": "https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397",
-   "album_url": "https://open.spotify.com/album/0l8zYqoUeBYg47Gmevq9HZ",
-   "played_at": "2026-12-12T15:54:44.943Z"
-  },
-  {
-   "name": "I Love Playin' with Fire",
-   "artist": "The Rumours",
-   "album": "I Love Playin' with Fire",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e02cf7d0e252938b2eede111d00",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273cf7d0e252938b2eede111d00",
-   "url": "https://open.spotify.com/track/4gZT93314AIdRIRipyI3wT",
-   "album_url": "https://open.spotify.com/album/59UFk4z6tOxats1KHFklEY",
-   "played_at": "2026-12-11T17:37:00.894Z"
   }
  ],
  "top_artists": [
@@ -548,7 +548,7 @@ window.LISTENING = {
   },
   {
    "name": "AC/DC",
-   "plays": 4022,
+   "plays": 4024,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7122,
+   "plays": 7123,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15905,
+   "plays": 15907,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1369,7 +1369,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27302df8239ad8626aa7acc144b",
      "url": "https://open.spotify.com/track/1V6kRlJnTC4W319N0BvJag",
      "album_url": "https://open.spotify.com/album/4ydl8Ci7OsndhI2ALnrpIv",
-     "plays": 471
+     "plays": 473
     },
     {
      "name": "Rolling in the Deep",
