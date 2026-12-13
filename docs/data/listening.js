@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-12T22:40:09Z",
- "synced": "2026-12-12T22:40:02Z",
+ "generated": "2026-12-13T00:10:08Z",
+ "synced": "2026-12-13T00:10:02Z",
  "totals": {
   "plays": 126230,
   "hours": 8584.5,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "183. The Rings of Power’s Plot is all Empty Promises and a Big Joke – Season 3, Episode 8",
+   "show": "Exploring Tolkien",
+   "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
+   "release_date": "2026-12-11",
+   "duration_ms": 4153753,
+   "image": "https://i.scdn.co/image/ab67656300005f1fc5876ad34ca6cdd7ab8d5932",
+   "first_seen": "2026-12-13T00:10:02Z",
+   "progress_ms": 564107,
+   "last_seen": "2026-12-13T00:10:02Z",
+   "url": "https://open.spotify.com/episode/5QdcSF3gVCxZ7kxR2xZwn6",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
+  },
+  {
    "name": "182. How to Make The One Ring without Ever Touching It – Season 3, Episode 7",
    "show": "Exploring Tolkien",
    "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-11T14:10:03Z",
    "url": "https://open.spotify.com/episode/4IjGsxAxWIueEXB0IN6uLi",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
-  },
-  {
-   "name": "Sophie on What Happens in Vegas…",
-   "show": "No Hesitation with Sophie Cunningham & Drew Hanlen",
-   "show_uri": "spotify:show:0wBDPmxsp4ivXog31cGmTX",
-   "release_date": "2026-12-10",
-   "duration_ms": 2839640,
-   "image": "https://i.scdn.co/image/ab67656300005f1fdcb891e4c1108eef4ee18e1f",
-   "first_seen": "2026-12-11T03:10:02Z",
-   "progress_ms": 2458120,
-   "last_seen": "2026-12-11T06:10:03Z",
-   "url": "https://open.spotify.com/episode/5a1v0WNrK5oRqQqAgupQ3I",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1ff71d281479683178fec972fc"
   }
  ],
  "top_shows": [
