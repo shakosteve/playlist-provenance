@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-14T18:40:08Z",
- "synced": "2026-12-14T18:40:02Z",
+ "generated": "2026-12-14T19:10:10Z",
+ "synced": "2026-12-14T19:10:02Z",
  "totals": {
   "plays": 126248,
   "hours": 8585.8,
@@ -1499,10 +1499,23 @@ window.LISTENING = {
    "duration_ms": 1341753,
    "image": "https://i.scdn.co/image/ab67656300005f1f86de1b9be3ee5214e3c854d2",
    "first_seen": "2026-12-14T18:40:02Z",
-   "progress_ms": 197813,
-   "last_seen": "2026-12-14T18:40:02Z",
+   "progress_ms": 772160,
+   "last_seen": "2026-12-14T19:10:03Z",
    "url": "https://open.spotify.com/episode/3Qhh0iT9C6GM3BSsyNaPix",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
+  },
+  {
+   "name": "The Vietnam War: How America Walked Into Disaster (Part 1)",
+   "show": "The Rest Is History",
+   "show_uri": "spotify:show:7Cvsbcjhtur7nplC148TWy",
+   "release_date": "2026-12-09",
+   "duration_ms": 3546560,
+   "image": "https://i.scdn.co/image/ab67656300005f1f138fe335cde908a5cc66af73",
+   "first_seen": "2026-12-14T04:40:02Z",
+   "progress_ms": 2865012,
+   "last_seen": "2026-12-14T19:10:02Z",
+   "url": "https://open.spotify.com/episode/4LWUYS8OmvthFMlTBZZV1l",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f5470f608a42e57104c1f0720"
   },
   {
    "name": "Huang Hearings + Golden Globe Noms",
@@ -1555,19 +1568,6 @@ window.LISTENING = {
    "last_seen": "2026-12-14T14:40:03Z",
    "url": "https://open.spotify.com/episode/5yoqoXkKkL2XT0a7QrxXZu",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
-  },
-  {
-   "name": "The Vietnam War: How America Walked Into Disaster (Part 1)",
-   "show": "The Rest Is History",
-   "show_uri": "spotify:show:7Cvsbcjhtur7nplC148TWy",
-   "release_date": "2026-12-09",
-   "duration_ms": 3546560,
-   "image": "https://i.scdn.co/image/ab67656300005f1f138fe335cde908a5cc66af73",
-   "first_seen": "2026-12-14T04:40:02Z",
-   "progress_ms": 2740193,
-   "last_seen": "2026-12-14T12:40:02Z",
-   "url": "https://open.spotify.com/episode/4LWUYS8OmvthFMlTBZZV1l",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f5470f608a42e57104c1f0720"
   },
   {
    "name": "A New Direction for Israel?",
