@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-14T22:40:09Z",
- "synced": "2026-12-14T22:40:02Z",
+ "generated": "2026-12-14T23:10:07Z",
+ "synced": "2026-12-14T23:10:02Z",
  "totals": {
   "plays": 126248,
   "hours": 8585.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Democratic Contenders for the 2028 Presidential Run",
+   "show": "RealClearPolitics Podcast",
+   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
+   "release_date": "2026-12-14",
+   "duration_ms": 3001443,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
+   "first_seen": "2026-12-14T22:40:02Z",
+   "progress_ms": 2241770,
+   "last_seen": "2026-12-14T23:10:02Z",
+   "url": "https://open.spotify.com/episode/2tOuvDbudjLszdVZCpM7lz",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
+  },
+  {
    "name": "Exclusive: Ukraine's drone mastermind Mykhailo Fedorov speaks to The Telegraph",
    "show": "Ukraine: The Latest",
    "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-14T22:40:03Z",
    "url": "https://open.spotify.com/episode/0PB8OYt1QTJoenMacvytFS",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "Democratic Contenders for the 2028 Presidential Run",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-12-14",
-   "duration_ms": 3001443,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
-   "first_seen": "2026-12-14T22:40:02Z",
-   "progress_ms": 441850,
-   "last_seen": "2026-12-14T22:40:02Z",
-   "url": "https://open.spotify.com/episode/2tOuvDbudjLszdVZCpM7lz",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
   },
   {
    "name": "Helen Andrews Lights the Internet on Fire",
