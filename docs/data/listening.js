@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-14T12:40:08Z",
- "synced": "2026-12-14T12:40:01Z",
+ "generated": "2026-12-14T13:10:07Z",
+ "synced": "2026-12-14T13:10:01Z",
  "totals": {
   "plays": 126248,
   "hours": 8585.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "WTF Is Wrong with Society?! w/ Michael Malice",
+   "show": "Adam Carolla Show",
+   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
+   "release_date": "2026-12-14",
+   "duration_ms": 6314893,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
+   "first_seen": "2026-12-14T13:10:02Z",
+   "progress_ms": 1697118,
+   "last_seen": "2026-12-14T13:10:02Z",
+   "url": "https://open.spotify.com/episode/5yoqoXkKkL2XT0a7QrxXZu",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
+  },
+  {
    "name": "The Vietnam War: How America Walked Into Disaster (Part 1)",
    "show": "The Rest Is History",
    "show_uri": "spotify:show:7Cvsbcjhtur7nplC148TWy",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-13T02:10:03Z",
    "url": "https://open.spotify.com/episode/5QdcSF3gVCxZ7kxR2xZwn6",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
-  },
-  {
-   "name": "Serbia declares three days of mourning following explosion",
-   "show": "Newshour",
-   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
-   "release_date": "2026-12-12",
-   "duration_ms": 2576326,
-   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
-   "first_seen": "2026-12-13T02:10:02Z",
-   "progress_ms": 653120,
-   "last_seen": "2026-12-13T02:10:02Z",
-   "url": "https://open.spotify.com/episode/78yHLdX5SaAgvGwRNBPnyy",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
   }
  ],
  "top_shows": [
