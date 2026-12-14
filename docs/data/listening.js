@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-14T03:10:07Z",
- "synced": "2026-12-14T03:10:02Z",
+ "generated": "2026-12-14T03:40:07Z",
+ "synced": "2026-12-14T03:40:01Z",
  "totals": {
   "plays": 126248,
   "hours": 8585.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "A New Direction for Israel?",
+   "show": "Amanpour",
+   "show_uri": "spotify:show:3sLR8M7JchYmhWuf8QtlyO",
+   "release_date": "2026-12-12",
+   "duration_ms": 2224495,
+   "image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6",
+   "first_seen": "2026-12-14T03:40:02Z",
+   "progress_ms": 32915,
+   "last_seen": "2026-12-14T03:40:02Z",
+   "url": "https://open.spotify.com/episode/0BvtXz7e1ufimzcShvXWPt",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6"
+  },
+  {
    "name": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
    "show": "Odd Lots",
    "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-13T01:10:02Z",
    "url": "https://open.spotify.com/episode/3EyvEPxGW1wk8aSuHCoYLa",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
-  },
-  {
-   "name": "182. How to Make The One Ring without Ever Touching It – Season 3, Episode 7",
-   "show": "Exploring Tolkien",
-   "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
-   "release_date": "2026-12-08",
-   "duration_ms": 3487003,
-   "image": "https://i.scdn.co/image/ab67656300005f1f5ab2e85f7294b0013f4cc3e5",
-   "first_seen": "2026-12-12T14:40:02Z",
-   "progress_ms": 3419080,
-   "last_seen": "2026-12-12T16:10:04Z",
-   "url": "https://open.spotify.com/episode/4lC95bi3z0ht5iOt6naPLA",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
   }
  ],
  "top_shows": [
