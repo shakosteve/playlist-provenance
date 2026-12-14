@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-14T17:40:08Z",
- "synced": "2026-12-14T17:40:01Z",
+ "generated": "2026-12-14T18:40:08Z",
+ "synced": "2026-12-14T18:40:02Z",
  "totals": {
   "plays": 126248,
   "hours": 8585.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Media Monday: The Times’s Letterboxd Sequel & ESPN’s Booth Breakup",
+   "show": "The Powers That Be: Daily",
+   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
+   "release_date": "2026-12-14",
+   "duration_ms": 1341753,
+   "image": "https://i.scdn.co/image/ab67656300005f1f86de1b9be3ee5214e3c854d2",
+   "first_seen": "2026-12-14T18:40:02Z",
+   "progress_ms": 197813,
+   "last_seen": "2026-12-14T18:40:02Z",
+   "url": "https://open.spotify.com/episode/3Qhh0iT9C6GM3BSsyNaPix",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
+  },
+  {
    "name": "Huang Hearings + Golden Globe Noms",
    "show": "Fly on the Wall with Dana Carvey and David Spade",
    "show_uri": "spotify:show:5mJq4a7j3fkJ6bJEVZL6zk",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-13T05:40:02Z",
    "url": "https://open.spotify.com/episode/5XFiF0KimW0hc1rcbe98eS",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
-  },
-  {
-   "name": "Archiving the Earth with Planet Labs CEO Will Marshall",
-   "show": "Firing Line with Margaret Hoover",
-   "show_uri": "spotify:show:1uBimoCIw9AqeoN2RwlUBq",
-   "release_date": "2026-12-12",
-   "duration_ms": 2972004,
-   "image": "https://i.scdn.co/image/ab67656300005f1f836e33e0257047ce378ffcd1",
-   "first_seen": "2026-12-13T02:40:02Z",
-   "progress_ms": 2972004,
-   "last_seen": "2026-12-13T05:10:03Z",
-   "url": "https://open.spotify.com/episode/6Q2GTWXAnr6gdenzQmohLd",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f836e33e0257047ce378ffcd1"
   }
  ],
  "top_shows": [
