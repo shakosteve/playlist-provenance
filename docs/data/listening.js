@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-14T21:10:08Z",
- "synced": "2026-12-14T21:10:02Z",
+ "generated": "2026-12-14T21:40:08Z",
+ "synced": "2026-12-14T21:40:01Z",
  "totals": {
   "plays": 126248,
   "hours": 8585.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Exclusive: Ukraine's drone mastermind Mykhailo Fedorov speaks to The Telegraph",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-14",
+   "duration_ms": 2554436,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd0181aa8e107980970460b5f",
+   "first_seen": "2026-12-14T21:40:02Z",
+   "progress_ms": 532537,
+   "last_seen": "2026-12-14T21:40:02Z",
+   "url": "https://open.spotify.com/episode/0PB8OYt1QTJoenMacvytFS",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
    "name": "The Vietnam War: How America Walked Into Disaster (Part 1)",
    "show": "The Rest Is History",
    "show_uri": "spotify:show:7Cvsbcjhtur7nplC148TWy",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-13T18:10:03Z",
    "url": "https://open.spotify.com/episode/4X69lCDSgEtZkf1gl78DkE",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c"
-  },
-  {
-   "name": "Congress Races to Stop a Shutdown, as the GOP Retreats on Food Stamps",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-11",
-   "duration_ms": 1606034,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2026-12-13T03:40:02Z",
-   "progress_ms": 1606034,
-   "last_seen": "2026-12-13T06:10:03Z",
-   "url": "https://open.spotify.com/episode/7l6RMhWGiyWlaMF0gMmd5W",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   }
  ],
  "top_shows": [
