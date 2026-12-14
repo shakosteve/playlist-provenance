@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-14T19:10:10Z",
- "synced": "2026-12-14T19:10:02Z",
+ "generated": "2026-12-14T19:40:09Z",
+ "synced": "2026-12-14T19:40:02Z",
  "totals": {
   "plays": 126248,
   "hours": 8585.8,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "The Vietnam War: How America Walked Into Disaster (Part 1)",
+   "show": "The Rest Is History",
+   "show_uri": "spotify:show:7Cvsbcjhtur7nplC148TWy",
+   "release_date": "2026-12-09",
+   "duration_ms": 3546560,
+   "image": "https://i.scdn.co/image/ab67656300005f1f138fe335cde908a5cc66af73",
+   "first_seen": "2026-12-14T04:40:02Z",
+   "progress_ms": 3495883,
+   "last_seen": "2026-12-14T19:40:04Z",
+   "url": "https://open.spotify.com/episode/4LWUYS8OmvthFMlTBZZV1l",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f5470f608a42e57104c1f0720"
+  },
+  {
+   "name": "Helen Andrews Lights the Internet on Fire",
+   "show": "Free Thinking Through the Fourth Turning with Sasha Stone",
+   "show_uri": "spotify:show:6xdDGLYnZkQjDIe4ZXEGdg",
+   "release_date": "2026-12-06",
+   "duration_ms": 3009304,
+   "image": "https://i.scdn.co/image/ab67656300005f1f9776ae15e1336b0f6af2d7d3",
+   "first_seen": "2026-12-14T19:40:02Z",
+   "progress_ms": 960297,
+   "last_seen": "2026-12-14T19:40:02Z",
+   "url": "https://open.spotify.com/episode/71tj4OaxIdl9ATHYzh0vwo",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fed63d3d8cfa879f4cd73c37b"
+  },
+  {
    "name": "Media Monday: The Times’s Letterboxd Sequel & ESPN’s Booth Breakup",
    "show": "The Powers That Be: Daily",
    "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
@@ -1503,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-12-14T19:10:03Z",
    "url": "https://open.spotify.com/episode/3Qhh0iT9C6GM3BSsyNaPix",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
-  },
-  {
-   "name": "The Vietnam War: How America Walked Into Disaster (Part 1)",
-   "show": "The Rest Is History",
-   "show_uri": "spotify:show:7Cvsbcjhtur7nplC148TWy",
-   "release_date": "2026-12-09",
-   "duration_ms": 3546560,
-   "image": "https://i.scdn.co/image/ab67656300005f1f138fe335cde908a5cc66af73",
-   "first_seen": "2026-12-14T04:40:02Z",
-   "progress_ms": 2865012,
-   "last_seen": "2026-12-14T19:10:02Z",
-   "url": "https://open.spotify.com/episode/4LWUYS8OmvthFMlTBZZV1l",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f5470f608a42e57104c1f0720"
   },
   {
    "name": "Huang Hearings + Golden Globe Noms",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-13T06:10:03Z",
    "url": "https://open.spotify.com/episode/7l6RMhWGiyWlaMF0gMmd5W",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "Thomas Friedman: 2027 Will Be a Year for the History Books",
-   "show": "The Middle with Jeremy Hobson",
-   "show_uri": "spotify:show:5l5B4IoLnVHnFMLmGSar2f",
-   "release_date": "2026-12-11",
-   "duration_ms": 2972885,
-   "image": "https://i.scdn.co/image/ab67656300005f1ff6b779b2e135997f534412bb",
-   "first_seen": "2026-12-13T04:10:02Z",
-   "progress_ms": 1512916,
-   "last_seen": "2026-12-13T05:40:02Z",
-   "url": "https://open.spotify.com/episode/5XFiF0KimW0hc1rcbe98eS",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
   }
  ],
  "top_shows": [
