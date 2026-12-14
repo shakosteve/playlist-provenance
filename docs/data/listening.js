@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-14T14:40:09Z",
- "synced": "2026-12-14T14:40:02Z",
+ "generated": "2026-12-14T15:10:09Z",
+ "synced": "2026-12-14T15:10:02Z",
  "totals": {
   "plays": 126248,
   "hours": 8585.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Lina Khan on the Right Way to Regulate AI",
+   "show": "Odd Lots",
+   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
+   "release_date": "2026-12-14",
+   "duration_ms": 1546919,
+   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
+   "first_seen": "2026-12-14T14:40:02Z",
+   "progress_ms": 1798920,
+   "last_seen": "2026-12-14T15:10:04Z",
+   "url": "https://open.spotify.com/episode/3qT3nXUzWN0NJkemZwrNTf",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
+  },
+  {
    "name": "WTF Is Wrong with Society?! w/ Michael Malice",
    "show": "Adam Carolla Show",
    "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-14T14:40:03Z",
    "url": "https://open.spotify.com/episode/5yoqoXkKkL2XT0a7QrxXZu",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
-  },
-  {
-   "name": "Lina Khan on the Right Way to Regulate AI",
-   "show": "Odd Lots",
-   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
-   "release_date": "2026-12-14",
-   "duration_ms": 1546919,
-   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
-   "first_seen": "2026-12-14T14:40:02Z",
-   "progress_ms": 69203,
-   "last_seen": "2026-12-14T14:40:02Z",
-   "url": "https://open.spotify.com/episode/3qT3nXUzWN0NJkemZwrNTf",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
   },
   {
    "name": "The Vietnam War: How America Walked Into Disaster (Part 1)",
