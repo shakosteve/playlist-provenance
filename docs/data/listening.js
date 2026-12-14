@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-14T14:10:08Z",
- "synced": "2026-12-14T14:10:02Z",
+ "generated": "2026-12-14T14:40:09Z",
+ "synced": "2026-12-14T14:40:02Z",
  "totals": {
   "plays": 126248,
   "hours": 8585.8,
@@ -1499,10 +1499,23 @@ window.LISTENING = {
    "duration_ms": 6314893,
    "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
    "first_seen": "2026-12-14T13:10:02Z",
-   "progress_ms": 4810053,
-   "last_seen": "2026-12-14T14:10:02Z",
+   "progress_ms": 6422721,
+   "last_seen": "2026-12-14T14:40:03Z",
    "url": "https://open.spotify.com/episode/5yoqoXkKkL2XT0a7QrxXZu",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
+  },
+  {
+   "name": "Lina Khan on the Right Way to Regulate AI",
+   "show": "Odd Lots",
+   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
+   "release_date": "2026-12-14",
+   "duration_ms": 1546919,
+   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
+   "first_seen": "2026-12-14T14:40:02Z",
+   "progress_ms": 69203,
+   "last_seen": "2026-12-14T14:40:02Z",
+   "url": "https://open.spotify.com/episode/3qT3nXUzWN0NJkemZwrNTf",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
   },
   {
    "name": "The Vietnam War: How America Walked Into Disaster (Part 1)",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-13T04:40:02Z",
    "url": "https://open.spotify.com/episode/3RZtilKrweuiGtwrPikIEk",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
-  },
-  {
-   "name": "183. The Rings of Power’s Plot is all Empty Promises and a Big Joke – Season 3, Episode 8",
-   "show": "Exploring Tolkien",
-   "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
-   "release_date": "2026-12-11",
-   "duration_ms": 4153753,
-   "image": "https://i.scdn.co/image/ab67656300005f1fc5876ad34ca6cdd7ab8d5932",
-   "first_seen": "2026-12-13T00:10:02Z",
-   "progress_ms": 2793240,
-   "last_seen": "2026-12-13T02:10:03Z",
-   "url": "https://open.spotify.com/episode/5QdcSF3gVCxZ7kxR2xZwn6",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
   }
  ],
  "top_shows": [
