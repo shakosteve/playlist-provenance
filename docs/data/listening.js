@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-14T23:10:07Z",
- "synced": "2026-12-14T23:10:02Z",
+ "generated": "2026-12-14T23:40:07Z",
+ "synced": "2026-12-14T23:40:02Z",
  "totals": {
   "plays": 126248,
   "hours": 8585.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Minnesota Now: Dec. 14, 2026",
+   "show": "Minnesota Now",
+   "show_uri": "spotify:show:61oEbjIMX0lVNvf0MyrEX8",
+   "release_date": "2026-12-14",
+   "duration_ms": 3300414,
+   "image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343",
+   "first_seen": "2026-12-14T23:40:02Z",
+   "progress_ms": 605362,
+   "last_seen": "2026-12-14T23:40:02Z",
+   "url": "https://open.spotify.com/episode/13lUQUu7WJ74rJXA4GQNiC",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
+  },
+  {
    "name": "Democratic Contenders for the 2028 Presidential Run",
    "show": "RealClearPolitics Podcast",
    "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-14T00:10:03Z",
    "url": "https://open.spotify.com/episode/35vpNmgchRMSy8WtAnnhQ4",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
-  },
-  {
-   "name": "Serbian security council meets to discuss munitions blast",
-   "show": "Newshour",
-   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
-   "release_date": "2026-12-13",
-   "duration_ms": 2426436,
-   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
-   "first_seen": "2026-12-13T19:40:02Z",
-   "progress_ms": 883600,
-   "last_seen": "2026-12-13T21:40:02Z",
-   "url": "https://open.spotify.com/episode/2koZJyWcWMo1oIcaQQ0nAJ",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
   }
  ],
  "top_shows": [
