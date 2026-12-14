@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-14T22:10:11Z",
- "synced": "2026-12-14T22:10:02Z",
+ "generated": "2026-12-14T22:40:09Z",
+ "synced": "2026-12-14T22:40:02Z",
  "totals": {
   "plays": 126248,
   "hours": 8585.8,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Exclusive: Ukraine's drone mastermind Mykhailo Fedorov speaks to The Telegraph",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-14",
+   "duration_ms": 2554436,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd0181aa8e107980970460b5f",
+   "first_seen": "2026-12-14T21:40:02Z",
+   "progress_ms": 1201280,
+   "last_seen": "2026-12-14T22:40:03Z",
+   "url": "https://open.spotify.com/episode/0PB8OYt1QTJoenMacvytFS",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
+   "name": "Democratic Contenders for the 2028 Presidential Run",
+   "show": "RealClearPolitics Podcast",
+   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
+   "release_date": "2026-12-14",
+   "duration_ms": 3001443,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
+   "first_seen": "2026-12-14T22:40:02Z",
+   "progress_ms": 441850,
+   "last_seen": "2026-12-14T22:40:02Z",
+   "url": "https://open.spotify.com/episode/2tOuvDbudjLszdVZCpM7lz",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
+  },
+  {
    "name": "Helen Andrews Lights the Internet on Fire",
    "show": "Free Thinking Through the Fourth Turning with Sasha Stone",
    "show_uri": "spotify:show:6xdDGLYnZkQjDIe4ZXEGdg",
@@ -1503,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-12-14T22:10:04Z",
    "url": "https://open.spotify.com/episode/71tj4OaxIdl9ATHYzh0vwo",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fed63d3d8cfa879f4cd73c37b"
-  },
-  {
-   "name": "Exclusive: Ukraine's drone mastermind Mykhailo Fedorov speaks to The Telegraph",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-14",
-   "duration_ms": 2554436,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd0181aa8e107980970460b5f",
-   "first_seen": "2026-12-14T21:40:02Z",
-   "progress_ms": 532537,
-   "last_seen": "2026-12-14T21:40:02Z",
-   "url": "https://open.spotify.com/episode/0PB8OYt1QTJoenMacvytFS",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   },
   {
    "name": "The Vietnam War: How America Walked Into Disaster (Part 1)",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-13T21:40:02Z",
    "url": "https://open.spotify.com/episode/2koZJyWcWMo1oIcaQQ0nAJ",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
-  },
-  {
-   "name": "In Moscow's Shadows 275: Gop-Stop the World (I want to get off)",
-   "show": "In Moscow's Shadows",
-   "show_uri": "spotify:show:1NKCazxYstY6o8vhpGQSjF",
-   "release_date": "2026-12-13",
-   "duration_ms": 2679506,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c",
-   "first_seen": "2026-12-13T12:40:02Z",
-   "progress_ms": 1485760,
-   "last_seen": "2026-12-13T18:10:03Z",
-   "url": "https://open.spotify.com/episode/4X69lCDSgEtZkf1gl78DkE",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c"
   }
  ],
  "top_shows": [
