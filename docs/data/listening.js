@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-14T21:40:08Z",
- "synced": "2026-12-14T21:40:01Z",
+ "generated": "2026-12-14T22:10:11Z",
+ "synced": "2026-12-14T22:10:02Z",
  "totals": {
   "plays": 126248,
   "hours": 8585.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Helen Andrews Lights the Internet on Fire",
+   "show": "Free Thinking Through the Fourth Turning with Sasha Stone",
+   "show_uri": "spotify:show:6xdDGLYnZkQjDIe4ZXEGdg",
+   "release_date": "2026-12-06",
+   "duration_ms": 3009304,
+   "image": "https://i.scdn.co/image/ab67656300005f1f9776ae15e1336b0f6af2d7d3",
+   "first_seen": "2026-12-14T19:40:02Z",
+   "progress_ms": 1470840,
+   "last_seen": "2026-12-14T22:10:04Z",
+   "url": "https://open.spotify.com/episode/71tj4OaxIdl9ATHYzh0vwo",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fed63d3d8cfa879f4cd73c37b"
+  },
+  {
    "name": "Exclusive: Ukraine's drone mastermind Mykhailo Fedorov speaks to The Telegraph",
    "show": "Ukraine: The Latest",
    "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
@@ -1516,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-12-14T19:40:04Z",
    "url": "https://open.spotify.com/episode/4LWUYS8OmvthFMlTBZZV1l",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f5470f608a42e57104c1f0720"
-  },
-  {
-   "name": "Helen Andrews Lights the Internet on Fire",
-   "show": "Free Thinking Through the Fourth Turning with Sasha Stone",
-   "show_uri": "spotify:show:6xdDGLYnZkQjDIe4ZXEGdg",
-   "release_date": "2026-12-06",
-   "duration_ms": 3009304,
-   "image": "https://i.scdn.co/image/ab67656300005f1f9776ae15e1336b0f6af2d7d3",
-   "first_seen": "2026-12-14T19:40:02Z",
-   "progress_ms": 960297,
-   "last_seen": "2026-12-14T19:40:02Z",
-   "url": "https://open.spotify.com/episode/71tj4OaxIdl9ATHYzh0vwo",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fed63d3d8cfa879f4cd73c37b"
   },
   {
    "name": "Media Monday: The Times’s Letterboxd Sequel & ESPN’s Booth Breakup",
