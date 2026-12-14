@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-14T17:10:09Z",
- "synced": "2026-12-14T17:10:02Z",
+ "generated": "2026-12-14T17:40:08Z",
+ "synced": "2026-12-14T17:40:01Z",
  "totals": {
   "plays": 126248,
   "hours": 8585.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Huang Hearings + Golden Globe Noms",
+   "show": "Fly on the Wall with Dana Carvey and David Spade",
+   "show_uri": "spotify:show:5mJq4a7j3fkJ6bJEVZL6zk",
+   "release_date": "2026-12-14",
+   "duration_ms": 3453622,
+   "image": "https://i.scdn.co/image/ab67656300005f1fa4e5aa013fad9a3783757038",
+   "first_seen": "2026-12-14T15:10:02Z",
+   "progress_ms": 3201200,
+   "last_seen": "2026-12-14T17:40:02Z",
+   "url": "https://open.spotify.com/episode/7IcI5NmJRVSUeA4dVVljiY",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fa4e5aa013fad9a3783757038"
+  },
+  {
    "name": "Biden's National Security Chief: Ukraine War Isn't What You Think. What We Saw Is Much Worse",
    "show": "Decoding Geopolitics Podcast with Dominik Presl",
    "show_uri": "spotify:show:4280ZedhnCYLFurjyzjmco",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-14T17:10:03Z",
    "url": "https://open.spotify.com/episode/7paMAfZAxyeHxIYnGRjm8g",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fab3cb125200d6c73efdfc670"
-  },
-  {
-   "name": "Huang Hearings + Golden Globe Noms",
-   "show": "Fly on the Wall with Dana Carvey and David Spade",
-   "show_uri": "spotify:show:5mJq4a7j3fkJ6bJEVZL6zk",
-   "release_date": "2026-12-14",
-   "duration_ms": 3453622,
-   "image": "https://i.scdn.co/image/ab67656300005f1fa4e5aa013fad9a3783757038",
-   "first_seen": "2026-12-14T15:10:02Z",
-   "progress_ms": 3200960,
-   "last_seen": "2026-12-14T16:10:02Z",
-   "url": "https://open.spotify.com/episode/7IcI5NmJRVSUeA4dVVljiY",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fa4e5aa013fad9a3783757038"
   },
   {
    "name": "Lina Khan on the Right Way to Regulate AI",
