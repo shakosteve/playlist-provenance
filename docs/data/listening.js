@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-14T15:10:09Z",
- "synced": "2026-12-14T15:10:02Z",
+ "generated": "2026-12-14T15:40:07Z",
+ "synced": "2026-12-14T15:40:01Z",
  "totals": {
   "plays": 126248,
   "hours": 8585.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Huang Hearings + Golden Globe Noms",
+   "show": "Fly on the Wall with Dana Carvey and David Spade",
+   "show_uri": "spotify:show:5mJq4a7j3fkJ6bJEVZL6zk",
+   "release_date": "2026-12-14",
+   "duration_ms": 3453622,
+   "image": "https://i.scdn.co/image/ab67656300005f1fa4e5aa013fad9a3783757038",
+   "first_seen": "2026-12-14T15:10:02Z",
+   "progress_ms": 1803250,
+   "last_seen": "2026-12-14T15:40:02Z",
+   "url": "https://open.spotify.com/episode/7IcI5NmJRVSUeA4dVVljiY",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fa4e5aa013fad9a3783757038"
+  },
+  {
    "name": "Lina Khan on the Right Way to Regulate AI",
    "show": "Odd Lots",
    "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
@@ -1632,19 +1645,6 @@ window.LISTENING = {
    "progress_ms": 879000,
    "last_seen": "2026-12-13T04:40:02Z",
    "url": "https://open.spotify.com/episode/3CH2iq9nAAyY6iv9Wr4Lpu",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
-  },
-  {
-   "name": "Security researcher exposes world leaders' passports",
-   "show": "Newshour",
-   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
-   "release_date": "2026-12-11",
-   "duration_ms": 2669453,
-   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
-   "first_seen": "2026-12-13T04:40:02Z",
-   "progress_ms": 15537,
-   "last_seen": "2026-12-13T04:40:02Z",
-   "url": "https://open.spotify.com/episode/3RZtilKrweuiGtwrPikIEk",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
   }
  ],
