@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-14T16:10:08Z",
- "synced": "2026-12-14T16:10:02Z",
+ "generated": "2026-12-14T16:40:08Z",
+ "synced": "2026-12-14T16:40:02Z",
  "totals": {
   "plays": 126248,
   "hours": 8585.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Biden's National Security Chief: Ukraine War Isn't What You Think. What We Saw Is Much Worse",
+   "show": "Decoding Geopolitics Podcast with Dominik Presl",
+   "show_uri": "spotify:show:4280ZedhnCYLFurjyzjmco",
+   "release_date": "2026-12-14",
+   "duration_ms": 2067008,
+   "image": "https://i.scdn.co/image/ab67656300005f1f18c007be64ba40d794afb26d",
+   "first_seen": "2026-12-14T16:40:02Z",
+   "progress_ms": 444126,
+   "last_seen": "2026-12-14T16:40:02Z",
+   "url": "https://open.spotify.com/episode/7paMAfZAxyeHxIYnGRjm8g",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fab3cb125200d6c73efdfc670"
+  },
+  {
    "name": "Huang Hearings + Golden Globe Noms",
    "show": "Fly on the Wall with Dana Carvey and David Spade",
    "show_uri": "spotify:show:5mJq4a7j3fkJ6bJEVZL6zk",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-13T05:10:03Z",
    "url": "https://open.spotify.com/episode/6Q2GTWXAnr6gdenzQmohLd",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f836e33e0257047ce378ffcd1"
-  },
-  {
-   "name": "Huge deadly blast at Serbian explosives factory",
-   "show": "Newshour",
-   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
-   "release_date": "2026-12-12",
-   "duration_ms": 2849724,
-   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
-   "first_seen": "2026-12-13T04:40:02Z",
-   "progress_ms": 879000,
-   "last_seen": "2026-12-13T04:40:02Z",
-   "url": "https://open.spotify.com/episode/3CH2iq9nAAyY6iv9Wr4Lpu",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
   }
  ],
  "top_shows": [
