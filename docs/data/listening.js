@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-15T14:40:07Z",
- "synced": "2026-12-15T14:40:02Z",
+ "generated": "2026-12-15T15:10:10Z",
+ "synced": "2026-12-15T15:10:02Z",
  "totals": {
-  "plays": 126256,
-  "hours": 8586.3,
+  "plays": 126262,
+  "hours": 8586.9,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "No More Tears",
+   "artist": "O'keefe Music Foundation",
+   "album": "No More Tears",
+   "year": 2020,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ec3c8cbf0a40d8f18ece57cc",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ec3c8cbf0a40d8f18ece57cc",
+   "url": "https://open.spotify.com/track/4Dw1w3bprMS75iedRNka6Y",
+   "album_url": "https://open.spotify.com/album/2rStAGZsPFrPDZ039u8ZUR",
+   "played_at": "2026-12-15T15:08:50.484Z"
+  },
+  {
+   "name": "Qué Más Quieres",
+   "artist": "The Warning",
+   "album": "Hell You Call A Dream / Qué Más Quieres",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e021de072325338eb79a68f30f5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731de072325338eb79a68f30f5",
+   "url": "https://open.spotify.com/track/41hP8Zj09hdeQywGGIcXxA",
+   "album_url": "https://open.spotify.com/album/0tkvYVQovNWfCE5tf1Viir",
+   "played_at": "2026-12-15T15:01:57.360Z"
+  },
+  {
+   "name": "Everybody's Song",
+   "artist": "Robert Plant",
+   "album": "Everybody's Song",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e02dada57bdf264ab0735e8a5da",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273dada57bdf264ab0735e8a5da",
+   "url": "https://open.spotify.com/track/4VFnqeU71TQ9SfCVC0yYpy",
+   "album_url": "https://open.spotify.com/album/1zfMzpttD26Zt2oOGgJb8Z",
+   "played_at": "2026-12-15T14:58:51.967Z"
+  },
+  {
+   "name": "Tick Of The Clock (Extended Overdrive)",
+   "artist": "Chromatics",
+   "album": "Tick Of The Clock",
+   "year": 2013,
+   "image": "https://i.scdn.co/image/ab67616d00001e02bb53c786a9aebe91240a8dce",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273bb53c786a9aebe91240a8dce",
+   "url": "https://open.spotify.com/track/0I2uIgFFNynFnH9PhUsiuz",
+   "album_url": "https://open.spotify.com/album/5whQsHpQHWMoNqLSut0o2a",
+   "played_at": "2026-12-15T14:54:34.863Z"
+  },
+  {
+   "name": "Time After Time",
+   "artist": "Ozzy Osbourne",
+   "album": "No More Tears (Expanded Edition)",
+   "year": 1991,
+   "image": "https://i.scdn.co/image/ab67616d00001e02509342e69eb341df70e5c2e3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273509342e69eb341df70e5c2e3",
+   "url": "https://open.spotify.com/track/1U7WBCkBxc7bGeP6v5juEq",
+   "album_url": "https://open.spotify.com/album/6eh82ojicL8RSJF7GkYTh7",
+   "played_at": "2026-12-15T14:45:09.863Z"
+  },
+  {
+   "name": "When Your Heroes Fall",
+   "artist": "Eskobar",
+   "album": "Chapter 2",
+   "year": 2020,
+   "image": "https://i.scdn.co/image/ab67616d00001e024fb039f2c287bb1e78b35755",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734fb039f2c287bb1e78b35755",
+   "url": "https://open.spotify.com/track/19e4LmDxmVdlDFO9baGXFA",
+   "album_url": "https://open.spotify.com/album/5GutrnBQeZVSjxD8gZp1NC",
+   "played_at": "2026-12-15T14:40:49.205Z"
+  },
   {
    "name": "Long Tall Sally (The Thing)",
    "artist": "Little Richard",
@@ -471,78 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2MaBAGBIttgv86bYytdx1f",
    "album_url": "https://open.spotify.com/album/3ZbAooTInchkC9RH7SPKVb",
    "played_at": "2026-12-12T17:42:24.378Z"
-  },
-  {
-   "name": "Pain on a Chain",
-   "artist": "Speed of Light",
-   "album": "Pain on a Chain",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02bd490c93ab6b22836881027a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273bd490c93ab6b22836881027a",
-   "url": "https://open.spotify.com/track/2J3Om9weznMixCXGaM9lCm",
-   "album_url": "https://open.spotify.com/album/665P8jG1v3RyOv0qK9Zidu",
-   "played_at": "2026-12-12T17:36:55.644Z"
-  },
-  {
-   "name": "Cold as Ice",
-   "artist": "Foreigner",
-   "album": "Foreigner (Expanded)",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e020ef24611a73e7be48f6c2802",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2730ef24611a73e7be48f6c2802",
-   "url": "https://open.spotify.com/track/7vidktgNZFQylTgH1GEnMs",
-   "album_url": "https://open.spotify.com/album/1OU7zJvUfgxxPHgkTClt1M",
-   "played_at": "2026-12-12T17:33:53.011Z"
-  },
-  {
-   "name": "Too Good to be True",
-   "artist": "Kacey Musgraves",
-   "album": "Deeper Well",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b598ad81e340f28f8b523c41",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b598ad81e340f28f8b523c41",
-   "url": "https://open.spotify.com/track/27RDQ0TfxzWMlQFuKrPT11",
-   "album_url": "https://open.spotify.com/album/5SxZmGwc4eJuPp6PcO4JgJ",
-   "played_at": "2026-12-12T17:30:29.415Z"
-  },
-  {
-   "name": "Give Me One Reason",
-   "artist": "Tracy Chapman",
-   "album": "New Beginning",
-   "year": 1995,
-   "image": "https://i.scdn.co/image/ab67616d00001e026b38571f15487588ed53032f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736b38571f15487588ed53032f",
-   "url": "https://open.spotify.com/track/4vDBJeeQCbhP9FaPPMsYkY",
-   "album_url": "https://open.spotify.com/album/3XsOzkIBoHsxZ7jP3QF2oB",
-   "played_at": "2026-12-12T17:27:48.903Z"
-  },
-  {
-   "name": "You've Got Another Thing Comin'",
-   "artist": "Judas Priest",
-   "album": "Screaming For Vengeance (Expanded Edition)",
-   "year": 1982,
-   "image": "https://i.scdn.co/image/ab67616d00001e02475bd4fb40ba687fbf002c82",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273475bd4fb40ba687fbf002c82",
-   "url": "https://open.spotify.com/track/4f3RDq9nYPBeR1yMSgnmBm",
-   "album_url": "https://open.spotify.com/album/55MZQrenomrTq0aQneC7Pi",
-   "played_at": "2026-12-12T17:23:20.010Z"
-  },
-  {
-   "name": "Break In",
-   "artist": "Halestorm",
-   "album": "The Strange Case of... (Deluxe)",
-   "year": 2012,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b03ce145dfc370474ce2757a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b03ce145dfc370474ce2757a",
-   "url": "https://open.spotify.com/track/5Q7pjvFqm4Pk0voGgutt5G",
-   "album_url": "https://open.spotify.com/album/4TyrGrbnsOVKOXVut2huz2",
-   "played_at": "2026-12-12T17:18:09.412Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10791,
+   "plays": 10792,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9840,
+   "plays": 9841,
    "covers": [
     {
      "name": "Amazing",
@@ -1137,7 +1137,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273509342e69eb341df70e5c2e3",
      "url": "https://open.spotify.com/track/0S3gpZzlT9Hb7CCSV2owX7",
      "album_url": "https://open.spotify.com/album/6eh82ojicL8RSJF7GkYTh7",
-     "plays": 542
+     "plays": 543
     },
     {
      "name": "Janie's Got A Gun",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15909,
+   "plays": 15910,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18874,
+   "plays": 18878,
    "covers": [
     {
      "name": "ERROR",
