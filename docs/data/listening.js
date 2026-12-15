@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-15T00:10:08Z",
- "synced": "2026-12-15T00:10:02Z",
+ "generated": "2026-12-15T00:40:09Z",
+ "synced": "2026-12-15T00:40:02Z",
  "totals": {
   "plays": 126248,
   "hours": 8585.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "JD Vance’s Push for ‘Economic Patriotism’",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-14",
+   "duration_ms": 1521031,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2026-12-15T00:40:02Z",
+   "progress_ms": 144841,
+   "last_seen": "2026-12-15T00:40:02Z",
+   "url": "https://open.spotify.com/episode/4oDZ2gjOUIaospAP1f31Ou",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
    "name": "Democratic Contenders for the 2028 Presidential Run",
    "show": "RealClearPolitics Podcast",
    "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-14T03:40:02Z",
    "url": "https://open.spotify.com/episode/0BvtXz7e1ufimzcShvXWPt",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6"
-  },
-  {
-   "name": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
-   "show": "Odd Lots",
-   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
-   "release_date": "2026-12-10",
-   "duration_ms": 2653622,
-   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
-   "first_seen": "2026-12-13T20:10:02Z",
-   "progress_ms": 3064520,
-   "last_seen": "2026-12-14T00:10:03Z",
-   "url": "https://open.spotify.com/episode/35vpNmgchRMSy8WtAnnhQ4",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
   }
  ],
  "top_shows": [
