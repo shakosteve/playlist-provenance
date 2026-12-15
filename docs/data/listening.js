@@ -1,15 +1,103 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-15T13:40:08Z",
- "synced": "2026-12-15T13:40:01Z",
+ "generated": "2026-12-15T14:40:07Z",
+ "synced": "2026-12-15T14:40:02Z",
  "totals": {
-  "plays": 126248,
-  "hours": 8585.8,
+  "plays": 126256,
+  "hours": 8586.3,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Long Tall Sally (The Thing)",
+   "artist": "Little Richard",
+   "album": "Here's Little Richard (Deluxe Edition)",
+   "year": 1957,
+   "image": "https://i.scdn.co/image/ab67616d00001e028a22827b01e5d68d3736d58b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738a22827b01e5d68d3736d58b",
+   "url": "https://open.spotify.com/track/507IFqPuG8mBQoKebfGG9t",
+   "album_url": "https://open.spotify.com/album/18tV6PLXYvVjsdOVk0S7M8",
+   "played_at": "2026-12-15T14:36:06.128Z"
+  },
+  {
+   "name": "Take It to the Limit - 2013 Remaster",
+   "artist": "Eagles",
+   "album": "One of These Nights (2013 Remaster)",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e025d0a8e54aba5181c79593b94",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735d0a8e54aba5181c79593b94",
+   "url": "https://open.spotify.com/track/2cWHN0WK52RGAWHgaDamUA",
+   "album_url": "https://open.spotify.com/album/0F77QekrNe8vVAjU2sepja",
+   "played_at": "2026-12-15T14:33:58.204Z"
+  },
+  {
+   "name": "Jackson",
+   "artist": "Joaquin Phoenix, Reese Witherspoon",
+   "album": "Walk The Line (Original Motion Picture Soundtrack)",
+   "year": 2005,
+   "image": "https://i.scdn.co/image/ab67616d00001e020ff166bfd4a462cc7f4068a6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730ff166bfd4a462cc7f4068a6",
+   "url": "https://open.spotify.com/track/2QiHR2oLg8Eqj1QgBvUnUM",
+   "album_url": "https://open.spotify.com/album/6ICcWbsZxt5fVG02IbZuZg",
+   "played_at": "2026-12-15T14:29:10.634Z"
+  },
+  {
+   "name": "We Got The Beat",
+   "artist": "The Go-Go's",
+   "album": "Beauty And The Beat",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e028a25755534e84d8a604e6b38",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738a25755534e84d8a604e6b38",
+   "url": "https://open.spotify.com/track/5kz9GDBTX846OXwqWoyKzF",
+   "album_url": "https://open.spotify.com/album/1L4HE00En7eNK74voVZums",
+   "played_at": "2026-12-15T14:26:20.158Z"
+  },
+  {
+   "name": "The Sound of Silence",
+   "artist": "Disturbed",
+   "album": "Immortalized (Deluxe Edition)",
+   "year": 2015,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a58c62e75b82e9c3b47d9ef3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a58c62e75b82e9c3b47d9ef3",
+   "url": "https://open.spotify.com/track/0eZBeB2xFIS65jQHerispi",
+   "album_url": "https://open.spotify.com/album/1ROVEUk4lc2vD4a0IN1TWS",
+   "played_at": "2026-12-15T14:23:46.614Z"
+  },
+  {
+   "name": "Vogue",
+   "artist": "Madonna",
+   "album": "The Immaculate Collection",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e275f1fbda1c7bc82f9c386b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e275f1fbda1c7bc82f9c386b",
+   "url": "https://open.spotify.com/track/7j5TIXPi0cCbSSqItmbyZy",
+   "album_url": "https://open.spotify.com/album/5MzwGwnO9gkh0z6Nl4FF8h",
+   "played_at": "2026-12-15T14:19:37.535Z"
+  },
+  {
+   "name": "All I Know So Far",
+   "artist": "P!nk",
+   "album": "All I Know So Far",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e024bbe90f83d8fcf0c88e0b3cc",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734bbe90f83d8fcf0c88e0b3cc",
+   "url": "https://open.spotify.com/track/4LmN3eU1R1vVEdKuDELpGk",
+   "album_url": "https://open.spotify.com/album/0uVOhoZbkmOIM4kxJFT2IH",
+   "played_at": "2026-12-15T14:14:20.077Z"
+  },
+  {
+   "name": "Women - Remastered 2017",
+   "artist": "Def Leppard",
+   "album": "Hysteria (Super Deluxe)",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e02222cb38afc3b3b47d9df26aa",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
+   "url": "https://open.spotify.com/track/2q1njJdxOMEClSnuBWGMJa",
+   "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
+   "played_at": "2026-12-15T14:09:42.094Z"
+  },
   {
    "name": "Demon Fire",
    "artist": "AC/DC",
@@ -449,94 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5Q7pjvFqm4Pk0voGgutt5G",
    "album_url": "https://open.spotify.com/album/4TyrGrbnsOVKOXVut2huz2",
    "played_at": "2026-12-12T17:18:09.412Z"
-  },
-  {
-   "name": "I Am The Lightning",
-   "artist": "Des Rocs",
-   "album": "Dream Machine",
-   "year": 2023,
-   "image": "https://i.scdn.co/image/ab67616d00001e024669c1c3e972cb4a5f3156ce",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734669c1c3e972cb4a5f3156ce",
-   "url": "https://open.spotify.com/track/3JagwLg4b6kE7javgIXiXE",
-   "album_url": "https://open.spotify.com/album/02iJHr1zEaEUiB3kCuNnB0",
-   "played_at": "2026-12-12T17:13:23.620Z"
-  },
-  {
-   "name": "Du hast",
-   "artist": "Rammstein",
-   "album": "Sehnsucht (Remastered 2023)",
-   "year": 1997,
-   "image": "https://i.scdn.co/image/ab67616d00001e02030cda12ffbebd6561c1c0f0",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273030cda12ffbebd6561c1c0f0",
-   "url": "https://open.spotify.com/track/6XcoiOYiNbIxzpt8WRxq8Z",
-   "album_url": "https://open.spotify.com/album/6hh5ax5BomINXGoi4q7FDP",
-   "played_at": "2026-12-12T17:09:22.047Z"
-  },
-  {
-   "name": "Mr. Bojangles - Remastered 2001",
-   "artist": "Nitty Gritty Dirt Band",
-   "album": "Certified Hits (Remastered)",
-   "year": 2001,
-   "image": "https://i.scdn.co/image/ab67616d00001e026b83cabfed67cdd0016b0191",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736b83cabfed67cdd0016b0191",
-   "url": "https://open.spotify.com/track/3cq6mwsjgygbwRIi9wVPGv",
-   "album_url": "https://open.spotify.com/album/2ZJcwgKQMSLyQAfBJsWfbD",
-   "played_at": "2026-12-12T17:05:25.892Z"
-  },
-  {
-   "name": "ANIMOSITY",
-   "artist": "The Warning",
-   "album": "ERROR",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e0209fe21cd518d989e0c31224d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
-   "url": "https://open.spotify.com/track/3If1A3kmA96TVgxwuAZDB2",
-   "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-   "played_at": "2026-12-12T17:01:50.104Z"
-  },
-  {
-   "name": "Jump - 2015 Remaster",
-   "artist": "Van Halen",
-   "album": "1984 (Remastered)",
-   "year": 1984,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b414c63fb435b622238c15ed",
-   "url": "https://open.spotify.com/track/7N3PAbqfTjSEU1edb2tY8j",
-   "album_url": "https://open.spotify.com/album/3REUXdj5OPKhuDTrTtCBU0",
-   "played_at": "2026-12-12T16:57:43.115Z"
-  },
-  {
-   "name": "Black Dog - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Led Zeppelin IV (Deluxe Edition)",
-   "year": 1971,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c8a11e48c91a982d086afc69",
-   "url": "https://open.spotify.com/track/3qT4bUD1MaWpGrTwcvguhb",
-   "album_url": "https://open.spotify.com/album/44Ig8dzqOkvkGDzaUof9lK",
-   "played_at": "2026-12-12T16:53:41.064Z"
-  },
-  {
-   "name": "It's My Life",
-   "artist": "No Doubt",
-   "album": "The Singles Collection",
-   "year": 2003,
-   "image": "https://i.scdn.co/image/ab67616d00001e02738fbaa134106eafb7772552",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273738fbaa134106eafb7772552",
-   "url": "https://open.spotify.com/track/2fOxxLz9JVe53itq6pfBak",
-   "album_url": "https://open.spotify.com/album/5fSlrmZPalwAAQDwu6shK2",
-   "played_at": "2026-12-12T16:48:45.187Z"
-  },
-  {
-   "name": "Voodoo Child (Slight Return) - Live",
-   "artist": "Stevie Ray Vaughan",
-   "album": "The Essential Stevie Ray Vaughan And Double Trouble",
-   "year": 2002,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f443c20c8fd9933818965efc",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f443c20c8fd9933818965efc",
-   "url": "https://open.spotify.com/track/3eZaA3p7lMJjOD3BnKsj1U",
-   "album_url": "https://open.spotify.com/album/4dShhtGUjPunYS95jHOm3r",
-   "played_at": "2026-12-12T16:24:50.907Z"
   }
  ],
  "top_artists": [
@@ -566,7 +566,7 @@ window.LISTENING = {
   },
   {
    "name": "Madonna",
-   "plays": 2120,
+   "plays": 2121,
    "url": "https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW",
    "image": "https://i.scdn.co/image/ab67616d00001e026b44fa8f5415cc4c945117be"
   },
@@ -655,7 +655,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
    "url": "https://open.spotify.com/track/1F1ek5FOLawYoPuZI0GITr",
    "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
-   "plays": 1332
+   "plays": 1333
   },
   {
    "name": "ERROR",
@@ -724,15 +724,15 @@ window.LISTENING = {
    "plays": 918
   },
   {
-   "name": "My Kinda Lover - Remastered 2010",
-   "artist": "Billy Squier",
-   "album": "Don't Say No (Remastered 2010)",
-   "year": 1981,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f4822f8034e697410a14a297",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f4822f8034e697410a14a297",
-   "url": "https://open.spotify.com/track/6g14FUj5zU9FDRwBi963vS",
-   "album_url": "https://open.spotify.com/album/6TwlLNU5Zd9qGuNgSLeWPt",
-   "plays": 892
+   "name": "Folsom Prison Blues",
+   "artist": "Joaquin Phoenix",
+   "album": "Walk The Line (Original Motion Picture Soundtrack)",
+   "year": 2005,
+   "image": "https://i.scdn.co/image/ab67616d00001e020ff166bfd4a462cc7f4068a6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730ff166bfd4a462cc7f4068a6",
+   "url": "https://open.spotify.com/track/7bh6o0jqTn2Bh0M7vHln6f",
+   "album_url": "https://open.spotify.com/album/6ICcWbsZxt5fVG02IbZuZg",
+   "plays": 893
   }
  ],
  "decades": [
@@ -772,7 +772,7 @@ window.LISTENING = {
   },
   {
    "decade": 1950,
-   "plays": 276,
+   "plays": 277,
    "covers": [
     {
      "name": "Come On, Let's Go",
@@ -794,7 +794,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2738a22827b01e5d68d3736d58b",
      "url": "https://open.spotify.com/track/507IFqPuG8mBQoKebfGG9t",
      "album_url": "https://open.spotify.com/album/18tV6PLXYvVjsdOVk0S7M8",
-     "plays": 54
+     "plays": 55
     },
     {
      "name": "Jackson (with June Carter Cash)",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28928,
+   "plays": 28929,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33196,
+   "plays": 33198,
    "covers": [
     {
      "name": "Back In Black",
@@ -1043,7 +1043,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
      "url": "https://open.spotify.com/track/1F1ek5FOLawYoPuZI0GITr",
      "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
-     "plays": 1332
+     "plays": 1333
     },
     {
      "name": "My Kinda Lover - Remastered 2010",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9839,
+   "plays": 9840,
    "covers": [
     {
      "name": "Amazing",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12100,
+   "plays": 12101,
    "covers": [
     {
      "name": "Material Girl",
@@ -1231,7 +1231,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2730ff166bfd4a462cc7f4068a6",
      "url": "https://open.spotify.com/track/7bh6o0jqTn2Bh0M7vHln6f",
      "album_url": "https://open.spotify.com/album/6ICcWbsZxt5fVG02IbZuZg",
-     "plays": 892
+     "plays": 893
     },
     {
      "name": "My Immortal",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15908,
+   "plays": 15909,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18873,
+   "plays": 18874,
    "covers": [
     {
      "name": "ERROR",
