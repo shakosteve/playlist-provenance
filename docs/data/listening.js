@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-15T20:10:09Z",
- "synced": "2026-12-15T20:10:02Z",
+ "generated": "2026-12-15T20:40:08Z",
+ "synced": "2026-12-15T20:40:01Z",
  "totals": {
-  "plays": 126287,
-  "hours": 8588.5,
+  "plays": 126292,
+  "hours": 8588.9,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Sober",
+   "artist": "TOOL",
+   "album": "Undertow",
+   "year": 1993,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fd1602df46ac56e2f5260ec0",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fd1602df46ac56e2f5260ec0",
+   "url": "https://open.spotify.com/track/6DyywdbmTzlmXBzG9ym7Rt",
+   "album_url": "https://open.spotify.com/album/3Esn6LoXuWtLZNYq8FCzr0",
+   "played_at": "2026-12-15T20:28:46.455Z"
+  },
+  {
+   "name": "Break In",
+   "artist": "Halestorm",
+   "album": "The Strange Case of... (Deluxe)",
+   "year": 2012,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b03ce145dfc370474ce2757a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b03ce145dfc370474ce2757a",
+   "url": "https://open.spotify.com/track/5Q7pjvFqm4Pk0voGgutt5G",
+   "album_url": "https://open.spotify.com/album/4TyrGrbnsOVKOXVut2huz2",
+   "played_at": "2026-12-15T20:23:39.250Z"
+  },
+  {
+   "name": "Queen Of Hearts",
+   "artist": "Juice Newton",
+   "album": "Juice",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e02662ce40b359cf7f6990fbee8",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273662ce40b359cf7f6990fbee8",
+   "url": "https://open.spotify.com/track/6R6ib5FgDYlG0rPA9c5DVv",
+   "album_url": "https://open.spotify.com/album/13TOuCZy3QU2Tt1llKPUqc",
+   "played_at": "2026-12-15T20:18:53.315Z"
+  },
+  {
+   "name": "Raspberry Beret",
+   "artist": "Prince",
+   "album": "Around The World In A Day",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e02cc6495584fb0e2261ee95868",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273cc6495584fb0e2261ee95868",
+   "url": "https://open.spotify.com/track/2I1W3hcSsPIsEJfD69pHrW",
+   "album_url": "https://open.spotify.com/album/27SA4Pkelh2pbwbVEORPOM",
+   "played_at": "2026-12-15T20:15:27.070Z"
+  },
+  {
+   "name": "Fever",
+   "artist": "The Sixsters",
+   "album": "I'm Gonna Be",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e020cde6e1513d7528fb789d708",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730cde6e1513d7528fb789d708",
+   "url": "https://open.spotify.com/track/2UjzN59gFTmybXfT3aeZBh",
+   "album_url": "https://open.spotify.com/album/0Qv3cNebPzkTO8CNcbJLsd",
+   "played_at": "2026-12-15T20:09:48.769Z"
+  },
   {
    "name": "Once in a Lifetime - 2005 Remaster",
    "artist": "Talking Heads",
@@ -482,61 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3MODES4TNtygekLl146Dxd",
    "album_url": "https://open.spotify.com/album/70lQYZtypdCALtFVlQAcvx",
    "played_at": "2026-12-13T22:41:23.956Z"
-  },
-  {
-   "name": "Pinball Wizard",
-   "artist": "The Who",
-   "album": "Tommy",
-   "year": 1969,
-   "image": "https://i.scdn.co/image/ab67616d00001e0274ecb94bc3e5d851a39a0334",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27374ecb94bc3e5d851a39a0334",
-   "url": "https://open.spotify.com/track/6LbbHFEajG9e4m0G3L47c4",
-   "album_url": "https://open.spotify.com/album/5cT7ee1sy2oEbFalP4asS4",
-   "played_at": "2026-12-13T22:36:58.641Z"
-  },
-  {
-   "name": "If You Want Blood (You've Got It)",
-   "artist": "AC/DC",
-   "album": "Iron Man 2",
-   "year": 2010,
-   "image": "https://i.scdn.co/image/ab67616d00001e0202df8239ad8626aa7acc144b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27302df8239ad8626aa7acc144b",
-   "url": "https://open.spotify.com/track/1V6kRlJnTC4W319N0BvJag",
-   "album_url": "https://open.spotify.com/album/4ydl8Ci7OsndhI2ALnrpIv",
-   "played_at": "2026-12-13T22:33:57.202Z"
-  },
-  {
-   "name": "Rosanna",
-   "artist": "TOTO",
-   "album": "Toto IV",
-   "year": 1982,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ebd6d20c0082524244ef83df",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd6d20c0082524244ef83df",
-   "url": "https://open.spotify.com/track/37BTh5g05cxBIRYMbw8g2T",
-   "album_url": "https://open.spotify.com/album/62U7xIHcID94o20Of5ea4D",
-   "played_at": "2026-12-13T21:13:01.992Z"
-  },
-  {
-   "name": "Fabienk",
-   "artist": "Angine de Poitrine",
-   "album": "Vol.II",
-   "year": 2026,
-   "image": "https://i.scdn.co/image/ab67616d00001e024821b77fd92093513d7634b5",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734821b77fd92093513d7634b5",
-   "url": "https://open.spotify.com/track/1KVkzkmFBx4A8bCma6ruKA",
-   "album_url": "https://open.spotify.com/album/3FqqIeynZXFBcyLS9FlWMo",
-   "played_at": "2026-12-13T21:07:30.717Z"
-  },
-  {
-   "name": "Higher Love",
-   "artist": "Steve Winwood",
-   "album": "Back In The High Life",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e028362a7a26eaf279f336f1494",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738362a7a26eaf279f336f1494",
-   "url": "https://open.spotify.com/track/4ZExvJvQXPEeYzGU0N3THi",
-   "album_url": "https://open.spotify.com/album/1VV4tdUYIjRlhKxu1gMw4d",
-   "played_at": "2026-12-13T20:55:16.818Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33206,
+   "plays": 33208,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9842,
+   "plays": 9843,
    "covers": [
     {
      "name": "Amazing",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15912,
+   "plays": 15913,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18883,
+   "plays": 18884,
    "covers": [
     {
      "name": "ERROR",
@@ -1499,8 +1499,8 @@ window.LISTENING = {
    "duration_ms": 6353240,
    "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
    "first_seen": "2026-12-15T13:10:02Z",
-   "progress_ms": 5644259,
-   "last_seen": "2026-12-15T18:10:02Z",
+   "progress_ms": 6353240,
+   "last_seen": "2026-12-15T20:40:02Z",
    "url": "https://open.spotify.com/episode/4cqVqYBS0EibtYWyKx1yRX",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   },
