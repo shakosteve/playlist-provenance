@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-15T01:10:09Z",
- "synced": "2026-12-15T01:10:02Z",
+ "generated": "2026-12-15T02:10:07Z",
+ "synced": "2026-12-15T02:10:02Z",
  "totals": {
   "plays": 126248,
   "hours": 8585.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "James Cameron to Skydance, World Cup to Netflix, Fox’s Tantrum, and Peacock’s Name Change",
+   "show": "The Town with Matthew Belloni",
+   "show_uri": "spotify:show:4uXizLZjslhw7nyDPocta2",
+   "release_date": "2026-12-14",
+   "duration_ms": 2151552,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd33e49dd4c0e4eb6976d6c90",
+   "first_seen": "2026-12-15T02:10:02Z",
+   "progress_ms": 333153,
+   "last_seen": "2026-12-15T02:10:02Z",
+   "url": "https://open.spotify.com/episode/1Z3Oil6F2aZspvUgP9K9r1",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fdd3837a132fb0b313263e65e"
+  },
+  {
    "name": "Is Your Smart Home Spying on You?",
    "show": "Kennedy Saves the World",
    "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-14T15:10:04Z",
    "url": "https://open.spotify.com/episode/3qT3nXUzWN0NJkemZwrNTf",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
-  },
-  {
-   "name": "WTF Is Wrong with Society?! w/ Michael Malice",
-   "show": "Adam Carolla Show",
-   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
-   "release_date": "2026-12-14",
-   "duration_ms": 6314893,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
-   "first_seen": "2026-12-14T13:10:02Z",
-   "progress_ms": 6422721,
-   "last_seen": "2026-12-14T14:40:03Z",
-   "url": "https://open.spotify.com/episode/5yoqoXkKkL2XT0a7QrxXZu",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   }
  ],
  "top_shows": [
