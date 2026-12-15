@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-15T00:40:09Z",
- "synced": "2026-12-15T00:40:02Z",
+ "generated": "2026-12-15T01:10:09Z",
+ "synced": "2026-12-15T01:10:02Z",
  "totals": {
   "plays": 126248,
   "hours": 8585.8,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Is Your Smart Home Spying on You?",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2026-12-14",
+   "duration_ms": 713429,
+   "image": "https://i.scdn.co/image/ab67656300005f1f7132bd9e6c38eace69842c4c",
+   "first_seen": "2026-12-15T01:10:04Z",
+   "progress_ms": 713429,
+   "last_seen": "2026-12-15T01:10:04Z",
+   "url": "https://open.spotify.com/episode/2yTi8AiIBljgmFjScHyYDm",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
+  {
+   "name": "Minnesota Now: Dec. 14, 2026",
+   "show": "Minnesota Now",
+   "show_uri": "spotify:show:61oEbjIMX0lVNvf0MyrEX8",
+   "release_date": "2026-12-14",
+   "duration_ms": 3300414,
+   "image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343",
+   "first_seen": "2026-12-14T23:40:02Z",
+   "progress_ms": 2720480,
+   "last_seen": "2026-12-15T01:10:03Z",
+   "url": "https://open.spotify.com/episode/13lUQUu7WJ74rJXA4GQNiC",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
+  },
+  {
    "name": "JD Vance’s Push for ‘Economic Patriotism’",
    "show": "WSJ Opinion: Potomac Watch",
    "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
@@ -1499,8 +1525,8 @@ window.LISTENING = {
    "duration_ms": 1521031,
    "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
    "first_seen": "2026-12-15T00:40:02Z",
-   "progress_ms": 144841,
-   "last_seen": "2026-12-15T00:40:02Z",
+   "progress_ms": 1521031,
+   "last_seen": "2026-12-15T01:10:02Z",
    "url": "https://open.spotify.com/episode/4oDZ2gjOUIaospAP1f31Ou",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   },
@@ -1516,19 +1542,6 @@ window.LISTENING = {
    "last_seen": "2026-12-15T00:10:02Z",
    "url": "https://open.spotify.com/episode/2tOuvDbudjLszdVZCpM7lz",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
-  },
-  {
-   "name": "Minnesota Now: Dec. 14, 2026",
-   "show": "Minnesota Now",
-   "show_uri": "spotify:show:61oEbjIMX0lVNvf0MyrEX8",
-   "release_date": "2026-12-14",
-   "duration_ms": 3300414,
-   "image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343",
-   "first_seen": "2026-12-14T23:40:02Z",
-   "progress_ms": 2720240,
-   "last_seen": "2026-12-15T00:10:02Z",
-   "url": "https://open.spotify.com/episode/13lUQUu7WJ74rJXA4GQNiC",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
   },
   {
    "name": "Exclusive: Ukraine's drone mastermind Mykhailo Fedorov speaks to The Telegraph",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-14T14:40:03Z",
    "url": "https://open.spotify.com/episode/5yoqoXkKkL2XT0a7QrxXZu",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
-  },
-  {
-   "name": "A New Direction for Israel?",
-   "show": "Amanpour",
-   "show_uri": "spotify:show:3sLR8M7JchYmhWuf8QtlyO",
-   "release_date": "2026-12-12",
-   "duration_ms": 2224495,
-   "image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6",
-   "first_seen": "2026-12-14T03:40:02Z",
-   "progress_ms": 32915,
-   "last_seen": "2026-12-14T03:40:02Z",
-   "url": "https://open.spotify.com/episode/0BvtXz7e1ufimzcShvXWPt",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6"
   }
  ],
  "top_shows": [
