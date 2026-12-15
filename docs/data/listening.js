@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-15T02:40:09Z",
- "synced": "2026-12-15T02:40:01Z",
+ "generated": "2026-12-15T03:10:08Z",
+ "synced": "2026-12-15T03:10:01Z",
  "totals": {
   "plays": 126248,
   "hours": 8585.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "JD Vance’s Push for ‘Economic Patriotism’",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-14",
+   "duration_ms": 1521031,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2026-12-15T00:40:02Z",
+   "progress_ms": 1649273,
+   "last_seen": "2026-12-15T03:10:03Z",
+   "url": "https://open.spotify.com/episode/4oDZ2gjOUIaospAP1f31Ou",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
    "name": "James Cameron to Skydance, World Cup to Netflix, Fox’s Tantrum, and Peacock’s Name Change",
    "show": "The Town with Matthew Belloni",
    "show_uri": "spotify:show:4uXizLZjslhw7nyDPocta2",
@@ -1529,19 +1542,6 @@ window.LISTENING = {
    "last_seen": "2026-12-15T01:10:03Z",
    "url": "https://open.spotify.com/episode/13lUQUu7WJ74rJXA4GQNiC",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
-  },
-  {
-   "name": "JD Vance’s Push for ‘Economic Patriotism’",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-14",
-   "duration_ms": 1521031,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2026-12-15T00:40:02Z",
-   "progress_ms": 1521031,
-   "last_seen": "2026-12-15T01:10:02Z",
-   "url": "https://open.spotify.com/episode/4oDZ2gjOUIaospAP1f31Ou",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   },
   {
    "name": "Democratic Contenders for the 2028 Presidential Run",
