@@ -1,15 +1,103 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-15T15:10:10Z",
- "synced": "2026-12-15T15:10:02Z",
+ "generated": "2026-12-15T15:40:10Z",
+ "synced": "2026-12-15T15:40:02Z",
  "totals": {
-  "plays": 126262,
-  "hours": 8586.9,
+  "plays": 126271,
+  "hours": 8587.4,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "The Pink Panther Theme",
+   "artist": "Henry Mancini",
+   "album": "The Return of the Pink Panther",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e02bd7b9a253b5ce6b8b7f83eb1",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273bd7b9a253b5ce6b8b7f83eb1",
+   "url": "https://open.spotify.com/track/2hZvunBugBIVF8wPDAIA35",
+   "album_url": "https://open.spotify.com/album/6bIKRxHVsOdyfuig2BaLIo",
+   "played_at": "2026-12-15T15:39:03.241Z"
+  },
+  {
+   "name": "EVOLVE - Live from Auditorio Nacional, CDMX",
+   "artist": "The Warning",
+   "album": "Live from Auditorio Nacional, CDMX",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
+   "url": "https://open.spotify.com/track/5s6qXpfXp9aO0UM4YEy1hE",
+   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
+   "played_at": "2026-12-15T15:35:55.441Z"
+  },
+  {
+   "name": "Under African Skies",
+   "artist": "Paul Simon",
+   "album": "Graceland (25th Anniversary Deluxe Edition)",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e5855edffddef46b7feff49b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e5855edffddef46b7feff49b",
+   "url": "https://open.spotify.com/track/40ZTTezGy5R2Led0sO0kn6",
+   "album_url": "https://open.spotify.com/album/6WgGWYw6XXQyLTsWt7tXky",
+   "played_at": "2026-12-15T15:31:38.480Z"
+  },
+  {
+   "name": "The One",
+   "artist": "The Warning",
+   "album": "Queen of the Murder Scene",
+   "year": 2018,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e0871bbaad013df7b7e56c2a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
+   "url": "https://open.spotify.com/track/62w3LeX5YDzqztqQK2Wel5",
+   "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
+   "played_at": "2026-12-15T15:28:00.924Z"
+  },
+  {
+   "name": "California Dreamin' - Single Version",
+   "artist": "The Mamas & The Papas",
+   "album": "If You Can Believe Your Eyes & Ears",
+   "year": 1966,
+   "image": "https://i.scdn.co/image/ab67616d00001e0208181b9f840a06e7a071cf72",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27308181b9f840a06e7a071cf72",
+   "url": "https://open.spotify.com/track/4s6LhHAV5SEsOV0lC2tjvJ",
+   "album_url": "https://open.spotify.com/album/76oMr4Y2pOtcrvZLc2ZikF",
+   "played_at": "2026-12-15T15:23:42.134Z"
+  },
+  {
+   "name": "Black Water - Single Version",
+   "artist": "The Doobie Brothers",
+   "album": "Best of The Doobies",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e02338ef055d7501cf241e7437e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273338ef055d7501cf241e7437e",
+   "url": "https://open.spotify.com/track/3x1v32I3SZNvC7q7bDhcGm",
+   "album_url": "https://open.spotify.com/album/32xyhzHlGGsDvs1E7qihRA",
+   "played_at": "2026-12-15T15:20:59.206Z"
+  },
+  {
+   "name": "It Takes Two",
+   "artist": "Rob Base & DJ EZ Rock",
+   "album": "It Takes Two",
+   "year": 1988,
+   "image": "https://i.scdn.co/image/ab67616d00001e02503044c032ef206e5fa78b08",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273503044c032ef206e5fa78b08",
+   "url": "https://open.spotify.com/track/0gFB5H3pHN13ERt2FyMuWi",
+   "album_url": "https://open.spotify.com/album/5tocCryeqWvFXn65seo0p6",
+   "played_at": "2026-12-15T15:16:40.025Z"
+  },
+  {
+   "name": "Help Me, Rhonda - Single Version/Remastered 2001",
+   "artist": "The Beach Boys",
+   "album": "Summer Days (And Summer Nights) [Remastered]",
+   "year": 1965,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ffe1a4788385a4835ae14df8",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ffe1a4788385a4835ae14df8",
+   "url": "https://open.spotify.com/track/3haZcHm3HydDVxm3je3Zmg",
+   "album_url": "https://open.spotify.com/album/13f845bYjx8MUVF2bl1uJ0",
+   "played_at": "2026-12-15T15:11:39.255Z"
+  },
   {
    "name": "No More Tears",
    "artist": "O'keefe Music Foundation",
@@ -449,100 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5Fh5nmTu6TEk0ze8QAU7og",
    "album_url": "https://open.spotify.com/album/0Ali88C44gQdI065upsgKU",
    "played_at": "2026-12-12T18:29:50.775Z"
-  },
-  {
-   "name": "Supermassive Black Hole",
-   "artist": "Muse",
-   "album": "Black Holes and Revelations",
-   "year": 2006,
-   "image": "https://i.scdn.co/image/ab67616d00001e0228933b808bfb4cbbd0385400",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27328933b808bfb4cbbd0385400",
-   "url": "https://open.spotify.com/track/3lPr8ghNDBLc2uZovNyLs9",
-   "album_url": "https://open.spotify.com/album/0lw68yx3MhKflWFqCsGkIs",
-   "played_at": "2026-12-12T18:25:54.194Z"
-  },
-  {
-   "name": "If You Could Read My Mind",
-   "artist": "Gordon Lightfoot",
-   "album": "If You Could Read My Mind",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e028fd7eec31ed567629f4ab420",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738fd7eec31ed567629f4ab420",
-   "url": "https://open.spotify.com/track/57ct8jKi6trntXiRV0NnXi",
-   "album_url": "https://open.spotify.com/album/6bzqUICBtzct7TiQC8if9s",
-   "played_at": "2026-12-12T18:22:21.425Z"
-  },
-  {
-   "name": "Fight Like A Girl - feat. K.Flay",
-   "artist": "Evanescence, K.Flay",
-   "album": "Fight Like A Girl (feat. K.Flay)",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e025012a1ef3e0ad33ebda9eab5",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735012a1ef3e0ad33ebda9eab5",
-   "url": "https://open.spotify.com/track/6TUYOU8S2s5l8zgdHeVsjZ",
-   "album_url": "https://open.spotify.com/album/38tIdig9WXv884CFCXuyuG",
-   "played_at": "2026-12-12T18:18:31.961Z"
-  },
-  {
-   "name": "So Easy (To Fall In Love)",
-   "artist": "Olivia Dean",
-   "album": "The Art of Loving",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2739a336bfb6d40bbd90a507417",
-   "url": "https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397",
-   "album_url": "https://open.spotify.com/album/0l8zYqoUeBYg47Gmevq9HZ",
-   "played_at": "2026-12-12T18:15:25.507Z"
-  },
-  {
-   "name": "Don't Bring Me Down",
-   "artist": "Electric Light Orchestra",
-   "album": "Discovery",
-   "year": 1979,
-   "image": "https://i.scdn.co/image/ab67616d00001e0237e78b6638f7737adee73d6f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27337e78b6638f7737adee73d6f",
-   "url": "https://open.spotify.com/track/72ahyckBJfTigJCFCviVN7",
-   "album_url": "https://open.spotify.com/album/1CvVSn2MtKDBR6aWMkNkem",
-   "played_at": "2026-12-12T17:55:03.212Z"
-  },
-  {
-   "name": "Mainstreet",
-   "artist": "Bob Seger",
-   "album": "Night Moves",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e02676a8230a422123e8012557e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273676a8230a422123e8012557e",
-   "url": "https://open.spotify.com/track/0XVR94voJPToKX1XoOw0ot",
-   "album_url": "https://open.spotify.com/album/5QkOpsZupEPLq186YOrBNe",
-   "played_at": "2026-12-12T17:50:59.777Z"
-  },
-  {
-   "name": "Graceland",
-   "artist": "Paul Simon",
-   "album": "Graceland (25th Anniversary Deluxe Edition)",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e5855edffddef46b7feff49b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e5855edffddef46b7feff49b",
-   "url": "https://open.spotify.com/track/51KKQAgYFoJHgVIuJWHdHb",
-   "album_url": "https://open.spotify.com/album/6WgGWYw6XXQyLTsWt7tXky",
-   "played_at": "2026-12-12T17:47:16.078Z"
-  },
-  {
-   "name": "Listen To Your Heart",
-   "artist": "Roxette",
-   "album": "Look Sharp!",
-   "year": 1988,
-   "image": "https://i.scdn.co/image/ab67616d00001e0215c293b9489fa5f5fdad4607",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27315c293b9489fa5f5fdad4607",
-   "url": "https://open.spotify.com/track/2MaBAGBIttgv86bYytdx1f",
-   "album_url": "https://open.spotify.com/album/3ZbAooTInchkC9RH7SPKVb",
-   "played_at": "2026-12-12T17:42:24.378Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10792,
+   "plays": 10795,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -622,7 +622,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
    "url": "https://open.spotify.com/track/3byoK5Yi2YT9Gcc4xS8qKE",
    "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-   "plays": 1913
+   "plays": 1914
   },
   {
    "name": "Back In Black",
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7124,
+   "plays": 7126,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28929,
+   "plays": 28931,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33198,
+   "plays": 33200,
    "covers": [
     {
      "name": "Back In Black",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15910,
+   "plays": 15911,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1325,7 +1325,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
      "url": "https://open.spotify.com/track/3byoK5Yi2YT9Gcc4xS8qKE",
      "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-     "plays": 1913
+     "plays": 1914
     },
     {
      "name": "Rhyme or Reason",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18878,
+   "plays": 18880,
    "covers": [
     {
      "name": "ERROR",
@@ -1441,7 +1441,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
      "url": "https://open.spotify.com/track/3zgbw0cxkS1DQ36O5hGydt",
      "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-     "plays": 505
+     "plays": 507
     },
     {
      "name": "Shot In The Dark",
@@ -1499,8 +1499,8 @@ window.LISTENING = {
    "duration_ms": 6353240,
    "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
    "first_seen": "2026-12-15T13:10:02Z",
-   "progress_ms": 2339002,
-   "last_seen": "2026-12-15T13:40:02Z",
+   "progress_ms": 3127240,
+   "last_seen": "2026-12-15T15:40:03Z",
    "url": "https://open.spotify.com/episode/4cqVqYBS0EibtYWyKx1yRX",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   },
