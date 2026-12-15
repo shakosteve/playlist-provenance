@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-15T18:40:09Z",
- "synced": "2026-12-15T18:40:02Z",
+ "generated": "2026-12-15T19:40:08Z",
+ "synced": "2026-12-15T19:40:02Z",
  "totals": {
-  "plays": 126278,
-  "hours": 8587.9,
+  "plays": 126281,
+  "hours": 8588.0,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Orleans",
+   "artist": "The Standstills",
+   "album": "From The Devil's Porch",
+   "year": 2015,
+   "image": "https://i.scdn.co/image/ab67616d00001e020f9e2820d964cb5cb5c6e6c6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730f9e2820d964cb5cb5c6e6c6",
+   "url": "https://open.spotify.com/track/5gCHeEyMtK3AFVDqhN1Ro7",
+   "album_url": "https://open.spotify.com/album/5DB1AiZ4PoG0zmlHm19Dv7",
+   "played_at": "2026-12-15T19:37:27.415Z"
+  },
+  {
+   "name": "Dude (Looks Like A Lady)",
+   "artist": "Aerosmith",
+   "album": "Permanent Vacation",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a8a965df6a845b265ee19106",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a8a965df6a845b265ee19106",
+   "url": "https://open.spotify.com/track/6gQUbFwwdYXlKdmqRoWKJe",
+   "album_url": "https://open.spotify.com/album/3XYqOJI1YlX40kJTdzFEzp",
+   "played_at": "2026-12-15T19:34:06.414Z"
+  },
+  {
+   "name": "Heart Of Glass",
+   "artist": "Blondie",
+   "album": "Parallel Lines",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ace2bedb8e6cfa04207d5c0f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ace2bedb8e6cfa04207d5c0f",
+   "url": "https://open.spotify.com/track/4v2rkl1mC3zVAz0nXMx9r4",
+   "album_url": "https://open.spotify.com/album/4M6s2jbhKWEcOdXZ8WiHts",
+   "played_at": "2026-12-15T19:29:40.237Z"
+  },
   {
    "name": "Immigrant Song - Remaster",
    "artist": "Led Zeppelin",
@@ -504,39 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5tn18hld9Kj4H4fuLJ2Wck",
    "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
    "played_at": "2026-12-13T20:24:09.562Z"
-  },
-  {
-   "name": "Rain On The Scarecrow",
-   "artist": "John Mellencamp",
-   "album": "Scarecrow",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b46e7ea6a6b2fa45caa23393",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b46e7ea6a6b2fa45caa23393",
-   "url": "https://open.spotify.com/track/24iUpyUeGv6AoikfxpRofO",
-   "album_url": "https://open.spotify.com/album/1BYEhfr8qQGNhbqPAbfnxk",
-   "played_at": "2026-12-13T20:20:49.118Z"
-  },
-  {
-   "name": "Du hast",
-   "artist": "Rammstein",
-   "album": "Sehnsucht (Remastered 2023)",
-   "year": 1997,
-   "image": "https://i.scdn.co/image/ab67616d00001e02030cda12ffbebd6561c1c0f0",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273030cda12ffbebd6561c1c0f0",
-   "url": "https://open.spotify.com/track/6XcoiOYiNbIxzpt8WRxq8Z",
-   "album_url": "https://open.spotify.com/album/6hh5ax5BomINXGoi4q7FDP",
-   "played_at": "2026-12-12T21:19:32.021Z"
-  },
-  {
-   "name": "Mr. Bojangles - Remastered 2001",
-   "artist": "Nitty Gritty Dirt Band",
-   "album": "Certified Hits (Remastered)",
-   "year": 2001,
-   "image": "https://i.scdn.co/image/ab67616d00001e026b83cabfed67cdd0016b0191",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736b83cabfed67cdd0016b0191",
-   "url": "https://open.spotify.com/track/3cq6mwsjgygbwRIi9wVPGv",
-   "album_url": "https://open.spotify.com/album/2ZJcwgKQMSLyQAfBJsWfbD",
-   "played_at": "2026-12-12T19:08:00.806Z"
   }
  ],
  "top_artists": [
@@ -554,7 +554,7 @@ window.LISTENING = {
   },
   {
    "name": "Aerosmith",
-   "plays": 2613,
+   "plays": 2614,
    "url": "https://open.spotify.com/artist/7Ey4PD4MYsKc5I2dolUwbH",
    "image": "https://i.scdn.co/image/ab67616d00001e02587b26d49596162397b29ec8"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28932,
+   "plays": 28933,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33202,
+   "plays": 33203,
    "covers": [
     {
      "name": "Back In Black",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15911,
+   "plays": 15912,
    "covers": [
     {
      "name": "XXI Century Blood",
