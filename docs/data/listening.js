@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-15T19:40:08Z",
- "synced": "2026-12-15T19:40:02Z",
+ "generated": "2026-12-15T20:10:09Z",
+ "synced": "2026-12-15T20:10:02Z",
  "totals": {
-  "plays": 126281,
-  "hours": 8588.0,
+  "plays": 126287,
+  "hours": 8588.5,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Once in a Lifetime - 2005 Remaster",
+   "artist": "Talking Heads",
+   "album": "Remain in Light (Deluxe Version)",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e56fa8c916dc6ce419dcf557",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e56fa8c916dc6ce419dcf557",
+   "url": "https://open.spotify.com/track/38Ngied9rBORlAbLYNCl4k",
+   "album_url": "https://open.spotify.com/album/3AQgdwMNCiN7awXch5fAaG",
+   "played_at": "2026-12-15T20:06:05.315Z"
+  },
+  {
+   "name": "Sunday Bloody Sunday - Remastered 2008",
+   "artist": "U2",
+   "album": "War (Remastered)",
+   "year": 1983,
+   "image": "https://i.scdn.co/image/ab67616d00001e02673526fcf35ab235e1a9d94c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273673526fcf35ab235e1a9d94c",
+   "url": "https://open.spotify.com/track/6C4LXC9UFH1IKiHYOp0BiJ",
+   "album_url": "https://open.spotify.com/album/6GaqU0TlYBKHUiSJ0AT9A2",
+   "played_at": "2026-12-15T20:01:44.987Z"
+  },
+  {
+   "name": "Playing with the Boys - From \"Top Gun\" Original Soundtrack",
+   "artist": "Kenny Loggins",
+   "album": "Top Gun - Motion Picture Soundtrack (Special Expanded Edition)",
+   "year": 1999,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b8f8d696810d68ce774e3a2f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b8f8d696810d68ce774e3a2f",
+   "url": "https://open.spotify.com/track/5mQYBoGU3BOAqiFq54b51i",
+   "album_url": "https://open.spotify.com/album/6K8iDZW8jPaoiqSzFFebJA",
+   "played_at": "2026-12-15T19:57:05.023Z"
+  },
+  {
+   "name": "Get Mine",
+   "artist": "Saving Escape",
+   "album": "Get Mine",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02730eac18e294e49eab51a34e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273730eac18e294e49eab51a34e",
+   "url": "https://open.spotify.com/track/08gbLPbnnIg00c9l4yleXD",
+   "album_url": "https://open.spotify.com/album/2DAfvJsZK92xQzXzAMtD5Q",
+   "played_at": "2026-12-15T19:53:05.177Z"
+  },
+  {
+   "name": "Under Pressure (feat. David Bowie)",
+   "artist": "Queen, David Bowie",
+   "album": "Hot Space",
+   "year": 1982,
+   "image": "https://i.scdn.co/image/ab67616d00001e0244c0a9843fac69db4d56d14e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27344c0a9843fac69db4d56d14e",
+   "url": "https://open.spotify.com/track/2nrG5UtAcqXbYttu7MXP1p",
+   "album_url": "https://open.spotify.com/album/4pFJdTvK6zNyWOO3W1hkGd",
+   "played_at": "2026-12-15T19:47:56.552Z"
+  },
+  {
+   "name": "Who Are You",
+   "artist": "The Who",
+   "album": "Who Are You",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e02238b25b3d5884cb4f6027663",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273238b25b3d5884cb4f6027663",
+   "url": "https://open.spotify.com/track/23IJ5wLRhEZ9DOuia5mPiZ",
+   "album_url": "https://open.spotify.com/album/7at3CV9Y9P57wsEXkfU0q8",
+   "played_at": "2026-12-15T19:43:49.615Z"
+  },
   {
    "name": "Orleans",
    "artist": "The Standstills",
@@ -471,72 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4ZExvJvQXPEeYzGU0N3THi",
    "album_url": "https://open.spotify.com/album/1VV4tdUYIjRlhKxu1gMw4d",
    "played_at": "2026-12-13T20:55:16.818Z"
-  },
-  {
-   "name": "Hotel California - 2013 Remaster",
-   "artist": "Eagles",
-   "album": "Hotel California (2013 Remaster)",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e024637341b9f507521afa9a778",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734637341b9f507521afa9a778",
-   "url": "https://open.spotify.com/track/40riOy7x9W7GXjyGp4pjAv",
-   "album_url": "https://open.spotify.com/album/2widuo17g5CEC66IbzveRu",
-   "played_at": "2026-12-13T20:48:02.279Z"
-  },
-  {
-   "name": "Authority Song",
-   "artist": "John Mellencamp",
-   "album": "Uh-HUH!",
-   "year": 1983,
-   "image": "https://i.scdn.co/image/ab67616d00001e02cd949894aa0df080ed50ff9b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273cd949894aa0df080ed50ff9b",
-   "url": "https://open.spotify.com/track/38Lf9Im0jQhAaKx8ehQM1S",
-   "album_url": "https://open.spotify.com/album/1p4YwrjrP7t6Rfb755yoTQ",
-   "played_at": "2026-12-13T20:41:30.352Z"
-  },
-  {
-   "name": "Look What The Cat Dragged In",
-   "artist": "Poison",
-   "album": "Look What The Cat Dragged In - 20th Anniversary Edition",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d007e25f2264718c5a9dde34",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d007e25f2264718c5a9dde34",
-   "url": "https://open.spotify.com/track/5DmRCfszmaz7osOPCmAHVI",
-   "album_url": "https://open.spotify.com/album/2SkbSj0eZ2H5uqKYEnMmIe",
-   "played_at": "2026-12-13T20:37:40.659Z"
-  },
-  {
-   "name": "Have a Drink on Me",
-   "artist": "AC/DC",
-   "album": "Back In Black",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
-   "url": "https://open.spotify.com/track/4dDurgTN3eGyU0ghzFJ0T1",
-   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "played_at": "2026-12-13T20:34:29.259Z"
-  },
-  {
-   "name": "Oh Well - Live",
-   "artist": "Jimmy Page, The Black Crowes",
-   "album": "Live at the Greek",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fa6e624fbe4dbca748770195",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fa6e624fbe4dbca748770195",
-   "url": "https://open.spotify.com/track/7aXIxImquOi2PkaC6n5CFh",
-   "album_url": "https://open.spotify.com/album/27DJov9N9ian0RrcMO1Iak",
-   "played_at": "2026-12-13T20:28:28.614Z"
-  },
-  {
-   "name": "Fade Away",
-   "artist": "The Warning",
-   "album": "ESCAPE THE MIND",
-   "year": 2015,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ebd25082bf514bd05cc4cfd2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
-   "url": "https://open.spotify.com/track/5tn18hld9Kj4H4fuLJ2Wck",
-   "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
-   "played_at": "2026-12-13T20:24:09.562Z"
   }
  ],
  "top_artists": [
@@ -590,13 +590,13 @@ window.LISTENING = {
   },
   {
    "name": "Queen",
-   "plays": 1930,
+   "plays": 1931,
    "url": "https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d",
    "image": "https://i.scdn.co/image/ab67616d00001e0207744e2ed983efa3e6620a47"
   },
   {
    "name": "Saving Escape",
-   "plays": 1700,
+   "plays": 1701,
    "url": "https://open.spotify.com/artist/2VfhnjHV7e3M499VPa1w71",
    "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13"
   }
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28933,
+   "plays": 28934,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33203,
+   "plays": 33206,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9841,
+   "plays": 9842,
    "covers": [
     {
      "name": "Amazing",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18882,
+   "plays": 18883,
    "covers": [
     {
      "name": "ERROR",
