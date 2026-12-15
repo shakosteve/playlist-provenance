@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-15T15:40:10Z",
- "synced": "2026-12-15T15:40:02Z",
+ "generated": "2026-12-15T16:10:09Z",
+ "synced": "2026-12-15T16:10:02Z",
  "totals": {
-  "plays": 126271,
-  "hours": 8587.4,
+  "plays": 126276,
+  "hours": 8587.7,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Time for Me to Fly",
+   "artist": "REO Speedwagon",
+   "album": "You Can Tune a Piano, But You Can't Tuna Fish",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e0240c8a6ff21a1d52575185f38",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27340c8a6ff21a1d52575185f38",
+   "url": "https://open.spotify.com/track/0cO7JEo8deKuQMWpDyjenY",
+   "album_url": "https://open.spotify.com/album/3w0BIqN0uMoOT2l2ppKuXx",
+   "played_at": "2026-12-15T15:59:28.833Z"
+  },
+  {
+   "name": "Silver Lining",
+   "artist": "Blood Harmony",
+   "album": "Blood Harmony",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e02631268258857695ef7953630",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273631268258857695ef7953630",
+   "url": "https://open.spotify.com/track/3JUCwc72OLC2jte10LTgsm",
+   "album_url": "https://open.spotify.com/album/6na54nRQQEqtPoNprUJb6r",
+   "played_at": "2026-12-15T15:55:47.040Z"
+  },
+  {
+   "name": "The Next Time I Fall (with Amy Grant)",
+   "artist": "Peter Cetera, Amy Grant",
+   "album": "Solitude / Solitaire",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e029cd3665c5518c19b9ba36676",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2739cd3665c5518c19b9ba36676",
+   "url": "https://open.spotify.com/track/7zSDDsIlks515d0tZGM64x",
+   "album_url": "https://open.spotify.com/album/1O2sEdKLsSHROEyYgUQmnb",
+   "played_at": "2026-12-15T15:51:49.640Z"
+  },
+  {
+   "name": "Listen To Your Heart",
+   "artist": "Roxette",
+   "album": "Look Sharp!",
+   "year": 1988,
+   "image": "https://i.scdn.co/image/ab67616d00001e0215c293b9489fa5f5fdad4607",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27315c293b9489fa5f5fdad4607",
+   "url": "https://open.spotify.com/track/2MaBAGBIttgv86bYytdx1f",
+   "album_url": "https://open.spotify.com/album/3ZbAooTInchkC9RH7SPKVb",
+   "played_at": "2026-12-15T15:48:03.047Z"
+  },
+  {
+   "name": "City",
+   "artist": "The Sixsters",
+   "album": "I'm Gonna Be",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e020cde6e1513d7528fb789d708",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730cde6e1513d7528fb789d708",
+   "url": "https://open.spotify.com/track/6YMqnUJdID0QjUMFpD0yKO",
+   "album_url": "https://open.spotify.com/album/0Qv3cNebPzkTO8CNcbJLsd",
+   "played_at": "2026-12-15T15:42:34.529Z"
+  },
   {
    "name": "The Pink Panther Theme",
    "artist": "Henry Mancini",
@@ -482,61 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/7N3PAbqfTjSEU1edb2tY8j",
    "album_url": "https://open.spotify.com/album/3REUXdj5OPKhuDTrTtCBU0",
    "played_at": "2026-12-12T19:00:16.858Z"
-  },
-  {
-   "name": "Black Dog - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Led Zeppelin IV (Deluxe Edition)",
-   "year": 1971,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c8a11e48c91a982d086afc69",
-   "url": "https://open.spotify.com/track/3qT4bUD1MaWpGrTwcvguhb",
-   "album_url": "https://open.spotify.com/album/44Ig8dzqOkvkGDzaUof9lK",
-   "played_at": "2026-12-12T18:54:55.311Z"
-  },
-  {
-   "name": "It's My Life",
-   "artist": "No Doubt",
-   "album": "The Singles Collection",
-   "year": 2003,
-   "image": "https://i.scdn.co/image/ab67616d00001e02738fbaa134106eafb7772552",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273738fbaa134106eafb7772552",
-   "url": "https://open.spotify.com/track/2fOxxLz9JVe53itq6pfBak",
-   "album_url": "https://open.spotify.com/album/5fSlrmZPalwAAQDwu6shK2",
-   "played_at": "2026-12-12T18:49:59.530Z"
-  },
-  {
-   "name": "Voodoo Child (Slight Return) - Live",
-   "artist": "Stevie Ray Vaughan",
-   "album": "The Essential Stevie Ray Vaughan And Double Trouble",
-   "year": 2002,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f443c20c8fd9933818965efc",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f443c20c8fd9933818965efc",
-   "url": "https://open.spotify.com/track/3eZaA3p7lMJjOD3BnKsj1U",
-   "album_url": "https://open.spotify.com/album/4dShhtGUjPunYS95jHOm3r",
-   "played_at": "2026-12-12T18:46:11.468Z"
-  },
-  {
-   "name": "Rolling in the Deep",
-   "artist": "Adele",
-   "album": "21",
-   "year": 2011,
-   "image": "https://i.scdn.co/image/ab67616d00001e027e7e5dd9d1ab19fcded8a17f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2737e7e5dd9d1ab19fcded8a17f",
-   "url": "https://open.spotify.com/track/1c8gk2PeTE04A1pIDH9YMk",
-   "album_url": "https://open.spotify.com/album/0Lg1uZvI312TPqxNWShFXL",
-   "played_at": "2026-12-12T18:33:39.555Z"
-  },
-  {
-   "name": "Yankee Rose",
-   "artist": "David Lee Roth",
-   "album": "Eat 'Em and Smile",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e022b43e9665046dbe3b1a5e34a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732b43e9665046dbe3b1a5e34a",
-   "url": "https://open.spotify.com/track/5Fh5nmTu6TEk0ze8QAU7og",
-   "album_url": "https://open.spotify.com/album/0Ali88C44gQdI065upsgKU",
-   "played_at": "2026-12-12T18:29:50.775Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28931,
+   "plays": 28932,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33200,
+   "plays": 33202,
    "covers": [
     {
      "name": "Back In Black",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18880,
+   "plays": 18882,
    "covers": [
     {
      "name": "ERROR",
