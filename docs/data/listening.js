@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-15T04:10:07Z",
- "synced": "2026-12-15T04:10:02Z",
+ "generated": "2026-12-15T04:40:08Z",
+ "synced": "2026-12-15T04:40:02Z",
  "totals": {
   "plays": 126248,
   "hours": 8585.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "James Cameron to Skydance, World Cup to Netflix, Fox’s Tantrum, and Peacock’s Name Change",
+   "show": "The Town with Matthew Belloni",
+   "show_uri": "spotify:show:4uXizLZjslhw7nyDPocta2",
+   "release_date": "2026-12-14",
+   "duration_ms": 2151552,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd33e49dd4c0e4eb6976d6c90",
+   "first_seen": "2026-12-15T02:10:02Z",
+   "progress_ms": 2135899,
+   "last_seen": "2026-12-15T04:40:02Z",
+   "url": "https://open.spotify.com/episode/1Z3Oil6F2aZspvUgP9K9r1",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fdd3837a132fb0b313263e65e"
+  },
+  {
    "name": "JD Vance’s Push for ‘Economic Patriotism’",
    "show": "WSJ Opinion: Potomac Watch",
    "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-15T03:10:03Z",
    "url": "https://open.spotify.com/episode/4oDZ2gjOUIaospAP1f31Ou",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "James Cameron to Skydance, World Cup to Netflix, Fox’s Tantrum, and Peacock’s Name Change",
-   "show": "The Town with Matthew Belloni",
-   "show_uri": "spotify:show:4uXizLZjslhw7nyDPocta2",
-   "release_date": "2026-12-14",
-   "duration_ms": 2151552,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd33e49dd4c0e4eb6976d6c90",
-   "first_seen": "2026-12-15T02:10:02Z",
-   "progress_ms": 1810010,
-   "last_seen": "2026-12-15T02:40:02Z",
-   "url": "https://open.spotify.com/episode/1Z3Oil6F2aZspvUgP9K9r1",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fdd3837a132fb0b313263e65e"
   },
   {
    "name": "Is Your Smart Home Spying on You?",
