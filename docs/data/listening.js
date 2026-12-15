@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-15T22:10:08Z",
- "synced": "2026-12-15T22:10:02Z",
+ "generated": "2026-12-15T22:40:10Z",
+ "synced": "2026-12-15T22:40:02Z",
  "totals": {
-  "plays": 126293,
-  "hours": 8588.9,
+  "plays": 126296,
+  "hours": 8589.1,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Death Letter Blues",
+   "artist": "Son House",
+   "album": "Father Of The Delta Blues: The Complete 1965 Sessions",
+   "year": 1992,
+   "image": "https://i.scdn.co/image/ab67616d00001e02059c952d7ccc5a617cc9a383",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273059c952d7ccc5a617cc9a383",
+   "url": "https://open.spotify.com/track/0W0euvQlhbcsTydzsD4EQk",
+   "album_url": "https://open.spotify.com/album/5SsZBxF3sRSJnFd0rZ3vcF",
+   "played_at": "2026-12-15T22:17:38.781Z"
+  },
+  {
+   "name": "Barbara Ann - Single Version / Remastered 2001",
+   "artist": "The Beach Boys",
+   "album": "The Very Best Of The Beach Boys: Sounds Of Summer",
+   "year": 2003,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c5634c0532097e175199f07e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c5634c0532097e175199f07e",
+   "url": "https://open.spotify.com/track/2pw36KAhXcFPmYaPHmuMNd",
+   "album_url": "https://open.spotify.com/album/47VjIh8rgyMJJHNR98w0Kw",
+   "played_at": "2026-12-15T22:13:19.082Z"
+  },
+  {
+   "name": "I'd Do Anything For Love (But I Won't Do That) - Single Edit",
+   "artist": "Meat Loaf",
+   "album": "Bat Out Of Hell II: Back Into Hell",
+   "year": 1993,
+   "image": "https://i.scdn.co/image/ab67616d00001e02577bafd70c666aac2e72f69d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273577bafd70c666aac2e72f69d",
+   "url": "https://open.spotify.com/track/391CwgcBxvUHmEKda2b5In",
+   "album_url": "https://open.spotify.com/album/2frbTcZJoMRuAbeXpuOx0Z",
+   "played_at": "2026-12-15T22:11:10.594Z"
+  },
   {
    "name": "Slide",
    "artist": "Plastic Picnic",
@@ -504,39 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6jtUOVRO4p09Z7E35ERRL7",
    "album_url": "https://open.spotify.com/album/3bTNxJYk2bwdWBMtrjBxb0",
    "played_at": "2026-12-13T22:56:42.505Z"
-  },
-  {
-   "name": "Legs (2008 Remaster)",
-   "artist": "ZZ Top",
-   "album": "Eliminator",
-   "year": 1983,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a2b4f98f60e3cacf3866b2e3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a2b4f98f60e3cacf3866b2e3",
-   "url": "https://open.spotify.com/track/11oBg7EA3BgPLWrIx4Rv7D",
-   "album_url": "https://open.spotify.com/album/4KW6YVbF8E3kexYcl0k4IK",
-   "played_at": "2026-12-13T22:53:11.559Z"
-  },
-  {
-   "name": "VHS",
-   "artist": "Freeze the Fall",
-   "album": "VHS",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e0241d86dc3e3abbc5447edc351",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27341d86dc3e3abbc5447edc351",
-   "url": "https://open.spotify.com/track/5UBVWzkPAP9uRnhEAMPoyY",
-   "album_url": "https://open.spotify.com/album/55sg7o5JnKuz8gfwjkiyf5",
-   "played_at": "2026-12-13T22:48:37.242Z"
-  },
-  {
-   "name": "P.S.Y.C.H.O.T.I.C.",
-   "artist": "The Warning",
-   "album": "Queen of the Murder Scene",
-   "year": 2018,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e0871bbaad013df7b7e56c2a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
-   "url": "https://open.spotify.com/track/0wRHqRHUXgoOXe6H6XS1sJ",
-   "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-   "played_at": "2026-12-13T22:45:03.958Z"
   }
  ],
  "top_artists": [
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9843,
+   "plays": 9845,
    "covers": [
     {
      "name": "Amazing",
@@ -1203,13 +1203,13 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273059c952d7ccc5a617cc9a383",
      "url": "https://open.spotify.com/track/0W0euvQlhbcsTydzsD4EQk",
      "album_url": "https://open.spotify.com/album/5SsZBxF3sRSJnFd0rZ3vcF",
-     "plays": 350
+     "plays": 351
     }
    ]
   },
   {
    "decade": 2000,
-   "plays": 12102,
+   "plays": 12103,
    "covers": [
     {
      "name": "Material Girl",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Putin denies invading Ukraine and demands new conditions for peace at G20",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-15",
+   "duration_ms": 2656496,
+   "image": "https://i.scdn.co/image/ab67656300005f1f686814c0ee49b8f211f0565d",
+   "first_seen": "2026-12-15T22:40:02Z",
+   "progress_ms": 1020360,
+   "last_seen": "2026-12-15T22:40:02Z",
+   "url": "https://open.spotify.com/episode/7reDcWTmvlxdA7hY4x81Og",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
    "name": "Michael Jai White on How the Feminization of Schools Hurts the Inner City the Most",
    "show": "Adam Carolla Show",
    "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-14T17:40:02Z",
    "url": "https://open.spotify.com/episode/7IcI5NmJRVSUeA4dVVljiY",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fa4e5aa013fad9a3783757038"
-  },
-  {
-   "name": "Biden's National Security Chief: Ukraine War Isn't What You Think. What We Saw Is Much Worse",
-   "show": "Decoding Geopolitics Podcast with Dominik Presl",
-   "show_uri": "spotify:show:4280ZedhnCYLFurjyzjmco",
-   "release_date": "2026-12-14",
-   "duration_ms": 2067008,
-   "image": "https://i.scdn.co/image/ab67656300005f1f18c007be64ba40d794afb26d",
-   "first_seen": "2026-12-14T16:40:02Z",
-   "progress_ms": 2000492,
-   "last_seen": "2026-12-14T17:10:03Z",
-   "url": "https://open.spotify.com/episode/7paMAfZAxyeHxIYnGRjm8g",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fab3cb125200d6c73efdfc670"
   }
  ],
  "top_shows": [
