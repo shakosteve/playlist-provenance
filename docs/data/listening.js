@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-15T18:10:09Z",
- "synced": "2026-12-15T18:10:02Z",
+ "generated": "2026-12-15T18:40:09Z",
+ "synced": "2026-12-15T18:40:02Z",
  "totals": {
-  "plays": 126276,
-  "hours": 8587.7,
+  "plays": 126278,
+  "hours": 8587.9,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Immigrant Song - Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Mothership (Remastered)",
+   "year": 2007,
+   "image": "https://i.scdn.co/image/ab67616d00001e0222f1b6c28ce5735646b2e569",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27322f1b6c28ce5735646b2e569",
+   "url": "https://open.spotify.com/track/2uuMXKKmdXrY2XxsqTsGp0",
+   "album_url": "https://open.spotify.com/album/4wExFfncaUIqSgoxnqa3Eh",
+   "played_at": "2026-12-15T18:33:21.912Z"
+  },
+  {
+   "name": "All Along the Watchtower",
+   "artist": "Jimi Hendrix",
+   "album": "Electric Ladyland",
+   "year": 1968,
+   "image": "https://i.scdn.co/image/ab67616d00001e02522088789d49e216d9818292",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273522088789d49e216d9818292",
+   "url": "https://open.spotify.com/track/2aoo2jlRnM3A0NyLQqMN2f",
+   "album_url": "https://open.spotify.com/album/5z090LQztiqh13wYspQvKQ",
+   "played_at": "2026-12-15T18:30:54.559Z"
+  },
   {
    "name": "Time for Me to Fly",
    "artist": "REO Speedwagon",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3cq6mwsjgygbwRIi9wVPGv",
    "album_url": "https://open.spotify.com/album/2ZJcwgKQMSLyQAfBJsWfbD",
    "played_at": "2026-12-12T19:08:00.806Z"
-  },
-  {
-   "name": "ANIMOSITY",
-   "artist": "The Warning",
-   "album": "ERROR",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e0209fe21cd518d989e0c31224d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
-   "url": "https://open.spotify.com/track/3If1A3kmA96TVgxwuAZDB2",
-   "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-   "played_at": "2026-12-12T19:04:25.006Z"
-  },
-  {
-   "name": "Jump - 2015 Remaster",
-   "artist": "Van Halen",
-   "album": "1984 (Remastered)",
-   "year": 1984,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b414c63fb435b622238c15ed",
-   "url": "https://open.spotify.com/track/7N3PAbqfTjSEU1edb2tY8j",
-   "album_url": "https://open.spotify.com/album/3REUXdj5OPKhuDTrTtCBU0",
-   "played_at": "2026-12-12T19:00:16.858Z"
   }
  ],
  "top_artists": [
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2337,
+   "plays": 2338,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7126,
+   "plays": 7127,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -866,7 +866,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273522088789d49e216d9818292",
      "url": "https://open.spotify.com/track/2aoo2jlRnM3A0NyLQqMN2f",
      "album_url": "https://open.spotify.com/album/5z090LQztiqh13wYspQvKQ",
-     "plays": 435
+     "plays": 436
     },
     {
      "name": "White Rabbit",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12101,
+   "plays": 12102,
    "covers": [
     {
      "name": "Material Girl",
