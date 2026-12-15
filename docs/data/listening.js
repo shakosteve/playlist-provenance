@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-15T21:40:07Z",
- "synced": "2026-12-15T21:40:02Z",
+ "generated": "2026-12-15T22:10:08Z",
+ "synced": "2026-12-15T22:10:02Z",
  "totals": {
-  "plays": 126292,
+  "plays": 126293,
   "hours": 8588.9,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Slide",
+   "artist": "Plastic Picnic",
+   "album": "As Long As You Need",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e0233ed65aef7428608f5b33f17",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27333ed65aef7428608f5b33f17",
+   "url": "https://open.spotify.com/track/5Rokkaaomfmom5BOm19A8b",
+   "album_url": "https://open.spotify.com/album/615Oddpje0fnkwigsDZYIU",
+   "played_at": "2026-12-15T22:05:53.558Z"
+  },
   {
    "name": "Sober",
    "artist": "TOOL",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0wRHqRHUXgoOXe6H6XS1sJ",
    "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
    "played_at": "2026-12-13T22:45:03.958Z"
-  },
-  {
-   "name": "Ramble On - 1990 Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Led Zeppelin II (1994 Remaster)",
-   "year": 1969,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fc4f17340773c6c3579fea0d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fc4f17340773c6c3579fea0d",
-   "url": "https://open.spotify.com/track/3MODES4TNtygekLl146Dxd",
-   "album_url": "https://open.spotify.com/album/70lQYZtypdCALtFVlQAcvx",
-   "played_at": "2026-12-13T22:41:23.956Z"
   }
  ],
  "top_artists": [
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18884,
+   "plays": 18885,
    "covers": [
     {
      "name": "ERROR",
