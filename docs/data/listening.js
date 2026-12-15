@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-14T23:40:07Z",
- "synced": "2026-12-14T23:40:02Z",
+ "generated": "2026-12-15T00:10:08Z",
+ "synced": "2026-12-15T00:10:02Z",
  "totals": {
   "plays": 126248,
   "hours": 8585.8,
@@ -1492,19 +1492,6 @@ window.LISTENING = {
  ],
  "episodes": [
   {
-   "name": "Minnesota Now: Dec. 14, 2026",
-   "show": "Minnesota Now",
-   "show_uri": "spotify:show:61oEbjIMX0lVNvf0MyrEX8",
-   "release_date": "2026-12-14",
-   "duration_ms": 3300414,
-   "image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343",
-   "first_seen": "2026-12-14T23:40:02Z",
-   "progress_ms": 605362,
-   "last_seen": "2026-12-14T23:40:02Z",
-   "url": "https://open.spotify.com/episode/13lUQUu7WJ74rJXA4GQNiC",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
-  },
-  {
    "name": "Democratic Contenders for the 2028 Presidential Run",
    "show": "RealClearPolitics Podcast",
    "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
@@ -1512,10 +1499,23 @@ window.LISTENING = {
    "duration_ms": 3001443,
    "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
    "first_seen": "2026-12-14T22:40:02Z",
-   "progress_ms": 2241770,
-   "last_seen": "2026-12-14T23:10:02Z",
+   "progress_ms": 3001443,
+   "last_seen": "2026-12-15T00:10:02Z",
    "url": "https://open.spotify.com/episode/2tOuvDbudjLszdVZCpM7lz",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
+  },
+  {
+   "name": "Minnesota Now: Dec. 14, 2026",
+   "show": "Minnesota Now",
+   "show_uri": "spotify:show:61oEbjIMX0lVNvf0MyrEX8",
+   "release_date": "2026-12-14",
+   "duration_ms": 3300414,
+   "image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343",
+   "first_seen": "2026-12-14T23:40:02Z",
+   "progress_ms": 2720240,
+   "last_seen": "2026-12-15T00:10:02Z",
+   "url": "https://open.spotify.com/episode/13lUQUu7WJ74rJXA4GQNiC",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
   },
   {
    "name": "Exclusive: Ukraine's drone mastermind Mykhailo Fedorov speaks to The Telegraph",
