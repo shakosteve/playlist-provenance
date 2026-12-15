@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-15T12:10:07Z",
- "synced": "2026-12-15T12:10:01Z",
+ "generated": "2026-12-15T13:10:09Z",
+ "synced": "2026-12-15T13:10:02Z",
  "totals": {
   "plays": 126248,
   "hours": 8585.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Michael Jai White on How the Feminization of Schools Hurts the Inner City the Most",
+   "show": "Adam Carolla Show",
+   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
+   "release_date": "2026-12-15",
+   "duration_ms": 6353240,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
+   "first_seen": "2026-12-15T13:10:02Z",
+   "progress_ms": 539102,
+   "last_seen": "2026-12-15T13:10:02Z",
+   "url": "https://open.spotify.com/episode/4cqVqYBS0EibtYWyKx1yRX",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
+  },
+  {
    "name": "James Cameron to Skydance, World Cup to Netflix, Fox’s Tantrum, and Peacock’s Name Change",
    "show": "The Town with Matthew Belloni",
    "show_uri": "spotify:show:4uXizLZjslhw7nyDPocta2",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-14T17:10:03Z",
    "url": "https://open.spotify.com/episode/7paMAfZAxyeHxIYnGRjm8g",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fab3cb125200d6c73efdfc670"
-  },
-  {
-   "name": "Lina Khan on the Right Way to Regulate AI",
-   "show": "Odd Lots",
-   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
-   "release_date": "2026-12-14",
-   "duration_ms": 1546919,
-   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
-   "first_seen": "2026-12-14T14:40:02Z",
-   "progress_ms": 1798920,
-   "last_seen": "2026-12-14T15:10:04Z",
-   "url": "https://open.spotify.com/episode/3qT3nXUzWN0NJkemZwrNTf",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
   }
  ],
  "top_shows": [
