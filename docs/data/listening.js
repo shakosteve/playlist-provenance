@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-16T18:10:08Z",
- "synced": "2026-12-16T18:10:02Z",
+ "generated": "2026-12-16T18:40:09Z",
+ "synced": "2026-12-16T18:40:02Z",
  "totals": {
-  "plays": 126301,
-  "hours": 8589.4,
+  "plays": 126303,
+  "hours": 8589.6,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Dany’s Guitar Solo - Live from Auditorio Nacional, CDMX",
+   "artist": "The Warning",
+   "album": "Live from Auditorio Nacional, CDMX",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
+   "url": "https://open.spotify.com/track/7buuAwgtMcwqZTUYSqGNDK",
+   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
+   "played_at": "2026-12-16T18:23:30.504Z"
+  },
+  {
+   "name": "You Should Be Dancing",
+   "artist": "Bee Gees",
+   "album": "Children Of The World",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e0245b4e9481e0846c16553a048",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27345b4e9481e0846c16553a048",
+   "url": "https://open.spotify.com/track/2xiOdusRnZezQok1RgLNeS",
+   "album_url": "https://open.spotify.com/album/4V8z8vZUCyYUBlUI9CfSbY",
+   "played_at": "2026-12-16T18:19:16.042Z"
+  },
   {
    "name": "MORE - Live from Auditorio Nacional, CDMX",
    "artist": "The Warning",
@@ -515,34 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2cWHN0WK52RGAWHgaDamUA",
    "album_url": "https://open.spotify.com/album/0F77QekrNe8vVAjU2sepja",
    "played_at": "2026-12-15T14:33:58.204Z"
-  },
-  {
-   "name": "Jackson",
-   "artist": "Joaquin Phoenix, Reese Witherspoon",
-   "album": "Walk The Line (Original Motion Picture Soundtrack)",
-   "year": 2005,
-   "image": "https://i.scdn.co/image/ab67616d00001e020ff166bfd4a462cc7f4068a6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2730ff166bfd4a462cc7f4068a6",
-   "url": "https://open.spotify.com/track/2QiHR2oLg8Eqj1QgBvUnUM",
-   "album_url": "https://open.spotify.com/album/6ICcWbsZxt5fVG02IbZuZg",
-   "played_at": "2026-12-15T14:29:10.634Z"
-  },
-  {
-   "name": "We Got The Beat",
-   "artist": "The Go-Go's",
-   "album": "Beauty And The Beat",
-   "year": 1981,
-   "image": "https://i.scdn.co/image/ab67616d00001e028a25755534e84d8a604e6b38",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738a25755534e84d8a604e6b38",
-   "url": "https://open.spotify.com/track/5kz9GDBTX846OXwqWoyKzF",
-   "album_url": "https://open.spotify.com/album/1L4HE00En7eNK74voVZums",
-   "played_at": "2026-12-15T14:26:20.158Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10797,
+   "plays": 10798,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28934,
+   "plays": 28935,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18887,
+   "plays": 18888,
    "covers": [
     {
      "name": "ERROR",
@@ -1441,7 +1441,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
      "url": "https://open.spotify.com/track/3zgbw0cxkS1DQ36O5hGydt",
      "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-     "plays": 508
+     "plays": 509
     },
     {
      "name": "Shot In The Dark",
