@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-16T12:40:10Z",
- "synced": "2026-12-16T12:40:02Z",
+ "generated": "2026-12-16T13:40:09Z",
+ "synced": "2026-12-16T13:40:02Z",
  "totals": {
   "plays": 126296,
   "hours": 8589.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Celebrating 40 Years of The Jayhawks with Gary Louris!",
+   "show": "Adam Carolla Show",
+   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
+   "release_date": "2026-12-16",
+   "duration_ms": 6230779,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
+   "first_seen": "2026-12-16T13:10:02Z",
+   "progress_ms": 6184836,
+   "last_seen": "2026-12-16T13:40:02Z",
+   "url": "https://open.spotify.com/episode/3qBEM7N94HQVUPlAheDwh9",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
+  },
+  {
    "name": "Is Ukraine goading Putin to escalate? With Mark Galeotti",
    "show": "Intelligence Squared",
    "show_uri": "spotify:show:7gnNY9Fy8QSRbjXZ00A9jW",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-14T22:40:03Z",
    "url": "https://open.spotify.com/episode/0PB8OYt1QTJoenMacvytFS",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "Helen Andrews Lights the Internet on Fire",
-   "show": "Free Thinking Through the Fourth Turning with Sasha Stone",
-   "show_uri": "spotify:show:6xdDGLYnZkQjDIe4ZXEGdg",
-   "release_date": "2026-12-06",
-   "duration_ms": 3009304,
-   "image": "https://i.scdn.co/image/ab67656300005f1f9776ae15e1336b0f6af2d7d3",
-   "first_seen": "2026-12-14T19:40:02Z",
-   "progress_ms": 1470840,
-   "last_seen": "2026-12-14T22:10:04Z",
-   "url": "https://open.spotify.com/episode/71tj4OaxIdl9ATHYzh0vwo",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fed63d3d8cfa879f4cd73c37b"
   }
  ],
  "top_shows": [
