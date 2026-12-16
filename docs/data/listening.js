@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-16T20:40:07Z",
- "synced": "2026-12-16T20:40:02Z",
+ "generated": "2026-12-16T22:10:09Z",
+ "synced": "2026-12-16T22:10:02Z",
  "totals": {
-  "plays": 126304,
-  "hours": 8589.6,
+  "plays": 126308,
+  "hours": 8590.0,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "War Pigs / Luke's Wall - 2012 - Remaster",
+   "artist": "Black Sabbath",
+   "album": "Paranoid (Remaster)",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d5fccf9ce08b6a1e7d12a222",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fccf9ce08b6a1e7d12a222",
+   "url": "https://open.spotify.com/track/2rd9ETlulTbz6BYZcdvIE1",
+   "album_url": "https://open.spotify.com/album/6r7LZXAVueS5DqdrvXJJK7",
+   "played_at": "2026-12-16T22:03:38.281Z"
+  },
+  {
+   "name": "Manic Monday",
+   "artist": "The Bangles",
+   "album": "Different Light (Expanded Edition)",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e024aaad3bb593721bcaa6827d6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734aaad3bb593721bcaa6827d6",
+   "url": "https://open.spotify.com/track/00vYs0qZA40Z8AAaN7xmMO",
+   "album_url": "https://open.spotify.com/album/7qEP3i0f0zfk6JUFW3SyeN",
+   "played_at": "2026-12-16T21:55:43.378Z"
+  },
+  {
+   "name": "Cradle Of Love",
+   "artist": "Billy Idol",
+   "album": "Charmed Life",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e029290a5f1a7e0e3e9ddb11073",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2739290a5f1a7e0e3e9ddb11073",
+   "url": "https://open.spotify.com/track/5TSANSqPTD6nBG0NSJWmVB",
+   "album_url": "https://open.spotify.com/album/4GCciwt8efweJZ4AEEvnTQ",
+   "played_at": "2026-12-16T21:52:38.762Z"
+  },
   {
    "name": "Are You Gonna Go My Way",
    "artist": "Lenny Kravitz",
@@ -504,39 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0I2uIgFFNynFnH9PhUsiuz",
    "album_url": "https://open.spotify.com/album/5whQsHpQHWMoNqLSut0o2a",
    "played_at": "2026-12-15T14:54:34.863Z"
-  },
-  {
-   "name": "Time After Time",
-   "artist": "Ozzy Osbourne",
-   "album": "No More Tears (Expanded Edition)",
-   "year": 1991,
-   "image": "https://i.scdn.co/image/ab67616d00001e02509342e69eb341df70e5c2e3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273509342e69eb341df70e5c2e3",
-   "url": "https://open.spotify.com/track/1U7WBCkBxc7bGeP6v5juEq",
-   "album_url": "https://open.spotify.com/album/6eh82ojicL8RSJF7GkYTh7",
-   "played_at": "2026-12-15T14:45:09.863Z"
-  },
-  {
-   "name": "When Your Heroes Fall",
-   "artist": "Eskobar",
-   "album": "Chapter 2",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e024fb039f2c287bb1e78b35755",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734fb039f2c287bb1e78b35755",
-   "url": "https://open.spotify.com/track/19e4LmDxmVdlDFO9baGXFA",
-   "album_url": "https://open.spotify.com/album/5GutrnBQeZVSjxD8gZp1NC",
-   "played_at": "2026-12-15T14:40:49.205Z"
-  },
-  {
-   "name": "Long Tall Sally (The Thing)",
-   "artist": "Little Richard",
-   "album": "Here's Little Richard (Deluxe Edition)",
-   "year": 1957,
-   "image": "https://i.scdn.co/image/ab67616d00001e028a22827b01e5d68d3736d58b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738a22827b01e5d68d3736d58b",
-   "url": "https://open.spotify.com/track/507IFqPuG8mBQoKebfGG9t",
-   "album_url": "https://open.spotify.com/album/18tV6PLXYvVjsdOVk0S7M8",
-   "played_at": "2026-12-15T14:36:06.128Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28935,
+   "plays": 28936,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -960,7 +960,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fccf9ce08b6a1e7d12a222",
      "url": "https://open.spotify.com/track/3IOQZRcEkplCXg6LofKqE9",
      "album_url": "https://open.spotify.com/album/6r7LZXAVueS5DqdrvXJJK7",
-     "plays": 723
+     "plays": 724
     },
     {
      "name": "Crazy On You",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33210,
+   "plays": 33211,
    "covers": [
     {
      "name": "Back In Black",
@@ -1057,17 +1057,6 @@ window.LISTENING = {
      "plays": 892
     },
     {
-     "name": "Panama - 2015 Remaster",
-     "artist": "Van Halen",
-     "album": "1984 (Remastered)",
-     "year": 1984,
-     "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed",
-     "image_large": "https://i.scdn.co/image/ab67616d0000b273b414c63fb435b622238c15ed",
-     "url": "https://open.spotify.com/track/05RgAMGypEvqhNs5hPCbMS",
-     "album_url": "https://open.spotify.com/album/3REUXdj5OPKhuDTrTtCBU0",
-     "plays": 701
-    },
-    {
      "name": "Manic Monday",
      "artist": "The Bangles",
      "album": "Different Light (Expanded Edition)",
@@ -1076,6 +1065,17 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2734aaad3bb593721bcaa6827d6",
      "url": "https://open.spotify.com/track/00vYs0qZA40Z8AAaN7xmMO",
      "album_url": "https://open.spotify.com/album/7qEP3i0f0zfk6JUFW3SyeN",
+     "plays": 702
+    },
+    {
+     "name": "Panama - 2015 Remaster",
+     "artist": "Van Halen",
+     "album": "1984 (Remastered)",
+     "year": 1984,
+     "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed",
+     "image_large": "https://i.scdn.co/image/ab67616d0000b273b414c63fb435b622238c15ed",
+     "url": "https://open.spotify.com/track/05RgAMGypEvqhNs5hPCbMS",
+     "album_url": "https://open.spotify.com/album/3REUXdj5OPKhuDTrTtCBU0",
      "plays": 701
     },
     {
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9846,
+   "plays": 9848,
    "covers": [
     {
      "name": "Amazing",
