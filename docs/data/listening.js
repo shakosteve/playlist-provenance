@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-16T22:10:09Z",
- "synced": "2026-12-16T22:10:02Z",
+ "generated": "2026-12-16T22:40:09Z",
+ "synced": "2026-12-16T22:40:02Z",
  "totals": {
-  "plays": 126308,
-  "hours": 8590.0,
+  "plays": 126310,
+  "hours": 8590.1,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Paralyzer",
+   "artist": "Finger Eleven",
+   "album": "Them Vs. You Vs. Me (Deluxe Edition)",
+   "year": 2007,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e9c3c16b480e1c5a84d7b188",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e9c3c16b480e1c5a84d7b188",
+   "url": "https://open.spotify.com/track/28IEbk5a7twNTbUEvWslUb",
+   "album_url": "https://open.spotify.com/album/2pCfqddO9tLKRz3wzSNGsZ",
+   "played_at": "2026-12-16T22:12:55.159Z"
+  },
+  {
+   "name": "Silent Lucidity",
+   "artist": "Queensrÿche",
+   "album": "Empire (20th Anniversary Edition)",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e02eeb8caa4fee70e9f8ec15d3b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273eeb8caa4fee70e9f8ec15d3b",
+   "url": "https://open.spotify.com/track/6OSyCAmXT4Gkd3OQ2aPOaF",
+   "album_url": "https://open.spotify.com/album/6jmesEKzKTLAa3oI96jWow",
+   "played_at": "2026-12-16T22:09:26.456Z"
+  },
   {
    "name": "War Pigs / Luke's Wall - 2012 - Remaster",
    "artist": "Black Sabbath",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/41hP8Zj09hdeQywGGIcXxA",
    "album_url": "https://open.spotify.com/album/0tkvYVQovNWfCE5tf1Viir",
    "played_at": "2026-12-15T15:01:57.360Z"
-  },
-  {
-   "name": "Everybody's Song",
-   "artist": "Robert Plant",
-   "album": "Everybody's Song",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02dada57bdf264ab0735e8a5da",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273dada57bdf264ab0735e8a5da",
-   "url": "https://open.spotify.com/track/4VFnqeU71TQ9SfCVC0yYpy",
-   "album_url": "https://open.spotify.com/album/1zfMzpttD26Zt2oOGgJb8Z",
-   "played_at": "2026-12-15T14:58:51.967Z"
-  },
-  {
-   "name": "Tick Of The Clock (Extended Overdrive)",
-   "artist": "Chromatics",
-   "album": "Tick Of The Clock",
-   "year": 2013,
-   "image": "https://i.scdn.co/image/ab67616d00001e02bb53c786a9aebe91240a8dce",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273bb53c786a9aebe91240a8dce",
-   "url": "https://open.spotify.com/track/0I2uIgFFNynFnH9PhUsiuz",
-   "album_url": "https://open.spotify.com/album/5whQsHpQHWMoNqLSut0o2a",
-   "played_at": "2026-12-15T14:54:34.863Z"
   }
  ],
  "top_artists": [
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9848,
+   "plays": 9849,
    "covers": [
     {
      "name": "Amazing",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12103,
+   "plays": 12104,
    "covers": [
     {
      "name": "Material Girl",
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "The Lord of the Rings: Legolas - Official Reveal Trailer - REACTION",
+   "show": "An Unexpected Podcast: Talkin' Tolkien",
+   "show_uri": "spotify:show:6FPTndfWLnXeXsc64HGGa5",
+   "release_date": "2026-12-16",
+   "duration_ms": 5130360,
+   "image": "https://i.scdn.co/image/ab67656300005f1f5ee59b64ee97d54743ad8e2d",
+   "first_seen": "2026-12-16T22:40:02Z",
+   "progress_ms": 2228240,
+   "last_seen": "2026-12-16T22:40:02Z",
+   "url": "https://open.spotify.com/episode/2h8zPPZUZpgwhjV2ALzdws",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f886dd25a83ead6abeffe92b0"
+  },
+  {
+   "name": "The great stall: China’s growth challenges",
+   "show": "Economist Podcasts",
+   "show_uri": "spotify:show:2ZFDmgDS2Z6xccP51s1zFQ",
+   "release_date": "2026-12-16",
+   "duration_ms": 1129952,
+   "image": "https://i.scdn.co/image/ab67656300005f1fca763804cf1e1a2ed1af449a",
+   "first_seen": "2026-12-16T22:40:02Z",
+   "progress_ms": 76013,
+   "last_seen": "2026-12-16T22:40:02Z",
+   "url": "https://open.spotify.com/episode/5mkwhqyGCN3QD1qNpASUoz",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f3d63c8a3f5c8f7b8b0c1443b"
+  },
+  {
    "name": "If You Knew Why Men Like Huw Edwards Walk Free…| Steven Barrett",
    "show": "heretics. | andrew gold",
    "show_uri": "spotify:show:2NiFf7pGB4pqkvbrnS1b9X",
@@ -1620,32 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-15T03:10:03Z",
    "url": "https://open.spotify.com/episode/4oDZ2gjOUIaospAP1f31Ou",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "Is Your Smart Home Spying on You?",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-12-14",
-   "duration_ms": 713429,
-   "image": "https://i.scdn.co/image/ab67656300005f1f7132bd9e6c38eace69842c4c",
-   "first_seen": "2026-12-15T01:10:04Z",
-   "progress_ms": 713429,
-   "last_seen": "2026-12-15T01:10:04Z",
-   "url": "https://open.spotify.com/episode/2yTi8AiIBljgmFjScHyYDm",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "Minnesota Now: Dec. 14, 2026",
-   "show": "Minnesota Now",
-   "show_uri": "spotify:show:61oEbjIMX0lVNvf0MyrEX8",
-   "release_date": "2026-12-14",
-   "duration_ms": 3300414,
-   "image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343",
-   "first_seen": "2026-12-14T23:40:02Z",
-   "progress_ms": 2720480,
-   "last_seen": "2026-12-15T01:10:03Z",
-   "url": "https://open.spotify.com/episode/13lUQUu7WJ74rJXA4GQNiC",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
   }
  ],
  "top_shows": [
