@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-16T05:10:07Z",
- "synced": "2026-12-16T05:10:02Z",
+ "generated": "2026-12-16T06:10:25Z",
+ "synced": "2026-12-16T06:10:02Z",
  "totals": {
   "plays": 126296,
   "hours": 8589.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Democrats Haven't Decided on a Candidate for President",
+   "show": "RealClearPolitics Podcast",
+   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
+   "release_date": "2026-12-15",
+   "duration_ms": 3001025,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
+   "first_seen": "2026-12-15T23:40:02Z",
+   "progress_ms": 3080800,
+   "last_seen": "2026-12-16T06:10:02Z",
+   "url": "https://open.spotify.com/episode/5OjiF0o9zPpCuPFA0rAXF9",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
+  },
+  {
    "name": "#2596 - William Shatner",
    "show": "The Joe Rogan Experience",
    "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-16T05:10:02Z",
    "url": "https://open.spotify.com/episode/6mVKt6kUBRtFQeDbSqS4Xp",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
-  },
-  {
-   "name": "Democrats Haven't Decided on a Candidate for President",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-12-15",
-   "duration_ms": 3001025,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
-   "first_seen": "2026-12-15T23:40:02Z",
-   "progress_ms": 2632298,
-   "last_seen": "2026-12-16T03:40:02Z",
-   "url": "https://open.spotify.com/episode/5OjiF0o9zPpCuPFA0rAXF9",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
   },
   {
    "name": "Putin denies invading Ukraine and demands new conditions for peace at G20",
