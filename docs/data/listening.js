@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-16T17:40:09Z",
- "synced": "2026-12-16T17:40:02Z",
+ "generated": "2026-12-16T18:10:08Z",
+ "synced": "2026-12-16T18:10:02Z",
  "totals": {
-  "plays": 126299,
-  "hours": 8589.3,
+  "plays": 126301,
+  "hours": 8589.4,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "MORE - Live from Auditorio Nacional, CDMX",
+   "artist": "The Warning",
+   "album": "Live from Auditorio Nacional, CDMX",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
+   "url": "https://open.spotify.com/track/0cRNHbTM0dpFLwGHWiv195",
+   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
+   "played_at": "2026-12-16T17:46:47.114Z"
+  },
+  {
+   "name": "Wild Side",
+   "artist": "Mötley Crüe",
+   "album": "Girls, Girls, Girls (Deluxe Version)",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c1b41df3ca1fc7f6a69feb4f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c1b41df3ca1fc7f6a69feb4f",
+   "url": "https://open.spotify.com/track/7zVpUAOuXY7pHHSm21jFEq",
+   "album_url": "https://open.spotify.com/album/0vPZhR1KpbRNBOQBsDScS8",
+   "played_at": "2026-12-16T17:43:07.898Z"
+  },
   {
    "name": "Good Vibrations - Remastered 2001",
    "artist": "The Beach Boys",
@@ -515,34 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5kz9GDBTX846OXwqWoyKzF",
    "album_url": "https://open.spotify.com/album/1L4HE00En7eNK74voVZums",
    "played_at": "2026-12-15T14:26:20.158Z"
-  },
-  {
-   "name": "The Sound of Silence",
-   "artist": "Disturbed",
-   "album": "Immortalized (Deluxe Edition)",
-   "year": 2015,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a58c62e75b82e9c3b47d9ef3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a58c62e75b82e9c3b47d9ef3",
-   "url": "https://open.spotify.com/track/0eZBeB2xFIS65jQHerispi",
-   "album_url": "https://open.spotify.com/album/1ROVEUk4lc2vD4a0IN1TWS",
-   "played_at": "2026-12-15T14:23:46.614Z"
-  },
-  {
-   "name": "Vogue",
-   "artist": "Madonna",
-   "album": "The Immaculate Collection",
-   "year": 1990,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e275f1fbda1c7bc82f9c386b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e275f1fbda1c7bc82f9c386b",
-   "url": "https://open.spotify.com/track/7j5TIXPi0cCbSSqItmbyZy",
-   "album_url": "https://open.spotify.com/album/5MzwGwnO9gkh0z6Nl4FF8h",
-   "played_at": "2026-12-15T14:19:37.535Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10796,
+   "plays": 10797,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33209,
+   "plays": 33210,
    "covers": [
     {
      "name": "Back In Black",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18886,
+   "plays": 18887,
    "covers": [
     {
      "name": "ERROR",
@@ -1441,7 +1441,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
      "url": "https://open.spotify.com/track/3zgbw0cxkS1DQ36O5hGydt",
      "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-     "plays": 507
+     "plays": 508
     },
     {
      "name": "Shot In The Dark",
