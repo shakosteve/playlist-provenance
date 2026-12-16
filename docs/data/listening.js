@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-16T17:10:08Z",
- "synced": "2026-12-16T17:10:02Z",
+ "generated": "2026-12-16T17:40:09Z",
+ "synced": "2026-12-16T17:40:02Z",
  "totals": {
-  "plays": 126296,
-  "hours": 8589.1,
+  "plays": 126299,
+  "hours": 8589.3,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Good Vibrations - Remastered 2001",
+   "artist": "The Beach Boys",
+   "album": "Smiley Smile (Remastered)",
+   "year": 1967,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fb9dac3244b8486758058a81",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fb9dac3244b8486758058a81",
+   "url": "https://open.spotify.com/track/5t9KYe0Fhd5cW6UYT4qP8f",
+   "album_url": "https://open.spotify.com/album/37rNuexqEXWeSIOiJtn3A9",
+   "played_at": "2026-12-16T17:38:23.770Z"
+  },
+  {
+   "name": "Givin the Dog a Bone",
+   "artist": "AC/DC",
+   "album": "Back In Black",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
+   "url": "https://open.spotify.com/track/6rAy2MsMUabbqu2VygrblP",
+   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
+   "played_at": "2026-12-16T17:34:44.173Z"
+  },
+  {
+   "name": "S!CK",
+   "artist": "The Warning",
+   "album": "S!CK",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a503dfcd0fa6d1f6988dce27",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a503dfcd0fa6d1f6988dce27",
+   "url": "https://open.spotify.com/track/5ofXHXnmlZ4zqFWCo6oGOB",
+   "album_url": "https://open.spotify.com/album/2NFOsuWL7fH1UpFGTWeHcs",
+   "played_at": "2026-12-16T17:31:11.170Z"
+  },
   {
    "name": "Death Letter Blues",
    "artist": "Son House",
@@ -504,51 +537,18 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/7j5TIXPi0cCbSSqItmbyZy",
    "album_url": "https://open.spotify.com/album/5MzwGwnO9gkh0z6Nl4FF8h",
    "played_at": "2026-12-15T14:19:37.535Z"
-  },
-  {
-   "name": "All I Know So Far",
-   "artist": "P!nk",
-   "album": "All I Know So Far",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e024bbe90f83d8fcf0c88e0b3cc",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734bbe90f83d8fcf0c88e0b3cc",
-   "url": "https://open.spotify.com/track/4LmN3eU1R1vVEdKuDELpGk",
-   "album_url": "https://open.spotify.com/album/0uVOhoZbkmOIM4kxJFT2IH",
-   "played_at": "2026-12-15T14:14:20.077Z"
-  },
-  {
-   "name": "Women - Remastered 2017",
-   "artist": "Def Leppard",
-   "album": "Hysteria (Super Deluxe)",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e02222cb38afc3b3b47d9df26aa",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
-   "url": "https://open.spotify.com/track/2q1njJdxOMEClSnuBWGMJa",
-   "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
-   "played_at": "2026-12-15T14:09:42.094Z"
-  },
-  {
-   "name": "Demon Fire",
-   "artist": "AC/DC",
-   "album": "POWER UP",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e026ee202215547101d947d4b9f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736ee202215547101d947d4b9f",
-   "url": "https://open.spotify.com/track/6jtUOVRO4p09Z7E35ERRL7",
-   "album_url": "https://open.spotify.com/album/3bTNxJYk2bwdWBMtrjBxb0",
-   "played_at": "2026-12-13T22:56:42.505Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10795,
+   "plays": 10796,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
   {
    "name": "AC/DC",
-   "plays": 4025,
+   "plays": 4026,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -633,7 +633,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
    "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
    "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "plays": 1595
+   "plays": 1596
   },
   {
    "name": "Material Girl",
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7127,
+   "plays": 7128,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33208,
+   "plays": 33209,
    "covers": [
     {
      "name": "Back In Black",
@@ -1032,7 +1032,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
      "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
      "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-     "plays": 1595
+     "plays": 1596
     },
     {
      "name": "Rocket - Remastered 2017",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18885,
+   "plays": 18886,
    "covers": [
     {
      "name": "ERROR",
