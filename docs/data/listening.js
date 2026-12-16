@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-16T14:40:08Z",
- "synced": "2026-12-16T14:40:02Z",
+ "generated": "2026-12-16T15:10:08Z",
+ "synced": "2026-12-16T15:10:02Z",
  "totals": {
   "plays": 126296,
   "hours": 8589.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Keep It or Kill It: 2026 Trends",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2026-12-15",
+   "duration_ms": 851520,
+   "image": "https://i.scdn.co/image/ab67656300005f1f012fbef111e534e2bf9f4355",
+   "first_seen": "2026-12-16T15:10:03Z",
+   "progress_ms": 851520,
+   "last_seen": "2026-12-16T15:10:03Z",
+   "url": "https://open.spotify.com/episode/5EMesi9KvTMGcZnIirouU5",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
+  {
    "name": "Is Ukraine goading Putin to escalate? With Mark Galeotti",
    "show": "Intelligence Squared",
    "show_uri": "spotify:show:7gnNY9Fy8QSRbjXZ00A9jW",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-15T00:10:02Z",
    "url": "https://open.spotify.com/episode/2tOuvDbudjLszdVZCpM7lz",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
-  },
-  {
-   "name": "Exclusive: Ukraine's drone mastermind Mykhailo Fedorov speaks to The Telegraph",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-14",
-   "duration_ms": 2554436,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd0181aa8e107980970460b5f",
-   "first_seen": "2026-12-14T21:40:02Z",
-   "progress_ms": 1201280,
-   "last_seen": "2026-12-14T22:40:03Z",
-   "url": "https://open.spotify.com/episode/0PB8OYt1QTJoenMacvytFS",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   }
  ],
  "top_shows": [
