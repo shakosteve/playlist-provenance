@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-16T18:40:09Z",
- "synced": "2026-12-16T18:40:02Z",
+ "generated": "2026-12-16T19:10:07Z",
+ "synced": "2026-12-16T19:10:02Z",
  "totals": {
-  "plays": 126303,
+  "plays": 126304,
   "hours": 8589.6,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Are You Gonna Go My Way",
+   "artist": "Lenny Kravitz",
+   "album": "Are You Gonna Go My Way",
+   "year": 1993,
+   "image": "https://i.scdn.co/image/ab67616d00001e02542d87e4d1512bf7facb3860",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273542d87e4d1512bf7facb3860",
+   "url": "https://open.spotify.com/track/45Ia1U4KtIjAPPU7Wv1Sea",
+   "album_url": "https://open.spotify.com/album/35LzZH7Fgog8lf1hfcdoMQ",
+   "played_at": "2026-12-16T18:57:34.051Z"
+  },
   {
    "name": "Dany’s Guitar Solo - Live from Auditorio Nacional, CDMX",
    "artist": "The Warning",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/507IFqPuG8mBQoKebfGG9t",
    "album_url": "https://open.spotify.com/album/18tV6PLXYvVjsdOVk0S7M8",
    "played_at": "2026-12-15T14:36:06.128Z"
-  },
-  {
-   "name": "Take It to the Limit - 2013 Remaster",
-   "artist": "Eagles",
-   "album": "One of These Nights (2013 Remaster)",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e025d0a8e54aba5181c79593b94",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735d0a8e54aba5181c79593b94",
-   "url": "https://open.spotify.com/track/2cWHN0WK52RGAWHgaDamUA",
-   "album_url": "https://open.spotify.com/album/0F77QekrNe8vVAjU2sepja",
-   "played_at": "2026-12-15T14:33:58.204Z"
   }
  ],
  "top_artists": [
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9845,
+   "plays": 9846,
    "covers": [
     {
      "name": "Amazing",
