@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-16T15:10:08Z",
- "synced": "2026-12-16T15:10:02Z",
+ "generated": "2026-12-16T15:40:08Z",
+ "synced": "2026-12-16T15:40:02Z",
  "totals": {
   "plays": 126296,
   "hours": 8589.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "If You Knew Why Men Like Huw Edwards Walk Free…| Steven Barrett",
+   "show": "heretics. | andrew gold",
+   "show_uri": "spotify:show:2NiFf7pGB4pqkvbrnS1b9X",
+   "release_date": "2026-12-14",
+   "duration_ms": 3295850,
+   "image": "https://i.scdn.co/image/ab67656300005f1f20a68d386d8c70d9bfc8df2a",
+   "first_seen": "2026-12-16T15:40:02Z",
+   "progress_ms": 109367,
+   "last_seen": "2026-12-16T15:40:02Z",
+   "url": "https://open.spotify.com/episode/5KaUuO7qj1mLBP1E63GIpZ",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd8823e1f61ecdf67e483b5ce"
+  },
+  {
    "name": "Keep It or Kill It: 2026 Trends",
    "show": "Kennedy Saves the World",
    "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-15T01:10:03Z",
    "url": "https://open.spotify.com/episode/13lUQUu7WJ74rJXA4GQNiC",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
-  },
-  {
-   "name": "Democratic Contenders for the 2028 Presidential Run",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-12-14",
-   "duration_ms": 3001443,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
-   "first_seen": "2026-12-14T22:40:02Z",
-   "progress_ms": 3001443,
-   "last_seen": "2026-12-15T00:10:02Z",
-   "url": "https://open.spotify.com/episode/2tOuvDbudjLszdVZCpM7lz",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
   }
  ],
  "top_shows": [
