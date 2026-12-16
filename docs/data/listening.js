@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-16T12:10:09Z",
- "synced": "2026-12-16T12:10:02Z",
+ "generated": "2026-12-16T12:40:10Z",
+ "synced": "2026-12-16T12:40:02Z",
  "totals": {
   "plays": 126296,
   "hours": 8589.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Is Ukraine goading Putin to escalate? With Mark Galeotti",
+   "show": "Intelligence Squared",
+   "show_uri": "spotify:show:7gnNY9Fy8QSRbjXZ00A9jW",
+   "release_date": "2026-12-16",
+   "duration_ms": 2044003,
+   "image": "https://i.scdn.co/image/ab67656300005f1f7648c38dc54e0f96dcb35816",
+   "first_seen": "2026-12-16T12:10:02Z",
+   "progress_ms": 1802196,
+   "last_seen": "2026-12-16T12:40:02Z",
+   "url": "https://open.spotify.com/episode/3WFRVuk8PYuUW0HfxbdY0D",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f4b328600f6be4cce175cc6b9"
+  },
+  {
    "name": "Democrats Haven't Decided on a Candidate for President",
    "show": "RealClearPolitics Podcast",
    "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-14T22:10:04Z",
    "url": "https://open.spotify.com/episode/71tj4OaxIdl9ATHYzh0vwo",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fed63d3d8cfa879f4cd73c37b"
-  },
-  {
-   "name": "The Vietnam War: How America Walked Into Disaster (Part 1)",
-   "show": "The Rest Is History",
-   "show_uri": "spotify:show:7Cvsbcjhtur7nplC148TWy",
-   "release_date": "2026-12-09",
-   "duration_ms": 3546560,
-   "image": "https://i.scdn.co/image/ab67656300005f1f138fe335cde908a5cc66af73",
-   "first_seen": "2026-12-14T04:40:02Z",
-   "progress_ms": 3495883,
-   "last_seen": "2026-12-14T19:40:04Z",
-   "url": "https://open.spotify.com/episode/4LWUYS8OmvthFMlTBZZV1l",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f5470f608a42e57104c1f0720"
   }
  ],
  "top_shows": [
