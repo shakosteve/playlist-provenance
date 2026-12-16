@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-16T03:40:09Z",
- "synced": "2026-12-16T03:40:02Z",
+ "generated": "2026-12-16T04:10:09Z",
+ "synced": "2026-12-16T04:10:01Z",
  "totals": {
   "plays": 126296,
   "hours": 8589.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "#2596 - William Shatner",
+   "show": "The Joe Rogan Experience",
+   "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
+   "release_date": "2026-12-15",
+   "duration_ms": 11950441,
+   "image": "https://i.scdn.co/image/ab67656300005f1ff914cb7e1ec6424213990ed2",
+   "first_seen": "2026-12-16T04:10:02Z",
+   "progress_ms": 589805,
+   "last_seen": "2026-12-16T04:10:02Z",
+   "url": "https://open.spotify.com/episode/6mVKt6kUBRtFQeDbSqS4Xp",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
+  },
+  {
    "name": "Democrats Haven't Decided on a Candidate for President",
    "show": "RealClearPolitics Podcast",
    "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-14T19:40:04Z",
    "url": "https://open.spotify.com/episode/4LWUYS8OmvthFMlTBZZV1l",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f5470f608a42e57104c1f0720"
-  },
-  {
-   "name": "Media Monday: The Times’s Letterboxd Sequel & ESPN’s Booth Breakup",
-   "show": "The Powers That Be: Daily",
-   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
-   "release_date": "2026-12-14",
-   "duration_ms": 1341753,
-   "image": "https://i.scdn.co/image/ab67656300005f1f86de1b9be3ee5214e3c854d2",
-   "first_seen": "2026-12-14T18:40:02Z",
-   "progress_ms": 772160,
-   "last_seen": "2026-12-14T19:10:03Z",
-   "url": "https://open.spotify.com/episode/3Qhh0iT9C6GM3BSsyNaPix",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
   }
  ],
  "top_shows": [
