@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-16T13:40:09Z",
- "synced": "2026-12-16T13:40:02Z",
+ "generated": "2026-12-16T14:40:08Z",
+ "synced": "2026-12-16T14:40:02Z",
  "totals": {
   "plays": 126296,
   "hours": 8589.1,
@@ -1492,19 +1492,6 @@ window.LISTENING = {
  ],
  "episodes": [
   {
-   "name": "Celebrating 40 Years of The Jayhawks with Gary Louris!",
-   "show": "Adam Carolla Show",
-   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
-   "release_date": "2026-12-16",
-   "duration_ms": 6230779,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
-   "first_seen": "2026-12-16T13:10:02Z",
-   "progress_ms": 6184836,
-   "last_seen": "2026-12-16T13:40:02Z",
-   "url": "https://open.spotify.com/episode/3qBEM7N94HQVUPlAheDwh9",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
-  },
-  {
    "name": "Is Ukraine goading Putin to escalate? With Mark Galeotti",
    "show": "Intelligence Squared",
    "show_uri": "spotify:show:7gnNY9Fy8QSRbjXZ00A9jW",
@@ -1512,10 +1499,23 @@ window.LISTENING = {
    "duration_ms": 2044003,
    "image": "https://i.scdn.co/image/ab67656300005f1f7648c38dc54e0f96dcb35816",
    "first_seen": "2026-12-16T12:10:02Z",
-   "progress_ms": 1802196,
-   "last_seen": "2026-12-16T12:40:02Z",
+   "progress_ms": 2044003,
+   "last_seen": "2026-12-16T14:40:02Z",
    "url": "https://open.spotify.com/episode/3WFRVuk8PYuUW0HfxbdY0D",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f4b328600f6be4cce175cc6b9"
+  },
+  {
+   "name": "Celebrating 40 Years of The Jayhawks with Gary Louris!",
+   "show": "Adam Carolla Show",
+   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
+   "release_date": "2026-12-16",
+   "duration_ms": 6230779,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
+   "first_seen": "2026-12-16T13:10:02Z",
+   "progress_ms": 6279052,
+   "last_seen": "2026-12-16T14:40:02Z",
+   "url": "https://open.spotify.com/episode/3qBEM7N94HQVUPlAheDwh9",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   },
   {
    "name": "Democrats Haven't Decided on a Candidate for President",
