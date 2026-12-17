@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-17T19:40:09Z",
- "synced": "2026-12-17T19:40:02Z",
+ "generated": "2026-12-17T20:10:07Z",
+ "synced": "2026-12-17T20:10:02Z",
  "totals": {
-  "plays": 126347,
-  "hours": 8592.7,
+  "plays": 126354,
+  "hours": 8593.2,
   "artists": 706,
   "albums": 1543,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Son of a Preacher Man",
+   "artist": "Dusty Springfield",
+   "album": "Dusty In Memphis [Deluxe Edition]",
+   "year": 1969,
+   "image": "https://i.scdn.co/image/ab67616d00001e025aaa2395bb5c2016c1e2f6f0",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735aaa2395bb5c2016c1e2f6f0",
+   "url": "https://open.spotify.com/track/7odHgoLFi3GQ90E9PeraI3",
+   "album_url": "https://open.spotify.com/album/6SNMenG3NjZyqgI5p4Hcmg",
+   "played_at": "2026-12-17T20:07:07.445Z"
+  },
+  {
+   "name": "A Beautiful Life",
+   "artist": "Dorothy",
+   "album": "Gifts From The Holy Ghost",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e021aa1b81fbee5a40d6fb4c8c2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa1b81fbee5a40d6fb4c8c2",
+   "url": "https://open.spotify.com/track/7jabc4dRHaNUBl7SDE881N",
+   "album_url": "https://open.spotify.com/album/258YZ2TUzI1SJBU626eYFc",
+   "played_at": "2026-12-17T20:04:37.769Z"
+  },
+  {
+   "name": "I'm A Believer - Radio Edit",
+   "artist": "Smash Mouth",
+   "album": "Smash Mouth",
+   "year": 2001,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e271723e2054ba24d0b06075",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e271723e2054ba24d0b06075",
+   "url": "https://open.spotify.com/track/1RC5Mb0VhnlhnMlFDnrvE0",
+   "album_url": "https://open.spotify.com/album/0E0q3hPeALlDvoDvYztYeH",
+   "played_at": "2026-12-17T20:01:01.750Z"
+  },
+  {
+   "name": "St. Elmos Fire (Man in Motion)",
+   "artist": "John Parr",
+   "album": "St. Elmo's Fire - Music From The Original Motion Picture Soundtrack",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c500e7ab2ab870a9fed56e8f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c500e7ab2ab870a9fed56e8f",
+   "url": "https://open.spotify.com/track/1A2PWRltFrX8iB8IP3CUgo",
+   "album_url": "https://open.spotify.com/album/70P9doc1EAqyb36gRmaPcU",
+   "played_at": "2026-12-17T19:57:57.948Z"
+  },
+  {
+   "name": "How Many More Times - 1993 Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin",
+   "year": 1969,
+   "image": "https://i.scdn.co/image/ab67616d00001e026f2f499c1df1f210c9b34b32",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736f2f499c1df1f210c9b34b32",
+   "url": "https://open.spotify.com/track/5VBzIn9cBH4BNa1c6Zilba",
+   "album_url": "https://open.spotify.com/album/3ycjBixZf7S3WpC5WZhhUK",
+   "played_at": "2026-12-17T19:53:45.650Z"
+  },
+  {
+   "name": "Iron Man - 2012 - Remaster",
+   "artist": "Black Sabbath",
+   "album": "Paranoid (Remaster)",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d5fccf9ce08b6a1e7d12a222",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fccf9ce08b6a1e7d12a222",
+   "url": "https://open.spotify.com/track/3IOQZRcEkplCXg6LofKqE9",
+   "album_url": "https://open.spotify.com/album/6r7LZXAVueS5DqdrvXJJK7",
+   "played_at": "2026-12-17T19:40:54.658Z"
+  },
+  {
+   "name": "End of You",
+   "artist": "Poppy, Amy Lee, Courtney LaPlante",
+   "album": "End of You",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e02460c53e36b10048efc49e76c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273460c53e36b10048efc49e76c",
+   "url": "https://open.spotify.com/track/0PsFsv5xUyX06ZhIEtFkeA",
+   "album_url": "https://open.spotify.com/album/7heJiiZpgQXmqVIoz2Fra1",
+   "played_at": "2026-12-17T19:34:58.749Z"
+  },
   {
    "name": "CHOKE",
    "artist": "The Warning",
@@ -460,83 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/00vYs0qZA40Z8AAaN7xmMO",
    "album_url": "https://open.spotify.com/album/7qEP3i0f0zfk6JUFW3SyeN",
    "played_at": "2026-12-16T21:55:43.378Z"
-  },
-  {
-   "name": "Cradle Of Love",
-   "artist": "Billy Idol",
-   "album": "Charmed Life",
-   "year": 1990,
-   "image": "https://i.scdn.co/image/ab67616d00001e029290a5f1a7e0e3e9ddb11073",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2739290a5f1a7e0e3e9ddb11073",
-   "url": "https://open.spotify.com/track/5TSANSqPTD6nBG0NSJWmVB",
-   "album_url": "https://open.spotify.com/album/4GCciwt8efweJZ4AEEvnTQ",
-   "played_at": "2026-12-16T21:52:38.762Z"
-  },
-  {
-   "name": "Are You Gonna Go My Way",
-   "artist": "Lenny Kravitz",
-   "album": "Are You Gonna Go My Way",
-   "year": 1993,
-   "image": "https://i.scdn.co/image/ab67616d00001e02542d87e4d1512bf7facb3860",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273542d87e4d1512bf7facb3860",
-   "url": "https://open.spotify.com/track/45Ia1U4KtIjAPPU7Wv1Sea",
-   "album_url": "https://open.spotify.com/album/35LzZH7Fgog8lf1hfcdoMQ",
-   "played_at": "2026-12-16T18:57:34.051Z"
-  },
-  {
-   "name": "Dany’s Guitar Solo - Live from Auditorio Nacional, CDMX",
-   "artist": "The Warning",
-   "album": "Live from Auditorio Nacional, CDMX",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
-   "url": "https://open.spotify.com/track/7buuAwgtMcwqZTUYSqGNDK",
-   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-   "played_at": "2026-12-16T18:23:30.504Z"
-  },
-  {
-   "name": "You Should Be Dancing",
-   "artist": "Bee Gees",
-   "album": "Children Of The World",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e0245b4e9481e0846c16553a048",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27345b4e9481e0846c16553a048",
-   "url": "https://open.spotify.com/track/2xiOdusRnZezQok1RgLNeS",
-   "album_url": "https://open.spotify.com/album/4V8z8vZUCyYUBlUI9CfSbY",
-   "played_at": "2026-12-16T18:19:16.042Z"
-  },
-  {
-   "name": "MORE - Live from Auditorio Nacional, CDMX",
-   "artist": "The Warning",
-   "album": "Live from Auditorio Nacional, CDMX",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
-   "url": "https://open.spotify.com/track/0cRNHbTM0dpFLwGHWiv195",
-   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-   "played_at": "2026-12-16T17:46:47.114Z"
-  },
-  {
-   "name": "Wild Side",
-   "artist": "Mötley Crüe",
-   "album": "Girls, Girls, Girls (Deluxe Version)",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c1b41df3ca1fc7f6a69feb4f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c1b41df3ca1fc7f6a69feb4f",
-   "url": "https://open.spotify.com/track/7zVpUAOuXY7pHHSm21jFEq",
-   "album_url": "https://open.spotify.com/album/0vPZhR1KpbRNBOQBsDScS8",
-   "played_at": "2026-12-16T17:43:07.898Z"
-  },
-  {
-   "name": "Good Vibrations - Remastered 2001",
-   "artist": "The Beach Boys",
-   "album": "Smiley Smile (Remastered)",
-   "year": 1967,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fb9dac3244b8486758058a81",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fb9dac3244b8486758058a81",
-   "url": "https://open.spotify.com/track/5t9KYe0Fhd5cW6UYT4qP8f",
-   "album_url": "https://open.spotify.com/album/37rNuexqEXWeSIOiJtn3A9",
-   "played_at": "2026-12-16T17:38:23.770Z"
   }
  ],
  "top_artists": [
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2338,
+   "plays": 2339,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7129,
+   "plays": 7131,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -844,7 +844,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2736f2f499c1df1f210c9b34b32",
      "url": "https://open.spotify.com/track/3Zr81qUZEhR4vPeUFUsBB0",
      "album_url": "https://open.spotify.com/album/3ycjBixZf7S3WpC5WZhhUK",
-     "plays": 513
+     "plays": 514
     },
     {
      "name": "Whole Lotta Love - 1990 Remaster",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28942,
+   "plays": 28943,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -960,7 +960,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fccf9ce08b6a1e7d12a222",
      "url": "https://open.spotify.com/track/3IOQZRcEkplCXg6LofKqE9",
      "album_url": "https://open.spotify.com/album/6r7LZXAVueS5DqdrvXJJK7",
-     "plays": 724
+     "plays": 725
     },
     {
      "name": "Crazy On You",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33225,
+   "plays": 33226,
    "covers": [
     {
      "name": "Back In Black",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12108,
+   "plays": 12109,
    "covers": [
     {
      "name": "Material Girl",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18896,
+   "plays": 18898,
    "covers": [
     {
      "name": "ERROR",
@@ -1749,7 +1749,7 @@ window.LISTENING = {
     "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa1b81fbee5a40d6fb4c8c2",
     "url": "https://open.spotify.com/track/7jabc4dRHaNUBl7SDE881N",
     "album_url": "https://open.spotify.com/album/258YZ2TUzI1SJBU626eYFc",
-    "plays": 175,
+    "plays": 176,
     "total": 45,
     "run_back": 38,
     "went_back": 6,
