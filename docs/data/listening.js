@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-17T15:40:09Z",
- "synced": "2026-12-17T15:40:02Z",
+ "generated": "2026-12-17T16:10:09Z",
+ "synced": "2026-12-17T16:10:01Z",
  "totals": {
-  "plays": 126330,
-  "hours": 8591.5,
+  "plays": 126336,
+  "hours": 8591.8,
   "artists": 706,
   "albums": 1543,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Just a Gigolo / I Ain't Got Nobody - 45 Version",
+   "artist": "David Lee Roth",
+   "album": "Just a Gigolo/I Ain't Got Nobody (45 Version) / Just a Gigolo/I Ain't Got Nobody [Remix]",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e021015021b32117f9df269539c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731015021b32117f9df269539c",
+   "url": "https://open.spotify.com/track/0QcIphdyZIVgFvW7ijEiPX",
+   "album_url": "https://open.spotify.com/album/46LRDmqWRZ3kiPcZ1LuvSc",
+   "played_at": "2026-12-17T15:57:52.117Z"
+  },
+  {
+   "name": "ZITTI E BUONI",
+   "artist": "Måneskin",
+   "album": "Teatro d'ira - Vol. I",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e025aa05015cfa7bd2943c29b21",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735aa05015cfa7bd2943c29b21",
+   "url": "https://open.spotify.com/track/776AftMmFFAWUIEAb3lHhw",
+   "album_url": "https://open.spotify.com/album/7KF1Ain9mYYlg5M46g0i4A",
+   "played_at": "2026-12-17T15:53:32.552Z"
+  },
+  {
+   "name": "Qué Más Quieres",
+   "artist": "The Warning",
+   "album": "Hell You Call A Dream / Qué Más Quieres",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e021de072325338eb79a68f30f5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731de072325338eb79a68f30f5",
+   "url": "https://open.spotify.com/track/41hP8Zj09hdeQywGGIcXxA",
+   "album_url": "https://open.spotify.com/album/0tkvYVQovNWfCE5tf1Viir",
+   "played_at": "2026-12-17T15:50:17.299Z"
+  },
+  {
+   "name": "Crazy Little Thing Called Love",
+   "artist": "Queen",
+   "album": "The Game",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a4e6eac83c0fe38bf682f643",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a4e6eac83c0fe38bf682f643",
+   "url": "https://open.spotify.com/track/7uON6DWIjXgmLQIfGsWXpV",
+   "album_url": "https://open.spotify.com/album/6l8tOdUItDC01Qmb91Lo8W",
+   "played_at": "2026-12-17T15:47:11.925Z"
+  },
+  {
+   "name": "Goin' Crazy (Loco del Calor)",
+   "artist": "David Lee Roth",
+   "album": "Eat 'Em and Smile",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e022b43e9665046dbe3b1a5e34a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732b43e9665046dbe3b1a5e34a",
+   "url": "https://open.spotify.com/track/5dZiQVyXv66lYP2SSm8Ne1",
+   "album_url": "https://open.spotify.com/album/0Ali88C44gQdI065upsgKU",
+   "played_at": "2026-12-17T15:44:23.476Z"
+  },
+  {
+   "name": "Poison",
+   "artist": "Alice Cooper",
+   "album": "Trash",
+   "year": 1989,
+   "image": "https://i.scdn.co/image/ab67616d00001e0234b292a289c635532da02671",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27334b292a289c635532da02671",
+   "url": "https://open.spotify.com/track/5XcZRgJv3zMhTqCyESjQrF",
+   "album_url": "https://open.spotify.com/album/033cvSPAuSU5ArRfIgQSDU",
+   "played_at": "2026-12-17T15:41:12.720Z"
+  },
   {
    "name": "Rolling in the Deep",
    "artist": "Adele",
@@ -471,78 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2UjzN59gFTmybXfT3aeZBh",
    "album_url": "https://open.spotify.com/album/0Qv3cNebPzkTO8CNcbJLsd",
    "played_at": "2026-12-15T20:09:48.769Z"
-  },
-  {
-   "name": "Once in a Lifetime - 2005 Remaster",
-   "artist": "Talking Heads",
-   "album": "Remain in Light (Deluxe Version)",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e56fa8c916dc6ce419dcf557",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e56fa8c916dc6ce419dcf557",
-   "url": "https://open.spotify.com/track/38Ngied9rBORlAbLYNCl4k",
-   "album_url": "https://open.spotify.com/album/3AQgdwMNCiN7awXch5fAaG",
-   "played_at": "2026-12-15T20:06:05.315Z"
-  },
-  {
-   "name": "Sunday Bloody Sunday - Remastered 2008",
-   "artist": "U2",
-   "album": "War (Remastered)",
-   "year": 1983,
-   "image": "https://i.scdn.co/image/ab67616d00001e02673526fcf35ab235e1a9d94c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273673526fcf35ab235e1a9d94c",
-   "url": "https://open.spotify.com/track/6C4LXC9UFH1IKiHYOp0BiJ",
-   "album_url": "https://open.spotify.com/album/6GaqU0TlYBKHUiSJ0AT9A2",
-   "played_at": "2026-12-15T20:01:44.987Z"
-  },
-  {
-   "name": "Playing with the Boys - From \"Top Gun\" Original Soundtrack",
-   "artist": "Kenny Loggins",
-   "album": "Top Gun - Motion Picture Soundtrack (Special Expanded Edition)",
-   "year": 1999,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b8f8d696810d68ce774e3a2f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b8f8d696810d68ce774e3a2f",
-   "url": "https://open.spotify.com/track/5mQYBoGU3BOAqiFq54b51i",
-   "album_url": "https://open.spotify.com/album/6K8iDZW8jPaoiqSzFFebJA",
-   "played_at": "2026-12-15T19:57:05.023Z"
-  },
-  {
-   "name": "Get Mine",
-   "artist": "Saving Escape",
-   "album": "Get Mine",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02730eac18e294e49eab51a34e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273730eac18e294e49eab51a34e",
-   "url": "https://open.spotify.com/track/08gbLPbnnIg00c9l4yleXD",
-   "album_url": "https://open.spotify.com/album/2DAfvJsZK92xQzXzAMtD5Q",
-   "played_at": "2026-12-15T19:53:05.177Z"
-  },
-  {
-   "name": "Under Pressure (feat. David Bowie)",
-   "artist": "Queen, David Bowie",
-   "album": "Hot Space",
-   "year": 1982,
-   "image": "https://i.scdn.co/image/ab67616d00001e0244c0a9843fac69db4d56d14e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27344c0a9843fac69db4d56d14e",
-   "url": "https://open.spotify.com/track/2nrG5UtAcqXbYttu7MXP1p",
-   "album_url": "https://open.spotify.com/album/4pFJdTvK6zNyWOO3W1hkGd",
-   "played_at": "2026-12-15T19:47:56.552Z"
-  },
-  {
-   "name": "Who Are You",
-   "artist": "The Who",
-   "album": "Who Are You",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e02238b25b3d5884cb4f6027663",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273238b25b3d5884cb4f6027663",
-   "url": "https://open.spotify.com/track/23IJ5wLRhEZ9DOuia5mPiZ",
-   "album_url": "https://open.spotify.com/album/7at3CV9Y9P57wsEXkfU0q8",
-   "played_at": "2026-12-15T19:43:49.615Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10798,
+   "plays": 10799,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -590,7 +590,7 @@ window.LISTENING = {
   },
   {
    "name": "Queen",
-   "plays": 1932,
+   "plays": 1933,
    "url": "https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d",
    "image": "https://i.scdn.co/image/ab67616d00001e0207744e2ed983efa3e6620a47"
   },
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33218,
+   "plays": 33222,
    "covers": [
     {
      "name": "Back In Black",
@@ -1109,7 +1109,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27334b292a289c635532da02671",
      "url": "https://open.spotify.com/track/5XcZRgJv3zMhTqCyESjQrF",
      "album_url": "https://open.spotify.com/album/033cvSPAuSU5ArRfIgQSDU",
-     "plays": 517
+     "plays": 518
     }
    ]
   },
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18890,
+   "plays": 18892,
    "covers": [
     {
      "name": "ERROR",
@@ -1485,7 +1485,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2735aa05015cfa7bd2943c29b21",
      "url": "https://open.spotify.com/track/6Vfo6O3hk38vDcSpazNo3p",
      "album_url": "https://open.spotify.com/album/7KF1Ain9mYYlg5M46g0i4A",
-     "plays": 415
+     "plays": 416
     }
    ]
   }
