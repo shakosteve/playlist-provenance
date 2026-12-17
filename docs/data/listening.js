@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-17T01:40:08Z",
- "synced": "2026-12-17T01:40:02Z",
+ "generated": "2026-12-17T02:10:08Z",
+ "synced": "2026-12-17T02:10:01Z",
  "totals": {
   "plays": 126310,
   "hours": 8590.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Jesus Ochoa Charged with Two counts of Second-Degree Murder in the Shooting Death of Alex Pretti",
+   "show": "RealClearPolitics Podcast",
+   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
+   "release_date": "2026-12-16",
+   "duration_ms": 3000032,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
+   "first_seen": "2026-12-17T01:40:02Z",
+   "progress_ms": 2423744,
+   "last_seen": "2026-12-17T02:10:02Z",
+   "url": "https://open.spotify.com/episode/66FLZpcnhb92Jd60SEQD3B",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
+  },
+  {
    "name": "Inside the Wild World of Florida’s Python Huntress",
    "show": "Kennedy Saves the World",
    "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-17T01:40:02Z",
    "url": "https://open.spotify.com/episode/4nE2eVbDj89JkTgKwyvqa5",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "Jesus Ochoa Charged with Two counts of Second-Degree Murder in the Shooting Death of Alex Pretti",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-12-16",
-   "duration_ms": 3000032,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
-   "first_seen": "2026-12-17T01:40:02Z",
-   "progress_ms": 893854,
-   "last_seen": "2026-12-17T01:40:02Z",
-   "url": "https://open.spotify.com/episode/66FLZpcnhb92Jd60SEQD3B",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
   },
   {
    "name": "The Lord of the Rings: Legolas - Official Reveal Trailer - REACTION",
