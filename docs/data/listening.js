@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-17T19:10:29Z",
- "synced": "2026-12-17T19:10:02Z",
+ "generated": "2026-12-17T19:40:09Z",
+ "synced": "2026-12-17T19:40:02Z",
  "totals": {
-  "plays": 126342,
-  "hours": 8592.3,
+  "plays": 126347,
+  "hours": 8592.7,
   "artists": 706,
   "albums": 1543,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "CHOKE",
+   "artist": "The Warning",
+   "album": "CHOKE",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02650bab17f0b4dd6b4452103d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273650bab17f0b4dd6b4452103d",
+   "url": "https://open.spotify.com/track/4u7RK85A85XeymVXiwtv0a",
+   "album_url": "https://open.spotify.com/album/3zOPNnVojU3wnPUzRcEoLJ",
+   "played_at": "2026-12-17T19:31:45.454Z"
+  },
+  {
+   "name": "No More Tears",
+   "artist": "O'keefe Music Foundation",
+   "album": "No More Tears",
+   "year": 2020,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ec3c8cbf0a40d8f18ece57cc",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ec3c8cbf0a40d8f18ece57cc",
+   "url": "https://open.spotify.com/track/4Dw1w3bprMS75iedRNka6Y",
+   "album_url": "https://open.spotify.com/album/2rStAGZsPFrPDZ039u8ZUR",
+   "played_at": "2026-12-17T19:27:53.114Z"
+  },
+  {
+   "name": "Mr. Bojangles - Remastered 2001",
+   "artist": "Nitty Gritty Dirt Band",
+   "album": "Certified Hits (Remastered)",
+   "year": 2001,
+   "image": "https://i.scdn.co/image/ab67616d00001e026b83cabfed67cdd0016b0191",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736b83cabfed67cdd0016b0191",
+   "url": "https://open.spotify.com/track/3cq6mwsjgygbwRIi9wVPGv",
+   "album_url": "https://open.spotify.com/album/2ZJcwgKQMSLyQAfBJsWfbD",
+   "played_at": "2026-12-17T19:20:59.877Z"
+  },
+  {
+   "name": "Coming Home",
+   "artist": "Eskobar",
+   "album": "Coming Home",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e023f78eb9dd0c9d9890a7f3305",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733f78eb9dd0c9d9890a7f3305",
+   "url": "https://open.spotify.com/track/1m3xdSBER0Vcv68BWW4vmn",
+   "album_url": "https://open.spotify.com/album/1fUNSjW6MG9QlPNDus7TQ7",
+   "played_at": "2026-12-17T19:17:23.961Z"
+  },
+  {
+   "name": "Take A Chance On Me",
+   "artist": "ABBA",
+   "album": "The Album",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e026f705bef76c1d861c4d51d8c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736f705bef76c1d861c4d51d8c",
+   "url": "https://open.spotify.com/track/5BckPAYcKEJuYs1eV1BHHe",
+   "album_url": "https://open.spotify.com/album/5fLOHW1UXr1cJrnXiU3FBt",
+   "played_at": "2026-12-17T19:12:43.389Z"
+  },
   {
    "name": "Cruel Summer",
    "artist": "Bananarama",
@@ -482,67 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5t9KYe0Fhd5cW6UYT4qP8f",
    "album_url": "https://open.spotify.com/album/37rNuexqEXWeSIOiJtn3A9",
    "played_at": "2026-12-16T17:38:23.770Z"
-  },
-  {
-   "name": "Givin the Dog a Bone",
-   "artist": "AC/DC",
-   "album": "Back In Black",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
-   "url": "https://open.spotify.com/track/6rAy2MsMUabbqu2VygrblP",
-   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "played_at": "2026-12-16T17:34:44.173Z"
-  },
-  {
-   "name": "S!CK",
-   "artist": "The Warning",
-   "album": "S!CK",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a503dfcd0fa6d1f6988dce27",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a503dfcd0fa6d1f6988dce27",
-   "url": "https://open.spotify.com/track/5ofXHXnmlZ4zqFWCo6oGOB",
-   "album_url": "https://open.spotify.com/album/2NFOsuWL7fH1UpFGTWeHcs",
-   "played_at": "2026-12-16T17:31:11.170Z"
-  },
-  {
-   "name": "Death Letter Blues",
-   "artist": "Son House",
-   "album": "Father Of The Delta Blues: The Complete 1965 Sessions",
-   "year": 1992,
-   "image": "https://i.scdn.co/image/ab67616d00001e02059c952d7ccc5a617cc9a383",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273059c952d7ccc5a617cc9a383",
-   "url": "https://open.spotify.com/track/0W0euvQlhbcsTydzsD4EQk",
-   "album_url": "https://open.spotify.com/album/5SsZBxF3sRSJnFd0rZ3vcF",
-   "played_at": "2026-12-15T22:17:38.781Z"
-  },
-  {
-   "name": "Barbara Ann - Single Version / Remastered 2001",
-   "artist": "The Beach Boys",
-   "album": "The Very Best Of The Beach Boys: Sounds Of Summer",
-   "year": 2003,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c5634c0532097e175199f07e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c5634c0532097e175199f07e",
-   "url": "https://open.spotify.com/track/2pw36KAhXcFPmYaPHmuMNd",
-   "album_url": "https://open.spotify.com/album/47VjIh8rgyMJJHNR98w0Kw",
-   "played_at": "2026-12-15T22:13:19.082Z"
-  },
-  {
-   "name": "I'd Do Anything For Love (But I Won't Do That) - Single Edit",
-   "artist": "Meat Loaf",
-   "album": "Bat Out Of Hell II: Back Into Hell",
-   "year": 1993,
-   "image": "https://i.scdn.co/image/ab67616d00001e02577bafd70c666aac2e72f69d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273577bafd70c666aac2e72f69d",
-   "url": "https://open.spotify.com/track/391CwgcBxvUHmEKda2b5In",
-   "album_url": "https://open.spotify.com/album/2frbTcZJoMRuAbeXpuOx0Z",
-   "played_at": "2026-12-15T22:11:10.594Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10799,
+   "plays": 10800,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28941,
+   "plays": 28942,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12107,
+   "plays": 12108,
    "covers": [
     {
      "name": "Material Girl",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18893,
+   "plays": 18896,
    "covers": [
     {
      "name": "ERROR",
@@ -1854,7 +1854,7 @@ window.LISTENING = {
     "image_large": "https://i.scdn.co/image/ab67616d0000b273650bab17f0b4dd6b4452103d",
     "url": "https://open.spotify.com/track/4u7RK85A85XeymVXiwtv0a",
     "album_url": "https://open.spotify.com/album/3zOPNnVojU3wnPUzRcEoLJ",
-    "plays": 231,
+    "plays": 232,
     "total": 24,
     "run_back": 16,
     "went_back": 6,
