@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-17T00:40:08Z",
- "synced": "2026-12-17T00:40:02Z",
+ "generated": "2026-12-17T01:10:09Z",
+ "synced": "2026-12-17T01:10:02Z",
  "totals": {
   "plays": 126310,
   "hours": 8590.1,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "The Lord of the Rings: Legolas - Official Reveal Trailer - REACTION",
+   "show": "An Unexpected Podcast: Talkin' Tolkien",
+   "show_uri": "spotify:show:6FPTndfWLnXeXsc64HGGa5",
+   "release_date": "2026-12-16",
+   "duration_ms": 5130360,
+   "image": "https://i.scdn.co/image/ab67656300005f1f5ee59b64ee97d54743ad8e2d",
+   "first_seen": "2026-12-16T22:40:02Z",
+   "progress_ms": 4226720,
+   "last_seen": "2026-12-17T01:10:02Z",
+   "url": "https://open.spotify.com/episode/2h8zPPZUZpgwhjV2ALzdws",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f886dd25a83ead6abeffe92b0"
+  },
+  {
+   "name": "Donald Trump’s G-20 Summit, Dinner With Xi, and Putin’s Address",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-16",
+   "duration_ms": 1394050,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2026-12-17T01:10:02Z",
+   "progress_ms": 1275251,
+   "last_seen": "2026-12-17T01:10:02Z",
+   "url": "https://open.spotify.com/episode/6YCtPTaLXP6QDQu7m4uN1G",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
    "name": "Inside the Wild World of Florida’s Python Huntress",
    "show": "Kennedy Saves the World",
    "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
@@ -1503,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-12-17T00:40:02Z",
    "url": "https://open.spotify.com/episode/4nE2eVbDj89JkTgKwyvqa5",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "The Lord of the Rings: Legolas - Official Reveal Trailer - REACTION",
-   "show": "An Unexpected Podcast: Talkin' Tolkien",
-   "show_uri": "spotify:show:6FPTndfWLnXeXsc64HGGa5",
-   "release_date": "2026-12-16",
-   "duration_ms": 5130360,
-   "image": "https://i.scdn.co/image/ab67656300005f1f5ee59b64ee97d54743ad8e2d",
-   "first_seen": "2026-12-16T22:40:02Z",
-   "progress_ms": 3410924,
-   "last_seen": "2026-12-16T23:10:02Z",
-   "url": "https://open.spotify.com/episode/2h8zPPZUZpgwhjV2ALzdws",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f886dd25a83ead6abeffe92b0"
   },
   {
    "name": "The great stall: China’s growth challenges",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-15T20:40:02Z",
    "url": "https://open.spotify.com/episode/4cqVqYBS0EibtYWyKx1yRX",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
-  },
-  {
-   "name": "James Cameron to Skydance, World Cup to Netflix, Fox’s Tantrum, and Peacock’s Name Change",
-   "show": "The Town with Matthew Belloni",
-   "show_uri": "spotify:show:4uXizLZjslhw7nyDPocta2",
-   "release_date": "2026-12-14",
-   "duration_ms": 2151552,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd33e49dd4c0e4eb6976d6c90",
-   "first_seen": "2026-12-15T02:10:02Z",
-   "progress_ms": 2135899,
-   "last_seen": "2026-12-15T04:40:02Z",
-   "url": "https://open.spotify.com/episode/1Z3Oil6F2aZspvUgP9K9r1",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fdd3837a132fb0b313263e65e"
   }
  ],
  "top_shows": [
