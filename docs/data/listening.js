@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-17T22:10:09Z",
- "synced": "2026-12-17T22:10:02Z",
+ "generated": "2026-12-17T22:40:08Z",
+ "synced": "2026-12-17T22:40:02Z",
  "totals": {
-  "plays": 126355,
-  "hours": 8593.3,
+  "plays": 126359,
+  "hours": 8593.5,
   "artists": 706,
   "albums": 1543,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Don't Know Why",
+   "artist": "Norah Jones",
+   "album": "Come Away With Me (Super Deluxe Edition)",
+   "year": 2002,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c648a42b5dad72c8aafceeec",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c648a42b5dad72c8aafceeec",
+   "url": "https://open.spotify.com/track/1zNXF2svmdlNxfS5XeNUgr",
+   "album_url": "https://open.spotify.com/album/3ArSFkv4OQOosOvYTrZNIl",
+   "played_at": "2026-12-17T22:32:10.109Z"
+  },
+  {
+   "name": "Inch by Inch",
+   "artist": "Speed of Light",
+   "album": "Inch by Inch",
+   "year": 2026,
+   "image": "https://i.scdn.co/image/ab67616d00001e02501860aef942c7890cccacf1",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273501860aef942c7890cccacf1",
+   "url": "https://open.spotify.com/track/4tafY6eDdO0JYwgvqwpCrZ",
+   "album_url": "https://open.spotify.com/album/3cW21vOzs4xXk47q6lhkO6",
+   "played_at": "2026-12-17T22:29:03.297Z"
+  },
+  {
+   "name": "Easy On Me",
+   "artist": "Adele",
+   "album": "Easy On Me",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a7c79b8f85ff6e56b39a549c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a7c79b8f85ff6e56b39a549c",
+   "url": "https://open.spotify.com/track/0gplL1WMoJ6iYaPgMCL0gX",
+   "album_url": "https://open.spotify.com/album/224jZ4sUX7OhAuMwaxp86S",
+   "played_at": "2026-12-17T22:26:00.074Z"
+  },
   {
    "name": "Fly Away",
    "artist": "Lenny Kravitz",
@@ -504,39 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/7gSQv1OHpkIoAdUiRLdmI6",
    "album_url": "https://open.spotify.com/album/5d71Imt5CIb7LpQwDMQ093",
    "played_at": "2026-12-17T14:17:32.383Z"
-  },
-  {
-   "name": "Paralyzer",
-   "artist": "Finger Eleven",
-   "album": "Them Vs. You Vs. Me (Deluxe Edition)",
-   "year": 2007,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e9c3c16b480e1c5a84d7b188",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e9c3c16b480e1c5a84d7b188",
-   "url": "https://open.spotify.com/track/28IEbk5a7twNTbUEvWslUb",
-   "album_url": "https://open.spotify.com/album/2pCfqddO9tLKRz3wzSNGsZ",
-   "played_at": "2026-12-16T22:12:55.159Z"
-  },
-  {
-   "name": "Silent Lucidity",
-   "artist": "Queensrÿche",
-   "album": "Empire (20th Anniversary Edition)",
-   "year": 1990,
-   "image": "https://i.scdn.co/image/ab67616d00001e02eeb8caa4fee70e9f8ec15d3b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273eeb8caa4fee70e9f8ec15d3b",
-   "url": "https://open.spotify.com/track/6OSyCAmXT4Gkd3OQ2aPOaF",
-   "album_url": "https://open.spotify.com/album/6jmesEKzKTLAa3oI96jWow",
-   "played_at": "2026-12-16T22:09:26.456Z"
-  },
-  {
-   "name": "War Pigs / Luke's Wall - 2012 - Remaster",
-   "artist": "Black Sabbath",
-   "album": "Paranoid (Remaster)",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d5fccf9ce08b6a1e7d12a222",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fccf9ce08b6a1e7d12a222",
-   "url": "https://open.spotify.com/track/2rd9ETlulTbz6BYZcdvIE1",
-   "album_url": "https://open.spotify.com/album/6r7LZXAVueS5DqdrvXJJK7",
-   "played_at": "2026-12-16T22:03:38.281Z"
   }
  ],
  "top_artists": [
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12109,
+   "plays": 12110,
    "covers": [
     {
      "name": "Material Girl",
@@ -1275,7 +1275,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273c648a42b5dad72c8aafceeec",
      "url": "https://open.spotify.com/track/1zNXF2svmdlNxfS5XeNUgr",
      "album_url": "https://open.spotify.com/album/3ArSFkv4OQOosOvYTrZNIl",
-     "plays": 256
+     "plays": 257
     },
     {
      "name": "Superstition - Single Version",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18898,
+   "plays": 18901,
    "covers": [
     {
      "name": "ERROR",
