@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-17T14:10:09Z",
- "synced": "2026-12-17T14:10:02Z",
+ "generated": "2026-12-17T14:40:09Z",
+ "synced": "2026-12-17T14:40:02Z",
  "totals": {
-  "plays": 126310,
-  "hours": 8590.1,
+  "plays": 126316,
+  "hours": 8590.5,
   "artists": 706,
   "albums": 1542,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Somebody To Love",
+   "artist": "Queen",
+   "album": "A Day At The Races (Deluxe Edition)",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e023aa2d125c28475c322ac831e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733aa2d125c28475c322ac831e",
+   "url": "https://open.spotify.com/track/18OMrZoyyZuVy06FttIFhq",
+   "album_url": "https://open.spotify.com/album/32wu2qeQwVA6D8z1nWk68Q",
+   "played_at": "2026-12-17T14:39:01.156Z"
+  },
+  {
+   "name": "Rock & Roll Band",
+   "artist": "Boston",
+   "album": "Boston",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e028c1fadcc997a65384f34d694",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
+   "url": "https://open.spotify.com/track/5E89Izp4YhPyNShoxiOJ1u",
+   "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
+   "played_at": "2026-12-17T14:34:03.671Z"
+  },
+  {
+   "name": "Livin' On A Prayer",
+   "artist": "Bon Jovi",
+   "album": "Slippery When Wet",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e021336b31b6a1799f0de5807ac",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731336b31b6a1799f0de5807ac",
+   "url": "https://open.spotify.com/track/37ZJ0p5Jm13JPevGcx4SkF",
+   "album_url": "https://open.spotify.com/album/0kBfgEilUFCMIQY5IOjG4t",
+   "played_at": "2026-12-17T14:31:02.839Z"
+  },
+  {
+   "name": "Black Hole Sun",
+   "artist": "Soundgarden",
+   "album": "Superunknown (Deluxe Edition)",
+   "year": 1994,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ae6d8e36136353d550b2587d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ae6d8e36136353d550b2587d",
+   "url": "https://open.spotify.com/track/2EoOZnxNgtmZaD8uUmz2nD",
+   "album_url": "https://open.spotify.com/album/29sTacnS0qA9xri6YS8xLA",
+   "played_at": "2026-12-17T14:26:53.043Z"
+  },
+  {
+   "name": "Gimme All Your Lovin'",
+   "artist": "ZZ Top",
+   "album": "Eliminator",
+   "year": 1983,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a2b4f98f60e3cacf3866b2e3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a2b4f98f60e3cacf3866b2e3",
+   "url": "https://open.spotify.com/track/29uKzagduhFDTWPCjqaGOg",
+   "album_url": "https://open.spotify.com/album/4KW6YVbF8E3kexYcl0k4IK",
+   "played_at": "2026-12-17T14:21:33.917Z"
+  },
+  {
+   "name": "I Won't Back Down",
+   "artist": "Tom Petty",
+   "album": "Full Moon Fever",
+   "year": 1989,
+   "image": "https://i.scdn.co/image/ab67616d00001e0236572e6726714544f5bed456",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27336572e6726714544f5bed456",
+   "url": "https://open.spotify.com/track/7gSQv1OHpkIoAdUiRLdmI6",
+   "album_url": "https://open.spotify.com/album/5d71Imt5CIb7LpQwDMQ093",
+   "played_at": "2026-12-17T14:17:32.383Z"
+  },
   {
    "name": "Paralyzer",
    "artist": "Finger Eleven",
@@ -471,72 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/62w3LeX5YDzqztqQK2Wel5",
    "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
    "played_at": "2026-12-15T15:28:00.924Z"
-  },
-  {
-   "name": "California Dreamin' - Single Version",
-   "artist": "The Mamas & The Papas",
-   "album": "If You Can Believe Your Eyes & Ears",
-   "year": 1966,
-   "image": "https://i.scdn.co/image/ab67616d00001e0208181b9f840a06e7a071cf72",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27308181b9f840a06e7a071cf72",
-   "url": "https://open.spotify.com/track/4s6LhHAV5SEsOV0lC2tjvJ",
-   "album_url": "https://open.spotify.com/album/76oMr4Y2pOtcrvZLc2ZikF",
-   "played_at": "2026-12-15T15:23:42.134Z"
-  },
-  {
-   "name": "Black Water - Single Version",
-   "artist": "The Doobie Brothers",
-   "album": "Best of The Doobies",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e02338ef055d7501cf241e7437e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273338ef055d7501cf241e7437e",
-   "url": "https://open.spotify.com/track/3x1v32I3SZNvC7q7bDhcGm",
-   "album_url": "https://open.spotify.com/album/32xyhzHlGGsDvs1E7qihRA",
-   "played_at": "2026-12-15T15:20:59.206Z"
-  },
-  {
-   "name": "It Takes Two",
-   "artist": "Rob Base & DJ EZ Rock",
-   "album": "It Takes Two",
-   "year": 1988,
-   "image": "https://i.scdn.co/image/ab67616d00001e02503044c032ef206e5fa78b08",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273503044c032ef206e5fa78b08",
-   "url": "https://open.spotify.com/track/0gFB5H3pHN13ERt2FyMuWi",
-   "album_url": "https://open.spotify.com/album/5tocCryeqWvFXn65seo0p6",
-   "played_at": "2026-12-15T15:16:40.025Z"
-  },
-  {
-   "name": "Help Me, Rhonda - Single Version/Remastered 2001",
-   "artist": "The Beach Boys",
-   "album": "Summer Days (And Summer Nights) [Remastered]",
-   "year": 1965,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ffe1a4788385a4835ae14df8",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ffe1a4788385a4835ae14df8",
-   "url": "https://open.spotify.com/track/3haZcHm3HydDVxm3je3Zmg",
-   "album_url": "https://open.spotify.com/album/13f845bYjx8MUVF2bl1uJ0",
-   "played_at": "2026-12-15T15:11:39.255Z"
-  },
-  {
-   "name": "No More Tears",
-   "artist": "O'keefe Music Foundation",
-   "album": "No More Tears",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ec3c8cbf0a40d8f18ece57cc",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ec3c8cbf0a40d8f18ece57cc",
-   "url": "https://open.spotify.com/track/4Dw1w3bprMS75iedRNka6Y",
-   "album_url": "https://open.spotify.com/album/2rStAGZsPFrPDZ039u8ZUR",
-   "played_at": "2026-12-15T15:08:50.484Z"
-  },
-  {
-   "name": "Qué Más Quieres",
-   "artist": "The Warning",
-   "album": "Hell You Call A Dream / Qué Más Quieres",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e021de072325338eb79a68f30f5",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731de072325338eb79a68f30f5",
-   "url": "https://open.spotify.com/track/41hP8Zj09hdeQywGGIcXxA",
-   "album_url": "https://open.spotify.com/album/0tkvYVQovNWfCE5tf1Viir",
-   "played_at": "2026-12-15T15:01:57.360Z"
   }
  ],
  "top_artists": [
@@ -590,7 +590,7 @@ window.LISTENING = {
   },
   {
    "name": "Queen",
-   "plays": 1931,
+   "plays": 1932,
    "url": "https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d",
    "image": "https://i.scdn.co/image/ab67616d00001e0207744e2ed983efa3e6620a47"
   },
@@ -677,7 +677,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
    "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
    "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-   "plays": 1123
+   "plays": 1124
   },
   {
    "name": "Leroy",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28936,
+   "plays": 28938,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -938,7 +938,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
      "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
      "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-     "plays": 1123
+     "plays": 1124
     },
     {
      "name": "Barracuda",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33211,
+   "plays": 33214,
    "covers": [
     {
      "name": "Back In Black",
@@ -1087,7 +1087,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2731336b31b6a1799f0de5807ac",
      "url": "https://open.spotify.com/track/0rmGAIH9LNJewFw7nKzZnc",
      "album_url": "https://open.spotify.com/album/0kBfgEilUFCMIQY5IOjG4t",
-     "plays": 689
+     "plays": 690
     },
     {
      "name": "Sharp Dressed Man - 2008 Remaster",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9849,
+   "plays": 9850,
    "covers": [
     {
      "name": "Amazing",
