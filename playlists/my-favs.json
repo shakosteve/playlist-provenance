@@ -6,8 +6,8 @@
   "description": "",
   "public": true,
   "followers": 0,
-  "snapshot_id": "AAAC+swaKPQO1dMfmamlj3WZibABRw2m",
-  "fetched": "2026-12-09T06:10:13Z",
+  "snapshot_id": "AAAC+/z1F+/YvS6cBfxUDFoPvD2HZrTZ",
+  "fetched": "2026-12-17T19:10:15Z",
   "tracks": [
     {
       "uri": "spotify:track:08mG3Y1vljYA6bvDt4Wqkj",
@@ -13124,6 +13124,24 @@
       "isrc": "USBN20300893",
       "added_at": "2026-12-04T16:55:05Z",
       "release_date": "2004-01-01",
+      "explicit": false,
+      "is_local": false
+    },
+    {
+      "uri": "spotify:track:5Ih9gbqyxCzTJ43nuSuKnC",
+      "name": "Dream On",
+      "artists": [
+        "Aerosmith"
+      ],
+      "artist_uris": [
+        "spotify:artist:7Ey4PD4MYsKc5I2dolUwbH"
+      ],
+      "album": "Aerosmith",
+      "album_uri": "spotify:album:0ocLl8oBd8kOqNsViTVVAr",
+      "duration_ms": 267600,
+      "isrc": "USSM10011897",
+      "added_at": "2026-12-17T18:45:59Z",
+      "release_date": "1973-01-05",
       "explicit": false,
       "is_local": false
     }

@@ -3,7 +3,7 @@
   <title>My Favs</title>
   <creator>Steven</creator>
   <info>https://open.spotify.com/playlist/2SZQM5o7Kw0wkmozPIXufi</info>
-  <date>2026-12-09T06:10:13Z</date>
+  <date>2026-12-17T19:10:15Z</date>
   <trackList>
     <track>
       <title>Back In Black</title>
@@ -6504,6 +6504,15 @@
       <identifier>isrc:USBN20300893</identifier>
       <identifier>spotify:track:7zkLpY72g6lKQbiHDqri1S</identifier>
       <info>https://open.spotify.com/track/7zkLpY72g6lKQbiHDqri1S</info>
+    </track>
+    <track>
+      <title>Dream On</title>
+      <creator>Aerosmith</creator>
+      <album>Aerosmith</album>
+      <duration>267600</duration>
+      <identifier>isrc:USSM10011897</identifier>
+      <identifier>spotify:track:5Ih9gbqyxCzTJ43nuSuKnC</identifier>
+      <info>https://open.spotify.com/track/5Ih9gbqyxCzTJ43nuSuKnC</info>
     </track>
   </trackList>
 </playlist>
