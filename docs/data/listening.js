@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-17T16:10:09Z",
- "synced": "2026-12-17T16:10:01Z",
+ "generated": "2026-12-17T17:10:09Z",
+ "synced": "2026-12-17T17:10:02Z",
  "totals": {
-  "plays": 126336,
-  "hours": 8591.8,
+  "plays": 126337,
+  "hours": 8591.9,
   "artists": 706,
   "albums": 1543,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Cherry Bomb",
+   "artist": "John Mellencamp",
+   "album": "The Lonesome Jubilee",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e02070f39b3a5350af6e9fa3780",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273070f39b3a5350af6e9fa3780",
+   "url": "https://open.spotify.com/track/43oPpqzWPSZmeiwYicmzjG",
+   "album_url": "https://open.spotify.com/album/1UiIinWX5c5fxGSpRCvjNR",
+   "played_at": "2026-12-17T16:55:49.843Z"
+  },
   {
    "name": "Just a Gigolo / I Ain't Got Nobody - 45 Version",
    "artist": "David Lee Roth",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2I1W3hcSsPIsEJfD69pHrW",
    "album_url": "https://open.spotify.com/album/27SA4Pkelh2pbwbVEORPOM",
    "played_at": "2026-12-15T20:15:27.070Z"
-  },
-  {
-   "name": "Fever",
-   "artist": "The Sixsters",
-   "album": "I'm Gonna Be",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e020cde6e1513d7528fb789d708",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2730cde6e1513d7528fb789d708",
-   "url": "https://open.spotify.com/track/2UjzN59gFTmybXfT3aeZBh",
-   "album_url": "https://open.spotify.com/album/0Qv3cNebPzkTO8CNcbJLsd",
-   "played_at": "2026-12-15T20:09:48.769Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33222,
+   "plays": 33223,
    "covers": [
     {
      "name": "Back In Black",
