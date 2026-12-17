@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-17T14:40:09Z",
- "synced": "2026-12-17T14:40:02Z",
+ "generated": "2026-12-17T15:10:07Z",
+ "synced": "2026-12-17T15:10:02Z",
  "totals": {
-  "plays": 126316,
-  "hours": 8590.5,
+  "plays": 126323,
+  "hours": 8591.0,
   "artists": 706,
-  "albums": 1542,
+  "albums": 1543,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Purple Rain",
+   "artist": "Prince",
+   "album": "Purple Rain",
+   "year": 1984,
+   "image": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738a2ce3f148f57584269c3782",
+   "url": "https://open.spotify.com/track/1uvyZBs4IZYRebHIB1747m",
+   "album_url": "https://open.spotify.com/album/2umoqwMrmjBBPeaqgYu6J9",
+   "played_at": "2026-12-17T15:08:56.918Z"
+  },
+  {
+   "name": "Yankee Rose",
+   "artist": "David Lee Roth",
+   "album": "Eat 'Em and Smile",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e022b43e9665046dbe3b1a5e34a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732b43e9665046dbe3b1a5e34a",
+   "url": "https://open.spotify.com/track/5Fh5nmTu6TEk0ze8QAU7og",
+   "album_url": "https://open.spotify.com/album/0Ali88C44gQdI065upsgKU",
+   "played_at": "2026-12-17T15:00:14.708Z"
+  },
+  {
+   "name": "Boogie Shoes",
+   "artist": "KC & The Sunshine Band",
+   "album": "KC & the Sunshine Band... and More",
+   "year": 2004,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c15e8983eef55e19f9b73ff3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c15e8983eef55e19f9b73ff3",
+   "url": "https://open.spotify.com/track/2Nc1Tl1qHWLAtBnqRJmkP3",
+   "album_url": "https://open.spotify.com/album/6ufis2iWp3hrox9QJfg5Jq",
+   "played_at": "2026-12-17T14:56:19.317Z"
+  },
+  {
+   "name": "Walkin' On The Sun",
+   "artist": "Smash Mouth",
+   "album": "Fush Yu Mang (20th Anniversary Edition)",
+   "year": 1997,
+   "image": "https://i.scdn.co/image/ab67616d00001e0266ec7d795b727cd90bd09690",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27366ec7d795b727cd90bd09690",
+   "url": "https://open.spotify.com/track/4TQeNHx85xcP9YRkvJC6K1",
+   "album_url": "https://open.spotify.com/album/1CsztoJYGwGURMCppulrOt",
+   "played_at": "2026-12-17T14:54:07.417Z"
+  },
+  {
+   "name": "Higher Love",
+   "artist": "Steve Winwood",
+   "album": "Back In The High Life",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e028362a7a26eaf279f336f1494",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738362a7a26eaf279f336f1494",
+   "url": "https://open.spotify.com/track/4ZExvJvQXPEeYzGU0N3THi",
+   "album_url": "https://open.spotify.com/album/1VV4tdUYIjRlhKxu1gMw4d",
+   "played_at": "2026-12-17T14:50:39.035Z"
+  },
+  {
+   "name": "I Said No",
+   "artist": "The Rumours",
+   "album": "I Said No",
+   "year": 2026,
+   "image": "https://i.scdn.co/image/ab67616d00001e0294999b1be23f3e1a2e6cc9e0",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27394999b1be23f3e1a2e6cc9e0",
+   "url": "https://open.spotify.com/track/5WxstT3HbZB1IubMonY8sT",
+   "album_url": "https://open.spotify.com/album/11Amhiq2dLzODLNmdNJ5g7",
+   "played_at": "2026-12-17T14:44:47.117Z"
+  },
+  {
+   "name": "These Boots Are Made for Walkin'",
+   "artist": "Nancy Sinatra",
+   "album": "Boots",
+   "year": 1966,
+   "image": "https://i.scdn.co/image/ab67616d00001e0282d92aad3ac1d915434b29d5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27382d92aad3ac1d915434b29d5",
+   "url": "https://open.spotify.com/track/2PneNdtypG6XcgmWmGd9FI",
+   "album_url": "https://open.spotify.com/album/4qyuqoJb1ffoE11trJgsXc",
+   "played_at": "2026-12-17T14:41:49.417Z"
+  },
   {
    "name": "Somebody To Love",
    "artist": "Queen",
@@ -460,83 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3JUCwc72OLC2jte10LTgsm",
    "album_url": "https://open.spotify.com/album/6na54nRQQEqtPoNprUJb6r",
    "played_at": "2026-12-15T15:55:47.040Z"
-  },
-  {
-   "name": "The Next Time I Fall (with Amy Grant)",
-   "artist": "Peter Cetera, Amy Grant",
-   "album": "Solitude / Solitaire",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e029cd3665c5518c19b9ba36676",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2739cd3665c5518c19b9ba36676",
-   "url": "https://open.spotify.com/track/7zSDDsIlks515d0tZGM64x",
-   "album_url": "https://open.spotify.com/album/1O2sEdKLsSHROEyYgUQmnb",
-   "played_at": "2026-12-15T15:51:49.640Z"
-  },
-  {
-   "name": "Listen To Your Heart",
-   "artist": "Roxette",
-   "album": "Look Sharp!",
-   "year": 1988,
-   "image": "https://i.scdn.co/image/ab67616d00001e0215c293b9489fa5f5fdad4607",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27315c293b9489fa5f5fdad4607",
-   "url": "https://open.spotify.com/track/2MaBAGBIttgv86bYytdx1f",
-   "album_url": "https://open.spotify.com/album/3ZbAooTInchkC9RH7SPKVb",
-   "played_at": "2026-12-15T15:48:03.047Z"
-  },
-  {
-   "name": "City",
-   "artist": "The Sixsters",
-   "album": "I'm Gonna Be",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e020cde6e1513d7528fb789d708",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2730cde6e1513d7528fb789d708",
-   "url": "https://open.spotify.com/track/6YMqnUJdID0QjUMFpD0yKO",
-   "album_url": "https://open.spotify.com/album/0Qv3cNebPzkTO8CNcbJLsd",
-   "played_at": "2026-12-15T15:42:34.529Z"
-  },
-  {
-   "name": "The Pink Panther Theme",
-   "artist": "Henry Mancini",
-   "album": "The Return of the Pink Panther",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e02bd7b9a253b5ce6b8b7f83eb1",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273bd7b9a253b5ce6b8b7f83eb1",
-   "url": "https://open.spotify.com/track/2hZvunBugBIVF8wPDAIA35",
-   "album_url": "https://open.spotify.com/album/6bIKRxHVsOdyfuig2BaLIo",
-   "played_at": "2026-12-15T15:39:03.241Z"
-  },
-  {
-   "name": "EVOLVE - Live from Auditorio Nacional, CDMX",
-   "artist": "The Warning",
-   "album": "Live from Auditorio Nacional, CDMX",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
-   "url": "https://open.spotify.com/track/5s6qXpfXp9aO0UM4YEy1hE",
-   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-   "played_at": "2026-12-15T15:35:55.441Z"
-  },
-  {
-   "name": "Under African Skies",
-   "artist": "Paul Simon",
-   "album": "Graceland (25th Anniversary Deluxe Edition)",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e5855edffddef46b7feff49b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e5855edffddef46b7feff49b",
-   "url": "https://open.spotify.com/track/40ZTTezGy5R2Led0sO0kn6",
-   "album_url": "https://open.spotify.com/album/6WgGWYw6XXQyLTsWt7tXky",
-   "played_at": "2026-12-15T15:31:38.480Z"
-  },
-  {
-   "name": "The One",
-   "artist": "The Warning",
-   "album": "Queen of the Murder Scene",
-   "year": 2018,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e0871bbaad013df7b7e56c2a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
-   "url": "https://open.spotify.com/track/62w3LeX5YDzqztqQK2Wel5",
-   "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-   "played_at": "2026-12-15T15:28:00.924Z"
   }
  ],
  "top_artists": [
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7128,
+   "plays": 7129,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33214,
+   "plays": 33217,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9850,
+   "plays": 9851,
    "covers": [
     {
      "name": "Amazing",
@@ -1181,7 +1181,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27366ec7d795b727cd90bd09690",
      "url": "https://open.spotify.com/track/4TQeNHx85xcP9YRkvJC6K1",
      "album_url": "https://open.spotify.com/album/1CsztoJYGwGURMCppulrOt",
-     "plays": 439
+     "plays": 440
     },
     {
      "name": "Fly Away",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12104,
+   "plays": 12105,
    "covers": [
     {
      "name": "Material Girl",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18888,
+   "plays": 18889,
    "covers": [
     {
      "name": "ERROR",
