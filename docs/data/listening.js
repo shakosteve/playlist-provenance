@@ -1,15 +1,103 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-17T22:40:08Z",
- "synced": "2026-12-17T22:40:02Z",
+ "generated": "2026-12-17T23:10:09Z",
+ "synced": "2026-12-17T23:10:02Z",
  "totals": {
-  "plays": 126359,
-  "hours": 8593.5,
+  "plays": 126367,
+  "hours": 8594.1,
   "artists": 706,
-  "albums": 1543,
+  "albums": 1544,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Metal Chestnut",
+   "artist": "Slash",
+   "album": "Orgy of the Damned",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e66f735898f62043666589b3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e66f735898f62043666589b3",
+   "url": "https://open.spotify.com/track/0hx19Rxlafp5mpiRa2FEIF",
+   "album_url": "https://open.spotify.com/album/6aTrDhVw5QgXSz2JM4V8hc",
+   "played_at": "2026-12-17T23:09:56.894Z"
+  },
+  {
+   "name": "Bark at the Moon",
+   "artist": "Ozzy Osbourne",
+   "album": "Bark At The Moon (Expanded Edition)",
+   "year": 1983,
+   "image": "https://i.scdn.co/image/ab67616d00001e02feeaf9a5c2beb414fb2b7090",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273feeaf9a5c2beb414fb2b7090",
+   "url": "https://open.spotify.com/track/2E7W1X4maFFcjHrVrFA7Vs",
+   "album_url": "https://open.spotify.com/album/537qKeG5gbEvKJpQ4Qmszn",
+   "played_at": "2026-12-17T23:06:54.712Z"
+  },
+  {
+   "name": "Still Of The Night - 2017 Remaster",
+   "artist": "Whitesnake",
+   "album": "Whitesnake (30th Anniversary Super Deluxe Edition)",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e0216732d9a98b1b94d77862937",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27316732d9a98b1b94d77862937",
+   "url": "https://open.spotify.com/track/6FdLptSCCN8LJdKWwY7VcC",
+   "album_url": "https://open.spotify.com/album/13x12GNal7pG2XdatZUGhT",
+   "played_at": "2026-12-17T23:02:35.783Z"
+  },
+  {
+   "name": "Live Wire",
+   "artist": "AC/DC",
+   "album": "High Voltage",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e028c7f355d649e0a3cfcf6fc39",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c7f355d649e0a3cfcf6fc39",
+   "url": "https://open.spotify.com/track/6FWoYwZa13llS7nj0SG65F",
+   "album_url": "https://open.spotify.com/album/19AUoKWRAaQYrggVvdQnqq",
+   "played_at": "2026-12-17T22:55:55.583Z"
+  },
+  {
+   "name": "Black Dog - Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin IV (Deluxe Edition)",
+   "year": 1971,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c8a11e48c91a982d086afc69",
+   "url": "https://open.spotify.com/track/3qT4bUD1MaWpGrTwcvguhb",
+   "album_url": "https://open.spotify.com/album/44Ig8dzqOkvkGDzaUof9lK",
+   "played_at": "2026-12-17T22:50:04.577Z"
+  },
+  {
+   "name": "Authority Song",
+   "artist": "John Mellencamp",
+   "album": "Uh-HUH!",
+   "year": 1983,
+   "image": "https://i.scdn.co/image/ab67616d00001e02cd949894aa0df080ed50ff9b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273cd949894aa0df080ed50ff9b",
+   "url": "https://open.spotify.com/track/38Lf9Im0jQhAaKx8ehQM1S",
+   "album_url": "https://open.spotify.com/album/1p4YwrjrP7t6Rfb755yoTQ",
+   "played_at": "2026-12-17T22:45:08.608Z"
+  },
+  {
+   "name": "Dust to Dust - Live from Auditorio Nacional, CDMX",
+   "artist": "The Warning",
+   "album": "Live from Auditorio Nacional, CDMX",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
+   "url": "https://open.spotify.com/track/29bo4fFz8nbwHJdBipUslj",
+   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
+   "played_at": "2026-12-17T22:41:18.898Z"
+  },
+  {
+   "name": "Black Dog - Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin IV (Deluxe Edition)",
+   "year": 1971,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c8a11e48c91a982d086afc69",
+   "url": "https://open.spotify.com/track/3qT4bUD1MaWpGrTwcvguhb",
+   "album_url": "https://open.spotify.com/album/44Ig8dzqOkvkGDzaUof9lK",
+   "played_at": "2026-12-17T22:37:05.913Z"
+  },
   {
    "name": "Don't Know Why",
    "artist": "Norah Jones",
@@ -449,106 +537,18 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4ZExvJvQXPEeYzGU0N3THi",
    "album_url": "https://open.spotify.com/album/1VV4tdUYIjRlhKxu1gMw4d",
    "played_at": "2026-12-17T14:50:39.035Z"
-  },
-  {
-   "name": "I Said No",
-   "artist": "The Rumours",
-   "album": "I Said No",
-   "year": 2026,
-   "image": "https://i.scdn.co/image/ab67616d00001e0294999b1be23f3e1a2e6cc9e0",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27394999b1be23f3e1a2e6cc9e0",
-   "url": "https://open.spotify.com/track/5WxstT3HbZB1IubMonY8sT",
-   "album_url": "https://open.spotify.com/album/11Amhiq2dLzODLNmdNJ5g7",
-   "played_at": "2026-12-17T14:44:47.117Z"
-  },
-  {
-   "name": "These Boots Are Made for Walkin'",
-   "artist": "Nancy Sinatra",
-   "album": "Boots",
-   "year": 1966,
-   "image": "https://i.scdn.co/image/ab67616d00001e0282d92aad3ac1d915434b29d5",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27382d92aad3ac1d915434b29d5",
-   "url": "https://open.spotify.com/track/2PneNdtypG6XcgmWmGd9FI",
-   "album_url": "https://open.spotify.com/album/4qyuqoJb1ffoE11trJgsXc",
-   "played_at": "2026-12-17T14:41:49.417Z"
-  },
-  {
-   "name": "Somebody To Love",
-   "artist": "Queen",
-   "album": "A Day At The Races (Deluxe Edition)",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e023aa2d125c28475c322ac831e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733aa2d125c28475c322ac831e",
-   "url": "https://open.spotify.com/track/18OMrZoyyZuVy06FttIFhq",
-   "album_url": "https://open.spotify.com/album/32wu2qeQwVA6D8z1nWk68Q",
-   "played_at": "2026-12-17T14:39:01.156Z"
-  },
-  {
-   "name": "Rock & Roll Band",
-   "artist": "Boston",
-   "album": "Boston",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e028c1fadcc997a65384f34d694",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
-   "url": "https://open.spotify.com/track/5E89Izp4YhPyNShoxiOJ1u",
-   "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-   "played_at": "2026-12-17T14:34:03.671Z"
-  },
-  {
-   "name": "Livin' On A Prayer",
-   "artist": "Bon Jovi",
-   "album": "Slippery When Wet",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e021336b31b6a1799f0de5807ac",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731336b31b6a1799f0de5807ac",
-   "url": "https://open.spotify.com/track/37ZJ0p5Jm13JPevGcx4SkF",
-   "album_url": "https://open.spotify.com/album/0kBfgEilUFCMIQY5IOjG4t",
-   "played_at": "2026-12-17T14:31:02.839Z"
-  },
-  {
-   "name": "Black Hole Sun",
-   "artist": "Soundgarden",
-   "album": "Superunknown (Deluxe Edition)",
-   "year": 1994,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ae6d8e36136353d550b2587d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ae6d8e36136353d550b2587d",
-   "url": "https://open.spotify.com/track/2EoOZnxNgtmZaD8uUmz2nD",
-   "album_url": "https://open.spotify.com/album/29sTacnS0qA9xri6YS8xLA",
-   "played_at": "2026-12-17T14:26:53.043Z"
-  },
-  {
-   "name": "Gimme All Your Lovin'",
-   "artist": "ZZ Top",
-   "album": "Eliminator",
-   "year": 1983,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a2b4f98f60e3cacf3866b2e3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a2b4f98f60e3cacf3866b2e3",
-   "url": "https://open.spotify.com/track/29uKzagduhFDTWPCjqaGOg",
-   "album_url": "https://open.spotify.com/album/4KW6YVbF8E3kexYcl0k4IK",
-   "played_at": "2026-12-17T14:21:33.917Z"
-  },
-  {
-   "name": "I Won't Back Down",
-   "artist": "Tom Petty",
-   "album": "Full Moon Fever",
-   "year": 1989,
-   "image": "https://i.scdn.co/image/ab67616d00001e0236572e6726714544f5bed456",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27336572e6726714544f5bed456",
-   "url": "https://open.spotify.com/track/7gSQv1OHpkIoAdUiRLdmI6",
-   "album_url": "https://open.spotify.com/album/5d71Imt5CIb7LpQwDMQ093",
-   "played_at": "2026-12-17T14:17:32.383Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10800,
+   "plays": 10801,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
   {
    "name": "AC/DC",
-   "plays": 4028,
+   "plays": 4029,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2339,
+   "plays": 2341,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28943,
+   "plays": 28946,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -982,7 +982,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273c8a11e48c91a982d086afc69",
      "url": "https://open.spotify.com/track/5CQ30WqJwcep0pYcV4AMNc",
      "album_url": "https://open.spotify.com/album/44Ig8dzqOkvkGDzaUof9lK",
-     "plays": 699
+     "plays": 701
     },
     {
      "name": "Jet Airliner",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33226,
+   "plays": 33229,
    "covers": [
     {
      "name": "Back In Black",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18901,
+   "plays": 18903,
    "covers": [
     {
      "name": "ERROR",
@@ -1441,7 +1441,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
      "url": "https://open.spotify.com/track/3zgbw0cxkS1DQ36O5hGydt",
      "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-     "plays": 509
+     "plays": 510
     },
     {
      "name": "Shot In The Dark",
