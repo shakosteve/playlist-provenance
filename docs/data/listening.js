@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-17T01:10:09Z",
- "synced": "2026-12-17T01:10:02Z",
+ "generated": "2026-12-17T01:40:08Z",
+ "synced": "2026-12-17T01:40:02Z",
  "totals": {
   "plays": 126310,
   "hours": 8590.1,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Inside the Wild World of Florida’s Python Huntress",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2026-12-16",
+   "duration_ms": 1027580,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe1e54dd05f583267455f3ba3",
+   "first_seen": "2026-12-17T00:40:02Z",
+   "progress_ms": 1002781,
+   "last_seen": "2026-12-17T01:40:02Z",
+   "url": "https://open.spotify.com/episode/4nE2eVbDj89JkTgKwyvqa5",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
+  {
+   "name": "Jesus Ochoa Charged with Two counts of Second-Degree Murder in the Shooting Death of Alex Pretti",
+   "show": "RealClearPolitics Podcast",
+   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
+   "release_date": "2026-12-16",
+   "duration_ms": 3000032,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
+   "first_seen": "2026-12-17T01:40:02Z",
+   "progress_ms": 893854,
+   "last_seen": "2026-12-17T01:40:02Z",
+   "url": "https://open.spotify.com/episode/66FLZpcnhb92Jd60SEQD3B",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
+  },
+  {
    "name": "The Lord of the Rings: Legolas - Official Reveal Trailer - REACTION",
    "show": "An Unexpected Podcast: Talkin' Tolkien",
    "show_uri": "spotify:show:6FPTndfWLnXeXsc64HGGa5",
@@ -1516,19 +1542,6 @@ window.LISTENING = {
    "last_seen": "2026-12-17T01:10:02Z",
    "url": "https://open.spotify.com/episode/6YCtPTaLXP6QDQu7m4uN1G",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "Inside the Wild World of Florida’s Python Huntress",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-12-16",
-   "duration_ms": 1027580,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe1e54dd05f583267455f3ba3",
-   "first_seen": "2026-12-17T00:40:02Z",
-   "progress_ms": 645398,
-   "last_seen": "2026-12-17T00:40:02Z",
-   "url": "https://open.spotify.com/episode/4nE2eVbDj89JkTgKwyvqa5",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
   },
   {
    "name": "The great stall: China’s growth challenges",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-15T23:40:02Z",
    "url": "https://open.spotify.com/episode/7reDcWTmvlxdA7hY4x81Og",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "Michael Jai White on How the Feminization of Schools Hurts the Inner City the Most",
-   "show": "Adam Carolla Show",
-   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
-   "release_date": "2026-12-15",
-   "duration_ms": 6353240,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
-   "first_seen": "2026-12-15T13:10:02Z",
-   "progress_ms": 6353240,
-   "last_seen": "2026-12-15T20:40:02Z",
-   "url": "https://open.spotify.com/episode/4cqVqYBS0EibtYWyKx1yRX",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   }
  ],
  "top_shows": [
