@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-17T02:10:08Z",
- "synced": "2026-12-17T02:10:01Z",
+ "generated": "2026-12-17T03:10:08Z",
+ "synced": "2026-12-17T03:10:01Z",
  "totals": {
   "plays": 126310,
   "hours": 8590.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Donald Trump’s G-20 Summit, Dinner With Xi, and Putin’s Address",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-16",
+   "duration_ms": 1394050,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2026-12-17T01:10:02Z",
+   "progress_ms": 1394050,
+   "last_seen": "2026-12-17T03:10:03Z",
+   "url": "https://open.spotify.com/episode/6YCtPTaLXP6QDQu7m4uN1G",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
    "name": "Jesus Ochoa Charged with Two counts of Second-Degree Murder in the Shooting Death of Alex Pretti",
    "show": "RealClearPolitics Podcast",
    "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
@@ -1529,19 +1542,6 @@ window.LISTENING = {
    "last_seen": "2026-12-17T01:10:02Z",
    "url": "https://open.spotify.com/episode/2h8zPPZUZpgwhjV2ALzdws",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f886dd25a83ead6abeffe92b0"
-  },
-  {
-   "name": "Donald Trump’s G-20 Summit, Dinner With Xi, and Putin’s Address",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-16",
-   "duration_ms": 1394050,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2026-12-17T01:10:02Z",
-   "progress_ms": 1275251,
-   "last_seen": "2026-12-17T01:10:02Z",
-   "url": "https://open.spotify.com/episode/6YCtPTaLXP6QDQu7m4uN1G",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   },
   {
    "name": "The great stall: China’s growth challenges",
