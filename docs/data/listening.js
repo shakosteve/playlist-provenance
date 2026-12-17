@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-17T13:40:09Z",
- "synced": "2026-12-17T13:40:02Z",
+ "generated": "2026-12-17T14:10:09Z",
+ "synced": "2026-12-17T14:10:02Z",
  "totals": {
   "plays": 126310,
   "hours": 8590.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Ben Shapiro on the True EVILS of Communism + Adam & Ben Break Down His New Movie “Confession”",
+   "show": "Adam Carolla Show",
+   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
+   "release_date": "2026-12-17",
+   "duration_ms": 6144888,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
+   "first_seen": "2026-12-17T13:40:02Z",
+   "progress_ms": 2344805,
+   "last_seen": "2026-12-17T14:10:02Z",
+   "url": "https://open.spotify.com/episode/0uyjcZSWtO3V5hw31j0UK9",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
+  },
+  {
    "name": "What a Major Compute Buyer Is Seeing in the Market Right Now",
    "show": "Odd Lots",
    "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-17T13:40:03Z",
    "url": "https://open.spotify.com/episode/6SjkOXrTbH35BnIRGAh3YU",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
-  },
-  {
-   "name": "Ben Shapiro on the True EVILS of Communism + Adam & Ben Break Down His New Movie “Confession”",
-   "show": "Adam Carolla Show",
-   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
-   "release_date": "2026-12-17",
-   "duration_ms": 6144888,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
-   "first_seen": "2026-12-17T13:40:02Z",
-   "progress_ms": 544532,
-   "last_seen": "2026-12-17T13:40:02Z",
-   "url": "https://open.spotify.com/episode/0uyjcZSWtO3V5hw31j0UK9",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   },
   {
    "name": "#2117 - What It Was Like Working for Ellen | Part 1",
