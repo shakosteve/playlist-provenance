@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-17T15:10:07Z",
- "synced": "2026-12-17T15:10:02Z",
+ "generated": "2026-12-17T15:40:09Z",
+ "synced": "2026-12-17T15:40:02Z",
  "totals": {
-  "plays": 126323,
-  "hours": 8591.0,
+  "plays": 126330,
+  "hours": 8591.5,
   "artists": 706,
   "albums": 1543,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Rolling in the Deep",
+   "artist": "Adele",
+   "album": "21",
+   "year": 2011,
+   "image": "https://i.scdn.co/image/ab67616d00001e027e7e5dd9d1ab19fcded8a17f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2737e7e5dd9d1ab19fcded8a17f",
+   "url": "https://open.spotify.com/track/1c8gk2PeTE04A1pIDH9YMk",
+   "album_url": "https://open.spotify.com/album/0Lg1uZvI312TPqxNWShFXL",
+   "played_at": "2026-12-17T15:36:42.515Z"
+  },
+  {
+   "name": "Walk This Way (feat. Aerosmith)",
+   "artist": "Run–D.M.C., Aerosmith",
+   "album": "Raising Hell",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e028eba18f886ca46ae6f948c54",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738eba18f886ca46ae6f948c54",
+   "url": "https://open.spotify.com/track/6qUEOWqOzu1rLPUPQ1ECpx",
+   "album_url": "https://open.spotify.com/album/7AFsTiojVaB2I58oZ1tMRg",
+   "played_at": "2026-12-17T15:32:53.903Z"
+  },
+  {
+   "name": "Runnin' with the Devil - 2015 Remaster",
+   "artist": "Van Halen",
+   "album": "Van Halen (Remastered)",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e0217dd812df38fed44d6d2036e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27317dd812df38fed44d6d2036e",
+   "url": "https://open.spotify.com/track/3KhF2YiNpJvGpfiCW45R6D",
+   "album_url": "https://open.spotify.com/album/7DdEbYFPKTZ8KB4z6L4UnQ",
+   "played_at": "2026-12-17T15:27:43.199Z"
+  },
+  {
+   "name": "All That She Wants",
+   "artist": "Ace of Base",
+   "album": "The Sign",
+   "year": 1993,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fda5556cb6981c3113df6175",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fda5556cb6981c3113df6175",
+   "url": "https://open.spotify.com/track/6kWJvPfC4DgUpRsXKNa9z9",
+   "album_url": "https://open.spotify.com/album/5UwIyIyFzkM7wKeGtRJPgB",
+   "played_at": "2026-12-17T15:24:07.670Z"
+  },
+  {
+   "name": "The Power Of Love",
+   "artist": "Huey Lewis & The News",
+   "album": "Greatest Hits: Huey Lewis And The News",
+   "year": 2006,
+   "image": "https://i.scdn.co/image/ab67616d00001e025306ed42ae78f317258c51bb",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735306ed42ae78f317258c51bb",
+   "url": "https://open.spotify.com/track/2olVm1lHicpveMAo4AUDRB",
+   "album_url": "https://open.spotify.com/album/0u34k1ANjgZ47uQfG9yaLj",
+   "played_at": "2026-12-17T15:20:35.965Z"
+  },
+  {
+   "name": "Demon Fire",
+   "artist": "AC/DC",
+   "album": "POWER UP",
+   "year": 2020,
+   "image": "https://i.scdn.co/image/ab67616d00001e026ee202215547101d947d4b9f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736ee202215547101d947d4b9f",
+   "url": "https://open.spotify.com/track/6jtUOVRO4p09Z7E35ERRL7",
+   "album_url": "https://open.spotify.com/album/3bTNxJYk2bwdWBMtrjBxb0",
+   "played_at": "2026-12-17T15:16:41.177Z"
+  },
+  {
+   "name": "Rhiannon",
+   "artist": "Fleetwood Mac",
+   "album": "Fleetwood Mac",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e024fb043195e8d07e72edc7226",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734fb043195e8d07e72edc7226",
+   "url": "https://open.spotify.com/track/05oETzWbd4SI33qK2gbJfR",
+   "album_url": "https://open.spotify.com/album/5VIQ3VaAoRKOEpJ0fewdvo",
+   "played_at": "2026-12-17T15:13:10.185Z"
+  },
   {
    "name": "Purple Rain",
    "artist": "Prince",
@@ -460,83 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/23IJ5wLRhEZ9DOuia5mPiZ",
    "album_url": "https://open.spotify.com/album/7at3CV9Y9P57wsEXkfU0q8",
    "played_at": "2026-12-15T19:43:49.615Z"
-  },
-  {
-   "name": "Orleans",
-   "artist": "The Standstills",
-   "album": "From The Devil's Porch",
-   "year": 2015,
-   "image": "https://i.scdn.co/image/ab67616d00001e020f9e2820d964cb5cb5c6e6c6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2730f9e2820d964cb5cb5c6e6c6",
-   "url": "https://open.spotify.com/track/5gCHeEyMtK3AFVDqhN1Ro7",
-   "album_url": "https://open.spotify.com/album/5DB1AiZ4PoG0zmlHm19Dv7",
-   "played_at": "2026-12-15T19:37:27.415Z"
-  },
-  {
-   "name": "Dude (Looks Like A Lady)",
-   "artist": "Aerosmith",
-   "album": "Permanent Vacation",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a8a965df6a845b265ee19106",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a8a965df6a845b265ee19106",
-   "url": "https://open.spotify.com/track/6gQUbFwwdYXlKdmqRoWKJe",
-   "album_url": "https://open.spotify.com/album/3XYqOJI1YlX40kJTdzFEzp",
-   "played_at": "2026-12-15T19:34:06.414Z"
-  },
-  {
-   "name": "Heart Of Glass",
-   "artist": "Blondie",
-   "album": "Parallel Lines",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ace2bedb8e6cfa04207d5c0f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ace2bedb8e6cfa04207d5c0f",
-   "url": "https://open.spotify.com/track/4v2rkl1mC3zVAz0nXMx9r4",
-   "album_url": "https://open.spotify.com/album/4M6s2jbhKWEcOdXZ8WiHts",
-   "played_at": "2026-12-15T19:29:40.237Z"
-  },
-  {
-   "name": "Immigrant Song - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Mothership (Remastered)",
-   "year": 2007,
-   "image": "https://i.scdn.co/image/ab67616d00001e0222f1b6c28ce5735646b2e569",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27322f1b6c28ce5735646b2e569",
-   "url": "https://open.spotify.com/track/2uuMXKKmdXrY2XxsqTsGp0",
-   "album_url": "https://open.spotify.com/album/4wExFfncaUIqSgoxnqa3Eh",
-   "played_at": "2026-12-15T18:33:21.912Z"
-  },
-  {
-   "name": "All Along the Watchtower",
-   "artist": "Jimi Hendrix",
-   "album": "Electric Ladyland",
-   "year": 1968,
-   "image": "https://i.scdn.co/image/ab67616d00001e02522088789d49e216d9818292",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273522088789d49e216d9818292",
-   "url": "https://open.spotify.com/track/2aoo2jlRnM3A0NyLQqMN2f",
-   "album_url": "https://open.spotify.com/album/5z090LQztiqh13wYspQvKQ",
-   "played_at": "2026-12-15T18:30:54.559Z"
-  },
-  {
-   "name": "Time for Me to Fly",
-   "artist": "REO Speedwagon",
-   "album": "You Can Tune a Piano, But You Can't Tuna Fish",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e0240c8a6ff21a1d52575185f38",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27340c8a6ff21a1d52575185f38",
-   "url": "https://open.spotify.com/track/0cO7JEo8deKuQMWpDyjenY",
-   "album_url": "https://open.spotify.com/album/3w0BIqN0uMoOT2l2ppKuXx",
-   "played_at": "2026-12-15T15:59:28.833Z"
-  },
-  {
-   "name": "Silver Lining",
-   "artist": "Blood Harmony",
-   "album": "Blood Harmony",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e02631268258857695ef7953630",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273631268258857695ef7953630",
-   "url": "https://open.spotify.com/track/3JUCwc72OLC2jte10LTgsm",
-   "album_url": "https://open.spotify.com/album/6na54nRQQEqtPoNprUJb6r",
-   "played_at": "2026-12-15T15:55:47.040Z"
   }
  ],
  "top_artists": [
@@ -548,7 +548,7 @@ window.LISTENING = {
   },
   {
    "name": "AC/DC",
-   "plays": 4026,
+   "plays": 4027,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -572,7 +572,7 @@ window.LISTENING = {
   },
   {
    "name": "Van Halen",
-   "plays": 2065,
+   "plays": 2066,
    "url": "https://open.spotify.com/artist/2cnMpRsOVqtPMfq7YiFE6K",
    "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28938,
+   "plays": 28940,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33217,
+   "plays": 33218,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9851,
+   "plays": 9852,
    "covers": [
     {
      "name": "Amazing",
@@ -1170,7 +1170,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273fda5556cb6981c3113df6175",
      "url": "https://open.spotify.com/track/0hrBpAOgrt8RXigk83LLNE",
      "album_url": "https://open.spotify.com/album/5UwIyIyFzkM7wKeGtRJPgB",
-     "plays": 447
+     "plays": 448
     },
     {
      "name": "Walkin' On The Sun",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12105,
+   "plays": 12106,
    "covers": [
     {
      "name": "Material Girl",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15913,
+   "plays": 15914,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1380,7 +1380,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2737e7e5dd9d1ab19fcded8a17f",
      "url": "https://open.spotify.com/track/1c8gk2PeTE04A1pIDH9YMk",
      "album_url": "https://open.spotify.com/album/0Lg1uZvI312TPqxNWShFXL",
-     "plays": 470
+     "plays": 471
     },
     {
      "name": "N.I.B.",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18889,
+   "plays": 18890,
    "covers": [
     {
      "name": "ERROR",
@@ -1452,7 +1452,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2736ee202215547101d947d4b9f",
      "url": "https://open.spotify.com/track/0sfdiwck2xr4PteGOdyOfz",
      "album_url": "https://open.spotify.com/album/3bTNxJYk2bwdWBMtrjBxb0",
-     "plays": 480
+     "plays": 481
     },
     {
      "name": "The Barbarians",
@@ -1499,8 +1499,8 @@ window.LISTENING = {
    "duration_ms": 6144888,
    "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
    "first_seen": "2026-12-17T13:40:02Z",
-   "progress_ms": 2344805,
-   "last_seen": "2026-12-17T14:10:02Z",
+   "progress_ms": 2401090,
+   "last_seen": "2026-12-17T15:40:03Z",
    "url": "https://open.spotify.com/episode/0uyjcZSWtO3V5hw31j0UK9",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   },
