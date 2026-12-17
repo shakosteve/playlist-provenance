@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-17T00:10:07Z",
- "synced": "2026-12-17T00:10:02Z",
+ "generated": "2026-12-17T00:40:08Z",
+ "synced": "2026-12-17T00:40:02Z",
  "totals": {
   "plays": 126310,
   "hours": 8590.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Inside the Wild World of Florida’s Python Huntress",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2026-12-16",
+   "duration_ms": 1027580,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe1e54dd05f583267455f3ba3",
+   "first_seen": "2026-12-17T00:40:02Z",
+   "progress_ms": 645398,
+   "last_seen": "2026-12-17T00:40:02Z",
+   "url": "https://open.spotify.com/episode/4nE2eVbDj89JkTgKwyvqa5",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
+  {
    "name": "The Lord of the Rings: Legolas - Official Reveal Trailer - REACTION",
    "show": "An Unexpected Podcast: Talkin' Tolkien",
    "show_uri": "spotify:show:6FPTndfWLnXeXsc64HGGa5",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-15T04:40:02Z",
    "url": "https://open.spotify.com/episode/1Z3Oil6F2aZspvUgP9K9r1",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fdd3837a132fb0b313263e65e"
-  },
-  {
-   "name": "JD Vance’s Push for ‘Economic Patriotism’",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-14",
-   "duration_ms": 1521031,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2026-12-15T00:40:02Z",
-   "progress_ms": 1649273,
-   "last_seen": "2026-12-15T03:10:03Z",
-   "url": "https://open.spotify.com/episode/4oDZ2gjOUIaospAP1f31Ou",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   }
  ],
  "top_shows": [
