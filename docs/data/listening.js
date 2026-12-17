@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-17T11:10:09Z",
- "synced": "2026-12-17T11:10:02Z",
+ "generated": "2026-12-17T12:40:06Z",
+ "synced": "2026-12-17T12:40:01Z",
  "totals": {
   "plays": 126310,
   "hours": 8590.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "What a Major Compute Buyer Is Seeing in the Market Right Now",
+   "show": "Odd Lots",
+   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
+   "release_date": "2026-12-17",
+   "duration_ms": 3032398,
+   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
+   "first_seen": "2026-12-17T12:40:02Z",
+   "progress_ms": 1283699,
+   "last_seen": "2026-12-17T12:40:02Z",
+   "url": "https://open.spotify.com/episode/6SjkOXrTbH35BnIRGAh3YU",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
+  },
+  {
    "name": "#2117 - What It Was Like Working for Ellen | Part 1",
    "show": "The Adam and Dr. Drew Show",
    "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-16T06:10:02Z",
    "url": "https://open.spotify.com/episode/5OjiF0o9zPpCuPFA0rAXF9",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
-  },
-  {
-   "name": "#2596 - William Shatner",
-   "show": "The Joe Rogan Experience",
-   "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
-   "release_date": "2026-12-15",
-   "duration_ms": 11950441,
-   "image": "https://i.scdn.co/image/ab67656300005f1ff914cb7e1ec6424213990ed2",
-   "first_seen": "2026-12-16T04:10:02Z",
-   "progress_ms": 1115608,
-   "last_seen": "2026-12-16T05:10:02Z",
-   "url": "https://open.spotify.com/episode/6mVKt6kUBRtFQeDbSqS4Xp",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
   }
  ],
  "top_shows": [
