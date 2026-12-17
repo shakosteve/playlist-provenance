@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-17T23:10:09Z",
- "synced": "2026-12-17T23:10:02Z",
+ "generated": "2026-12-17T23:40:09Z",
+ "synced": "2026-12-17T23:40:02Z",
  "totals": {
-  "plays": 126367,
-  "hours": 8594.1,
+  "plays": 126371,
+  "hours": 8594.4,
   "artists": 706,
   "albums": 1544,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Whole Lotta Rosie",
+   "artist": "AC/DC",
+   "album": "Let There Be Rock",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ff9064748ad3e70d76a55c66",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff9064748ad3e70d76a55c66",
+   "url": "https://open.spotify.com/track/4wYq5wugZDzQiMZQYG4wVB",
+   "album_url": "https://open.spotify.com/album/3JwFNl80WWeXPiKEjIFbqa",
+   "played_at": "2026-12-17T23:30:22.346Z"
+  },
+  {
+   "name": "Candy Store Rock - Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Presence (Remaster)",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e0227f6c518a8e36d45b5e7d95e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27327f6c518a8e36d45b5e7d95e",
+   "url": "https://open.spotify.com/track/4i09E6a5vOsIIHb7wpyftz",
+   "album_url": "https://open.spotify.com/album/3uhD8hNpb0m3iIZ18RHH5u",
+   "played_at": "2026-12-17T23:24:56.848Z"
+  },
+  {
+   "name": "Leaky Little Boat",
+   "artist": "Roger Clyne & The Peacemakers",
+   "album": "Americano",
+   "year": 2004,
+   "image": "https://i.scdn.co/image/ab67616d00001e022b6b176f0dcb55badc2c9458",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732b6b176f0dcb55badc2c9458",
+   "url": "https://open.spotify.com/track/1aStydRWaPMzwjxi5GAnkO",
+   "album_url": "https://open.spotify.com/album/1jbnwCuyLW2PHExqaZpGRJ",
+   "played_at": "2026-12-17T23:18:59.011Z"
+  },
+  {
+   "name": "Show Me the Light",
+   "artist": "The Warning",
+   "album": "XXI Century Blood",
+   "year": 2017,
+   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
+   "url": "https://open.spotify.com/track/0LdkRYiS3semGItm03H3gm",
+   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
+   "played_at": "2026-12-17T23:14:26.743Z"
+  },
   {
    "name": "Metal Chestnut",
    "artist": "Slash",
@@ -493,62 +537,18 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1uvyZBs4IZYRebHIB1747m",
    "album_url": "https://open.spotify.com/album/2umoqwMrmjBBPeaqgYu6J9",
    "played_at": "2026-12-17T15:08:56.918Z"
-  },
-  {
-   "name": "Yankee Rose",
-   "artist": "David Lee Roth",
-   "album": "Eat 'Em and Smile",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e022b43e9665046dbe3b1a5e34a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732b43e9665046dbe3b1a5e34a",
-   "url": "https://open.spotify.com/track/5Fh5nmTu6TEk0ze8QAU7og",
-   "album_url": "https://open.spotify.com/album/0Ali88C44gQdI065upsgKU",
-   "played_at": "2026-12-17T15:00:14.708Z"
-  },
-  {
-   "name": "Boogie Shoes",
-   "artist": "KC & The Sunshine Band",
-   "album": "KC & the Sunshine Band... and More",
-   "year": 2004,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c15e8983eef55e19f9b73ff3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c15e8983eef55e19f9b73ff3",
-   "url": "https://open.spotify.com/track/2Nc1Tl1qHWLAtBnqRJmkP3",
-   "album_url": "https://open.spotify.com/album/6ufis2iWp3hrox9QJfg5Jq",
-   "played_at": "2026-12-17T14:56:19.317Z"
-  },
-  {
-   "name": "Walkin' On The Sun",
-   "artist": "Smash Mouth",
-   "album": "Fush Yu Mang (20th Anniversary Edition)",
-   "year": 1997,
-   "image": "https://i.scdn.co/image/ab67616d00001e0266ec7d795b727cd90bd09690",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27366ec7d795b727cd90bd09690",
-   "url": "https://open.spotify.com/track/4TQeNHx85xcP9YRkvJC6K1",
-   "album_url": "https://open.spotify.com/album/1CsztoJYGwGURMCppulrOt",
-   "played_at": "2026-12-17T14:54:07.417Z"
-  },
-  {
-   "name": "Higher Love",
-   "artist": "Steve Winwood",
-   "album": "Back In The High Life",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e028362a7a26eaf279f336f1494",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738362a7a26eaf279f336f1494",
-   "url": "https://open.spotify.com/track/4ZExvJvQXPEeYzGU0N3THi",
-   "album_url": "https://open.spotify.com/album/1VV4tdUYIjRlhKxu1gMw4d",
-   "played_at": "2026-12-17T14:50:39.035Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10801,
+   "plays": 10802,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
   {
    "name": "AC/DC",
-   "plays": 4029,
+   "plays": 4030,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2341,
+   "plays": 2342,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -611,7 +611,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
    "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
    "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "plays": 3511
+   "plays": 3512
   },
   {
    "name": "Dust to Dust",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28946,
+   "plays": 28948,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12110,
+   "plays": 12111,
    "covers": [
     {
      "name": "Material Girl",
@@ -1253,7 +1253,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2732b6b176f0dcb55badc2c9458",
      "url": "https://open.spotify.com/track/19sVCFHM39UPba8BagNqW4",
      "album_url": "https://open.spotify.com/album/1jbnwCuyLW2PHExqaZpGRJ",
-     "plays": 541
+     "plays": 542
     },
     {
      "name": "Tall Cool One - 2006 Remaster",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15914,
+   "plays": 15915,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1314,7 +1314,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
      "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
      "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-     "plays": 3511
+     "plays": 3512
     },
     {
      "name": "Dust to Dust",
