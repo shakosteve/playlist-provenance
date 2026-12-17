@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-17T04:40:08Z",
- "synced": "2026-12-17T04:40:02Z",
+ "generated": "2026-12-17T05:40:07Z",
+ "synced": "2026-12-17T05:40:01Z",
  "totals": {
   "plays": 126310,
   "hours": 8590.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "#2117 - What It Was Like Working for Ellen | Part 1",
+   "show": "The Adam and Dr. Drew Show",
+   "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
+   "release_date": "2026-12-16",
+   "duration_ms": 3231059,
+   "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
+   "first_seen": "2026-12-17T04:10:02Z",
+   "progress_ms": 1969171,
+   "last_seen": "2026-12-17T05:40:03Z",
+   "url": "https://open.spotify.com/episode/5tQO0gyrzBcvGCot6aJGCZ",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
+  },
+  {
    "name": "Jesus Ochoa Charged with Two counts of Second-Degree Murder in the Shooting Death of Alex Pretti",
    "show": "RealClearPolitics Podcast",
    "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-17T04:40:02Z",
    "url": "https://open.spotify.com/episode/66FLZpcnhb92Jd60SEQD3B",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
-  },
-  {
-   "name": "#2117 - What It Was Like Working for Ellen | Part 1",
-   "show": "The Adam and Dr. Drew Show",
-   "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
-   "release_date": "2026-12-16",
-   "duration_ms": 3231059,
-   "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
-   "first_seen": "2026-12-17T04:10:02Z",
-   "progress_ms": 1968931,
-   "last_seen": "2026-12-17T04:40:02Z",
-   "url": "https://open.spotify.com/episode/5tQO0gyrzBcvGCot6aJGCZ",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
   },
   {
    "name": "Donald Trump’s G-20 Summit, Dinner With Xi, and Putin’s Address",
