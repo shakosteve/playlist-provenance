@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-17T13:10:09Z",
- "synced": "2026-12-17T13:10:02Z",
+ "generated": "2026-12-17T13:40:09Z",
+ "synced": "2026-12-17T13:40:02Z",
  "totals": {
   "plays": 126310,
   "hours": 8590.1,
@@ -1499,10 +1499,23 @@ window.LISTENING = {
    "duration_ms": 3032398,
    "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
    "first_seen": "2026-12-17T12:40:02Z",
-   "progress_ms": 3032398,
-   "last_seen": "2026-12-17T13:10:02Z",
+   "progress_ms": 3554520,
+   "last_seen": "2026-12-17T13:40:03Z",
    "url": "https://open.spotify.com/episode/6SjkOXrTbH35BnIRGAh3YU",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
+  },
+  {
+   "name": "Ben Shapiro on the True EVILS of Communism + Adam & Ben Break Down His New Movie “Confession”",
+   "show": "Adam Carolla Show",
+   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
+   "release_date": "2026-12-17",
+   "duration_ms": 6144888,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
+   "first_seen": "2026-12-17T13:40:02Z",
+   "progress_ms": 544532,
+   "last_seen": "2026-12-17T13:40:02Z",
+   "url": "https://open.spotify.com/episode/0uyjcZSWtO3V5hw31j0UK9",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   },
   {
    "name": "#2117 - What It Was Like Working for Ellen | Part 1",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-16T14:40:02Z",
    "url": "https://open.spotify.com/episode/3qBEM7N94HQVUPlAheDwh9",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
-  },
-  {
-   "name": "Democrats Haven't Decided on a Candidate for President",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-12-15",
-   "duration_ms": 3001025,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
-   "first_seen": "2026-12-15T23:40:02Z",
-   "progress_ms": 3080800,
-   "last_seen": "2026-12-16T06:10:02Z",
-   "url": "https://open.spotify.com/episode/5OjiF0o9zPpCuPFA0rAXF9",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
   }
  ],
  "top_shows": [
