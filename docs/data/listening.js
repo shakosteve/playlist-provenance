@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-17T03:40:09Z",
- "synced": "2026-12-17T03:40:02Z",
+ "generated": "2026-12-17T04:10:08Z",
+ "synced": "2026-12-17T04:10:01Z",
  "totals": {
   "plays": 126310,
   "hours": 8590.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "#2117 - What It Was Like Working for Ellen | Part 1",
+   "show": "The Adam and Dr. Drew Show",
+   "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
+   "release_date": "2026-12-16",
+   "duration_ms": 3231059,
+   "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
+   "first_seen": "2026-12-17T04:10:02Z",
+   "progress_ms": 571829,
+   "last_seen": "2026-12-17T04:10:02Z",
+   "url": "https://open.spotify.com/episode/5tQO0gyrzBcvGCot6aJGCZ",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
+  },
+  {
    "name": "Jesus Ochoa Charged with Two counts of Second-Degree Murder in the Shooting Death of Alex Pretti",
    "show": "RealClearPolitics Podcast",
    "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-16T05:10:02Z",
    "url": "https://open.spotify.com/episode/6mVKt6kUBRtFQeDbSqS4Xp",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
-  },
-  {
-   "name": "Putin denies invading Ukraine and demands new conditions for peace at G20",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-15",
-   "duration_ms": 2656496,
-   "image": "https://i.scdn.co/image/ab67656300005f1f686814c0ee49b8f211f0565d",
-   "first_seen": "2026-12-15T22:40:02Z",
-   "progress_ms": 2886200,
-   "last_seen": "2026-12-15T23:40:02Z",
-   "url": "https://open.spotify.com/episode/7reDcWTmvlxdA7hY4x81Og",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   }
  ],
  "top_shows": [
