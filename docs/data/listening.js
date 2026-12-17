@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-17T03:10:08Z",
- "synced": "2026-12-17T03:10:01Z",
+ "generated": "2026-12-17T03:40:09Z",
+ "synced": "2026-12-17T03:40:02Z",
  "totals": {
   "plays": 126310,
   "hours": 8590.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Jesus Ochoa Charged with Two counts of Second-Degree Murder in the Shooting Death of Alex Pretti",
+   "show": "RealClearPolitics Podcast",
+   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
+   "release_date": "2026-12-16",
+   "duration_ms": 3000032,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
+   "first_seen": "2026-12-17T01:40:02Z",
+   "progress_ms": 2663371,
+   "last_seen": "2026-12-17T03:40:02Z",
+   "url": "https://open.spotify.com/episode/66FLZpcnhb92Jd60SEQD3B",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
+  },
+  {
    "name": "Donald Trump’s G-20 Summit, Dinner With Xi, and Putin’s Address",
    "show": "WSJ Opinion: Potomac Watch",
    "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-17T03:10:03Z",
    "url": "https://open.spotify.com/episode/6YCtPTaLXP6QDQu7m4uN1G",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "Jesus Ochoa Charged with Two counts of Second-Degree Murder in the Shooting Death of Alex Pretti",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-12-16",
-   "duration_ms": 3000032,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
-   "first_seen": "2026-12-17T01:40:02Z",
-   "progress_ms": 2423744,
-   "last_seen": "2026-12-17T02:10:02Z",
-   "url": "https://open.spotify.com/episode/66FLZpcnhb92Jd60SEQD3B",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
   },
   {
    "name": "Inside the Wild World of Florida’s Python Huntress",
