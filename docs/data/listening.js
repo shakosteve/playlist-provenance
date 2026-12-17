@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-17T18:40:09Z",
- "synced": "2026-12-17T18:40:02Z",
+ "generated": "2026-12-17T19:10:29Z",
+ "synced": "2026-12-17T19:10:02Z",
  "totals": {
-  "plays": 126337,
-  "hours": 8591.9,
+  "plays": 126342,
+  "hours": 8592.3,
   "artists": 706,
   "albums": 1543,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Cruel Summer",
+   "artist": "Bananarama",
+   "album": "Bananarama (Collector's Edition)",
+   "year": 1984,
+   "image": "https://i.scdn.co/image/ab67616d00001e029f030ba4bf4974bc0870a9d9",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2739f030ba4bf4974bc0870a9d9",
+   "url": "https://open.spotify.com/track/2EGaDf0cPX789H3LNeB03D",
+   "album_url": "https://open.spotify.com/album/4zHriUoFVrq0YZ2kIEOkIW",
+   "played_at": "2026-12-17T19:08:39.011Z"
+  },
+  {
+   "name": "My Immortal",
+   "artist": "Evanescence",
+   "album": "Fallen",
+   "year": 2003,
+   "image": "https://i.scdn.co/image/ab67616d00001e0225f49ab23f0ec6332efef432",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27325f49ab23f0ec6332efef432",
+   "url": "https://open.spotify.com/track/4UzVcXufOhGUwF56HT7b8M",
+   "album_url": "https://open.spotify.com/album/02w1xMzzdF2OJxTeh1basm",
+   "played_at": "2026-12-17T19:05:03.154Z"
+  },
+  {
+   "name": "Candle In The Wind - Remastered 2014",
+   "artist": "Elton John",
+   "album": "Goodbye Yellow Brick Road (Remastered)",
+   "year": 1973,
+   "image": "https://i.scdn.co/image/ab67616d00001e02f72f1e38e9bd48f18a17ed9b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273f72f1e38e9bd48f18a17ed9b",
+   "url": "https://open.spotify.com/track/1L9fzw2pXprOqtemTwtxXF",
+   "album_url": "https://open.spotify.com/album/5WupqgR68HfuHt3BMJtgun",
+   "played_at": "2026-12-17T19:00:40.063Z"
+  },
+  {
+   "name": "Age of Machine",
+   "artist": "Greta Van Fleet",
+   "album": "The Battle at Garden’s Gate",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02339cc033bcc476d11dffba4c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273339cc033bcc476d11dffba4c",
+   "url": "https://open.spotify.com/track/6XALorRRo9aQdBIQN0UWyn",
+   "album_url": "https://open.spotify.com/album/7kjLKy9JLbwM9F7eDQEnd2",
+   "played_at": "2026-12-17T18:56:50.635Z"
+  },
+  {
+   "name": "Shoot to Thrill",
+   "artist": "AC/DC",
+   "album": "Back In Black",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
+   "url": "https://open.spotify.com/track/0C80GCp0mMuBzLf3EAXqxv",
+   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
+   "played_at": "2026-12-17T18:49:56.536Z"
+  },
   {
    "name": "Cherry Bomb",
    "artist": "John Mellencamp",
@@ -482,61 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/391CwgcBxvUHmEKda2b5In",
    "album_url": "https://open.spotify.com/album/2frbTcZJoMRuAbeXpuOx0Z",
    "played_at": "2026-12-15T22:11:10.594Z"
-  },
-  {
-   "name": "Slide",
-   "artist": "Plastic Picnic",
-   "album": "As Long As You Need",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e0233ed65aef7428608f5b33f17",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27333ed65aef7428608f5b33f17",
-   "url": "https://open.spotify.com/track/5Rokkaaomfmom5BOm19A8b",
-   "album_url": "https://open.spotify.com/album/615Oddpje0fnkwigsDZYIU",
-   "played_at": "2026-12-15T22:05:53.558Z"
-  },
-  {
-   "name": "Sober",
-   "artist": "TOOL",
-   "album": "Undertow",
-   "year": 1993,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fd1602df46ac56e2f5260ec0",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fd1602df46ac56e2f5260ec0",
-   "url": "https://open.spotify.com/track/6DyywdbmTzlmXBzG9ym7Rt",
-   "album_url": "https://open.spotify.com/album/3Esn6LoXuWtLZNYq8FCzr0",
-   "played_at": "2026-12-15T20:28:46.455Z"
-  },
-  {
-   "name": "Break In",
-   "artist": "Halestorm",
-   "album": "The Strange Case of... (Deluxe)",
-   "year": 2012,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b03ce145dfc370474ce2757a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b03ce145dfc370474ce2757a",
-   "url": "https://open.spotify.com/track/5Q7pjvFqm4Pk0voGgutt5G",
-   "album_url": "https://open.spotify.com/album/4TyrGrbnsOVKOXVut2huz2",
-   "played_at": "2026-12-15T20:23:39.250Z"
-  },
-  {
-   "name": "Queen Of Hearts",
-   "artist": "Juice Newton",
-   "album": "Juice",
-   "year": 1981,
-   "image": "https://i.scdn.co/image/ab67616d00001e02662ce40b359cf7f6990fbee8",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273662ce40b359cf7f6990fbee8",
-   "url": "https://open.spotify.com/track/6R6ib5FgDYlG0rPA9c5DVv",
-   "album_url": "https://open.spotify.com/album/13TOuCZy3QU2Tt1llKPUqc",
-   "played_at": "2026-12-15T20:18:53.315Z"
-  },
-  {
-   "name": "Raspberry Beret",
-   "artist": "Prince",
-   "album": "Around The World In A Day",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e02cc6495584fb0e2261ee95868",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273cc6495584fb0e2261ee95868",
-   "url": "https://open.spotify.com/track/2I1W3hcSsPIsEJfD69pHrW",
-   "album_url": "https://open.spotify.com/album/27SA4Pkelh2pbwbVEORPOM",
-   "played_at": "2026-12-15T20:15:27.070Z"
   }
  ],
  "top_artists": [
@@ -548,7 +548,7 @@ window.LISTENING = {
   },
   {
    "name": "AC/DC",
-   "plays": 4027,
+   "plays": 4028,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -633,7 +633,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
    "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
    "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "plays": 1596
+   "plays": 1597
   },
   {
    "name": "Material Girl",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28940,
+   "plays": 28941,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33223,
+   "plays": 33225,
    "covers": [
     {
      "name": "Back In Black",
@@ -1032,7 +1032,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
      "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
      "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-     "plays": 1596
+     "plays": 1597
     },
     {
      "name": "Rocket - Remastered 2017",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12106,
+   "plays": 12107,
    "covers": [
     {
      "name": "Material Girl",
@@ -1242,7 +1242,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27325f49ab23f0ec6332efef432",
      "url": "https://open.spotify.com/track/4UzVcXufOhGUwF56HT7b8M",
      "album_url": "https://open.spotify.com/album/02w1xMzzdF2OJxTeh1basm",
-     "plays": 687
+     "plays": 688
     },
     {
      "name": "Americano",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18892,
+   "plays": 18893,
    "covers": [
     {
      "name": "ERROR",
@@ -1463,7 +1463,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273339cc033bcc476d11dffba4c",
      "url": "https://open.spotify.com/track/3RQjHiFJnKQKFKjQ7XI8DD",
      "album_url": "https://open.spotify.com/album/7kjLKy9JLbwM9F7eDQEnd2",
-     "plays": 447
+     "plays": 448
     },
     {
      "name": "You Suck, Baby",
