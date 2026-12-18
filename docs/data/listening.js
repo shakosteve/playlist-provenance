@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-17T23:40:09Z",
- "synced": "2026-12-17T23:40:02Z",
+ "generated": "2026-12-18T00:10:08Z",
+ "synced": "2026-12-18T00:10:02Z",
  "totals": {
-  "plays": 126371,
-  "hours": 8594.4,
+  "plays": 126372,
+  "hours": 8594.6,
   "artists": 706,
   "albums": 1544,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Fabienk",
+   "artist": "Angine de Poitrine",
+   "album": "Vol.II",
+   "year": 2026,
+   "image": "https://i.scdn.co/image/ab67616d00001e024821b77fd92093513d7634b5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734821b77fd92093513d7634b5",
+   "url": "https://open.spotify.com/track/1KVkzkmFBx4A8bCma6ruKA",
+   "album_url": "https://open.spotify.com/album/3FqqIeynZXFBcyLS9FlWMo",
+   "played_at": "2026-12-17T23:42:30.412Z"
+  },
   {
    "name": "Whole Lotta Rosie",
    "artist": "AC/DC",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/05oETzWbd4SI33qK2gbJfR",
    "album_url": "https://open.spotify.com/album/5VIQ3VaAoRKOEpJ0fewdvo",
    "played_at": "2026-12-17T15:13:10.185Z"
-  },
-  {
-   "name": "Purple Rain",
-   "artist": "Prince",
-   "album": "Purple Rain",
-   "year": 1984,
-   "image": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738a2ce3f148f57584269c3782",
-   "url": "https://open.spotify.com/track/1uvyZBs4IZYRebHIB1747m",
-   "album_url": "https://open.spotify.com/album/2umoqwMrmjBBPeaqgYu6J9",
-   "played_at": "2026-12-17T15:08:56.918Z"
   }
  ],
  "top_artists": [
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18903,
+   "plays": 18904,
    "covers": [
     {
      "name": "ERROR",
