@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-18T00:10:08Z",
- "synced": "2026-12-18T00:10:02Z",
+ "generated": "2026-12-18T01:10:07Z",
+ "synced": "2026-12-18T01:10:02Z",
  "totals": {
-  "plays": 126372,
-  "hours": 8594.6,
+  "plays": 126373,
+  "hours": 8594.7,
   "artists": 706,
   "albums": 1544,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Purple Rain",
+   "artist": "Prince",
+   "album": "Purple Rain",
+   "year": 1984,
+   "image": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738a2ce3f148f57584269c3782",
+   "url": "https://open.spotify.com/track/1uvyZBs4IZYRebHIB1747m",
+   "album_url": "https://open.spotify.com/album/2umoqwMrmjBBPeaqgYu6J9",
+   "played_at": "2026-12-18T00:59:54.404Z"
+  },
   {
    "name": "Fabienk",
    "artist": "Angine de Poitrine",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6jtUOVRO4p09Z7E35ERRL7",
    "album_url": "https://open.spotify.com/album/3bTNxJYk2bwdWBMtrjBxb0",
    "played_at": "2026-12-17T15:16:41.177Z"
-  },
-  {
-   "name": "Rhiannon",
-   "artist": "Fleetwood Mac",
-   "album": "Fleetwood Mac",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e024fb043195e8d07e72edc7226",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734fb043195e8d07e72edc7226",
-   "url": "https://open.spotify.com/track/05oETzWbd4SI33qK2gbJfR",
-   "album_url": "https://open.spotify.com/album/5VIQ3VaAoRKOEpJ0fewdvo",
-   "played_at": "2026-12-17T15:13:10.185Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33229,
+   "plays": 33230,
    "covers": [
     {
      "name": "Back In Black",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Justin Timberlake Doc Backfires: Kennedy on Britney, NSYNC & Fame",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2026-12-17",
+   "duration_ms": 1262807,
+   "image": "https://i.scdn.co/image/ab67656300005f1faf5981997f71e6ec858dd24f",
+   "first_seen": "2026-12-18T01:10:02Z",
+   "progress_ms": 311199,
+   "last_seen": "2026-12-18T01:10:02Z",
+   "url": "https://open.spotify.com/episode/4QuK9KOdVh4Ag4ZteMNyFW",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
+  {
    "name": "Ben Shapiro on the True EVILS of Communism + Adam & Ben Break Down His New Movie “Confession”",
    "show": "Adam Carolla Show",
    "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-16T14:40:02Z",
    "url": "https://open.spotify.com/episode/3WFRVuk8PYuUW0HfxbdY0D",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f4b328600f6be4cce175cc6b9"
-  },
-  {
-   "name": "Celebrating 40 Years of The Jayhawks with Gary Louris!",
-   "show": "Adam Carolla Show",
-   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
-   "release_date": "2026-12-16",
-   "duration_ms": 6230779,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
-   "first_seen": "2026-12-16T13:10:02Z",
-   "progress_ms": 6279052,
-   "last_seen": "2026-12-16T14:40:02Z",
-   "url": "https://open.spotify.com/episode/3qBEM7N94HQVUPlAheDwh9",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   }
  ],
  "top_shows": [
