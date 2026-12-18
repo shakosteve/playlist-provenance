@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-18T20:10:10Z",
- "synced": "2026-12-18T20:10:02Z",
+ "generated": "2026-12-18T20:40:08Z",
+ "synced": "2026-12-18T20:40:02Z",
  "totals": {
-  "plays": 126402,
-  "hours": 8596.7,
+  "plays": 126404,
+  "hours": 8596.8,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Holiday Road - National Lampoon's Vacation",
+   "artist": "Lindsey Buckingham",
+   "album": "Gift Wrapped 3 - A Holiday Smörgåsbord",
+   "year": 2015,
+   "image": "https://i.scdn.co/image/ab67616d00001e02df79499dab6ce346e5dd5df9",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273df79499dab6ce346e5dd5df9",
+   "url": "https://open.spotify.com/track/1IatSwgjql4MzdLbUF1JVJ",
+   "album_url": "https://open.spotify.com/album/2xolpIjM01HAQfgObLOE4X",
+   "played_at": "2026-12-18T20:13:06.131Z"
+  },
+  {
+   "name": "Don't Stand So Close To Me",
+   "artist": "The Police",
+   "album": "Zenyatta Mondatta (Remastered 2003)",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fb1bc65edf4717e75fbc70ab",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fb1bc65edf4717e75fbc70ab",
+   "url": "https://open.spotify.com/track/5veJDT0MLsLbhYsx42GXUD",
+   "album_url": "https://open.spotify.com/album/23enz9nXJhH1BR1Rm5CzDJ",
+   "played_at": "2026-12-18T20:10:54.146Z"
+  },
   {
    "name": "Learning To Fly",
    "artist": "Tom Petty and the Heartbreakers",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0gplL1WMoJ6iYaPgMCL0gX",
    "album_url": "https://open.spotify.com/album/224jZ4sUX7OhAuMwaxp86S",
    "played_at": "2026-12-17T22:26:00.074Z"
-  },
-  {
-   "name": "Fly Away",
-   "artist": "Lenny Kravitz",
-   "album": "5",
-   "year": 1998,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f1157b7dcd21bae0c2c75d89",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f1157b7dcd21bae0c2c75d89",
-   "url": "https://open.spotify.com/track/1OxcIUqVmVYxT6427tbhDW",
-   "album_url": "https://open.spotify.com/album/6MCNMOCRsh6nxs7PNzc0zN",
-   "played_at": "2026-12-17T20:10:49.252Z"
-  },
-  {
-   "name": "Son of a Preacher Man",
-   "artist": "Dusty Springfield",
-   "album": "Dusty In Memphis [Deluxe Edition]",
-   "year": 1969,
-   "image": "https://i.scdn.co/image/ab67616d00001e025aaa2395bb5c2016c1e2f6f0",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735aaa2395bb5c2016c1e2f6f0",
-   "url": "https://open.spotify.com/track/7odHgoLFi3GQ90E9PeraI3",
-   "album_url": "https://open.spotify.com/album/6SNMenG3NjZyqgI5p4Hcmg",
-   "played_at": "2026-12-17T20:07:07.445Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33241,
+   "plays": 33242,
    "covers": [
     {
      "name": "Back In Black",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15919,
+   "plays": 15920,
    "covers": [
     {
      "name": "XXI Century Blood",
