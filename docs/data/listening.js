@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-18T16:10:07Z",
- "synced": "2026-12-18T16:10:02Z",
+ "generated": "2026-12-18T16:40:09Z",
+ "synced": "2026-12-18T16:40:02Z",
  "totals": {
-  "plays": 126382,
-  "hours": 8595.3,
+  "plays": 126388,
+  "hours": 8595.7,
   "artists": 706,
   "albums": 1544,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Hallelujah - Bonus Track",
+   "artist": "HAIM",
+   "album": "Women In Music Pt. III",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e8be33a5e8efee9be2afffc3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e8be33a5e8efee9be2afffc3",
+   "url": "https://open.spotify.com/track/3ag4ODA4AwOhHG5pGcX0Lk",
+   "album_url": "https://open.spotify.com/album/396EJBtUzseofX2YCBJVvM",
+   "played_at": "2026-12-18T16:38:30.087Z"
+  },
+  {
+   "name": "Manic Monday",
+   "artist": "The Bangles",
+   "album": "Different Light (Expanded Edition)",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e024aaad3bb593721bcaa6827d6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734aaad3bb593721bcaa6827d6",
+   "url": "https://open.spotify.com/track/00vYs0qZA40Z8AAaN7xmMO",
+   "album_url": "https://open.spotify.com/album/7qEP3i0f0zfk6JUFW3SyeN",
+   "played_at": "2026-12-18T16:35:18.553Z"
+  },
+  {
+   "name": "With Or Without You",
+   "artist": "U2",
+   "album": "The Joshua Tree (Super Deluxe)",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b7bea3d01f04e6d0408d2afe",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b7bea3d01f04e6d0408d2afe",
+   "url": "https://open.spotify.com/track/6ADSaE87h8Y3lccZlBJdXH",
+   "album_url": "https://open.spotify.com/album/5y6wlw1LnqFnQFruMeiwGU",
+   "played_at": "2026-12-18T16:32:13.870Z"
+  },
+  {
+   "name": "Sorry About Your Penis",
+   "artist": "Smash Mouth",
+   "album": "Fush Yu Mang (20th Anniversary Edition)",
+   "year": 1997,
+   "image": "https://i.scdn.co/image/ab67616d00001e0266ec7d795b727cd90bd09690",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27366ec7d795b727cd90bd09690",
+   "url": "https://open.spotify.com/track/7csvkxEkiuRbAfE6XhDPUC",
+   "album_url": "https://open.spotify.com/album/1CsztoJYGwGURMCppulrOt",
+   "played_at": "2026-12-18T16:27:17.938Z"
+  },
+  {
+   "name": "Believe It or Not (Theme from \"Greatest American Hero\")",
+   "artist": "Joey Scarbury",
+   "album": "America's Greatest Hero",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b165a48e700759fd7a05b971",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b165a48e700759fd7a05b971",
+   "url": "https://open.spotify.com/track/375ntCG12wzCyfzclwYFwG",
+   "album_url": "https://open.spotify.com/album/5jB7KIzjiExzi01MF8NXCQ",
+   "played_at": "2026-12-18T16:24:20.353Z"
+  },
+  {
+   "name": "God Only Knows",
+   "artist": "The Beach Boys",
+   "album": "50 Big Ones: Greatest Hits",
+   "year": 2012,
+   "image": "https://i.scdn.co/image/ab67616d00001e0210d709d905d269d37a41d4c4",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27310d709d905d269d37a41d4c4",
+   "url": "https://open.spotify.com/track/1Umw3vhysHBodpBFpFsVgK",
+   "album_url": "https://open.spotify.com/album/6cSZPNsr3tMEHo5QrMjk1F",
+   "played_at": "2026-12-18T16:21:04.595Z"
+  },
   {
    "name": "Save Me Now",
    "artist": "Billy Idol",
@@ -471,72 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1L9fzw2pXprOqtemTwtxXF",
    "album_url": "https://open.spotify.com/album/5WupqgR68HfuHt3BMJtgun",
    "played_at": "2026-12-17T19:00:40.063Z"
-  },
-  {
-   "name": "Age of Machine",
-   "artist": "Greta Van Fleet",
-   "album": "The Battle at Garden’s Gate",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02339cc033bcc476d11dffba4c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273339cc033bcc476d11dffba4c",
-   "url": "https://open.spotify.com/track/6XALorRRo9aQdBIQN0UWyn",
-   "album_url": "https://open.spotify.com/album/7kjLKy9JLbwM9F7eDQEnd2",
-   "played_at": "2026-12-17T18:56:50.635Z"
-  },
-  {
-   "name": "Shoot to Thrill",
-   "artist": "AC/DC",
-   "album": "Back In Black",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
-   "url": "https://open.spotify.com/track/0C80GCp0mMuBzLf3EAXqxv",
-   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "played_at": "2026-12-17T18:49:56.536Z"
-  },
-  {
-   "name": "Cherry Bomb",
-   "artist": "John Mellencamp",
-   "album": "The Lonesome Jubilee",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e02070f39b3a5350af6e9fa3780",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273070f39b3a5350af6e9fa3780",
-   "url": "https://open.spotify.com/track/43oPpqzWPSZmeiwYicmzjG",
-   "album_url": "https://open.spotify.com/album/1UiIinWX5c5fxGSpRCvjNR",
-   "played_at": "2026-12-17T16:55:49.843Z"
-  },
-  {
-   "name": "Just a Gigolo / I Ain't Got Nobody - 45 Version",
-   "artist": "David Lee Roth",
-   "album": "Just a Gigolo/I Ain't Got Nobody (45 Version) / Just a Gigolo/I Ain't Got Nobody [Remix]",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e021015021b32117f9df269539c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731015021b32117f9df269539c",
-   "url": "https://open.spotify.com/track/0QcIphdyZIVgFvW7ijEiPX",
-   "album_url": "https://open.spotify.com/album/46LRDmqWRZ3kiPcZ1LuvSc",
-   "played_at": "2026-12-17T15:57:52.117Z"
-  },
-  {
-   "name": "ZITTI E BUONI",
-   "artist": "Måneskin",
-   "album": "Teatro d'ira - Vol. I",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e025aa05015cfa7bd2943c29b21",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735aa05015cfa7bd2943c29b21",
-   "url": "https://open.spotify.com/track/776AftMmFFAWUIEAb3lHhw",
-   "album_url": "https://open.spotify.com/album/7KF1Ain9mYYlg5M46g0i4A",
-   "played_at": "2026-12-17T15:53:32.552Z"
-  },
-  {
-   "name": "Qué Más Quieres",
-   "artist": "The Warning",
-   "album": "Hell You Call A Dream / Qué Más Quieres",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e021de072325338eb79a68f30f5",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731de072325338eb79a68f30f5",
-   "url": "https://open.spotify.com/track/41hP8Zj09hdeQywGGIcXxA",
-   "album_url": "https://open.spotify.com/album/0tkvYVQovNWfCE5tf1Viir",
-   "played_at": "2026-12-17T15:50:17.299Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33233,
+   "plays": 33236,
    "covers": [
     {
      "name": "Back In Black",
@@ -1065,7 +1065,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2734aaad3bb593721bcaa6827d6",
      "url": "https://open.spotify.com/track/00vYs0qZA40Z8AAaN7xmMO",
      "album_url": "https://open.spotify.com/album/7qEP3i0f0zfk6JUFW3SyeN",
-     "plays": 702
+     "plays": 703
     },
     {
      "name": "Panama - 2015 Remaster",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9853,
+   "plays": 9854,
    "covers": [
     {
      "name": "Amazing",
@@ -1181,7 +1181,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27366ec7d795b727cd90bd09690",
      "url": "https://open.spotify.com/track/4TQeNHx85xcP9YRkvJC6K1",
      "album_url": "https://open.spotify.com/album/1CsztoJYGwGURMCppulrOt",
-     "plays": 440
+     "plays": 441
     },
     {
      "name": "Fly Away",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15918,
+   "plays": 15919,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18905,
+   "plays": 18906,
    "covers": [
     {
      "name": "ERROR",
@@ -1499,8 +1499,8 @@ window.LISTENING = {
    "duration_ms": 3018135,
    "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
    "first_seen": "2026-12-18T13:10:02Z",
-   "progress_ms": 2296596,
-   "last_seen": "2026-12-18T14:40:02Z",
+   "progress_ms": 3145760,
+   "last_seen": "2026-12-18T16:40:04Z",
    "url": "https://open.spotify.com/episode/0OBBXpZLUTN7iauIWzY571",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
   },
