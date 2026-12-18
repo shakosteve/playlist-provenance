@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-18T01:10:07Z",
- "synced": "2026-12-18T01:10:02Z",
+ "generated": "2026-12-18T02:40:09Z",
+ "synced": "2026-12-18T02:40:02Z",
  "totals": {
   "plays": 126373,
   "hours": 8594.7,
@@ -1499,10 +1499,23 @@ window.LISTENING = {
    "duration_ms": 1262807,
    "image": "https://i.scdn.co/image/ab67656300005f1faf5981997f71e6ec858dd24f",
    "first_seen": "2026-12-18T01:10:02Z",
-   "progress_ms": 311199,
-   "last_seen": "2026-12-18T01:10:02Z",
+   "progress_ms": 1228425,
+   "last_seen": "2026-12-18T02:40:04Z",
    "url": "https://open.spotify.com/episode/4QuK9KOdVh4Ag4ZteMNyFW",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
+  {
+   "name": "Who Really Blew Up the Nord Stream Pipeline?: The Twelve Ideas of Christmas",
+   "show": "Intelligence Squared",
+   "show_uri": "spotify:show:7gnNY9Fy8QSRbjXZ00A9jW",
+   "release_date": "2026-12-18",
+   "duration_ms": 2103614,
+   "image": "https://i.scdn.co/image/ab67656300005f1ff6b2c93ea3dba0d945187b69",
+   "first_seen": "2026-12-18T02:40:02Z",
+   "progress_ms": 342907,
+   "last_seen": "2026-12-18T02:40:02Z",
+   "url": "https://open.spotify.com/episode/7uLIr0CWl2XBdxLtwtN1hv",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f4b328600f6be4cce175cc6b9"
   },
   {
    "name": "Ben Shapiro on the True EVILS of Communism + Adam & Ben Break Down His New Movie “Confession”",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-16T15:10:03Z",
    "url": "https://open.spotify.com/episode/5EMesi9KvTMGcZnIirouU5",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "Is Ukraine goading Putin to escalate? With Mark Galeotti",
-   "show": "Intelligence Squared",
-   "show_uri": "spotify:show:7gnNY9Fy8QSRbjXZ00A9jW",
-   "release_date": "2026-12-16",
-   "duration_ms": 2044003,
-   "image": "https://i.scdn.co/image/ab67656300005f1f7648c38dc54e0f96dcb35816",
-   "first_seen": "2026-12-16T12:10:02Z",
-   "progress_ms": 2044003,
-   "last_seen": "2026-12-16T14:40:02Z",
-   "url": "https://open.spotify.com/episode/3WFRVuk8PYuUW0HfxbdY0D",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f4b328600f6be4cce175cc6b9"
   }
  ],
  "top_shows": [
