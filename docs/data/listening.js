@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-18T11:10:06Z",
- "synced": "2026-12-18T11:10:01Z",
+ "generated": "2026-12-18T12:40:08Z",
+ "synced": "2026-12-18T12:40:01Z",
  "totals": {
-  "plays": 126373,
-  "hours": 8594.7,
+  "plays": 126379,
+  "hours": 8595.1,
   "artists": 706,
   "albums": 1544,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "True Blue",
+   "artist": "Madonna",
+   "album": "True Blue",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e02de3094d98b62340d3268c7bc",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273de3094d98b62340d3268c7bc",
+   "url": "https://open.spotify.com/track/7azOuDeJGbxt5mvq3GQHXp",
+   "album_url": "https://open.spotify.com/album/6fmnT17jc2Sc69q3nza1eD",
+   "played_at": "2026-12-18T12:34:51.713Z"
+  },
+  {
+   "name": "Thunderstruck",
+   "artist": "AC/DC",
+   "album": "Iron Man 2",
+   "year": 2010,
+   "image": "https://i.scdn.co/image/ab67616d00001e0202df8239ad8626aa7acc144b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27302df8239ad8626aa7acc144b",
+   "url": "https://open.spotify.com/track/52UWtKlYjZO3dHoRlWuz9S",
+   "album_url": "https://open.spotify.com/album/4ydl8Ci7OsndhI2ALnrpIv",
+   "played_at": "2026-12-18T12:30:33.729Z"
+  },
+  {
+   "name": "Locomotive Breath",
+   "artist": "Jethro Tull",
+   "album": "Aqualung (Special Edition)",
+   "year": 1971,
+   "image": "https://i.scdn.co/image/ab67616d00001e028bc3269ba09264dcf9a5b924",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738bc3269ba09264dcf9a5b924",
+   "url": "https://open.spotify.com/track/0MYNeFsKpzBHwrJGfWZysV",
+   "album_url": "https://open.spotify.com/album/0NGM3Ftwjw0dLNpAowmz3x",
+   "played_at": "2026-12-18T12:25:39.455Z"
+  },
+  {
+   "name": "Look What The Cat Dragged In",
+   "artist": "Poison",
+   "album": "Look What The Cat Dragged In - 20th Anniversary Edition",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d007e25f2264718c5a9dde34",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d007e25f2264718c5a9dde34",
+   "url": "https://open.spotify.com/track/5DmRCfszmaz7osOPCmAHVI",
+   "album_url": "https://open.spotify.com/album/2SkbSj0eZ2H5uqKYEnMmIe",
+   "played_at": "2026-12-18T12:21:11.879Z"
+  },
+  {
+   "name": "Tall Cool One - 2006 Remaster",
+   "artist": "Robert Plant",
+   "album": "Now and Zen",
+   "year": 2007,
+   "image": "https://i.scdn.co/image/ab67616d00001e02237101c710f6d7155dbf6c0f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273237101c710f6d7155dbf6c0f",
+   "url": "https://open.spotify.com/track/6vejDalRlBqPrr7s3iwi9U",
+   "album_url": "https://open.spotify.com/album/7MwPi2NpS2OoZ8K1h5tmXV",
+   "played_at": "2026-12-18T12:18:00.516Z"
+  },
+  {
+   "name": "You Shook Me All Night Long",
+   "artist": "AC/DC",
+   "album": "Back In Black",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
+   "url": "https://open.spotify.com/track/2SiXAy7TuUkycRVbbWDEpo",
+   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
+   "played_at": "2026-12-18T12:13:21.399Z"
+  },
   {
    "name": "Purple Rain",
    "artist": "Prince",
@@ -471,72 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5XcZRgJv3zMhTqCyESjQrF",
    "album_url": "https://open.spotify.com/album/033cvSPAuSU5ArRfIgQSDU",
    "played_at": "2026-12-17T15:41:12.720Z"
-  },
-  {
-   "name": "Rolling in the Deep",
-   "artist": "Adele",
-   "album": "21",
-   "year": 2011,
-   "image": "https://i.scdn.co/image/ab67616d00001e027e7e5dd9d1ab19fcded8a17f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2737e7e5dd9d1ab19fcded8a17f",
-   "url": "https://open.spotify.com/track/1c8gk2PeTE04A1pIDH9YMk",
-   "album_url": "https://open.spotify.com/album/0Lg1uZvI312TPqxNWShFXL",
-   "played_at": "2026-12-17T15:36:42.515Z"
-  },
-  {
-   "name": "Walk This Way (feat. Aerosmith)",
-   "artist": "Run–D.M.C., Aerosmith",
-   "album": "Raising Hell",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e028eba18f886ca46ae6f948c54",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738eba18f886ca46ae6f948c54",
-   "url": "https://open.spotify.com/track/6qUEOWqOzu1rLPUPQ1ECpx",
-   "album_url": "https://open.spotify.com/album/7AFsTiojVaB2I58oZ1tMRg",
-   "played_at": "2026-12-17T15:32:53.903Z"
-  },
-  {
-   "name": "Runnin' with the Devil - 2015 Remaster",
-   "artist": "Van Halen",
-   "album": "Van Halen (Remastered)",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e0217dd812df38fed44d6d2036e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27317dd812df38fed44d6d2036e",
-   "url": "https://open.spotify.com/track/3KhF2YiNpJvGpfiCW45R6D",
-   "album_url": "https://open.spotify.com/album/7DdEbYFPKTZ8KB4z6L4UnQ",
-   "played_at": "2026-12-17T15:27:43.199Z"
-  },
-  {
-   "name": "All That She Wants",
-   "artist": "Ace of Base",
-   "album": "The Sign",
-   "year": 1993,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fda5556cb6981c3113df6175",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fda5556cb6981c3113df6175",
-   "url": "https://open.spotify.com/track/6kWJvPfC4DgUpRsXKNa9z9",
-   "album_url": "https://open.spotify.com/album/5UwIyIyFzkM7wKeGtRJPgB",
-   "played_at": "2026-12-17T15:24:07.670Z"
-  },
-  {
-   "name": "The Power Of Love",
-   "artist": "Huey Lewis & The News",
-   "album": "Greatest Hits: Huey Lewis And The News",
-   "year": 2006,
-   "image": "https://i.scdn.co/image/ab67616d00001e025306ed42ae78f317258c51bb",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735306ed42ae78f317258c51bb",
-   "url": "https://open.spotify.com/track/2olVm1lHicpveMAo4AUDRB",
-   "album_url": "https://open.spotify.com/album/0u34k1ANjgZ47uQfG9yaLj",
-   "played_at": "2026-12-17T15:20:35.965Z"
-  },
-  {
-   "name": "Demon Fire",
-   "artist": "AC/DC",
-   "album": "POWER UP",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e026ee202215547101d947d4b9f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736ee202215547101d947d4b9f",
-   "url": "https://open.spotify.com/track/6jtUOVRO4p09Z7E35ERRL7",
-   "album_url": "https://open.spotify.com/album/3bTNxJYk2bwdWBMtrjBxb0",
-   "played_at": "2026-12-17T15:16:41.177Z"
   }
  ],
  "top_artists": [
@@ -548,7 +548,7 @@ window.LISTENING = {
   },
   {
    "name": "AC/DC",
-   "plays": 4030,
+   "plays": 4032,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -566,7 +566,7 @@ window.LISTENING = {
   },
   {
    "name": "Madonna",
-   "plays": 2121,
+   "plays": 2122,
    "url": "https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW",
    "image": "https://i.scdn.co/image/ab67616d00001e026b44fa8f5415cc4c945117be"
   },
@@ -633,7 +633,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
    "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
    "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "plays": 1597
+   "plays": 1598
   },
   {
    "name": "Material Girl",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28948,
+   "plays": 28949,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33230,
+   "plays": 33233,
    "covers": [
     {
      "name": "Back In Black",
@@ -1032,7 +1032,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
      "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
      "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-     "plays": 1597
+     "plays": 1598
     },
     {
      "name": "Rocket - Remastered 2017",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12111,
+   "plays": 12112,
    "covers": [
     {
      "name": "Material Girl",
@@ -1264,7 +1264,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273237101c710f6d7155dbf6c0f",
      "url": "https://open.spotify.com/track/6vejDalRlBqPrr7s3iwi9U",
      "album_url": "https://open.spotify.com/album/7MwPi2NpS2OoZ8K1h5tmXV",
-     "plays": 259
+     "plays": 260
     },
     {
      "name": "Don't Know Why",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15915,
+   "plays": 15916,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1369,7 +1369,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27302df8239ad8626aa7acc144b",
      "url": "https://open.spotify.com/track/1V6kRlJnTC4W319N0BvJag",
      "album_url": "https://open.spotify.com/album/4ydl8Ci7OsndhI2ALnrpIv",
-     "plays": 473
+     "plays": 474
     },
     {
      "name": "Rolling in the Deep",
