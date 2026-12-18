@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-18T02:40:09Z",
- "synced": "2026-12-18T02:40:02Z",
+ "generated": "2026-12-18T03:10:09Z",
+ "synced": "2026-12-18T03:10:02Z",
  "totals": {
   "plays": 126373,
   "hours": 8594.7,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Who Really Blew Up the Nord Stream Pipeline?: The Twelve Ideas of Christmas",
+   "show": "Intelligence Squared",
+   "show_uri": "spotify:show:7gnNY9Fy8QSRbjXZ00A9jW",
+   "release_date": "2026-12-18",
+   "duration_ms": 2103614,
+   "image": "https://i.scdn.co/image/ab67656300005f1ff6b2c93ea3dba0d945187b69",
+   "first_seen": "2026-12-18T02:40:02Z",
+   "progress_ms": 2103614,
+   "last_seen": "2026-12-18T03:10:02Z",
+   "url": "https://open.spotify.com/episode/7uLIr0CWl2XBdxLtwtN1hv",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f4b328600f6be4cce175cc6b9"
+  },
+  {
    "name": "Justin Timberlake Doc Backfires: Kennedy on Britney, NSYNC & Fame",
    "show": "Kennedy Saves the World",
    "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-18T02:40:04Z",
    "url": "https://open.spotify.com/episode/4QuK9KOdVh4Ag4ZteMNyFW",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "Who Really Blew Up the Nord Stream Pipeline?: The Twelve Ideas of Christmas",
-   "show": "Intelligence Squared",
-   "show_uri": "spotify:show:7gnNY9Fy8QSRbjXZ00A9jW",
-   "release_date": "2026-12-18",
-   "duration_ms": 2103614,
-   "image": "https://i.scdn.co/image/ab67656300005f1ff6b2c93ea3dba0d945187b69",
-   "first_seen": "2026-12-18T02:40:02Z",
-   "progress_ms": 342907,
-   "last_seen": "2026-12-18T02:40:02Z",
-   "url": "https://open.spotify.com/episode/7uLIr0CWl2XBdxLtwtN1hv",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f4b328600f6be4cce175cc6b9"
   },
   {
    "name": "Ben Shapiro on the True EVILS of Communism + Adam & Ben Break Down His New Movie “Confession”",
