@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-18T16:40:09Z",
- "synced": "2026-12-18T16:40:02Z",
+ "generated": "2026-12-18T17:10:08Z",
+ "synced": "2026-12-18T17:10:01Z",
  "totals": {
-  "plays": 126388,
-  "hours": 8595.7,
+  "plays": 126390,
+  "hours": 8595.8,
   "artists": 706,
   "albums": 1544,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Dirty Deeds Done Dirt Cheap",
+   "artist": "AC/DC",
+   "album": "Dirty Deeds Done Dirt Cheap",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e02dfce70698f4d925525383c7c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273dfce70698f4d925525383c7c",
+   "url": "https://open.spotify.com/track/2d4e45fmUnguxh6yqC7gNT",
+   "album_url": "https://open.spotify.com/album/76mvVgXOde87B9aOzLXCOI",
+   "played_at": "2026-12-18T16:47:19.551Z"
+  },
+  {
+   "name": "What I Am",
+   "artist": "Edie Brickell & New Bohemians",
+   "album": "Shooting Rubberbands At The Stars",
+   "year": 1988,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c4cc3c70e4896a692ca6b582",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c4cc3c70e4896a692ca6b582",
+   "url": "https://open.spotify.com/track/6hHUiDe461VUoTHnsplRYs",
+   "album_url": "https://open.spotify.com/album/2oZzKVi2mqkQnZOad6DXMw",
+   "played_at": "2026-12-18T16:43:26.966Z"
+  },
   {
    "name": "Hallelujah - Bonus Track",
    "artist": "HAIM",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2EGaDf0cPX789H3LNeB03D",
    "album_url": "https://open.spotify.com/album/4zHriUoFVrq0YZ2kIEOkIW",
    "played_at": "2026-12-17T19:08:39.011Z"
-  },
-  {
-   "name": "My Immortal",
-   "artist": "Evanescence",
-   "album": "Fallen",
-   "year": 2003,
-   "image": "https://i.scdn.co/image/ab67616d00001e0225f49ab23f0ec6332efef432",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27325f49ab23f0ec6332efef432",
-   "url": "https://open.spotify.com/track/4UzVcXufOhGUwF56HT7b8M",
-   "album_url": "https://open.spotify.com/album/02w1xMzzdF2OJxTeh1basm",
-   "played_at": "2026-12-17T19:05:03.154Z"
-  },
-  {
-   "name": "Candle In The Wind - Remastered 2014",
-   "artist": "Elton John",
-   "album": "Goodbye Yellow Brick Road (Remastered)",
-   "year": 1973,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f72f1e38e9bd48f18a17ed9b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f72f1e38e9bd48f18a17ed9b",
-   "url": "https://open.spotify.com/track/1L9fzw2pXprOqtemTwtxXF",
-   "album_url": "https://open.spotify.com/album/5WupqgR68HfuHt3BMJtgun",
-   "played_at": "2026-12-17T19:00:40.063Z"
   }
  ],
  "top_artists": [
@@ -548,7 +548,7 @@ window.LISTENING = {
   },
   {
    "name": "AC/DC",
-   "plays": 4032,
+   "plays": 4033,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28949,
+   "plays": 28950,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33236,
+   "plays": 33237,
    "covers": [
     {
      "name": "Back In Black",
