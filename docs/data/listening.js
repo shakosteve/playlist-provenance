@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-18T03:40:08Z",
- "synced": "2026-12-18T03:40:02Z",
+ "generated": "2026-12-18T04:10:09Z",
+ "synced": "2026-12-18T04:10:01Z",
  "totals": {
   "plays": 126373,
   "hours": 8594.7,
@@ -1499,10 +1499,23 @@ window.LISTENING = {
    "duration_ms": 1639027,
    "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
    "first_seen": "2026-12-18T03:40:02Z",
-   "progress_ms": 650760,
-   "last_seen": "2026-12-18T03:40:02Z",
+   "progress_ms": 651000,
+   "last_seen": "2026-12-18T04:10:03Z",
    "url": "https://open.spotify.com/episode/7pTTIMK9BUTenBNz3BEsgU",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
+   "name": "Congress overturns Trump's Epstein veto",
+   "show": "Newshour",
+   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
+   "release_date": "2026-12-17",
+   "duration_ms": 2822713,
+   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
+   "first_seen": "2026-12-18T04:10:02Z",
+   "progress_ms": 19919,
+   "last_seen": "2026-12-18T04:10:02Z",
+   "url": "https://open.spotify.com/episode/6gThD6NAsyqgyBfor7u0Dn",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
   },
   {
    "name": "Who Really Blew Up the Nord Stream Pipeline?: The Twelve Ideas of Christmas",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-16T22:40:02Z",
    "url": "https://open.spotify.com/episode/5mkwhqyGCN3QD1qNpASUoz",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f3d63c8a3f5c8f7b8b0c1443b"
-  },
-  {
-   "name": "If You Knew Why Men Like Huw Edwards Walk Free…| Steven Barrett",
-   "show": "heretics. | andrew gold",
-   "show_uri": "spotify:show:2NiFf7pGB4pqkvbrnS1b9X",
-   "release_date": "2026-12-14",
-   "duration_ms": 3295850,
-   "image": "https://i.scdn.co/image/ab67656300005f1f20a68d386d8c70d9bfc8df2a",
-   "first_seen": "2026-12-16T15:40:02Z",
-   "progress_ms": 109367,
-   "last_seen": "2026-12-16T15:40:02Z",
-   "url": "https://open.spotify.com/episode/5KaUuO7qj1mLBP1E63GIpZ",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd8823e1f61ecdf67e483b5ce"
   }
  ],
  "top_shows": [
