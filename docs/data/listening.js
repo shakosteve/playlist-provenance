@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-18T19:10:10Z",
- "synced": "2026-12-18T19:10:02Z",
+ "generated": "2026-12-18T19:40:08Z",
+ "synced": "2026-12-18T19:40:02Z",
  "totals": {
-  "plays": 126390,
-  "hours": 8595.8,
+  "plays": 126396,
+  "hours": 8596.2,
   "artists": 706,
-  "albums": 1544,
+  "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Talk Dirty To Me",
+   "artist": "Poison",
+   "album": "Look What The Cat Dragged In - 20th Anniversary Edition",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d007e25f2264718c5a9dde34",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d007e25f2264718c5a9dde34",
+   "url": "https://open.spotify.com/track/08QP0rwnQSbbpGRIuXfrAY",
+   "album_url": "https://open.spotify.com/album/2SkbSj0eZ2H5uqKYEnMmIe",
+   "played_at": "2026-12-18T19:35:26.367Z"
+  },
+  {
+   "name": "Head Games",
+   "artist": "Foreigner",
+   "album": "Head Games",
+   "year": 1979,
+   "image": "https://i.scdn.co/image/ab67616d00001e0230dee159ecb939df715c4237",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27330dee159ecb939df715c4237",
+   "url": "https://open.spotify.com/track/5nk6wxUSFUBxUKxjz0fKD6",
+   "album_url": "https://open.spotify.com/album/05Z3MG7G3Vl5ThsFQkWjiJ",
+   "played_at": "2026-12-18T19:31:42.167Z"
+  },
+  {
+   "name": "Shake Me",
+   "artist": "Cinderella",
+   "album": "Night Songs",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e028e591199defaa8a0fcfca286",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738e591199defaa8a0fcfca286",
+   "url": "https://open.spotify.com/track/1Qjpl8Kav6rrO92ZuG0OK8",
+   "album_url": "https://open.spotify.com/album/6Af1uU7Di8q9oHyXpgvrmY",
+   "played_at": "2026-12-18T19:28:03.960Z"
+  },
+  {
+   "name": "Yankee Rose",
+   "artist": "David Lee Roth",
+   "album": "Eat 'Em and Smile",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e022b43e9665046dbe3b1a5e34a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732b43e9665046dbe3b1a5e34a",
+   "url": "https://open.spotify.com/track/5Fh5nmTu6TEk0ze8QAU7og",
+   "album_url": "https://open.spotify.com/album/0Ali88C44gQdI065upsgKU",
+   "played_at": "2026-12-18T19:24:20.968Z"
+  },
+  {
+   "name": "Renegade",
+   "artist": "Styx",
+   "album": "Pieces Of Eight",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e02f106d873a30a31efa73f4e74",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273f106d873a30a31efa73f4e74",
+   "url": "https://open.spotify.com/track/1CQqupcyMg7176PPmIVmSj",
+   "album_url": "https://open.spotify.com/album/294yFGYq9SBXWR4g6dK63D",
+   "played_at": "2026-12-18T19:20:25.770Z"
+  },
+  {
+   "name": "Dream On",
+   "artist": "Aerosmith",
+   "album": "Aerosmith",
+   "year": 1973,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e0c7891bd7c7ea49d69512e2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e0c7891bd7c7ea49d69512e2",
+   "url": "https://open.spotify.com/track/5Ih9gbqyxCzTJ43nuSuKnC",
+   "album_url": "https://open.spotify.com/album/0ocLl8oBd8kOqNsViTVVAr",
+   "played_at": "2026-12-18T19:16:08.003Z"
+  },
   {
    "name": "Dirty Deeds Done Dirt Cheap",
    "artist": "AC/DC",
@@ -471,72 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0PsFsv5xUyX06ZhIEtFkeA",
    "album_url": "https://open.spotify.com/album/7heJiiZpgQXmqVIoz2Fra1",
    "played_at": "2026-12-17T19:34:58.749Z"
-  },
-  {
-   "name": "CHOKE",
-   "artist": "The Warning",
-   "album": "CHOKE",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02650bab17f0b4dd6b4452103d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273650bab17f0b4dd6b4452103d",
-   "url": "https://open.spotify.com/track/4u7RK85A85XeymVXiwtv0a",
-   "album_url": "https://open.spotify.com/album/3zOPNnVojU3wnPUzRcEoLJ",
-   "played_at": "2026-12-17T19:31:45.454Z"
-  },
-  {
-   "name": "No More Tears",
-   "artist": "O'keefe Music Foundation",
-   "album": "No More Tears",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ec3c8cbf0a40d8f18ece57cc",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ec3c8cbf0a40d8f18ece57cc",
-   "url": "https://open.spotify.com/track/4Dw1w3bprMS75iedRNka6Y",
-   "album_url": "https://open.spotify.com/album/2rStAGZsPFrPDZ039u8ZUR",
-   "played_at": "2026-12-17T19:27:53.114Z"
-  },
-  {
-   "name": "Mr. Bojangles - Remastered 2001",
-   "artist": "Nitty Gritty Dirt Band",
-   "album": "Certified Hits (Remastered)",
-   "year": 2001,
-   "image": "https://i.scdn.co/image/ab67616d00001e026b83cabfed67cdd0016b0191",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736b83cabfed67cdd0016b0191",
-   "url": "https://open.spotify.com/track/3cq6mwsjgygbwRIi9wVPGv",
-   "album_url": "https://open.spotify.com/album/2ZJcwgKQMSLyQAfBJsWfbD",
-   "played_at": "2026-12-17T19:20:59.877Z"
-  },
-  {
-   "name": "Coming Home",
-   "artist": "Eskobar",
-   "album": "Coming Home",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e023f78eb9dd0c9d9890a7f3305",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733f78eb9dd0c9d9890a7f3305",
-   "url": "https://open.spotify.com/track/1m3xdSBER0Vcv68BWW4vmn",
-   "album_url": "https://open.spotify.com/album/1fUNSjW6MG9QlPNDus7TQ7",
-   "played_at": "2026-12-17T19:17:23.961Z"
-  },
-  {
-   "name": "Take A Chance On Me",
-   "artist": "ABBA",
-   "album": "The Album",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e026f705bef76c1d861c4d51d8c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736f705bef76c1d861c4d51d8c",
-   "url": "https://open.spotify.com/track/5BckPAYcKEJuYs1eV1BHHe",
-   "album_url": "https://open.spotify.com/album/5fLOHW1UXr1cJrnXiU3FBt",
-   "played_at": "2026-12-17T19:12:43.389Z"
-  },
-  {
-   "name": "Cruel Summer",
-   "artist": "Bananarama",
-   "album": "Bananarama (Collector's Edition)",
-   "year": 1984,
-   "image": "https://i.scdn.co/image/ab67616d00001e029f030ba4bf4974bc0870a9d9",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2739f030ba4bf4974bc0870a9d9",
-   "url": "https://open.spotify.com/track/2EGaDf0cPX789H3LNeB03D",
-   "album_url": "https://open.spotify.com/album/4zHriUoFVrq0YZ2kIEOkIW",
-   "played_at": "2026-12-17T19:08:39.011Z"
   }
  ],
  "top_artists": [
@@ -554,7 +554,7 @@ window.LISTENING = {
   },
   {
    "name": "Aerosmith",
-   "plays": 2614,
+   "plays": 2615,
    "url": "https://open.spotify.com/artist/7Ey4PD4MYsKc5I2dolUwbH",
    "image": "https://i.scdn.co/image/ab67616d00001e02587b26d49596162397b29ec8"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28950,
+   "plays": 28953,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33237,
+   "plays": 33240,
    "covers": [
     {
      "name": "Back In Black",
