@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-18T14:40:09Z",
- "synced": "2026-12-18T14:40:02Z",
+ "generated": "2026-12-18T16:10:07Z",
+ "synced": "2026-12-18T16:10:02Z",
  "totals": {
-  "plays": 126379,
-  "hours": 8595.1,
+  "plays": 126382,
+  "hours": 8595.3,
   "artists": 706,
   "albums": 1544,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Save Me Now",
+   "artist": "Billy Idol",
+   "album": "Kings & Queens Of The Underground",
+   "year": 2014,
+   "image": "https://i.scdn.co/image/ab67616d00001e02f21a536f6ae9d324f29917ed",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273f21a536f6ae9d324f29917ed",
+   "url": "https://open.spotify.com/track/2rbH7E6pLeAOsgE5PUIEgT",
+   "album_url": "https://open.spotify.com/album/1WQHG6CYgc5fB9ByTLkskB",
+   "played_at": "2026-12-18T15:57:44.364Z"
+  },
+  {
+   "name": "Wherever You May Go - 2024 Remix",
+   "artist": "Whitesnake",
+   "album": "Into The Light: The Solo Albums",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e0275054a7528a57bf4c4db64d3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27375054a7528a57bf4c4db64d3",
+   "url": "https://open.spotify.com/track/3kXFGV9scmzkuAO4yrCOaj",
+   "album_url": "https://open.spotify.com/album/4ZK8lI716dYtCXQd8qlcsI",
+   "played_at": "2026-12-18T15:53:12.040Z"
+  },
+  {
+   "name": "Let It All Go",
+   "artist": "Beats Antique, Preservation Hall Jazz Band",
+   "album": "Shadowbox",
+   "year": 2016,
+   "image": "https://i.scdn.co/image/ab67616d00001e0200a7c78579418967f80cbfb2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27300a7c78579418967f80cbfb2",
+   "url": "https://open.spotify.com/track/5xDBeP7eDtTIh9xlWG1ZuZ",
+   "album_url": "https://open.spotify.com/album/4a9ZBC1e52r3z79P3MX6zn",
+   "played_at": "2026-12-18T15:49:14.579Z"
+  },
   {
    "name": "True Blue",
    "artist": "Madonna",
@@ -504,39 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/41hP8Zj09hdeQywGGIcXxA",
    "album_url": "https://open.spotify.com/album/0tkvYVQovNWfCE5tf1Viir",
    "played_at": "2026-12-17T15:50:17.299Z"
-  },
-  {
-   "name": "Crazy Little Thing Called Love",
-   "artist": "Queen",
-   "album": "The Game",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a4e6eac83c0fe38bf682f643",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a4e6eac83c0fe38bf682f643",
-   "url": "https://open.spotify.com/track/7uON6DWIjXgmLQIfGsWXpV",
-   "album_url": "https://open.spotify.com/album/6l8tOdUItDC01Qmb91Lo8W",
-   "played_at": "2026-12-17T15:47:11.925Z"
-  },
-  {
-   "name": "Goin' Crazy (Loco del Calor)",
-   "artist": "David Lee Roth",
-   "album": "Eat 'Em and Smile",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e022b43e9665046dbe3b1a5e34a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732b43e9665046dbe3b1a5e34a",
-   "url": "https://open.spotify.com/track/5dZiQVyXv66lYP2SSm8Ne1",
-   "album_url": "https://open.spotify.com/album/0Ali88C44gQdI065upsgKU",
-   "played_at": "2026-12-17T15:44:23.476Z"
-  },
-  {
-   "name": "Poison",
-   "artist": "Alice Cooper",
-   "album": "Trash",
-   "year": 1989,
-   "image": "https://i.scdn.co/image/ab67616d00001e0234b292a289c635532da02671",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27334b292a289c635532da02671",
-   "url": "https://open.spotify.com/track/5XcZRgJv3zMhTqCyESjQrF",
-   "album_url": "https://open.spotify.com/album/033cvSPAuSU5ArRfIgQSDU",
-   "played_at": "2026-12-17T15:41:12.720Z"
   }
  ],
  "top_artists": [
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15916,
+   "plays": 15918,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18904,
+   "plays": 18905,
    "covers": [
     {
      "name": "ERROR",
