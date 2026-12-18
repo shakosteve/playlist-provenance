@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-18T20:40:08Z",
- "synced": "2026-12-18T20:40:02Z",
+ "generated": "2026-12-18T21:10:07Z",
+ "synced": "2026-12-18T21:10:02Z",
  "totals": {
-  "plays": 126404,
-  "hours": 8596.8,
+  "plays": 126405,
+  "hours": 8596.9,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Barracuda",
+   "artist": "Heart",
+   "album": "Little Queen",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
+   "url": "https://open.spotify.com/track/4KfSdst7rW39C0sfhArdrz",
+   "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
+   "played_at": "2026-12-18T20:50:39.749Z"
+  },
   {
    "name": "Holiday Road - National Lampoon's Vacation",
    "artist": "Lindsey Buckingham",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4tafY6eDdO0JYwgvqwpCrZ",
    "album_url": "https://open.spotify.com/album/3cW21vOzs4xXk47q6lhkO6",
    "played_at": "2026-12-17T22:29:03.297Z"
-  },
-  {
-   "name": "Easy On Me",
-   "artist": "Adele",
-   "album": "Easy On Me",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a7c79b8f85ff6e56b39a549c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a7c79b8f85ff6e56b39a549c",
-   "url": "https://open.spotify.com/track/0gplL1WMoJ6iYaPgMCL0gX",
-   "album_url": "https://open.spotify.com/album/224jZ4sUX7OhAuMwaxp86S",
-   "played_at": "2026-12-17T22:26:00.074Z"
   }
  ],
  "top_artists": [
@@ -584,7 +584,7 @@ window.LISTENING = {
   },
   {
    "name": "Heart",
-   "plays": 1944,
+   "plays": 1945,
    "url": "https://open.spotify.com/artist/34jw2BbxjoYalTp8cJFCPv",
    "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0"
   },
@@ -721,7 +721,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
    "url": "https://open.spotify.com/track/4KfSdst7rW39C0sfhArdrz",
    "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
-   "plays": 918
+   "plays": 919
   },
   {
    "name": "Folsom Prison Blues",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28955,
+   "plays": 28956,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -949,7 +949,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
      "url": "https://open.spotify.com/track/4KfSdst7rW39C0sfhArdrz",
      "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
-     "plays": 918
+     "plays": 919
     },
     {
      "name": "Iron Man - 2012 - Remaster",
