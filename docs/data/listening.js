@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-18T19:40:08Z",
- "synced": "2026-12-18T19:40:02Z",
+ "generated": "2026-12-18T20:10:10Z",
+ "synced": "2026-12-18T20:10:02Z",
  "totals": {
-  "plays": 126396,
-  "hours": 8596.2,
+  "plays": 126402,
+  "hours": 8596.7,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Learning To Fly",
+   "artist": "Tom Petty and the Heartbreakers",
+   "album": "Into The Great Wide Open",
+   "year": 1991,
+   "image": "https://i.scdn.co/image/ab67616d00001e0227bd7d234a31296df34b9a64",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27327bd7d234a31296df34b9a64",
+   "url": "https://open.spotify.com/track/17S4XrLvF5jlGvGCJHgF51",
+   "album_url": "https://open.spotify.com/album/42G5ULkCRRl3crJMlg6eKd",
+   "played_at": "2026-12-18T20:06:50.828Z"
+  },
+  {
+   "name": "L.A. Woman",
+   "artist": "The Doors",
+   "album": "L.A. Woman",
+   "year": 1971,
+   "image": "https://i.scdn.co/image/ab67616d00001e0211d9db4f0db1e2689ca22c3d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27311d9db4f0db1e2689ca22c3d",
+   "url": "https://open.spotify.com/track/6DmfWj5kOa1fX8AwN9byOn",
+   "album_url": "https://open.spotify.com/album/7IKUTIc9UWuVngyGPtqNHS",
+   "played_at": "2026-12-18T20:02:48.268Z"
+  },
+  {
+   "name": "Shooting Star - 2015 Remaster",
+   "artist": "Bad Company",
+   "album": "Straight Shooter (Remastered)",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e47e0a32972df08dd91ef674",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e47e0a32972df08dd91ef674",
+   "url": "https://open.spotify.com/track/642U3n2uOkip6RIbLcUCwp",
+   "album_url": "https://open.spotify.com/album/7357FQavIXJYY4p1VYQd1Z",
+   "played_at": "2026-12-18T19:54:56.583Z"
+  },
+  {
+   "name": "American Woman",
+   "artist": "Lenny Kravitz",
+   "album": "5",
+   "year": 1998,
+   "image": "https://i.scdn.co/image/ab67616d00001e02f1157b7dcd21bae0c2c75d89",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273f1157b7dcd21bae0c2c75d89",
+   "url": "https://open.spotify.com/track/3X6iIrFuQoCshIWBseEKPl",
+   "album_url": "https://open.spotify.com/album/6MCNMOCRsh6nxs7PNzc0zN",
+   "played_at": "2026-12-18T19:48:36.333Z"
+  },
+  {
+   "name": "Too Young to Fall in Love",
+   "artist": "Mötley Crüe",
+   "album": "Shout At The Devil",
+   "year": 1983,
+   "image": "https://i.scdn.co/image/ab67616d00001e0232d1c00a69d70510d18a032e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27332d1c00a69d70510d18a032e",
+   "url": "https://open.spotify.com/track/08zvzy2FD1V0wFn8mhiQaH",
+   "album_url": "https://open.spotify.com/album/61tegsknhtO0WKmkyPqvly",
+   "played_at": "2026-12-18T19:44:11.149Z"
+  },
+  {
+   "name": "Get Mine",
+   "artist": "Saving Escape",
+   "album": "Get Mine",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02730eac18e294e49eab51a34e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273730eac18e294e49eab51a34e",
+   "url": "https://open.spotify.com/track/08gbLPbnnIg00c9l4yleXD",
+   "album_url": "https://open.spotify.com/album/2DAfvJsZK92xQzXzAMtD5Q",
+   "played_at": "2026-12-18T19:40:35.168Z"
+  },
   {
    "name": "Talk Dirty To Me",
    "artist": "Poison",
@@ -471,72 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/7odHgoLFi3GQ90E9PeraI3",
    "album_url": "https://open.spotify.com/album/6SNMenG3NjZyqgI5p4Hcmg",
    "played_at": "2026-12-17T20:07:07.445Z"
-  },
-  {
-   "name": "A Beautiful Life",
-   "artist": "Dorothy",
-   "album": "Gifts From The Holy Ghost",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e021aa1b81fbee5a40d6fb4c8c2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa1b81fbee5a40d6fb4c8c2",
-   "url": "https://open.spotify.com/track/7jabc4dRHaNUBl7SDE881N",
-   "album_url": "https://open.spotify.com/album/258YZ2TUzI1SJBU626eYFc",
-   "played_at": "2026-12-17T20:04:37.769Z"
-  },
-  {
-   "name": "I'm A Believer - Radio Edit",
-   "artist": "Smash Mouth",
-   "album": "Smash Mouth",
-   "year": 2001,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e271723e2054ba24d0b06075",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e271723e2054ba24d0b06075",
-   "url": "https://open.spotify.com/track/1RC5Mb0VhnlhnMlFDnrvE0",
-   "album_url": "https://open.spotify.com/album/0E0q3hPeALlDvoDvYztYeH",
-   "played_at": "2026-12-17T20:01:01.750Z"
-  },
-  {
-   "name": "St. Elmos Fire (Man in Motion)",
-   "artist": "John Parr",
-   "album": "St. Elmo's Fire - Music From The Original Motion Picture Soundtrack",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c500e7ab2ab870a9fed56e8f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c500e7ab2ab870a9fed56e8f",
-   "url": "https://open.spotify.com/track/1A2PWRltFrX8iB8IP3CUgo",
-   "album_url": "https://open.spotify.com/album/70P9doc1EAqyb36gRmaPcU",
-   "played_at": "2026-12-17T19:57:57.948Z"
-  },
-  {
-   "name": "How Many More Times - 1993 Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Led Zeppelin",
-   "year": 1969,
-   "image": "https://i.scdn.co/image/ab67616d00001e026f2f499c1df1f210c9b34b32",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736f2f499c1df1f210c9b34b32",
-   "url": "https://open.spotify.com/track/5VBzIn9cBH4BNa1c6Zilba",
-   "album_url": "https://open.spotify.com/album/3ycjBixZf7S3WpC5WZhhUK",
-   "played_at": "2026-12-17T19:53:45.650Z"
-  },
-  {
-   "name": "Iron Man - 2012 - Remaster",
-   "artist": "Black Sabbath",
-   "album": "Paranoid (Remaster)",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d5fccf9ce08b6a1e7d12a222",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fccf9ce08b6a1e7d12a222",
-   "url": "https://open.spotify.com/track/3IOQZRcEkplCXg6LofKqE9",
-   "album_url": "https://open.spotify.com/album/6r7LZXAVueS5DqdrvXJJK7",
-   "played_at": "2026-12-17T19:40:54.658Z"
-  },
-  {
-   "name": "End of You",
-   "artist": "Poppy, Amy Lee, Courtney LaPlante",
-   "album": "End of You",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02460c53e36b10048efc49e76c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273460c53e36b10048efc49e76c",
-   "url": "https://open.spotify.com/track/0PsFsv5xUyX06ZhIEtFkeA",
-   "album_url": "https://open.spotify.com/album/7heJiiZpgQXmqVIoz2Fra1",
-   "played_at": "2026-12-17T19:34:58.749Z"
   }
  ],
  "top_artists": [
@@ -596,7 +596,7 @@ window.LISTENING = {
   },
   {
    "name": "Saving Escape",
-   "plays": 1701,
+   "plays": 1702,
    "url": "https://open.spotify.com/artist/2VfhnjHV7e3M499VPa1w71",
    "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13"
   }
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28953,
+   "plays": 28955,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33240,
+   "plays": 33241,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9854,
+   "plays": 9856,
    "covers": [
     {
      "name": "Amazing",
@@ -1192,7 +1192,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273f1157b7dcd21bae0c2c75d89",
      "url": "https://open.spotify.com/track/1OxcIUqVmVYxT6427tbhDW",
      "album_url": "https://open.spotify.com/album/6MCNMOCRsh6nxs7PNzc0zN",
-     "plays": 424
+     "plays": 425
     },
     {
      "name": "Death Letter Blues",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18906,
+   "plays": 18907,
    "covers": [
     {
      "name": "ERROR",
