@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-18T12:40:08Z",
- "synced": "2026-12-18T12:40:01Z",
+ "generated": "2026-12-18T13:40:07Z",
+ "synced": "2026-12-18T13:40:02Z",
  "totals": {
   "plays": 126379,
   "hours": 8595.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "#2117 - Nithya Raman Sworn In as L.A. Mayor | Part 2",
+   "show": "The Adam and Dr. Drew Show",
+   "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
+   "release_date": "2026-12-18",
+   "duration_ms": 3018135,
+   "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
+   "first_seen": "2026-12-18T13:10:02Z",
+   "progress_ms": 1687400,
+   "last_seen": "2026-12-18T13:40:02Z",
+   "url": "https://open.spotify.com/episode/0OBBXpZLUTN7iauIWzY571",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
+  },
+  {
    "name": "A Combative Howard Lutnick Faces a Senate Hearing",
    "show": "WSJ Opinion: Potomac Watch",
    "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-17T01:10:02Z",
    "url": "https://open.spotify.com/episode/2h8zPPZUZpgwhjV2ALzdws",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f886dd25a83ead6abeffe92b0"
-  },
-  {
-   "name": "The great stall: China’s growth challenges",
-   "show": "Economist Podcasts",
-   "show_uri": "spotify:show:2ZFDmgDS2Z6xccP51s1zFQ",
-   "release_date": "2026-12-16",
-   "duration_ms": 1129952,
-   "image": "https://i.scdn.co/image/ab67656300005f1fca763804cf1e1a2ed1af449a",
-   "first_seen": "2026-12-16T22:40:02Z",
-   "progress_ms": 76013,
-   "last_seen": "2026-12-16T22:40:02Z",
-   "url": "https://open.spotify.com/episode/5mkwhqyGCN3QD1qNpASUoz",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f3d63c8a3f5c8f7b8b0c1443b"
   }
  ],
  "top_shows": [
