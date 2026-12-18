@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-18T14:10:08Z",
- "synced": "2026-12-18T14:10:02Z",
+ "generated": "2026-12-18T14:40:09Z",
+ "synced": "2026-12-18T14:40:02Z",
  "totals": {
   "plays": 126379,
   "hours": 8595.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "#2117 - Nithya Raman Sworn In as L.A. Mayor | Part 2",
+   "show": "The Adam and Dr. Drew Show",
+   "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
+   "release_date": "2026-12-18",
+   "duration_ms": 3018135,
+   "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
+   "first_seen": "2026-12-18T13:10:02Z",
+   "progress_ms": 2296596,
+   "last_seen": "2026-12-18T14:40:02Z",
+   "url": "https://open.spotify.com/episode/0OBBXpZLUTN7iauIWzY571",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
+  },
+  {
    "name": "#2117 - What It Was Like Working for Ellen | Part 1",
    "show": "The Adam and Dr. Drew Show",
    "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
@@ -1502,19 +1515,6 @@ window.LISTENING = {
    "progress_ms": 3420011,
    "last_seen": "2026-12-18T14:10:04Z",
    "url": "https://open.spotify.com/episode/5tQO0gyrzBcvGCot6aJGCZ",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
-  },
-  {
-   "name": "#2117 - Nithya Raman Sworn In as L.A. Mayor | Part 2",
-   "show": "The Adam and Dr. Drew Show",
-   "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
-   "release_date": "2026-12-18",
-   "duration_ms": 3018135,
-   "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
-   "first_seen": "2026-12-18T13:10:02Z",
-   "progress_ms": 1687640,
-   "last_seen": "2026-12-18T14:10:04Z",
-   "url": "https://open.spotify.com/episode/0OBBXpZLUTN7iauIWzY571",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
   },
   {
