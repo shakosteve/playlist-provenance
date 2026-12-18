@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-18T03:10:09Z",
- "synced": "2026-12-18T03:10:02Z",
+ "generated": "2026-12-18T03:40:08Z",
+ "synced": "2026-12-18T03:40:02Z",
  "totals": {
   "plays": 126373,
   "hours": 8594.7,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "A Combative Howard Lutnick Faces a Senate Hearing",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-17",
+   "duration_ms": 1639027,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2026-12-18T03:40:02Z",
+   "progress_ms": 650760,
+   "last_seen": "2026-12-18T03:40:02Z",
+   "url": "https://open.spotify.com/episode/7pTTIMK9BUTenBNz3BEsgU",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
    "name": "Who Really Blew Up the Nord Stream Pipeline?: The Twelve Ideas of Christmas",
    "show": "Intelligence Squared",
    "show_uri": "spotify:show:7gnNY9Fy8QSRbjXZ00A9jW",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-16T15:40:02Z",
    "url": "https://open.spotify.com/episode/5KaUuO7qj1mLBP1E63GIpZ",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd8823e1f61ecdf67e483b5ce"
-  },
-  {
-   "name": "Keep It or Kill It: 2026 Trends",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-12-15",
-   "duration_ms": 851520,
-   "image": "https://i.scdn.co/image/ab67656300005f1f012fbef111e534e2bf9f4355",
-   "first_seen": "2026-12-16T15:10:03Z",
-   "progress_ms": 851520,
-   "last_seen": "2026-12-16T15:10:03Z",
-   "url": "https://open.spotify.com/episode/5EMesi9KvTMGcZnIirouU5",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
   }
  ],
  "top_shows": [
