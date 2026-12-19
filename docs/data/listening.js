@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-19T17:10:06Z",
- "synced": "2026-12-19T17:10:02Z",
+ "generated": "2026-12-19T17:40:09Z",
+ "synced": "2026-12-19T17:40:02Z",
  "totals": {
   "plays": 126405,
   "hours": 8596.9,
@@ -1492,6 +1492,45 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "New evidence implicates Russia in deadly Serbian explosives factory blast",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-17",
+   "duration_ms": 3137071,
+   "image": "https://i.scdn.co/image/ab67656300005f1f1ea68cbe7c840bc194d38cc9",
+   "first_seen": "2026-12-19T14:40:02Z",
+   "progress_ms": 3252054,
+   "last_seen": "2026-12-19T17:40:03Z",
+   "url": "https://open.spotify.com/episode/2BrtbTjjb5XV3ft7Ne94Ut",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
+   "name": "Ukraine strikes Putin's prized Crimean bridge again",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-18",
+   "duration_ms": 2679432,
+   "image": "https://i.scdn.co/image/ab67656300005f1fafbfa7038ab49a63b476d4bb",
+   "first_seen": "2026-12-19T16:10:02Z",
+   "progress_ms": 2679432,
+   "last_seen": "2026-12-19T17:40:03Z",
+   "url": "https://open.spotify.com/episode/1xZH526kM8Exo8gzNDnqFA",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
+   "name": "Sebastian Bach | The Magnificent Others with Billy Corgan",
+   "show": "The Magnificent Others with Billy Corgan",
+   "show_uri": "spotify:show:4yyskbI4kjTHFhjQ4fi9b7",
+   "release_date": "2026-12-16",
+   "duration_ms": 6451712,
+   "image": "https://i.scdn.co/image/ab67656300005f1f5a1d8b140b108fc869d0be51",
+   "first_seen": "2026-12-19T17:40:02Z",
+   "progress_ms": 898081,
+   "last_seen": "2026-12-19T17:40:02Z",
+   "url": "https://open.spotify.com/episode/6RzQBj5yNPraRwU3Lg9TQO",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f5a1d8b140b108fc869d0be51"
+  },
+  {
    "name": "Happy Hour: Kayce Smith on Football and Justin Timberlake Fallout",
    "show": "Kennedy Saves the World",
    "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
@@ -1503,32 +1542,6 @@ window.LISTENING = {
    "last_seen": "2026-12-19T16:10:03Z",
    "url": "https://open.spotify.com/episode/4iZEO154xqy2Jro2Rahivz",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "Ukraine strikes Putin's prized Crimean bridge again",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-18",
-   "duration_ms": 2679432,
-   "image": "https://i.scdn.co/image/ab67656300005f1fafbfa7038ab49a63b476d4bb",
-   "first_seen": "2026-12-19T16:10:02Z",
-   "progress_ms": 1742334,
-   "last_seen": "2026-12-19T16:10:02Z",
-   "url": "https://open.spotify.com/episode/1xZH526kM8Exo8gzNDnqFA",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "New evidence implicates Russia in deadly Serbian explosives factory blast",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-17",
-   "duration_ms": 3137071,
-   "image": "https://i.scdn.co/image/ab67656300005f1f1ea68cbe7c840bc194d38cc9",
-   "first_seen": "2026-12-19T14:40:02Z",
-   "progress_ms": 3137071,
-   "last_seen": "2026-12-19T15:40:02Z",
-   "url": "https://open.spotify.com/episode/2BrtbTjjb5XV3ft7Ne94Ut",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   },
   {
    "name": "Jacky Liang’s Murder, a Subway Hammer Attack, and New York’s Random Violence Problem",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-18T02:40:04Z",
    "url": "https://open.spotify.com/episode/4QuK9KOdVh4Ag4ZteMNyFW",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "Ben Shapiro on the True EVILS of Communism + Adam & Ben Break Down His New Movie “Confession”",
-   "show": "Adam Carolla Show",
-   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
-   "release_date": "2026-12-17",
-   "duration_ms": 6144888,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
-   "first_seen": "2026-12-17T13:40:02Z",
-   "progress_ms": 6184703,
-   "last_seen": "2026-12-17T20:40:03Z",
-   "url": "https://open.spotify.com/episode/0uyjcZSWtO3V5hw31j0UK9",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   }
  ],
  "top_shows": [
