@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-19T12:40:08Z",
- "synced": "2026-12-19T12:40:01Z",
+ "generated": "2026-12-19T13:40:08Z",
+ "synced": "2026-12-19T13:40:02Z",
  "totals": {
   "plays": 126405,
   "hours": 8596.9,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Happy Hour: Kayce Smith on Football and Justin Timberlake Fallout",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2026-12-18",
+   "duration_ms": 1457939,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd5e9743b6c84c50e37d21408",
+   "first_seen": "2026-12-19T13:40:02Z",
+   "progress_ms": 779609,
+   "last_seen": "2026-12-19T13:40:02Z",
+   "url": "https://open.spotify.com/episode/4iZEO154xqy2Jro2Rahivz",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
+  {
    "name": "The Hunt for Gollum - Teaser Trailer REACTION",
    "show": "An Unexpected Podcast: Talkin' Tolkien",
    "show_uri": "spotify:show:6FPTndfWLnXeXsc64HGGa5",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-17T03:10:03Z",
    "url": "https://open.spotify.com/episode/6YCtPTaLXP6QDQu7m4uN1G",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "Inside the Wild World of Florida’s Python Huntress",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-12-16",
-   "duration_ms": 1027580,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe1e54dd05f583267455f3ba3",
-   "first_seen": "2026-12-17T00:40:02Z",
-   "progress_ms": 1002781,
-   "last_seen": "2026-12-17T01:40:02Z",
-   "url": "https://open.spotify.com/episode/4nE2eVbDj89JkTgKwyvqa5",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
   }
  ],
  "top_shows": [
