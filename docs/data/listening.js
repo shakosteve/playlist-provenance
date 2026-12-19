@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-19T15:40:09Z",
- "synced": "2026-12-19T15:40:02Z",
+ "generated": "2026-12-19T16:10:08Z",
+ "synced": "2026-12-19T16:10:01Z",
  "totals": {
   "plays": 126405,
   "hours": 8596.9,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Happy Hour: Kayce Smith on Football and Justin Timberlake Fallout",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2026-12-18",
+   "duration_ms": 1457939,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd5e9743b6c84c50e37d21408",
+   "first_seen": "2026-12-19T13:40:02Z",
+   "progress_ms": 1457939,
+   "last_seen": "2026-12-19T16:10:03Z",
+   "url": "https://open.spotify.com/episode/4iZEO154xqy2Jro2Rahivz",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
+  {
+   "name": "Ukraine strikes Putin's prized Crimean bridge again",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-18",
+   "duration_ms": 2679432,
+   "image": "https://i.scdn.co/image/ab67656300005f1fafbfa7038ab49a63b476d4bb",
+   "first_seen": "2026-12-19T16:10:02Z",
+   "progress_ms": 1742334,
+   "last_seen": "2026-12-19T16:10:02Z",
+   "url": "https://open.spotify.com/episode/1xZH526kM8Exo8gzNDnqFA",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
    "name": "New evidence implicates Russia in deadly Serbian explosives factory blast",
    "show": "Ukraine: The Latest",
    "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
@@ -1516,19 +1542,6 @@ window.LISTENING = {
    "last_seen": "2026-12-19T15:10:04Z",
    "url": "https://open.spotify.com/episode/0cxe9sE9oByEDxFByv0CJe",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "Happy Hour: Kayce Smith on Football and Justin Timberlake Fallout",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-12-18",
-   "duration_ms": 1457939,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd5e9743b6c84c50e37d21408",
-   "first_seen": "2026-12-19T13:40:02Z",
-   "progress_ms": 779609,
-   "last_seen": "2026-12-19T13:40:02Z",
-   "url": "https://open.spotify.com/episode/4iZEO154xqy2Jro2Rahivz",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
   },
   {
    "name": "The Hunt for Gollum - Teaser Trailer REACTION",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-17T20:40:03Z",
    "url": "https://open.spotify.com/episode/0uyjcZSWtO3V5hw31j0UK9",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
-  },
-  {
-   "name": "What a Major Compute Buyer Is Seeing in the Market Right Now",
-   "show": "Odd Lots",
-   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
-   "release_date": "2026-12-17",
-   "duration_ms": 3032398,
-   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
-   "first_seen": "2026-12-17T12:40:02Z",
-   "progress_ms": 3554520,
-   "last_seen": "2026-12-17T13:40:03Z",
-   "url": "https://open.spotify.com/episode/6SjkOXrTbH35BnIRGAh3YU",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
   }
  ],
  "top_shows": [
