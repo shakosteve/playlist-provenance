@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-19T13:40:08Z",
- "synced": "2026-12-19T13:40:02Z",
+ "generated": "2026-12-19T14:10:07Z",
+ "synced": "2026-12-19T14:10:01Z",
  "totals": {
   "plays": 126405,
   "hours": 8596.9,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Jacky Liang’s Murder, a Subway Hammer Attack, and New York’s Random Violence Problem",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-18",
+   "duration_ms": 1427043,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2026-12-19T14:10:02Z",
+   "progress_ms": 1120680,
+   "last_seen": "2026-12-19T14:10:02Z",
+   "url": "https://open.spotify.com/episode/0cxe9sE9oByEDxFByv0CJe",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
    "name": "Happy Hour: Kayce Smith on Football and Justin Timberlake Fallout",
    "show": "Kennedy Saves the World",
    "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-17T04:40:02Z",
    "url": "https://open.spotify.com/episode/66FLZpcnhb92Jd60SEQD3B",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
-  },
-  {
-   "name": "Donald Trump’s G-20 Summit, Dinner With Xi, and Putin’s Address",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-16",
-   "duration_ms": 1394050,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2026-12-17T01:10:02Z",
-   "progress_ms": 1394050,
-   "last_seen": "2026-12-17T03:10:03Z",
-   "url": "https://open.spotify.com/episode/6YCtPTaLXP6QDQu7m4uN1G",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   }
  ],
  "top_shows": [
