@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-19T14:10:07Z",
- "synced": "2026-12-19T14:10:01Z",
+ "generated": "2026-12-19T14:40:07Z",
+ "synced": "2026-12-19T14:40:02Z",
  "totals": {
   "plays": 126405,
   "hours": 8596.9,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "New evidence implicates Russia in deadly Serbian explosives factory blast",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-17",
+   "duration_ms": 3137071,
+   "image": "https://i.scdn.co/image/ab67656300005f1f1ea68cbe7c840bc194d38cc9",
+   "first_seen": "2026-12-19T14:40:02Z",
+   "progress_ms": 1296055,
+   "last_seen": "2026-12-19T14:40:02Z",
+   "url": "https://open.spotify.com/episode/2BrtbTjjb5XV3ft7Ne94Ut",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
    "name": "Jacky Liang’s Murder, a Subway Hammer Attack, and New York’s Random Violence Problem",
    "show": "WSJ Opinion: Potomac Watch",
    "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-17T13:40:03Z",
    "url": "https://open.spotify.com/episode/6SjkOXrTbH35BnIRGAh3YU",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
-  },
-  {
-   "name": "Jesus Ochoa Charged with Two counts of Second-Degree Murder in the Shooting Death of Alex Pretti",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-12-16",
-   "duration_ms": 3000032,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
-   "first_seen": "2026-12-17T01:40:02Z",
-   "progress_ms": 3000032,
-   "last_seen": "2026-12-17T04:40:02Z",
-   "url": "https://open.spotify.com/episode/66FLZpcnhb92Jd60SEQD3B",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
   }
  ],
  "top_shows": [
