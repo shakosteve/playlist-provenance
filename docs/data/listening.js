@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-19T14:40:07Z",
- "synced": "2026-12-19T14:40:02Z",
+ "generated": "2026-12-19T15:10:09Z",
+ "synced": "2026-12-19T15:10:02Z",
  "totals": {
   "plays": 126405,
   "hours": 8596.9,
@@ -1492,19 +1492,6 @@ window.LISTENING = {
  ],
  "episodes": [
   {
-   "name": "New evidence implicates Russia in deadly Serbian explosives factory blast",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-17",
-   "duration_ms": 3137071,
-   "image": "https://i.scdn.co/image/ab67656300005f1f1ea68cbe7c840bc194d38cc9",
-   "first_seen": "2026-12-19T14:40:02Z",
-   "progress_ms": 1296055,
-   "last_seen": "2026-12-19T14:40:02Z",
-   "url": "https://open.spotify.com/episode/2BrtbTjjb5XV3ft7Ne94Ut",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
    "name": "Jacky Liang’s Murder, a Subway Hammer Attack, and New York’s Random Violence Problem",
    "show": "WSJ Opinion: Potomac Watch",
    "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
@@ -1512,10 +1499,23 @@ window.LISTENING = {
    "duration_ms": 1427043,
    "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
    "first_seen": "2026-12-19T14:10:02Z",
-   "progress_ms": 1120680,
-   "last_seen": "2026-12-19T14:10:02Z",
+   "progress_ms": 1427043,
+   "last_seen": "2026-12-19T15:10:04Z",
    "url": "https://open.spotify.com/episode/0cxe9sE9oByEDxFByv0CJe",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
+   "name": "New evidence implicates Russia in deadly Serbian explosives factory blast",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-17",
+   "duration_ms": 3137071,
+   "image": "https://i.scdn.co/image/ab67656300005f1f1ea68cbe7c840bc194d38cc9",
+   "first_seen": "2026-12-19T14:40:02Z",
+   "progress_ms": 3036487,
+   "last_seen": "2026-12-19T15:10:03Z",
+   "url": "https://open.spotify.com/episode/2BrtbTjjb5XV3ft7Ne94Ut",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   },
   {
    "name": "Happy Hour: Kayce Smith on Football and Justin Timberlake Fallout",
