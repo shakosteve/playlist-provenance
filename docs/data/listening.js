@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-19T20:10:09Z",
- "synced": "2026-12-19T20:10:02Z",
+ "generated": "2026-12-19T20:40:09Z",
+ "synced": "2026-12-19T20:40:02Z",
  "totals": {
   "plays": 126405,
   "hours": 8596.9,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "#2599 - Lucy Biggers",
+   "show": "The Joe Rogan Experience",
+   "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
+   "release_date": "2026-12-18",
+   "duration_ms": 9772222,
+   "image": "https://i.scdn.co/image/ab67656300005f1f485d6bb04a73c4a7ac7ba8d5",
+   "first_seen": "2026-12-19T20:40:02Z",
+   "progress_ms": 143052,
+   "last_seen": "2026-12-19T20:40:02Z",
+   "url": "https://open.spotify.com/episode/1WnhvV2vknBnd98Y2DzQNZ",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
+  },
+  {
    "name": "Sebastian Bach | The Magnificent Others with Billy Corgan",
    "show": "The Magnificent Others with Billy Corgan",
    "show_uri": "spotify:show:4yyskbI4kjTHFhjQ4fi9b7",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-18T04:10:02Z",
    "url": "https://open.spotify.com/episode/6gThD6NAsyqgyBfor7u0Dn",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
-  },
-  {
-   "name": "Who Really Blew Up the Nord Stream Pipeline?: The Twelve Ideas of Christmas",
-   "show": "Intelligence Squared",
-   "show_uri": "spotify:show:7gnNY9Fy8QSRbjXZ00A9jW",
-   "release_date": "2026-12-18",
-   "duration_ms": 2103614,
-   "image": "https://i.scdn.co/image/ab67656300005f1ff6b2c93ea3dba0d945187b69",
-   "first_seen": "2026-12-18T02:40:02Z",
-   "progress_ms": 2103614,
-   "last_seen": "2026-12-18T03:10:02Z",
-   "url": "https://open.spotify.com/episode/7uLIr0CWl2XBdxLtwtN1hv",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f4b328600f6be4cce175cc6b9"
   }
  ],
  "top_shows": [
