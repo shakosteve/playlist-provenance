@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-19T17:40:09Z",
- "synced": "2026-12-19T17:40:02Z",
+ "generated": "2026-12-19T18:10:10Z",
+ "synced": "2026-12-19T18:10:02Z",
  "totals": {
   "plays": 126405,
   "hours": 8596.9,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Sebastian Bach | The Magnificent Others with Billy Corgan",
+   "show": "The Magnificent Others with Billy Corgan",
+   "show_uri": "spotify:show:4yyskbI4kjTHFhjQ4fi9b7",
+   "release_date": "2026-12-16",
+   "duration_ms": 6451712,
+   "image": "https://i.scdn.co/image/ab67656300005f1f5a1d8b140b108fc869d0be51",
+   "first_seen": "2026-12-19T17:40:02Z",
+   "progress_ms": 2311618,
+   "last_seen": "2026-12-19T18:10:02Z",
+   "url": "https://open.spotify.com/episode/6RzQBj5yNPraRwU3Lg9TQO",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f5a1d8b140b108fc869d0be51"
+  },
+  {
    "name": "New evidence implicates Russia in deadly Serbian explosives factory blast",
    "show": "Ukraine: The Latest",
    "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
@@ -1516,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-12-19T17:40:03Z",
    "url": "https://open.spotify.com/episode/1xZH526kM8Exo8gzNDnqFA",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "Sebastian Bach | The Magnificent Others with Billy Corgan",
-   "show": "The Magnificent Others with Billy Corgan",
-   "show_uri": "spotify:show:4yyskbI4kjTHFhjQ4fi9b7",
-   "release_date": "2026-12-16",
-   "duration_ms": 6451712,
-   "image": "https://i.scdn.co/image/ab67656300005f1f5a1d8b140b108fc869d0be51",
-   "first_seen": "2026-12-19T17:40:02Z",
-   "progress_ms": 898081,
-   "last_seen": "2026-12-19T17:40:02Z",
-   "url": "https://open.spotify.com/episode/6RzQBj5yNPraRwU3Lg9TQO",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f5a1d8b140b108fc869d0be51"
   },
   {
    "name": "Happy Hour: Kayce Smith on Football and Justin Timberlake Fallout",
