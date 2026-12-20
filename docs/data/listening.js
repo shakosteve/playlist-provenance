@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-20T22:40:08Z",
- "synced": "2026-12-20T22:40:02Z",
+ "generated": "2026-12-20T23:10:07Z",
+ "synced": "2026-12-20T23:10:01Z",
  "totals": {
-  "plays": 126413,
-  "hours": 8597.5,
+  "plays": 126415,
+  "hours": 8597.6,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Two Tickets to Paradise (2022 Remaster)",
+   "artist": "Eddie Money",
+   "album": "Eddie Money (2022 Remaster)",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e023678634414f6ced7e0f1a480",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733678634414f6ced7e0f1a480",
+   "url": "https://open.spotify.com/track/22CIOfLZB9z8He7WgHYAgH",
+   "album_url": "https://open.spotify.com/album/5gMrkmI53zEn98WDwU0iye",
+   "played_at": "2026-12-20T22:44:31.297Z"
+  },
   {
    "name": "Nobody's Fool",
    "artist": "Cinderella",
@@ -19,7 +30,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b2738e591199defaa8a0fcfca286",
    "url": "https://open.spotify.com/track/01Q4wU19hamqnhNjtuvTyI",
    "album_url": "https://open.spotify.com/album/6Af1uU7Di8q9oHyXpgvrmY",
-   "played_at": "2026-12-20T21:36:46.950Z"
+   "played_at": "2026-12-20T22:40:30.383Z"
   },
   {
    "name": "Who Made Who",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0hx19Rxlafp5mpiRa2FEIF",
    "album_url": "https://open.spotify.com/album/6aTrDhVw5QgXSz2JM4V8hc",
    "played_at": "2026-12-17T23:09:56.894Z"
-  },
-  {
-   "name": "Bark at the Moon",
-   "artist": "Ozzy Osbourne",
-   "album": "Bark At The Moon (Expanded Edition)",
-   "year": 1983,
-   "image": "https://i.scdn.co/image/ab67616d00001e02feeaf9a5c2beb414fb2b7090",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273feeaf9a5c2beb414fb2b7090",
-   "url": "https://open.spotify.com/track/2E7W1X4maFFcjHrVrFA7Vs",
-   "album_url": "https://open.spotify.com/album/537qKeG5gbEvKJpQ4Qmszn",
-   "played_at": "2026-12-17T23:06:54.712Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28957,
+   "plays": 28958,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33246,
+   "plays": 33247,
    "covers": [
     {
      "name": "Back In Black",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Israel: Dozens injured at violent anti-government protests",
+   "show": "Newshour",
+   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
+   "release_date": "2026-12-20",
+   "duration_ms": 2594168,
+   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
+   "first_seen": "2026-12-20T23:10:02Z",
+   "progress_ms": 961890,
+   "last_seen": "2026-12-20T23:10:02Z",
+   "url": "https://open.spotify.com/episode/2h9re4BCFd02yf16jwc7IO",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
+  },
+  {
    "name": "In Moscow's Shadows 276: Warfighting Dreams",
    "show": "In Moscow's Shadows",
    "show_uri": "spotify:show:1NKCazxYstY6o8vhpGQSjF",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-19T00:10:02Z",
    "url": "https://open.spotify.com/episode/6R7nzDXgakrDlmTPz7MkoN",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f886dd25a83ead6abeffe92b0"
-  },
-  {
-   "name": "#2117 - Nithya Raman Sworn In as L.A. Mayor | Part 2",
-   "show": "The Adam and Dr. Drew Show",
-   "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
-   "release_date": "2026-12-18",
-   "duration_ms": 3018135,
-   "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
-   "first_seen": "2026-12-18T13:10:02Z",
-   "progress_ms": 3145760,
-   "last_seen": "2026-12-18T16:40:04Z",
-   "url": "https://open.spotify.com/episode/0OBBXpZLUTN7iauIWzY571",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
   }
  ],
  "top_shows": [
