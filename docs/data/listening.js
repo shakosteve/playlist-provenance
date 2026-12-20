@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-20T18:40:08Z",
- "synced": "2026-12-20T18:40:02Z",
+ "generated": "2026-12-20T19:10:09Z",
+ "synced": "2026-12-20T19:10:01Z",
  "totals": {
   "plays": 126405,
   "hours": 8596.9,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "In Moscow's Shadows 276: Warfighting Dreams",
+   "show": "In Moscow's Shadows",
+   "show_uri": "spotify:show:1NKCazxYstY6o8vhpGQSjF",
+   "release_date": "2026-12-20",
+   "duration_ms": 3272338,
+   "image": "https://i.scdn.co/image/ab67656300005f1f4b7853764c161308092c5f2c",
+   "first_seen": "2026-12-20T19:10:02Z",
+   "progress_ms": 1194842,
+   "last_seen": "2026-12-20T19:10:02Z",
+   "url": "https://open.spotify.com/episode/26LCp2jBV1APW7JPK3NhJP",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c"
+  },
+  {
    "name": "#2599 - Lucy Biggers",
    "show": "The Joe Rogan Experience",
    "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
@@ -1632,19 +1645,6 @@ window.LISTENING = {
    "progress_ms": 3145760,
    "last_seen": "2026-12-18T16:40:04Z",
    "url": "https://open.spotify.com/episode/0OBBXpZLUTN7iauIWzY571",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
-  },
-  {
-   "name": "#2117 - What It Was Like Working for Ellen | Part 1",
-   "show": "The Adam and Dr. Drew Show",
-   "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
-   "release_date": "2026-12-16",
-   "duration_ms": 3231059,
-   "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
-   "first_seen": "2026-12-17T04:10:02Z",
-   "progress_ms": 3420011,
-   "last_seen": "2026-12-18T14:10:04Z",
-   "url": "https://open.spotify.com/episode/5tQO0gyrzBcvGCot6aJGCZ",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
   }
  ],
