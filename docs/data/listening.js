@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-20T20:40:06Z",
- "synced": "2026-12-20T20:40:02Z",
+ "generated": "2026-12-20T21:10:08Z",
+ "synced": "2026-12-20T21:10:02Z",
  "totals": {
-  "plays": 126408,
-  "hours": 8597.1,
+  "plays": 126410,
+  "hours": 8597.3,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Wanted Dead Or Alive",
+   "artist": "Bon Jovi",
+   "album": "Slippery When Wet",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e021336b31b6a1799f0de5807ac",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731336b31b6a1799f0de5807ac",
+   "url": "https://open.spotify.com/track/0oerlffJSzhRVvtDfLcp3N",
+   "album_url": "https://open.spotify.com/album/0kBfgEilUFCMIQY5IOjG4t",
+   "played_at": "2026-12-20T20:58:15.493Z"
+  },
+  {
+   "name": "Nobody's Fault but Mine - Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Presence (Remaster)",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e0227f6c518a8e36d45b5e7d95e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27327f6c518a8e36d45b5e7d95e",
+   "url": "https://open.spotify.com/track/6unmtLYQ2LQ1Cg4IdAiU9g",
+   "album_url": "https://open.spotify.com/album/3uhD8hNpb0m3iIZ18RHH5u",
+   "played_at": "2026-12-20T20:53:05.093Z"
+  },
   {
    "name": "Addicted To Love",
    "artist": "Robert Palmer, Eric 'ET' Thorngren",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3qT4bUD1MaWpGrTwcvguhb",
    "album_url": "https://open.spotify.com/album/44Ig8dzqOkvkGDzaUof9lK",
    "played_at": "2026-12-17T22:50:04.577Z"
-  },
-  {
-   "name": "Authority Song",
-   "artist": "John Mellencamp",
-   "album": "Uh-HUH!",
-   "year": 1983,
-   "image": "https://i.scdn.co/image/ab67616d00001e02cd949894aa0df080ed50ff9b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273cd949894aa0df080ed50ff9b",
-   "url": "https://open.spotify.com/track/38Lf9Im0jQhAaKx8ehQM1S",
-   "album_url": "https://open.spotify.com/album/1p4YwrjrP7t6Rfb755yoTQ",
-   "played_at": "2026-12-17T22:45:08.608Z"
-  },
-  {
-   "name": "Dust to Dust - Live from Auditorio Nacional, CDMX",
-   "artist": "The Warning",
-   "album": "Live from Auditorio Nacional, CDMX",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
-   "url": "https://open.spotify.com/track/29bo4fFz8nbwHJdBipUslj",
-   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-   "played_at": "2026-12-17T22:41:18.898Z"
   }
  ],
  "top_artists": [
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2342,
+   "plays": 2343,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28956,
+   "plays": 28957,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33243,
+   "plays": 33244,
    "covers": [
     {
      "name": "Back In Black",
@@ -1087,7 +1087,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2731336b31b6a1799f0de5807ac",
      "url": "https://open.spotify.com/track/0rmGAIH9LNJewFw7nKzZnc",
      "album_url": "https://open.spotify.com/album/0kBfgEilUFCMIQY5IOjG4t",
-     "plays": 690
+     "plays": 691
     },
     {
      "name": "Sharp Dressed Man - 2008 Remaster",
