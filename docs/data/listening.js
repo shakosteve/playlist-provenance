@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-20T15:10:07Z",
- "synced": "2026-12-20T15:10:02Z",
+ "generated": "2026-12-20T16:10:08Z",
+ "synced": "2026-12-20T16:10:01Z",
  "totals": {
   "plays": 126405,
   "hours": 8596.9,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "The Lord of the Rings: Legolas - Official Reveal Trailer - REACTION",
+   "show": "An Unexpected Podcast: Talkin' Tolkien",
+   "show_uri": "spotify:show:6FPTndfWLnXeXsc64HGGa5",
+   "release_date": "2026-12-16",
+   "duration_ms": 5130360,
+   "image": "https://i.scdn.co/image/ab67656300005f1f5ee59b64ee97d54743ad8e2d",
+   "first_seen": "2026-12-16T22:40:02Z",
+   "progress_ms": 4245592,
+   "last_seen": "2026-12-20T16:10:02Z",
+   "url": "https://open.spotify.com/episode/2h8zPPZUZpgwhjV2ALzdws",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f886dd25a83ead6abeffe92b0"
+  },
+  {
    "name": "#2599 - Lucy Biggers",
    "show": "The Joe Rogan Experience",
    "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-18T14:10:04Z",
    "url": "https://open.spotify.com/episode/5tQO0gyrzBcvGCot6aJGCZ",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
-  },
-  {
-   "name": "Congress overturns Trump's Epstein veto",
-   "show": "Newshour",
-   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
-   "release_date": "2026-12-17",
-   "duration_ms": 2822713,
-   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
-   "first_seen": "2026-12-18T04:10:02Z",
-   "progress_ms": 19919,
-   "last_seen": "2026-12-18T04:10:02Z",
-   "url": "https://open.spotify.com/episode/6gThD6NAsyqgyBfor7u0Dn",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
   }
  ],
  "top_shows": [
