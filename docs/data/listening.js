@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-20T21:10:08Z",
- "synced": "2026-12-20T21:10:02Z",
+ "generated": "2026-12-20T21:40:09Z",
+ "synced": "2026-12-20T21:40:01Z",
  "totals": {
-  "plays": 126410,
-  "hours": 8597.3,
+  "plays": 126412,
+  "hours": 8597.4,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Who Made Who",
+   "artist": "AC/DC",
+   "album": "Who Made Who",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e024338785835437128f20a57fb",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734338785835437128f20a57fb",
+   "url": "https://open.spotify.com/track/6rvldt6EoZwzogApECUCwd",
+   "album_url": "https://open.spotify.com/album/07EFoHHspqSwsmkbnWaB4A",
+   "played_at": "2026-12-20T21:14:48.269Z"
+  },
+  {
+   "name": "No Rain",
+   "artist": "Blind Melon",
+   "album": "Blind Melon",
+   "year": 1992,
+   "image": "https://i.scdn.co/image/ab67616d00001e027ed1df1690df31d094d7c2bc",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2737ed1df1690df31d094d7c2bc",
+   "url": "https://open.spotify.com/track/6txWz9UapYHVxEd7dDIHXT",
+   "album_url": "https://open.spotify.com/album/55jET4vDioHHd7ztX7OX3h",
+   "played_at": "2026-12-20T21:11:20.768Z"
+  },
   {
    "name": "Wanted Dead Or Alive",
    "artist": "Bon Jovi",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6FdLptSCCN8LJdKWwY7VcC",
    "album_url": "https://open.spotify.com/album/13x12GNal7pG2XdatZUGhT",
    "played_at": "2026-12-17T23:02:35.783Z"
-  },
-  {
-   "name": "Live Wire",
-   "artist": "AC/DC",
-   "album": "High Voltage",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e028c7f355d649e0a3cfcf6fc39",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c7f355d649e0a3cfcf6fc39",
-   "url": "https://open.spotify.com/track/6FWoYwZa13llS7nj0SG65F",
-   "album_url": "https://open.spotify.com/album/19AUoKWRAaQYrggVvdQnqq",
-   "played_at": "2026-12-17T22:55:55.583Z"
-  },
-  {
-   "name": "Black Dog - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Led Zeppelin IV (Deluxe Edition)",
-   "year": 1971,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c8a11e48c91a982d086afc69",
-   "url": "https://open.spotify.com/track/3qT4bUD1MaWpGrTwcvguhb",
-   "album_url": "https://open.spotify.com/album/44Ig8dzqOkvkGDzaUof9lK",
-   "played_at": "2026-12-17T22:50:04.577Z"
   }
  ],
  "top_artists": [
@@ -548,7 +548,7 @@ window.LISTENING = {
   },
   {
    "name": "AC/DC",
-   "plays": 4033,
+   "plays": 4034,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33244,
+   "plays": 33245,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9857,
+   "plays": 9858,
    "covers": [
     {
      "name": "Amazing",
