@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-20T20:10:08Z",
- "synced": "2026-12-20T20:10:02Z",
+ "generated": "2026-12-20T20:40:06Z",
+ "synced": "2026-12-20T20:40:02Z",
  "totals": {
-  "plays": 126405,
-  "hours": 8596.9,
+  "plays": 126408,
+  "hours": 8597.1,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Addicted To Love",
+   "artist": "Robert Palmer, Eric 'ET' Thorngren",
+   "album": "Riptide",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e02f3bc80c86bab200ea5ffe10b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273f3bc80c86bab200ea5ffe10b",
+   "url": "https://open.spotify.com/track/5izGeTxueiFX1UPFGohY9w",
+   "album_url": "https://open.spotify.com/album/73bPiJRwVPkE8dpyCikfFd",
+   "played_at": "2026-12-20T20:23:41.018Z"
+  },
+  {
+   "name": "These Boots Are Made for Walkin'",
+   "artist": "Nancy Sinatra",
+   "album": "Boots",
+   "year": 1966,
+   "image": "https://i.scdn.co/image/ab67616d00001e0282d92aad3ac1d915434b29d5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27382d92aad3ac1d915434b29d5",
+   "url": "https://open.spotify.com/track/2PneNdtypG6XcgmWmGd9FI",
+   "album_url": "https://open.spotify.com/album/4qyuqoJb1ffoE11trJgsXc",
+   "played_at": "2026-12-20T20:17:36.916Z"
+  },
+  {
+   "name": "The Sign",
+   "artist": "Ace of Base",
+   "album": "The Sign",
+   "year": 1993,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fda5556cb6981c3113df6175",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fda5556cb6981c3113df6175",
+   "url": "https://open.spotify.com/track/0hrBpAOgrt8RXigk83LLNE",
+   "album_url": "https://open.spotify.com/album/5UwIyIyFzkM7wKeGtRJPgB",
+   "played_at": "2026-12-20T20:14:48.647Z"
+  },
   {
    "name": "Barracuda",
    "artist": "Heart",
@@ -504,39 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/29bo4fFz8nbwHJdBipUslj",
    "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
    "played_at": "2026-12-17T22:41:18.898Z"
-  },
-  {
-   "name": "Black Dog - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Led Zeppelin IV (Deluxe Edition)",
-   "year": 1971,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c8a11e48c91a982d086afc69",
-   "url": "https://open.spotify.com/track/3qT4bUD1MaWpGrTwcvguhb",
-   "album_url": "https://open.spotify.com/album/44Ig8dzqOkvkGDzaUof9lK",
-   "played_at": "2026-12-17T22:37:05.913Z"
-  },
-  {
-   "name": "Don't Know Why",
-   "artist": "Norah Jones",
-   "album": "Come Away With Me (Super Deluxe Edition)",
-   "year": 2002,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c648a42b5dad72c8aafceeec",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c648a42b5dad72c8aafceeec",
-   "url": "https://open.spotify.com/track/1zNXF2svmdlNxfS5XeNUgr",
-   "album_url": "https://open.spotify.com/album/3ArSFkv4OQOosOvYTrZNIl",
-   "played_at": "2026-12-17T22:32:10.109Z"
-  },
-  {
-   "name": "Inch by Inch",
-   "artist": "Speed of Light",
-   "album": "Inch by Inch",
-   "year": 2026,
-   "image": "https://i.scdn.co/image/ab67616d00001e02501860aef942c7890cccacf1",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273501860aef942c7890cccacf1",
-   "url": "https://open.spotify.com/track/4tafY6eDdO0JYwgvqwpCrZ",
-   "album_url": "https://open.spotify.com/album/3cW21vOzs4xXk47q6lhkO6",
-   "played_at": "2026-12-17T22:29:03.297Z"
   }
  ],
  "top_artists": [
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7131,
+   "plays": 7132,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33242,
+   "plays": 33243,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9856,
+   "plays": 9857,
    "covers": [
     {
      "name": "Amazing",
@@ -1170,7 +1170,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273fda5556cb6981c3113df6175",
      "url": "https://open.spotify.com/track/0hrBpAOgrt8RXigk83LLNE",
      "album_url": "https://open.spotify.com/album/5UwIyIyFzkM7wKeGtRJPgB",
-     "plays": 448
+     "plays": 449
     },
     {
      "name": "Walkin' On The Sun",
