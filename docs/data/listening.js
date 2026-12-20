@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-19T23:10:08Z",
- "synced": "2026-12-19T23:10:02Z",
+ "generated": "2026-12-20T00:10:08Z",
+ "synced": "2026-12-20T00:10:02Z",
  "totals": {
   "plays": 126405,
   "hours": 8596.9,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "#2599 - Lucy Biggers",
+   "show": "The Joe Rogan Experience",
+   "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
+   "release_date": "2026-12-18",
+   "duration_ms": 9772222,
+   "image": "https://i.scdn.co/image/ab67656300005f1f485d6bb04a73c4a7ac7ba8d5",
+   "first_seen": "2026-12-19T20:40:02Z",
+   "progress_ms": 3840921,
+   "last_seen": "2026-12-20T00:10:02Z",
+   "url": "https://open.spotify.com/episode/1WnhvV2vknBnd98Y2DzQNZ",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
+  },
+  {
    "name": "Congress Overrides President Trump’s Veto of the Epstein Files Transparency Act II",
    "show": "RealClearPolitics Podcast",
    "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-19T21:40:03Z",
    "url": "https://open.spotify.com/episode/3mbTPdQ6SAqezbZmwEprLl",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
-  },
-  {
-   "name": "#2599 - Lucy Biggers",
-   "show": "The Joe Rogan Experience",
-   "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
-   "release_date": "2026-12-18",
-   "duration_ms": 9772222,
-   "image": "https://i.scdn.co/image/ab67656300005f1f485d6bb04a73c4a7ac7ba8d5",
-   "first_seen": "2026-12-19T20:40:02Z",
-   "progress_ms": 3545121,
-   "last_seen": "2026-12-19T21:40:02Z",
-   "url": "https://open.spotify.com/episode/1WnhvV2vknBnd98Y2DzQNZ",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
   },
   {
    "name": "Sebastian Bach | The Magnificent Others with Billy Corgan",
