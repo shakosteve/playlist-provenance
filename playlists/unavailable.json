@@ -452,6 +452,23 @@
       "until": "2026-11-25",
       "ended_at": "2026-11-25T15:40:13Z",
       "outcome": "removed from playlist"
+    },
+    {
+      "playlist": "Liked Songs",
+      "playlist_id": "liked",
+      "uri": "spotify:track:7dbBa36xYlQcDOjUJ0qNGA",
+      "name": "SHOW THEM",
+      "artists": [
+        "BAND-MAID",
+        "The Warning"
+      ],
+      "album": "SHOW THEM",
+      "isrc": "JPPC02411894",
+      "reason": null,
+      "since": "2026-12-20",
+      "found_at": "2026-12-20T06:10:21Z",
+      "verdict": "gone",
+      "verdict_detail": "no version by BAND-MAID plays on Spotify"
     }
   ]
 }
