@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-20T23:10:07Z",
- "synced": "2026-12-20T23:10:01Z",
+ "generated": "2026-12-20T23:40:08Z",
+ "synced": "2026-12-20T23:40:02Z",
  "totals": {
   "plays": 126415,
   "hours": 8597.6,
@@ -1499,8 +1499,8 @@ window.LISTENING = {
    "duration_ms": 2594168,
    "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
    "first_seen": "2026-12-20T23:10:02Z",
-   "progress_ms": 961890,
-   "last_seen": "2026-12-20T23:10:02Z",
+   "progress_ms": 962141,
+   "last_seen": "2026-12-20T23:40:02Z",
    "url": "https://open.spotify.com/episode/2h9re4BCFd02yf16jwc7IO",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
   },
