@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-20T13:10:06Z",
- "synced": "2026-12-20T13:10:02Z",
+ "generated": "2026-12-20T14:10:09Z",
+ "synced": "2026-12-20T14:10:02Z",
  "totals": {
   "plays": 126405,
   "hours": 8596.9,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "A Combative Howard Lutnick Faces a Senate Hearing",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-17",
+   "duration_ms": 1639027,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2026-12-18T03:40:02Z",
+   "progress_ms": 1639027,
+   "last_seen": "2026-12-20T14:10:02Z",
+   "url": "https://open.spotify.com/episode/7pTTIMK9BUTenBNz3BEsgU",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
    "name": "#2599 - Lucy Biggers",
    "show": "The Joe Rogan Experience",
    "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
@@ -1620,19 +1633,6 @@ window.LISTENING = {
    "last_seen": "2026-12-18T14:10:04Z",
    "url": "https://open.spotify.com/episode/5tQO0gyrzBcvGCot6aJGCZ",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
-  },
-  {
-   "name": "A Combative Howard Lutnick Faces a Senate Hearing",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-17",
-   "duration_ms": 1639027,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2026-12-18T03:40:02Z",
-   "progress_ms": 651000,
-   "last_seen": "2026-12-18T04:10:03Z",
-   "url": "https://open.spotify.com/episode/7pTTIMK9BUTenBNz3BEsgU",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   },
   {
    "name": "Congress overturns Trump's Epstein veto",
