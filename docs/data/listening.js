@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-20T21:40:09Z",
- "synced": "2026-12-20T21:40:01Z",
+ "generated": "2026-12-20T22:40:08Z",
+ "synced": "2026-12-20T22:40:02Z",
  "totals": {
-  "plays": 126412,
-  "hours": 8597.4,
+  "plays": 126413,
+  "hours": 8597.5,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Nobody's Fool",
+   "artist": "Cinderella",
+   "album": "Night Songs",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e028e591199defaa8a0fcfca286",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738e591199defaa8a0fcfca286",
+   "url": "https://open.spotify.com/track/01Q4wU19hamqnhNjtuvTyI",
+   "album_url": "https://open.spotify.com/album/6Af1uU7Di8q9oHyXpgvrmY",
+   "played_at": "2026-12-20T21:36:46.950Z"
+  },
   {
    "name": "Who Made Who",
    "artist": "AC/DC",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2E7W1X4maFFcjHrVrFA7Vs",
    "album_url": "https://open.spotify.com/album/537qKeG5gbEvKJpQ4Qmszn",
    "played_at": "2026-12-17T23:06:54.712Z"
-  },
-  {
-   "name": "Still Of The Night - 2017 Remaster",
-   "artist": "Whitesnake",
-   "album": "Whitesnake (30th Anniversary Super Deluxe Edition)",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e0216732d9a98b1b94d77862937",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27316732d9a98b1b94d77862937",
-   "url": "https://open.spotify.com/track/6FdLptSCCN8LJdKWwY7VcC",
-   "album_url": "https://open.spotify.com/album/13x12GNal7pG2XdatZUGhT",
-   "played_at": "2026-12-17T23:02:35.783Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33245,
+   "plays": 33246,
    "covers": [
     {
      "name": "Back In Black",
