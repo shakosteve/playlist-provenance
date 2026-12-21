@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-21T04:10:07Z",
- "synced": "2026-12-21T04:10:01Z",
+ "generated": "2026-12-21T05:10:08Z",
+ "synced": "2026-12-21T05:10:02Z",
  "totals": {
   "plays": 126415,
   "hours": 8597.6,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Goldman's Hatzius and Snider on What Stocks and the Economy Will Do in 2027",
+   "show": "Odd Lots",
+   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
+   "release_date": "2026-12-18",
+   "duration_ms": 3352163,
+   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
+   "first_seen": "2026-12-21T05:10:03Z",
+   "progress_ms": 869230,
+   "last_seen": "2026-12-21T05:10:03Z",
+   "url": "https://open.spotify.com/episode/7JX2bUkWnEpTIjv40Q5EI0",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
+  },
+  {
    "name": "Chapter 2: The Shadow of the Past",
    "show": "The Fellowship of the Ring",
    "show_uri": "spotify:show:5thw29eqjomhIDMY1XKsLk",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-19T16:10:03Z",
    "url": "https://open.spotify.com/episode/4iZEO154xqy2Jro2Rahivz",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "Jacky Liang’s Murder, a Subway Hammer Attack, and New York’s Random Violence Problem",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-18",
-   "duration_ms": 1427043,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2026-12-19T14:10:02Z",
-   "progress_ms": 1427043,
-   "last_seen": "2026-12-19T15:10:04Z",
-   "url": "https://open.spotify.com/episode/0cxe9sE9oByEDxFByv0CJe",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   }
  ],
  "top_shows": [
