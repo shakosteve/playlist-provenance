@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-21T20:40:08Z",
- "synced": "2026-12-21T20:40:02Z",
+ "generated": "2026-12-21T21:10:09Z",
+ "synced": "2026-12-21T21:10:02Z",
  "totals": {
-  "plays": 126451,
-  "hours": 8600.3,
+  "plays": 126452,
+  "hours": 8600.4,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "The Wizard - 2014 Remaster",
+   "artist": "Black Sabbath",
+   "album": "Black Sabbath (2014 Remaster)",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e02975ae67d8fb422586b8e2f83",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273975ae67d8fb422586b8e2f83",
+   "url": "https://open.spotify.com/track/6sjTzevtstOxOMsFsypsEm",
+   "album_url": "https://open.spotify.com/album/4ZLy3U2q17Yjw7jkjXPJQj",
+   "played_at": "2026-12-21T20:42:24.814Z"
+  },
   {
    "name": "Mother",
    "artist": "Pink Floyd",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1IatSwgjql4MzdLbUF1JVJ",
    "album_url": "https://open.spotify.com/album/2xolpIjM01HAQfgObLOE4X",
    "played_at": "2026-12-18T20:13:06.131Z"
-  },
-  {
-   "name": "Don't Stand So Close To Me",
-   "artist": "The Police",
-   "album": "Zenyatta Mondatta (Remastered 2003)",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fb1bc65edf4717e75fbc70ab",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fb1bc65edf4717e75fbc70ab",
-   "url": "https://open.spotify.com/track/5veJDT0MLsLbhYsx42GXUD",
-   "album_url": "https://open.spotify.com/album/23enz9nXJhH1BR1Rm5CzDJ",
-   "played_at": "2026-12-18T20:10:54.146Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28970,
+   "plays": 28971,
    "covers": [
     {
      "name": "More Than a Feeling",
