@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-21T17:10:08Z",
- "synced": "2026-12-21T17:10:02Z",
+ "generated": "2026-12-21T17:40:09Z",
+ "synced": "2026-12-21T17:40:01Z",
  "totals": {
-  "plays": 126438,
-  "hours": 8599.2,
+  "plays": 126442,
+  "hours": 8599.6,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Time for Me to Fly",
+   "artist": "REO Speedwagon",
+   "album": "You Can Tune a Piano, But You Can't Tuna Fish",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e0240c8a6ff21a1d52575185f38",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27340c8a6ff21a1d52575185f38",
+   "url": "https://open.spotify.com/track/0cO7JEo8deKuQMWpDyjenY",
+   "album_url": "https://open.spotify.com/album/3w0BIqN0uMoOT2l2ppKuXx",
+   "played_at": "2026-12-21T17:29:48.769Z"
+  },
+  {
+   "name": "Since I've Been Loving You - (Live at MSG 1973) [Remaster]",
+   "artist": "Led Zeppelin",
+   "album": "The Song Remains the Same (Remaster)",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e021ac4670157a26949de3ba875",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731ac4670157a26949de3ba875",
+   "url": "https://open.spotify.com/track/6Xfw7G8EZXh9QIh8faW6q4",
+   "album_url": "https://open.spotify.com/album/0ui4S0TZghkf1d1Wz0oWpk",
+   "played_at": "2026-12-21T17:26:06.858Z"
+  },
+  {
+   "name": "Cherry Pie",
+   "artist": "Warrant",
+   "album": "Cherry Pie",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ca00891c544ffcab44bf7a34",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ca00891c544ffcab44bf7a34",
+   "url": "https://open.spotify.com/track/7LygtNjQ65PSdzVjUnHXQb",
+   "album_url": "https://open.spotify.com/album/4LgsHyufRmmcB1HIqTES19",
+   "played_at": "2026-12-21T17:17:42.571Z"
+  },
+  {
+   "name": "Walk This Way (feat. Aerosmith)",
+   "artist": "Run–D.M.C., Aerosmith",
+   "album": "Raising Hell",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e028eba18f886ca46ae6f948c54",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738eba18f886ca46ae6f948c54",
+   "url": "https://open.spotify.com/track/6qUEOWqOzu1rLPUPQ1ECpx",
+   "album_url": "https://open.spotify.com/album/7AFsTiojVaB2I58oZ1tMRg",
+   "played_at": "2026-12-21T17:14:21.070Z"
+  },
   {
    "name": "Enter Sandman",
    "artist": "Alessia Cara, The Warning",
@@ -493,50 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1Qjpl8Kav6rrO92ZuG0OK8",
    "album_url": "https://open.spotify.com/album/6Af1uU7Di8q9oHyXpgvrmY",
    "played_at": "2026-12-18T19:28:03.960Z"
-  },
-  {
-   "name": "Yankee Rose",
-   "artist": "David Lee Roth",
-   "album": "Eat 'Em and Smile",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e022b43e9665046dbe3b1a5e34a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732b43e9665046dbe3b1a5e34a",
-   "url": "https://open.spotify.com/track/5Fh5nmTu6TEk0ze8QAU7og",
-   "album_url": "https://open.spotify.com/album/0Ali88C44gQdI065upsgKU",
-   "played_at": "2026-12-18T19:24:20.968Z"
-  },
-  {
-   "name": "Renegade",
-   "artist": "Styx",
-   "album": "Pieces Of Eight",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f106d873a30a31efa73f4e74",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f106d873a30a31efa73f4e74",
-   "url": "https://open.spotify.com/track/1CQqupcyMg7176PPmIVmSj",
-   "album_url": "https://open.spotify.com/album/294yFGYq9SBXWR4g6dK63D",
-   "played_at": "2026-12-18T19:20:25.770Z"
-  },
-  {
-   "name": "Dream On",
-   "artist": "Aerosmith",
-   "album": "Aerosmith",
-   "year": 1973,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e0c7891bd7c7ea49d69512e2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e0c7891bd7c7ea49d69512e2",
-   "url": "https://open.spotify.com/track/5Ih9gbqyxCzTJ43nuSuKnC",
-   "album_url": "https://open.spotify.com/album/0ocLl8oBd8kOqNsViTVVAr",
-   "played_at": "2026-12-18T19:16:08.003Z"
-  },
-  {
-   "name": "Dirty Deeds Done Dirt Cheap",
-   "artist": "AC/DC",
-   "album": "Dirty Deeds Done Dirt Cheap",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e02dfce70698f4d925525383c7c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273dfce70698f4d925525383c7c",
-   "url": "https://open.spotify.com/track/2d4e45fmUnguxh6yqC7gNT",
-   "album_url": "https://open.spotify.com/album/76mvVgXOde87B9aOzLXCOI",
-   "played_at": "2026-12-18T16:47:19.551Z"
   }
  ],
  "top_artists": [
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2345,
+   "plays": 2346,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28965,
+   "plays": 28967,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33250,
+   "plays": 33251,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9859,
+   "plays": 9860,
    "covers": [
     {
      "name": "Amazing",
@@ -1159,7 +1159,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ca00891c544ffcab44bf7a34",
      "url": "https://open.spotify.com/track/3WW3g2scq0m7ZY5JCxrdWw",
      "album_url": "https://open.spotify.com/album/4LgsHyufRmmcB1HIqTES19",
-     "plays": 497
+     "plays": 498
     },
     {
      "name": "The Sign",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Kate Crawford Thinks AI Is Neither Artificial Nor Intelligent",
+   "show": "On with Kara Swisher",
+   "show_uri": "spotify:show:42ntT7XnfdbbYetUQu0vu5",
+   "release_date": "2026-12-21",
+   "duration_ms": 3371784,
+   "image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d",
+   "first_seen": "2026-12-21T17:40:02Z",
+   "progress_ms": 528908,
+   "last_seen": "2026-12-21T17:40:02Z",
+   "url": "https://open.spotify.com/episode/1GTLNilfbejlxX17OW8oqQ",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d"
+  },
+  {
    "name": "ACS w/ ROB SCHNEIDER LIVE from the SAGEBRUSH CANTINA! + Alan Dershowitz!",
    "show": "Adam Carolla Show",
    "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-19T20:10:03Z",
    "url": "https://open.spotify.com/episode/6RzQBj5yNPraRwU3Lg9TQO",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f5a1d8b140b108fc869d0be51"
-  },
-  {
-   "name": "New evidence implicates Russia in deadly Serbian explosives factory blast",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-17",
-   "duration_ms": 3137071,
-   "image": "https://i.scdn.co/image/ab67656300005f1f1ea68cbe7c840bc194d38cc9",
-   "first_seen": "2026-12-19T14:40:02Z",
-   "progress_ms": 3252054,
-   "last_seen": "2026-12-19T17:40:03Z",
-   "url": "https://open.spotify.com/episode/2BrtbTjjb5XV3ft7Ne94Ut",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   }
  ],
  "top_shows": [
