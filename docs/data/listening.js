@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-21T18:40:09Z",
- "synced": "2026-12-21T18:40:02Z",
+ "generated": "2026-12-21T19:10:07Z",
+ "synced": "2026-12-21T19:10:02Z",
  "totals": {
-  "plays": 126442,
-  "hours": 8599.6,
+  "plays": 126443,
+  "hours": 8599.7,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Crazy",
+   "artist": "Aerosmith",
+   "album": "Get A Grip",
+   "year": 1993,
+   "image": "https://i.scdn.co/image/ab67616d00001e0291b246743456e285a20a46ed",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27391b246743456e285a20a46ed",
+   "url": "https://open.spotify.com/track/3QxKpdTB8ZSFn8MGeCCpsQ",
+   "album_url": "https://open.spotify.com/album/180jTzor4W2MQ9HW5h5Fh4",
+   "played_at": "2026-12-21T19:05:12.991Z"
+  },
   {
    "name": "Time for Me to Fly",
    "artist": "REO Speedwagon",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5nk6wxUSFUBxUKxjz0fKD6",
    "album_url": "https://open.spotify.com/album/05Z3MG7G3Vl5ThsFQkWjiJ",
    "played_at": "2026-12-18T19:31:42.167Z"
-  },
-  {
-   "name": "Shake Me",
-   "artist": "Cinderella",
-   "album": "Night Songs",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e028e591199defaa8a0fcfca286",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738e591199defaa8a0fcfca286",
-   "url": "https://open.spotify.com/track/1Qjpl8Kav6rrO92ZuG0OK8",
-   "album_url": "https://open.spotify.com/album/6Af1uU7Di8q9oHyXpgvrmY",
-   "played_at": "2026-12-18T19:28:03.960Z"
   }
  ],
  "top_artists": [
@@ -554,7 +554,7 @@ window.LISTENING = {
   },
   {
    "name": "Aerosmith",
-   "plays": 2615,
+   "plays": 2616,
    "url": "https://open.spotify.com/artist/7Ey4PD4MYsKc5I2dolUwbH",
    "image": "https://i.scdn.co/image/ab67616d00001e02587b26d49596162397b29ec8"
   },
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9860,
+   "plays": 9861,
    "covers": [
     {
      "name": "Amazing",
