@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-21T13:10:09Z",
- "synced": "2026-12-21T13:10:01Z",
+ "generated": "2026-12-21T13:40:09Z",
+ "synced": "2026-12-21T13:40:02Z",
  "totals": {
   "plays": 126415,
   "hours": 8597.6,
@@ -1499,10 +1499,23 @@ window.LISTENING = {
    "duration_ms": 1711166,
    "image": "https://i.scdn.co/image/ab67656300005f1f261b2f94e55981f1ecf4a164",
    "first_seen": "2026-12-21T13:10:02Z",
-   "progress_ms": 1261991,
-   "last_seen": "2026-12-21T13:10:02Z",
+   "progress_ms": 1658990,
+   "last_seen": "2026-12-21T13:40:03Z",
    "url": "https://open.spotify.com/episode/0IoEsOxhMOlc6zmwGav2ja",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fab3cb125200d6c73efdfc670"
+  },
+  {
+   "name": "ACS w/ ROB SCHNEIDER LIVE from the SAGEBRUSH CANTINA! + Alan Dershowitz!",
+   "show": "Adam Carolla Show",
+   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
+   "release_date": "2026-12-21",
+   "duration_ms": 6404205,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
+   "first_seen": "2026-12-21T13:40:03Z",
+   "progress_ms": 5299470,
+   "last_seen": "2026-12-21T13:40:03Z",
+   "url": "https://open.spotify.com/episode/5Va6jB6VQIn5XJWfyVLwud",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   },
   {
    "name": "Goldman's Hatzius and Snider on What Stocks and the Economy Will Do in 2027",
@@ -1632,19 +1645,6 @@ window.LISTENING = {
    "progress_ms": 3252054,
    "last_seen": "2026-12-19T17:40:03Z",
    "url": "https://open.spotify.com/episode/2BrtbTjjb5XV3ft7Ne94Ut",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "Ukraine strikes Putin's prized Crimean bridge again",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-18",
-   "duration_ms": 2679432,
-   "image": "https://i.scdn.co/image/ab67656300005f1fafbfa7038ab49a63b476d4bb",
-   "first_seen": "2026-12-19T16:10:02Z",
-   "progress_ms": 2679432,
-   "last_seen": "2026-12-19T17:40:03Z",
-   "url": "https://open.spotify.com/episode/1xZH526kM8Exo8gzNDnqFA",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   }
  ],
