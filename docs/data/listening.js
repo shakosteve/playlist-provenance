@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-21T18:10:08Z",
- "synced": "2026-12-21T18:10:02Z",
+ "generated": "2026-12-21T18:40:09Z",
+ "synced": "2026-12-21T18:40:02Z",
  "totals": {
   "plays": 126442,
   "hours": 8599.6,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Chapter 2: The Shadow of the Past",
+   "show": "The Fellowship of the Ring",
+   "show_uri": "spotify:show:5thw29eqjomhIDMY1XKsLk",
+   "release_date": "0000",
+   "duration_ms": 4710870,
+   "image": "https://i.scdn.co/image/ab6766630000db5bba2d92730db3aaa693bb3479",
+   "first_seen": "2026-12-21T04:10:02Z",
+   "progress_ms": 4710870,
+   "last_seen": "2026-12-21T18:40:02Z",
+   "url": "https://open.spotify.com/episode/1q2IJkLA5HoFX2QBHhzNkN",
+   "show_image": "https://i.scdn.co/image/ab6766630000db5bba2d92730db3aaa693bb3479"
+  },
+  {
    "name": "Kate Crawford Thinks AI Is Neither Artificial Nor Intelligent",
    "show": "On with Kara Swisher",
    "show_uri": "spotify:show:42ntT7XnfdbbYetUQu0vu5",
@@ -1542,19 +1555,6 @@ window.LISTENING = {
    "last_seen": "2026-12-21T05:10:03Z",
    "url": "https://open.spotify.com/episode/7JX2bUkWnEpTIjv40Q5EI0",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
-  },
-  {
-   "name": "Chapter 2: The Shadow of the Past",
-   "show": "The Fellowship of the Ring",
-   "show_uri": "spotify:show:5thw29eqjomhIDMY1XKsLk",
-   "release_date": "0000",
-   "duration_ms": 4710870,
-   "image": "https://i.scdn.co/image/ab6766630000db5bba2d92730db3aaa693bb3479",
-   "first_seen": "2026-12-21T04:10:02Z",
-   "progress_ms": 4710870,
-   "last_seen": "2026-12-21T04:10:02Z",
-   "url": "https://open.spotify.com/episode/1q2IJkLA5HoFX2QBHhzNkN",
-   "show_image": "https://i.scdn.co/image/ab6766630000db5bba2d92730db3aaa693bb3479"
   },
   {
    "name": "Israel: Dozens injured at violent anti-government protests",
