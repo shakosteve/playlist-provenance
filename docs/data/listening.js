@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-21T16:10:07Z",
- "synced": "2026-12-21T16:10:01Z",
+ "generated": "2026-12-21T16:40:07Z",
+ "synced": "2026-12-21T16:40:02Z",
  "totals": {
-  "plays": 126433,
-  "hours": 8598.9,
+  "plays": 126435,
+  "hours": 8599.0,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Mean Street - 2015 Remaster",
+   "artist": "Van Halen",
+   "album": "Fair Warning (Remastered)",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e0284e08aa87d13451531e72274",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27384e08aa87d13451531e72274",
+   "url": "https://open.spotify.com/track/1eGSgC6ZhJ8D4nrZZ83LyA",
+   "album_url": "https://open.spotify.com/album/4KlqAmR1tA1dERWo7MHhzO",
+   "played_at": "2026-12-21T16:38:11.071Z"
+  },
+  {
+   "name": "Orleans",
+   "artist": "The Standstills",
+   "album": "From The Devil's Porch",
+   "year": 2015,
+   "image": "https://i.scdn.co/image/ab67616d00001e020f9e2820d964cb5cb5c6e6c6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730f9e2820d964cb5cb5c6e6c6",
+   "url": "https://open.spotify.com/track/5gCHeEyMtK3AFVDqhN1Ro7",
+   "album_url": "https://open.spotify.com/album/5DB1AiZ4PoG0zmlHm19Dv7",
+   "played_at": "2026-12-21T16:33:10.141Z"
+  },
   {
    "name": "Saltwater",
    "artist": "Matilda Marigolds",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/00vYs0qZA40Z8AAaN7xmMO",
    "album_url": "https://open.spotify.com/album/7qEP3i0f0zfk6JUFW3SyeN",
    "played_at": "2026-12-18T16:35:18.553Z"
-  },
-  {
-   "name": "With Or Without You",
-   "artist": "U2",
-   "album": "The Joshua Tree (Super Deluxe)",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b7bea3d01f04e6d0408d2afe",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b7bea3d01f04e6d0408d2afe",
-   "url": "https://open.spotify.com/track/6ADSaE87h8Y3lccZlBJdXH",
-   "album_url": "https://open.spotify.com/album/5y6wlw1LnqFnQFruMeiwGU",
-   "played_at": "2026-12-18T16:32:13.870Z"
-  },
-  {
-   "name": "Sorry About Your Penis",
-   "artist": "Smash Mouth",
-   "album": "Fush Yu Mang (20th Anniversary Edition)",
-   "year": 1997,
-   "image": "https://i.scdn.co/image/ab67616d00001e0266ec7d795b727cd90bd09690",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27366ec7d795b727cd90bd09690",
-   "url": "https://open.spotify.com/track/7csvkxEkiuRbAfE6XhDPUC",
-   "album_url": "https://open.spotify.com/album/1CsztoJYGwGURMCppulrOt",
-   "played_at": "2026-12-18T16:27:17.938Z"
   }
  ],
  "top_artists": [
@@ -572,7 +572,7 @@ window.LISTENING = {
   },
   {
    "name": "Van Halen",
-   "plays": 2067,
+   "plays": 2068,
    "url": "https://open.spotify.com/artist/2cnMpRsOVqtPMfq7YiFE6K",
    "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed"
   },
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33249,
+   "plays": 33250,
    "covers": [
     {
      "name": "Back In Black",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15920,
+   "plays": 15921,
    "covers": [
     {
      "name": "XXI Century Blood",
