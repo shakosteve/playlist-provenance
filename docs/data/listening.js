@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-21T14:40:08Z",
- "synced": "2026-12-21T14:40:02Z",
+ "generated": "2026-12-21T15:10:08Z",
+ "synced": "2026-12-21T15:10:02Z",
  "totals": {
-  "plays": 126422,
-  "hours": 8598.1,
+  "plays": 126426,
+  "hours": 8598.3,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "ERROR - Live from Auditorio Nacional, CDMX",
+   "artist": "The Warning",
+   "album": "Live from Auditorio Nacional, CDMX",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
+   "url": "https://open.spotify.com/track/13jql4uJUkPc06JXIC3oiz",
+   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
+   "played_at": "2026-12-21T15:07:05.347Z"
+  },
+  {
+   "name": "American Girl",
+   "artist": "Tom Petty and the Heartbreakers",
+   "album": "Tom Petty And The Heartbreakers",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d38733f240ef69763120a469",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d38733f240ef69763120a469",
+   "url": "https://open.spotify.com/track/53LwBS4bovyljsMlLqGfd6",
+   "album_url": "https://open.spotify.com/album/0JBy4lxBlQIxMZ8qPMIJER",
+   "played_at": "2026-12-21T14:47:39.668Z"
+  },
+  {
+   "name": "Turning Back the Time",
+   "artist": "Foreigner",
+   "album": "Turning Back the Time",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e026d2fda7a23fa14e019a60b46",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736d2fda7a23fa14e019a60b46",
+   "url": "https://open.spotify.com/track/0OULlj9KLRXrQCIpF6Y2MB",
+   "album_url": "https://open.spotify.com/album/0OJ57wFQe0A7cGS1RrHyVv",
+   "played_at": "2026-12-21T14:44:04.353Z"
+  },
+  {
+   "name": "Immigrant Song - Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Mothership (Remastered)",
+   "year": 2007,
+   "image": "https://i.scdn.co/image/ab67616d00001e0222f1b6c28ce5735646b2e569",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27322f1b6c28ce5735646b2e569",
+   "url": "https://open.spotify.com/track/2uuMXKKmdXrY2XxsqTsGp0",
+   "album_url": "https://open.spotify.com/album/4wExFfncaUIqSgoxnqa3Eh",
+   "played_at": "2026-12-21T14:40:10.359Z"
+  },
   {
    "name": "Hungry Eyes - From \"Dirty Dancing\" Soundtrack",
    "artist": "Eric Carmen",
@@ -493,56 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/52UWtKlYjZO3dHoRlWuz9S",
    "album_url": "https://open.spotify.com/album/4ydl8Ci7OsndhI2ALnrpIv",
    "played_at": "2026-12-18T12:30:33.729Z"
-  },
-  {
-   "name": "Locomotive Breath",
-   "artist": "Jethro Tull",
-   "album": "Aqualung (Special Edition)",
-   "year": 1971,
-   "image": "https://i.scdn.co/image/ab67616d00001e028bc3269ba09264dcf9a5b924",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738bc3269ba09264dcf9a5b924",
-   "url": "https://open.spotify.com/track/0MYNeFsKpzBHwrJGfWZysV",
-   "album_url": "https://open.spotify.com/album/0NGM3Ftwjw0dLNpAowmz3x",
-   "played_at": "2026-12-18T12:25:39.455Z"
-  },
-  {
-   "name": "Look What The Cat Dragged In",
-   "artist": "Poison",
-   "album": "Look What The Cat Dragged In - 20th Anniversary Edition",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d007e25f2264718c5a9dde34",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d007e25f2264718c5a9dde34",
-   "url": "https://open.spotify.com/track/5DmRCfszmaz7osOPCmAHVI",
-   "album_url": "https://open.spotify.com/album/2SkbSj0eZ2H5uqKYEnMmIe",
-   "played_at": "2026-12-18T12:21:11.879Z"
-  },
-  {
-   "name": "Tall Cool One - 2006 Remaster",
-   "artist": "Robert Plant",
-   "album": "Now and Zen",
-   "year": 2007,
-   "image": "https://i.scdn.co/image/ab67616d00001e02237101c710f6d7155dbf6c0f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273237101c710f6d7155dbf6c0f",
-   "url": "https://open.spotify.com/track/6vejDalRlBqPrr7s3iwi9U",
-   "album_url": "https://open.spotify.com/album/7MwPi2NpS2OoZ8K1h5tmXV",
-   "played_at": "2026-12-18T12:18:00.516Z"
-  },
-  {
-   "name": "You Shook Me All Night Long",
-   "artist": "AC/DC",
-   "album": "Back In Black",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
-   "url": "https://open.spotify.com/track/2SiXAy7TuUkycRVbbWDEpo",
-   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "played_at": "2026-12-18T12:13:21.399Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10803,
+   "plays": 10804,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2344,
+   "plays": 2345,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28962,
+   "plays": 28963,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12112,
+   "plays": 12113,
    "covers": [
     {
      "name": "Material Girl",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18908,
+   "plays": 18910,
    "covers": [
     {
      "name": "ERROR",
@@ -1441,7 +1441,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
      "url": "https://open.spotify.com/track/3zgbw0cxkS1DQ36O5hGydt",
      "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-     "plays": 510
+     "plays": 511
     },
     {
      "name": "Shot In The Dark",
