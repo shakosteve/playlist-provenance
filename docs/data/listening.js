@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-21T02:40:08Z",
- "synced": "2026-12-21T02:40:02Z",
+ "generated": "2026-12-21T04:10:07Z",
+ "synced": "2026-12-21T04:10:01Z",
  "totals": {
   "plays": 126415,
   "hours": 8597.6,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Chapter 2: The Shadow of the Past",
+   "show": "The Fellowship of the Ring",
+   "show_uri": "spotify:show:5thw29eqjomhIDMY1XKsLk",
+   "release_date": "0000",
+   "duration_ms": 4710870,
+   "image": "https://i.scdn.co/image/ab6766630000db5bba2d92730db3aaa693bb3479",
+   "first_seen": "2026-12-21T04:10:02Z",
+   "progress_ms": 4710870,
+   "last_seen": "2026-12-21T04:10:02Z",
+   "url": "https://open.spotify.com/episode/1q2IJkLA5HoFX2QBHhzNkN",
+   "show_image": "https://i.scdn.co/image/ab6766630000db5bba2d92730db3aaa693bb3479"
+  },
+  {
    "name": "Israel: Dozens injured at violent anti-government protests",
    "show": "Newshour",
    "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-19T15:10:04Z",
    "url": "https://open.spotify.com/episode/0cxe9sE9oByEDxFByv0CJe",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "The Hunt for Gollum - Teaser Trailer REACTION",
-   "show": "An Unexpected Podcast: Talkin' Tolkien",
-   "show_uri": "spotify:show:6FPTndfWLnXeXsc64HGGa5",
-   "release_date": "2026-12-18",
-   "duration_ms": 5700456,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe7f5de515f8fbdba47b65920",
-   "first_seen": "2026-12-18T18:10:02Z",
-   "progress_ms": 5791350,
-   "last_seen": "2026-12-19T00:10:02Z",
-   "url": "https://open.spotify.com/episode/6R7nzDXgakrDlmTPz7MkoN",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f886dd25a83ead6abeffe92b0"
   }
  ],
  "top_shows": [
