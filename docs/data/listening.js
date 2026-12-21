@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-21T12:40:08Z",
- "synced": "2026-12-21T12:40:02Z",
+ "generated": "2026-12-21T13:10:09Z",
+ "synced": "2026-12-21T13:10:01Z",
  "totals": {
   "plays": 126415,
   "hours": 8597.6,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Edward Lucas: Russia Is Heading for Collapse. But First, It's Coming for Europe",
+   "show": "Decoding Geopolitics Podcast with Dominik Presl",
+   "show_uri": "spotify:show:4280ZedhnCYLFurjyzjmco",
+   "release_date": "2026-12-21",
+   "duration_ms": 1711166,
+   "image": "https://i.scdn.co/image/ab67656300005f1f261b2f94e55981f1ecf4a164",
+   "first_seen": "2026-12-21T13:10:02Z",
+   "progress_ms": 1261991,
+   "last_seen": "2026-12-21T13:10:02Z",
+   "url": "https://open.spotify.com/episode/0IoEsOxhMOlc6zmwGav2ja",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fab3cb125200d6c73efdfc670"
+  },
+  {
    "name": "Goldman's Hatzius and Snider on What Stocks and the Economy Will Do in 2027",
    "show": "Odd Lots",
    "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-19T17:40:03Z",
    "url": "https://open.spotify.com/episode/1xZH526kM8Exo8gzNDnqFA",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "Happy Hour: Kayce Smith on Football and Justin Timberlake Fallout",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-12-18",
-   "duration_ms": 1457939,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd5e9743b6c84c50e37d21408",
-   "first_seen": "2026-12-19T13:40:02Z",
-   "progress_ms": 1457939,
-   "last_seen": "2026-12-19T16:10:03Z",
-   "url": "https://open.spotify.com/episode/4iZEO154xqy2Jro2Rahivz",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
   }
  ],
  "top_shows": [
