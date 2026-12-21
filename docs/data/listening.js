@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-21T20:10:08Z",
- "synced": "2026-12-21T20:10:02Z",
+ "generated": "2026-12-21T20:40:08Z",
+ "synced": "2026-12-21T20:40:02Z",
  "totals": {
-  "plays": 126447,
-  "hours": 8600.0,
+  "plays": 126451,
+  "hours": 8600.3,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Mother",
+   "artist": "Pink Floyd",
+   "album": "The Wall",
+   "year": 1979,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b694e89ba937dd2631ff584c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b694e89ba937dd2631ff584c",
+   "url": "https://open.spotify.com/track/1GEOSS415bZVHNuXWlCT6b",
+   "album_url": "https://open.spotify.com/album/5Dbax7G8SWrP9xyzkOvy2F",
+   "played_at": "2026-12-21T20:27:11.938Z"
+  },
+  {
+   "name": "I'd Do Anything For Love (But I Won't Do That) - Single Edit",
+   "artist": "Meat Loaf",
+   "album": "Bat Out Of Hell II: Back Into Hell",
+   "year": 1993,
+   "image": "https://i.scdn.co/image/ab67616d00001e02577bafd70c666aac2e72f69d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273577bafd70c666aac2e72f69d",
+   "url": "https://open.spotify.com/track/391CwgcBxvUHmEKda2b5In",
+   "album_url": "https://open.spotify.com/album/2frbTcZJoMRuAbeXpuOx0Z",
+   "played_at": "2026-12-21T20:21:36.735Z"
+  },
+  {
+   "name": "Walk This Way",
+   "artist": "Aerosmith",
+   "album": "Toys In The Attic",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e0225edcbfadf4e03b1eb903721",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27325edcbfadf4e03b1eb903721",
+   "url": "https://open.spotify.com/track/01hcW5pT2FIiazcsPIqGNP",
+   "album_url": "https://open.spotify.com/album/5vfG06N1AdovD6awsDcxM2",
+   "played_at": "2026-12-21T20:16:19.714Z"
+  },
+  {
+   "name": "New Sensation",
+   "artist": "INXS",
+   "album": "Kick",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e024053ce7818f114a4e8dde08f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734053ce7818f114a4e8dde08f",
+   "url": "https://open.spotify.com/track/2bxY1baYlyXNzmjOkFvqId",
+   "album_url": "https://open.spotify.com/album/7cuwWzS0oiApEt2fpKafkX",
+   "played_at": "2026-12-21T20:12:36.937Z"
+  },
   {
    "name": "Funky Cold Medina",
    "artist": "Tone-Loc",
@@ -493,50 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5veJDT0MLsLbhYsx42GXUD",
    "album_url": "https://open.spotify.com/album/23enz9nXJhH1BR1Rm5CzDJ",
    "played_at": "2026-12-18T20:10:54.146Z"
-  },
-  {
-   "name": "Learning To Fly",
-   "artist": "Tom Petty and the Heartbreakers",
-   "album": "Into The Great Wide Open",
-   "year": 1991,
-   "image": "https://i.scdn.co/image/ab67616d00001e0227bd7d234a31296df34b9a64",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27327bd7d234a31296df34b9a64",
-   "url": "https://open.spotify.com/track/17S4XrLvF5jlGvGCJHgF51",
-   "album_url": "https://open.spotify.com/album/42G5ULkCRRl3crJMlg6eKd",
-   "played_at": "2026-12-18T20:06:50.828Z"
-  },
-  {
-   "name": "L.A. Woman",
-   "artist": "The Doors",
-   "album": "L.A. Woman",
-   "year": 1971,
-   "image": "https://i.scdn.co/image/ab67616d00001e0211d9db4f0db1e2689ca22c3d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27311d9db4f0db1e2689ca22c3d",
-   "url": "https://open.spotify.com/track/6DmfWj5kOa1fX8AwN9byOn",
-   "album_url": "https://open.spotify.com/album/7IKUTIc9UWuVngyGPtqNHS",
-   "played_at": "2026-12-18T20:02:48.268Z"
-  },
-  {
-   "name": "Shooting Star - 2015 Remaster",
-   "artist": "Bad Company",
-   "album": "Straight Shooter (Remastered)",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e47e0a32972df08dd91ef674",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e47e0a32972df08dd91ef674",
-   "url": "https://open.spotify.com/track/642U3n2uOkip6RIbLcUCwp",
-   "album_url": "https://open.spotify.com/album/7357FQavIXJYY4p1VYQd1Z",
-   "played_at": "2026-12-18T19:54:56.583Z"
-  },
-  {
-   "name": "American Woman",
-   "artist": "Lenny Kravitz",
-   "album": "5",
-   "year": 1998,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f1157b7dcd21bae0c2c75d89",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f1157b7dcd21bae0c2c75d89",
-   "url": "https://open.spotify.com/track/3X6iIrFuQoCshIWBseEKPl",
-   "album_url": "https://open.spotify.com/album/6MCNMOCRsh6nxs7PNzc0zN",
-   "played_at": "2026-12-18T19:48:36.333Z"
   }
  ],
  "top_artists": [
@@ -554,7 +554,7 @@ window.LISTENING = {
   },
   {
    "name": "Aerosmith",
-   "plays": 2616,
+   "plays": 2617,
    "url": "https://open.spotify.com/artist/7Ey4PD4MYsKc5I2dolUwbH",
    "image": "https://i.scdn.co/image/ab67616d00001e02587b26d49596162397b29ec8"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28968,
+   "plays": 28970,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33253,
+   "plays": 33254,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9861,
+   "plays": 9862,
    "covers": [
     {
      "name": "Amazing",
