@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-21T15:40:09Z",
- "synced": "2026-12-21T15:40:02Z",
+ "generated": "2026-12-21T16:10:07Z",
+ "synced": "2026-12-21T16:10:01Z",
  "totals": {
-  "plays": 126432,
-  "hours": 8598.8,
+  "plays": 126433,
+  "hours": 8598.9,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Saltwater",
+   "artist": "Matilda Marigolds",
+   "album": "Union",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d579a612650cec9eb67574e9",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d579a612650cec9eb67574e9",
+   "url": "https://open.spotify.com/track/08kKeLPf4vP33cYltNoMGH",
+   "album_url": "https://open.spotify.com/album/7ofKUTF17SEsGsAuaMhbj7",
+   "played_at": "2026-12-21T15:40:33.448Z"
+  },
   {
    "name": "Smooth (feat. Rob Thomas)",
    "artist": "Santana, Rob Thomas",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/7csvkxEkiuRbAfE6XhDPUC",
    "album_url": "https://open.spotify.com/album/1CsztoJYGwGURMCppulrOt",
    "played_at": "2026-12-18T16:27:17.938Z"
-  },
-  {
-   "name": "Believe It or Not (Theme from \"Greatest American Hero\")",
-   "artist": "Joey Scarbury",
-   "album": "America's Greatest Hero",
-   "year": 1981,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b165a48e700759fd7a05b971",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b165a48e700759fd7a05b971",
-   "url": "https://open.spotify.com/track/375ntCG12wzCyfzclwYFwG",
-   "album_url": "https://open.spotify.com/album/5jB7KIzjiExzi01MF8NXCQ",
-   "played_at": "2026-12-18T16:24:20.353Z"
   }
  ],
  "top_artists": [
@@ -688,7 +688,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273d579a612650cec9eb67574e9",
    "url": "https://open.spotify.com/track/6DWK2Ob0jEsqalt4mbiaLj",
    "album_url": "https://open.spotify.com/album/7ofKUTF17SEsGsAuaMhbj7",
-   "plays": 1072
+   "plays": 1073
   },
   {
    "name": "Rhyme or Reason",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18912,
+   "plays": 18913,
    "covers": [
     {
      "name": "ERROR",
@@ -1419,7 +1419,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273d579a612650cec9eb67574e9",
      "url": "https://open.spotify.com/track/6DWK2Ob0jEsqalt4mbiaLj",
      "album_url": "https://open.spotify.com/album/7ofKUTF17SEsGsAuaMhbj7",
-     "plays": 1072
+     "plays": 1073
     },
     {
      "name": "Broken Bells",
