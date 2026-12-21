@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-21T13:40:09Z",
- "synced": "2026-12-21T13:40:02Z",
+ "generated": "2026-12-21T14:40:08Z",
+ "synced": "2026-12-21T14:40:02Z",
  "totals": {
-  "plays": 126415,
-  "hours": 8597.6,
+  "plays": 126422,
+  "hours": 8598.1,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Hungry Eyes - From \"Dirty Dancing\" Soundtrack",
+   "artist": "Eric Carmen",
+   "album": "Dirty Dancing (Original Motion Picture Soundtrack)",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ac19c6552524d207aac1277b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ac19c6552524d207aac1277b",
+   "url": "https://open.spotify.com/track/7eafuv44YprITfOdzfVLoU",
+   "album_url": "https://open.spotify.com/album/0mtLFaQ3hL371jsNraRo9g",
+   "played_at": "2026-12-21T14:37:43.059Z"
+  },
+  {
+   "name": "Wheel in the Sky",
+   "artist": "Journey",
+   "album": "Infinity",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e021b2a9188ac775e16998eb78d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731b2a9188ac775e16998eb78d",
+   "url": "https://open.spotify.com/track/215wUTQQUo2PElJFEFoB0d",
+   "album_url": "https://open.spotify.com/album/7K4Nk5fHkCuzNm5A6mdo2U",
+   "played_at": "2026-12-21T14:33:34.119Z"
+  },
+  {
+   "name": "Little Deuce Coupe - Remastered 2001",
+   "artist": "The Beach Boys",
+   "album": "Surfer Girl (Remastered)",
+   "year": 1963,
+   "image": "https://i.scdn.co/image/ab67616d00001e023149dcf7671f99b4b52f8b91",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733149dcf7671f99b4b52f8b91",
+   "url": "https://open.spotify.com/track/75WMOzv7195ziyx0qEw1yE",
+   "album_url": "https://open.spotify.com/album/1AhsZr98dNCfhO1XC4Ht7C",
+   "played_at": "2026-12-21T14:29:21.422Z"
+  },
+  {
+   "name": "Everything’s Falling",
+   "artist": "The Warning",
+   "album": "Everything’s Falling",
+   "year": 2026,
+   "image": "https://i.scdn.co/image/ab67616d00001e023d3a5263cbb23d7b8866a08c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733d3a5263cbb23d7b8866a08c",
+   "url": "https://open.spotify.com/track/4GVXHZ4QJe1lOvtfLsIORd",
+   "album_url": "https://open.spotify.com/album/0YJACBRXuL7jthY9RBtlS5",
+   "played_at": "2026-12-21T14:27:39.958Z"
+  },
+  {
+   "name": "T.N.T.",
+   "artist": "AC/DC",
+   "album": "High Voltage",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e028c7f355d649e0a3cfcf6fc39",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c7f355d649e0a3cfcf6fc39",
+   "url": "https://open.spotify.com/track/7LRMbd3LEoV5wZJvXT1Lwb",
+   "album_url": "https://open.spotify.com/album/19AUoKWRAaQYrggVvdQnqq",
+   "played_at": "2026-12-21T14:23:49.967Z"
+  },
+  {
+   "name": "You Really Got Me - 2015 Remaster",
+   "artist": "Van Halen",
+   "album": "Van Halen (Remastered)",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e0217dd812df38fed44d6d2036e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27317dd812df38fed44d6d2036e",
+   "url": "https://open.spotify.com/track/0upLyFR8Rr52ZpMp5esQoq",
+   "album_url": "https://open.spotify.com/album/7DdEbYFPKTZ8KB4z6L4UnQ",
+   "played_at": "2026-12-21T14:20:14.358Z"
+  },
+  {
+   "name": "Stairway to Heaven - Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin IV (Deluxe Edition)",
+   "year": 1971,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c8a11e48c91a982d086afc69",
+   "url": "https://open.spotify.com/track/5CQ30WqJwcep0pYcV4AMNc",
+   "album_url": "https://open.spotify.com/album/44Ig8dzqOkvkGDzaUof9lK",
+   "played_at": "2026-12-21T14:17:37.760Z"
+  },
   {
    "name": "Two Tickets to Paradise (2022 Remaster)",
    "artist": "Eddie Money",
@@ -460,95 +537,18 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2SiXAy7TuUkycRVbbWDEpo",
    "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
    "played_at": "2026-12-18T12:13:21.399Z"
-  },
-  {
-   "name": "Purple Rain",
-   "artist": "Prince",
-   "album": "Purple Rain",
-   "year": 1984,
-   "image": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738a2ce3f148f57584269c3782",
-   "url": "https://open.spotify.com/track/1uvyZBs4IZYRebHIB1747m",
-   "album_url": "https://open.spotify.com/album/2umoqwMrmjBBPeaqgYu6J9",
-   "played_at": "2026-12-18T00:59:54.404Z"
-  },
-  {
-   "name": "Fabienk",
-   "artist": "Angine de Poitrine",
-   "album": "Vol.II",
-   "year": 2026,
-   "image": "https://i.scdn.co/image/ab67616d00001e024821b77fd92093513d7634b5",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734821b77fd92093513d7634b5",
-   "url": "https://open.spotify.com/track/1KVkzkmFBx4A8bCma6ruKA",
-   "album_url": "https://open.spotify.com/album/3FqqIeynZXFBcyLS9FlWMo",
-   "played_at": "2026-12-17T23:42:30.412Z"
-  },
-  {
-   "name": "Whole Lotta Rosie",
-   "artist": "AC/DC",
-   "album": "Let There Be Rock",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ff9064748ad3e70d76a55c66",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff9064748ad3e70d76a55c66",
-   "url": "https://open.spotify.com/track/4wYq5wugZDzQiMZQYG4wVB",
-   "album_url": "https://open.spotify.com/album/3JwFNl80WWeXPiKEjIFbqa",
-   "played_at": "2026-12-17T23:30:22.346Z"
-  },
-  {
-   "name": "Candy Store Rock - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Presence (Remaster)",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e0227f6c518a8e36d45b5e7d95e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27327f6c518a8e36d45b5e7d95e",
-   "url": "https://open.spotify.com/track/4i09E6a5vOsIIHb7wpyftz",
-   "album_url": "https://open.spotify.com/album/3uhD8hNpb0m3iIZ18RHH5u",
-   "played_at": "2026-12-17T23:24:56.848Z"
-  },
-  {
-   "name": "Leaky Little Boat",
-   "artist": "Roger Clyne & The Peacemakers",
-   "album": "Americano",
-   "year": 2004,
-   "image": "https://i.scdn.co/image/ab67616d00001e022b6b176f0dcb55badc2c9458",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732b6b176f0dcb55badc2c9458",
-   "url": "https://open.spotify.com/track/1aStydRWaPMzwjxi5GAnkO",
-   "album_url": "https://open.spotify.com/album/1jbnwCuyLW2PHExqaZpGRJ",
-   "played_at": "2026-12-17T23:18:59.011Z"
-  },
-  {
-   "name": "Show Me the Light",
-   "artist": "The Warning",
-   "album": "XXI Century Blood",
-   "year": 2017,
-   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
-   "url": "https://open.spotify.com/track/0LdkRYiS3semGItm03H3gm",
-   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "played_at": "2026-12-17T23:14:26.743Z"
-  },
-  {
-   "name": "Metal Chestnut",
-   "artist": "Slash",
-   "album": "Orgy of the Damned",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e66f735898f62043666589b3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e66f735898f62043666589b3",
-   "url": "https://open.spotify.com/track/0hx19Rxlafp5mpiRa2FEIF",
-   "album_url": "https://open.spotify.com/album/6aTrDhVw5QgXSz2JM4V8hc",
-   "played_at": "2026-12-17T23:09:56.894Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10802,
+   "plays": 10803,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
   {
    "name": "AC/DC",
-   "plays": 4034,
+   "plays": 4035,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2343,
+   "plays": 2344,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -572,7 +572,7 @@ window.LISTENING = {
   },
   {
    "name": "Van Halen",
-   "plays": 2066,
+   "plays": 2067,
    "url": "https://open.spotify.com/artist/2cnMpRsOVqtPMfq7YiFE6K",
    "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed"
   },
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7132,
+   "plays": 7133,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28958,
+   "plays": 28962,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -982,7 +982,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273c8a11e48c91a982d086afc69",
      "url": "https://open.spotify.com/track/5CQ30WqJwcep0pYcV4AMNc",
      "album_url": "https://open.spotify.com/album/44Ig8dzqOkvkGDzaUof9lK",
-     "plays": 701
+     "plays": 702
     },
     {
      "name": "Jet Airliner",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33247,
+   "plays": 33248,
    "covers": [
     {
      "name": "Back In Black",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18907,
+   "plays": 18908,
    "covers": [
     {
      "name": "ERROR",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "ACS w/ ROB SCHNEIDER LIVE from the SAGEBRUSH CANTINA! + Alan Dershowitz!",
+   "show": "Adam Carolla Show",
+   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
+   "release_date": "2026-12-21",
+   "duration_ms": 6404205,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
+   "first_seen": "2026-12-21T13:40:03Z",
+   "progress_ms": 6456185,
+   "last_seen": "2026-12-21T14:40:03Z",
+   "url": "https://open.spotify.com/episode/5Va6jB6VQIn5XJWfyVLwud",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
+  },
+  {
    "name": "Edward Lucas: Russia Is Heading for Collapse. But First, It's Coming for Europe",
    "show": "Decoding Geopolitics Podcast with Dominik Presl",
    "show_uri": "spotify:show:4280ZedhnCYLFurjyzjmco",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-21T13:40:03Z",
    "url": "https://open.spotify.com/episode/0IoEsOxhMOlc6zmwGav2ja",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fab3cb125200d6c73efdfc670"
-  },
-  {
-   "name": "ACS w/ ROB SCHNEIDER LIVE from the SAGEBRUSH CANTINA! + Alan Dershowitz!",
-   "show": "Adam Carolla Show",
-   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
-   "release_date": "2026-12-21",
-   "duration_ms": 6404205,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
-   "first_seen": "2026-12-21T13:40:03Z",
-   "progress_ms": 5299470,
-   "last_seen": "2026-12-21T13:40:03Z",
-   "url": "https://open.spotify.com/episode/5Va6jB6VQIn5XJWfyVLwud",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   },
   {
    "name": "Goldman's Hatzius and Snider on What Stocks and the Economy Will Do in 2027",
