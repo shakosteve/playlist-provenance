@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-21T19:10:07Z",
- "synced": "2026-12-21T19:10:02Z",
+ "generated": "2026-12-21T20:10:08Z",
+ "synced": "2026-12-21T20:10:02Z",
  "totals": {
-  "plays": 126443,
-  "hours": 8599.7,
+  "plays": 126447,
+  "hours": 8600.0,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Funky Cold Medina",
+   "artist": "Tone-Loc",
+   "album": "Loc-ed After Dark",
+   "year": 1989,
+   "image": "https://i.scdn.co/image/ab67616d00001e027d02bf7ee36c4c913636a4f3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2737d02bf7ee36c4c913636a4f3",
+   "url": "https://open.spotify.com/track/5YIF6HSOtHN9HdcE5IPzMe",
+   "album_url": "https://open.spotify.com/album/6xE6A0Vwd2LmopR6Mn8UFG",
+   "played_at": "2026-12-21T20:08:56.631Z"
+  },
+  {
+   "name": "Kickstart My Heart",
+   "artist": "Mötley Crüe",
+   "album": "Dr. Feelgood",
+   "year": 1989,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fc30908354ee3be55dc6feb2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fc30908354ee3be55dc6feb2",
+   "url": "https://open.spotify.com/track/4Yqy0GpeDEXLibWJCZyQew",
+   "album_url": "https://open.spotify.com/album/4MDYr65P5RQb6VHt80T3o8",
+   "played_at": "2026-12-21T20:04:48.111Z"
+  },
+  {
+   "name": "Feels So Good",
+   "artist": "Chuck Mangione",
+   "album": "Feels So Good",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e2c1f7c1ee0ee027f41178fd",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e2c1f7c1ee0ee027f41178fd",
+   "url": "https://open.spotify.com/track/2M7EflZCPCqqRLB9hy5MDy",
+   "album_url": "https://open.spotify.com/album/5w0p1F0Q1wBqsX2UiX6CCD",
+   "played_at": "2026-12-21T20:00:04.905Z"
+  },
+  {
+   "name": "Rolling in the Deep",
+   "artist": "Adele",
+   "album": "21",
+   "year": 2011,
+   "image": "https://i.scdn.co/image/ab67616d00001e027e7e5dd9d1ab19fcded8a17f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2737e7e5dd9d1ab19fcded8a17f",
+   "url": "https://open.spotify.com/track/1c8gk2PeTE04A1pIDH9YMk",
+   "album_url": "https://open.spotify.com/album/0Lg1uZvI312TPqxNWShFXL",
+   "played_at": "2026-12-21T19:50:21.638Z"
+  },
   {
    "name": "Crazy",
    "artist": "Aerosmith",
@@ -493,50 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3X6iIrFuQoCshIWBseEKPl",
    "album_url": "https://open.spotify.com/album/6MCNMOCRsh6nxs7PNzc0zN",
    "played_at": "2026-12-18T19:48:36.333Z"
-  },
-  {
-   "name": "Too Young to Fall in Love",
-   "artist": "Mötley Crüe",
-   "album": "Shout At The Devil",
-   "year": 1983,
-   "image": "https://i.scdn.co/image/ab67616d00001e0232d1c00a69d70510d18a032e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27332d1c00a69d70510d18a032e",
-   "url": "https://open.spotify.com/track/08zvzy2FD1V0wFn8mhiQaH",
-   "album_url": "https://open.spotify.com/album/61tegsknhtO0WKmkyPqvly",
-   "played_at": "2026-12-18T19:44:11.149Z"
-  },
-  {
-   "name": "Get Mine",
-   "artist": "Saving Escape",
-   "album": "Get Mine",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02730eac18e294e49eab51a34e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273730eac18e294e49eab51a34e",
-   "url": "https://open.spotify.com/track/08gbLPbnnIg00c9l4yleXD",
-   "album_url": "https://open.spotify.com/album/2DAfvJsZK92xQzXzAMtD5Q",
-   "played_at": "2026-12-18T19:40:35.168Z"
-  },
-  {
-   "name": "Talk Dirty To Me",
-   "artist": "Poison",
-   "album": "Look What The Cat Dragged In - 20th Anniversary Edition",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d007e25f2264718c5a9dde34",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d007e25f2264718c5a9dde34",
-   "url": "https://open.spotify.com/track/08QP0rwnQSbbpGRIuXfrAY",
-   "album_url": "https://open.spotify.com/album/2SkbSj0eZ2H5uqKYEnMmIe",
-   "played_at": "2026-12-18T19:35:26.367Z"
-  },
-  {
-   "name": "Head Games",
-   "artist": "Foreigner",
-   "album": "Head Games",
-   "year": 1979,
-   "image": "https://i.scdn.co/image/ab67616d00001e0230dee159ecb939df715c4237",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27330dee159ecb939df715c4237",
-   "url": "https://open.spotify.com/track/5nk6wxUSFUBxUKxjz0fKD6",
-   "album_url": "https://open.spotify.com/album/05Z3MG7G3Vl5ThsFQkWjiJ",
-   "played_at": "2026-12-18T19:31:42.167Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28967,
+   "plays": 28968,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33251,
+   "plays": 33253,
    "covers": [
     {
      "name": "Back In Black",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15922,
+   "plays": 15923,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1380,7 +1380,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2737e7e5dd9d1ab19fcded8a17f",
      "url": "https://open.spotify.com/track/1c8gk2PeTE04A1pIDH9YMk",
      "album_url": "https://open.spotify.com/album/0Lg1uZvI312TPqxNWShFXL",
-     "plays": 471
+     "plays": 472
     },
     {
      "name": "N.I.B.",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Kate Crawford Thinks AI Is Neither Artificial Nor Intelligent",
+   "show": "On with Kara Swisher",
+   "show_uri": "spotify:show:42ntT7XnfdbbYetUQu0vu5",
+   "release_date": "2026-12-21",
+   "duration_ms": 3371784,
+   "image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d",
+   "first_seen": "2026-12-21T17:40:02Z",
+   "progress_ms": 3325218,
+   "last_seen": "2026-12-21T20:10:02Z",
+   "url": "https://open.spotify.com/episode/1GTLNilfbejlxX17OW8oqQ",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d"
+  },
+  {
    "name": "Chapter 2: The Shadow of the Past",
    "show": "The Fellowship of the Ring",
    "show_uri": "spotify:show:5thw29eqjomhIDMY1XKsLk",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-21T18:40:02Z",
    "url": "https://open.spotify.com/episode/1q2IJkLA5HoFX2QBHhzNkN",
    "show_image": "https://i.scdn.co/image/ab6766630000db5bba2d92730db3aaa693bb3479"
-  },
-  {
-   "name": "Kate Crawford Thinks AI Is Neither Artificial Nor Intelligent",
-   "show": "On with Kara Swisher",
-   "show_uri": "spotify:show:42ntT7XnfdbbYetUQu0vu5",
-   "release_date": "2026-12-21",
-   "duration_ms": 3371784,
-   "image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d",
-   "first_seen": "2026-12-21T17:40:02Z",
-   "progress_ms": 2329118,
-   "last_seen": "2026-12-21T18:10:02Z",
-   "url": "https://open.spotify.com/episode/1GTLNilfbejlxX17OW8oqQ",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d"
   },
   {
    "name": "ACS w/ ROB SCHNEIDER LIVE from the SAGEBRUSH CANTINA! + Alan Dershowitz!",
