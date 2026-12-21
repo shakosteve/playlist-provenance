@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-21T15:10:08Z",
- "synced": "2026-12-21T15:10:02Z",
+ "generated": "2026-12-21T15:40:09Z",
+ "synced": "2026-12-21T15:40:02Z",
  "totals": {
-  "plays": 126426,
-  "hours": 8598.3,
+  "plays": 126432,
+  "hours": 8598.8,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Smooth (feat. Rob Thomas)",
+   "artist": "Santana, Rob Thomas",
+   "album": "Supernatural (Remastered)",
+   "year": 1999,
+   "image": "https://i.scdn.co/image/ab67616d00001e0247eb3ea5a92904c19e102e54",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27347eb3ea5a92904c19e102e54",
+   "url": "https://open.spotify.com/track/0n2SEXB2qoRQg171q7XqeW",
+   "album_url": "https://open.spotify.com/album/10aiDpdFGyfCFEcqpx6XTq",
+   "played_at": "2026-12-21T15:35:10.648Z"
+  },
+  {
+   "name": "Never",
+   "artist": "Heart",
+   "album": "Heart",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e02aac099da610b063763c63117",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273aac099da610b063763c63117",
+   "url": "https://open.spotify.com/track/4yEMyaB6PGBpQvac2yD9wZ",
+   "album_url": "https://open.spotify.com/album/0zM8rTVzPoT7SD4ZMds430",
+   "played_at": "2026-12-21T15:30:15.239Z"
+  },
+  {
+   "name": "Love Hurts",
+   "artist": "Nazareth",
+   "album": "Hair Of The Dog",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e0285bc3b24dd834a6dfbb876da",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27385bc3b24dd834a6dfbb876da",
+   "url": "https://open.spotify.com/track/1i5oEx2vFczQ2sCY3c6Kn5",
+   "album_url": "https://open.spotify.com/album/5Zwyrn62m3Pyc0nvRa9CHF",
+   "played_at": "2026-12-21T15:25:26.050Z"
+  },
+  {
+   "name": "Rock'n Me - Live",
+   "artist": "Steve Miller Band",
+   "album": "Live! Breaking Ground August 3, 1977",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02bb8183e59cd224aa51e51b0f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273bb8183e59cd224aa51e51b0f",
+   "url": "https://open.spotify.com/track/71YCp3wdmVC0ZUGwJm3Npr",
+   "album_url": "https://open.spotify.com/album/1GYpibjfj4EFsTsTI1DDjh",
+   "played_at": "2026-12-21T15:21:32.548Z"
+  },
+  {
+   "name": "Dreamboat Annie - Reprise",
+   "artist": "Heart",
+   "album": "Dreamboat Annie",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e028e8c08ca2feb999bb84f05e6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738e8c08ca2feb999bb84f05e6",
+   "url": "https://open.spotify.com/track/0biAECXd0N3z1pZzkuX109",
+   "album_url": "https://open.spotify.com/album/2N0AgtWbCmVoNUl2GN1opH",
+   "played_at": "2026-12-21T15:14:02.548Z"
+  },
+  {
+   "name": "Fight Like A Girl - feat. K.Flay",
+   "artist": "Evanescence, K.Flay",
+   "album": "Fight Like A Girl (feat. K.Flay)",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025012a1ef3e0ad33ebda9eab5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735012a1ef3e0ad33ebda9eab5",
+   "url": "https://open.spotify.com/track/6TUYOU8S2s5l8zgdHeVsjZ",
+   "album_url": "https://open.spotify.com/album/38tIdig9WXv884CFCXuyuG",
+   "played_at": "2026-12-21T15:10:11.948Z"
+  },
   {
    "name": "ERROR - Live from Auditorio Nacional, CDMX",
    "artist": "The Warning",
@@ -471,72 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/375ntCG12wzCyfzclwYFwG",
    "album_url": "https://open.spotify.com/album/5jB7KIzjiExzi01MF8NXCQ",
    "played_at": "2026-12-18T16:24:20.353Z"
-  },
-  {
-   "name": "God Only Knows",
-   "artist": "The Beach Boys",
-   "album": "50 Big Ones: Greatest Hits",
-   "year": 2012,
-   "image": "https://i.scdn.co/image/ab67616d00001e0210d709d905d269d37a41d4c4",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27310d709d905d269d37a41d4c4",
-   "url": "https://open.spotify.com/track/1Umw3vhysHBodpBFpFsVgK",
-   "album_url": "https://open.spotify.com/album/6cSZPNsr3tMEHo5QrMjk1F",
-   "played_at": "2026-12-18T16:21:04.595Z"
-  },
-  {
-   "name": "Save Me Now",
-   "artist": "Billy Idol",
-   "album": "Kings & Queens Of The Underground",
-   "year": 2014,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f21a536f6ae9d324f29917ed",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f21a536f6ae9d324f29917ed",
-   "url": "https://open.spotify.com/track/2rbH7E6pLeAOsgE5PUIEgT",
-   "album_url": "https://open.spotify.com/album/1WQHG6CYgc5fB9ByTLkskB",
-   "played_at": "2026-12-18T15:57:44.364Z"
-  },
-  {
-   "name": "Wherever You May Go - 2024 Remix",
-   "artist": "Whitesnake",
-   "album": "Into The Light: The Solo Albums",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e0275054a7528a57bf4c4db64d3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27375054a7528a57bf4c4db64d3",
-   "url": "https://open.spotify.com/track/3kXFGV9scmzkuAO4yrCOaj",
-   "album_url": "https://open.spotify.com/album/4ZK8lI716dYtCXQd8qlcsI",
-   "played_at": "2026-12-18T15:53:12.040Z"
-  },
-  {
-   "name": "Let It All Go",
-   "artist": "Beats Antique, Preservation Hall Jazz Band",
-   "album": "Shadowbox",
-   "year": 2016,
-   "image": "https://i.scdn.co/image/ab67616d00001e0200a7c78579418967f80cbfb2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27300a7c78579418967f80cbfb2",
-   "url": "https://open.spotify.com/track/5xDBeP7eDtTIh9xlWG1ZuZ",
-   "album_url": "https://open.spotify.com/album/4a9ZBC1e52r3z79P3MX6zn",
-   "played_at": "2026-12-18T15:49:14.579Z"
-  },
-  {
-   "name": "True Blue",
-   "artist": "Madonna",
-   "album": "True Blue",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e02de3094d98b62340d3268c7bc",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273de3094d98b62340d3268c7bc",
-   "url": "https://open.spotify.com/track/7azOuDeJGbxt5mvq3GQHXp",
-   "album_url": "https://open.spotify.com/album/6fmnT17jc2Sc69q3nza1eD",
-   "played_at": "2026-12-18T12:34:51.713Z"
-  },
-  {
-   "name": "Thunderstruck",
-   "artist": "AC/DC",
-   "album": "Iron Man 2",
-   "year": 2010,
-   "image": "https://i.scdn.co/image/ab67616d00001e0202df8239ad8626aa7acc144b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27302df8239ad8626aa7acc144b",
-   "url": "https://open.spotify.com/track/52UWtKlYjZO3dHoRlWuz9S",
-   "album_url": "https://open.spotify.com/album/4ydl8Ci7OsndhI2ALnrpIv",
-   "played_at": "2026-12-18T12:30:33.729Z"
   }
  ],
  "top_artists": [
@@ -578,13 +578,13 @@ window.LISTENING = {
   },
   {
    "name": "Steve Miller Band",
-   "plays": 1973,
+   "plays": 1974,
    "url": "https://open.spotify.com/artist/6QtGlUje9TIkLrgPZrESuk",
    "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780"
   },
   {
    "name": "Heart",
-   "plays": 1945,
+   "plays": 1947,
    "url": "https://open.spotify.com/artist/34jw2BbxjoYalTp8cJFCPv",
    "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28963,
+   "plays": 28965,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -971,7 +971,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2738e8c08ca2feb999bb84f05e6",
      "url": "https://open.spotify.com/track/5zH710lFSLtkHbMkslLDjR",
      "album_url": "https://open.spotify.com/album/2N0AgtWbCmVoNUl2GN1opH",
-     "plays": 713
+     "plays": 714
     },
     {
      "name": "Stairway to Heaven - Remaster",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33248,
+   "plays": 33249,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9858,
+   "plays": 9859,
    "covers": [
     {
      "name": "Amazing",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18910,
+   "plays": 18912,
    "covers": [
     {
      "name": "ERROR",
