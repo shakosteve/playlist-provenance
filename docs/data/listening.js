@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-21T16:40:07Z",
- "synced": "2026-12-21T16:40:02Z",
+ "generated": "2026-12-21T17:10:08Z",
+ "synced": "2026-12-21T17:10:02Z",
  "totals": {
-  "plays": 126435,
-  "hours": 8599.0,
+  "plays": 126438,
+  "hours": 8599.2,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Enter Sandman",
+   "artist": "Alessia Cara, The Warning",
+   "album": "Enter Sandman",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02775200f2ec9e160697f6c1b2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273775200f2ec9e160697f6c1b2",
+   "url": "https://open.spotify.com/track/2XGnAEodeIvFvoH60V251s",
+   "album_url": "https://open.spotify.com/album/7sIrH5m7rD2dxhZVWehQjH",
+   "played_at": "2026-12-21T16:50:43.877Z"
+  },
+  {
+   "name": "Live Like This",
+   "artist": "Return to Dust",
+   "album": "Return to Dust",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e02416863729de216cc315bac0d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273416863729de216cc315bac0d",
+   "url": "https://open.spotify.com/track/3XCi9pzqNzPDb2qqrufi1R",
+   "album_url": "https://open.spotify.com/album/2iMQfRVysuYVHB4UEhT6dB",
+   "played_at": "2026-12-21T16:46:19.654Z"
+  },
+  {
+   "name": "Narcisista",
+   "artist": "The Warning",
+   "album": "Narcisista",
+   "year": 2019,
+   "image": "https://i.scdn.co/image/ab67616d00001e026954a9b87f2b99b031c0920b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736954a9b87f2b99b031c0920b",
+   "url": "https://open.spotify.com/track/7ECZGiOoEPSxnPBU25Tc3f",
+   "album_url": "https://open.spotify.com/album/0hToDKGzPWAXCrr7n2sKlM",
+   "played_at": "2026-12-21T16:42:23.232Z"
+  },
   {
    "name": "Mean Street - 2015 Remaster",
    "artist": "Van Halen",
@@ -504,45 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2d4e45fmUnguxh6yqC7gNT",
    "album_url": "https://open.spotify.com/album/76mvVgXOde87B9aOzLXCOI",
    "played_at": "2026-12-18T16:47:19.551Z"
-  },
-  {
-   "name": "What I Am",
-   "artist": "Edie Brickell & New Bohemians",
-   "album": "Shooting Rubberbands At The Stars",
-   "year": 1988,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c4cc3c70e4896a692ca6b582",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c4cc3c70e4896a692ca6b582",
-   "url": "https://open.spotify.com/track/6hHUiDe461VUoTHnsplRYs",
-   "album_url": "https://open.spotify.com/album/2oZzKVi2mqkQnZOad6DXMw",
-   "played_at": "2026-12-18T16:43:26.966Z"
-  },
-  {
-   "name": "Hallelujah - Bonus Track",
-   "artist": "HAIM",
-   "album": "Women In Music Pt. III",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e8be33a5e8efee9be2afffc3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e8be33a5e8efee9be2afffc3",
-   "url": "https://open.spotify.com/track/3ag4ODA4AwOhHG5pGcX0Lk",
-   "album_url": "https://open.spotify.com/album/396EJBtUzseofX2YCBJVvM",
-   "played_at": "2026-12-18T16:38:30.087Z"
-  },
-  {
-   "name": "Manic Monday",
-   "artist": "The Bangles",
-   "album": "Different Light (Expanded Edition)",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e024aaad3bb593721bcaa6827d6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734aaad3bb593721bcaa6827d6",
-   "url": "https://open.spotify.com/track/00vYs0qZA40Z8AAaN7xmMO",
-   "album_url": "https://open.spotify.com/album/7qEP3i0f0zfk6JUFW3SyeN",
-   "played_at": "2026-12-18T16:35:18.553Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10804,
+   "plays": 10805,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15921,
+   "plays": 15922,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18913,
+   "plays": 18915,
    "covers": [
     {
      "name": "ERROR",
@@ -1764,7 +1764,7 @@ window.LISTENING = {
     "image_large": "https://i.scdn.co/image/ab67616d0000b2736954a9b87f2b99b031c0920b",
     "url": "https://open.spotify.com/track/7ECZGiOoEPSxnPBU25Tc3f",
     "album_url": "https://open.spotify.com/album/0hToDKGzPWAXCrr7n2sKlM",
-    "plays": 323,
+    "plays": 324,
     "total": 44,
     "run_back": 35,
     "went_back": 4,
