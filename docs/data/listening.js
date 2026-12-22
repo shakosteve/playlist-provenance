@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-21T22:40:08Z",
- "synced": "2026-12-21T22:40:02Z",
+ "generated": "2026-12-22T00:10:07Z",
+ "synced": "2026-12-22T00:10:02Z",
  "totals": {
   "plays": 126452,
   "hours": 8600.4,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Vice President JD Vance Appears at Turning Point USA’s AmericaFest",
+   "show": "RealClearPolitics Podcast",
+   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
+   "release_date": "2026-12-21",
+   "duration_ms": 3020747,
+   "image": "https://i.scdn.co/image/ab67656300005f1f86727ab5b786fc58a219271d",
+   "first_seen": "2026-12-22T00:10:02Z",
+   "progress_ms": 777570,
+   "last_seen": "2026-12-22T00:10:02Z",
+   "url": "https://open.spotify.com/episode/6IV4jvjZoiWCZJCffZQDDT",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
+  },
+  {
    "name": "Kate Crawford Thinks AI Is Neither Artificial Nor Intelligent",
    "show": "On with Kara Swisher",
    "show_uri": "spotify:show:42ntT7XnfdbbYetUQu0vu5",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-19T21:40:03Z",
    "url": "https://open.spotify.com/episode/3mbTPdQ6SAqezbZmwEprLl",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
-  },
-  {
-   "name": "Sebastian Bach | The Magnificent Others with Billy Corgan",
-   "show": "The Magnificent Others with Billy Corgan",
-   "show_uri": "spotify:show:4yyskbI4kjTHFhjQ4fi9b7",
-   "release_date": "2026-12-16",
-   "duration_ms": 6451712,
-   "image": "https://i.scdn.co/image/ab67656300005f1f5a1d8b140b108fc869d0be51",
-   "first_seen": "2026-12-19T17:40:02Z",
-   "progress_ms": 6451712,
-   "last_seen": "2026-12-19T20:10:03Z",
-   "url": "https://open.spotify.com/episode/6RzQBj5yNPraRwU3Lg9TQO",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f5a1d8b140b108fc869d0be51"
   }
  ],
  "top_shows": [
