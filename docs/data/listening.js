@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-22T03:10:09Z",
- "synced": "2026-12-22T03:10:02Z",
+ "generated": "2026-12-22T03:40:10Z",
+ "synced": "2026-12-22T03:40:02Z",
  "totals": {
   "plays": 126452,
   "hours": 8600.4,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Mara Braun on Recruiting, Leadership & Finding Joy at Minnesota | SheSports the Podcast",
+   "show": "SheSports the Podcast",
+   "show_uri": "spotify:show:2AmRVAiZIqZc3Emwy8h3Km",
+   "release_date": "2026-12-21",
+   "duration_ms": 1683915,
+   "image": "https://i.scdn.co/image/ab67656300005f1fc1d2026117d74c675c730fc8",
+   "first_seen": "2026-12-22T01:10:02Z",
+   "progress_ms": 1683915,
+   "last_seen": "2026-12-22T03:40:04Z",
+   "url": "https://open.spotify.com/episode/6djjltgYRzeg554VARvHFK",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc1d2026117d74c675c730fc8"
+  },
+  {
+   "name": "Gary Sick on Iran: Lessons From History",
+   "show": "Amanpour",
+   "show_uri": "spotify:show:3sLR8M7JchYmhWuf8QtlyO",
+   "release_date": "2026-12-21",
+   "duration_ms": 3141975,
+   "image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6",
+   "first_seen": "2026-12-22T03:40:03Z",
+   "progress_ms": 11259,
+   "last_seen": "2026-12-22T03:40:03Z",
+   "url": "https://open.spotify.com/episode/0ivF6bdNwS4OkN932BFe6Z",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6"
+  },
+  {
    "name": "Vice President JD Vance Appears at Turning Point USA’s AmericaFest",
    "show": "RealClearPolitics Podcast",
    "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
@@ -1516,19 +1542,6 @@ window.LISTENING = {
    "last_seen": "2026-12-22T01:40:03Z",
    "url": "https://open.spotify.com/episode/7tagicpcr1eS6Q0A07xmNB",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "Mara Braun on Recruiting, Leadership & Finding Joy at Minnesota | SheSports the Podcast",
-   "show": "SheSports the Podcast",
-   "show_uri": "spotify:show:2AmRVAiZIqZc3Emwy8h3Km",
-   "release_date": "2026-12-21",
-   "duration_ms": 1683915,
-   "image": "https://i.scdn.co/image/ab67656300005f1fc1d2026117d74c675c730fc8",
-   "first_seen": "2026-12-22T01:10:02Z",
-   "progress_ms": 1250912,
-   "last_seen": "2026-12-22T01:10:02Z",
-   "url": "https://open.spotify.com/episode/6djjltgYRzeg554VARvHFK",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc1d2026117d74c675c730fc8"
   },
   {
    "name": "Kate Crawford Thinks AI Is Neither Artificial Nor Intelligent",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-20T17:40:03Z",
    "url": "https://open.spotify.com/episode/1WnhvV2vknBnd98Y2DzQNZ",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
-  },
-  {
-   "name": "The Lord of the Rings: Legolas - Official Reveal Trailer - REACTION",
-   "show": "An Unexpected Podcast: Talkin' Tolkien",
-   "show_uri": "spotify:show:6FPTndfWLnXeXsc64HGGa5",
-   "release_date": "2026-12-16",
-   "duration_ms": 5130360,
-   "image": "https://i.scdn.co/image/ab67656300005f1f5ee59b64ee97d54743ad8e2d",
-   "first_seen": "2026-12-16T22:40:02Z",
-   "progress_ms": 4245592,
-   "last_seen": "2026-12-20T16:10:02Z",
-   "url": "https://open.spotify.com/episode/2h8zPPZUZpgwhjV2ALzdws",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f886dd25a83ead6abeffe92b0"
   }
  ],
  "top_shows": [
