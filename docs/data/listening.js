@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-22T22:40:06Z",
- "synced": "2026-12-22T22:40:02Z",
+ "generated": "2026-12-22T23:10:09Z",
+ "synced": "2026-12-22T23:10:02Z",
  "totals": {
-  "plays": 126483,
-  "hours": 8602.5,
+  "plays": 126489,
+  "hours": 8602.9,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Up All Night",
+   "artist": "Slaughter",
+   "album": "Mass Slaughter: The Best Of Slaughter",
+   "year": 1995,
+   "image": "https://i.scdn.co/image/ab67616d00001e0240b90f1a11cfc3f4ec22610f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27340b90f1a11cfc3f4ec22610f",
+   "url": "https://open.spotify.com/track/4AgWfa7qvz3fc1orCPlwNL",
+   "album_url": "https://open.spotify.com/album/3eefJebHQxT81kCOMr41l4",
+   "played_at": "2026-12-22T23:06:24.341Z"
+  },
+  {
+   "name": "Kiss Me Deadly",
+   "artist": "Lita Ford",
+   "album": "Lita",
+   "year": 1988,
+   "image": "https://i.scdn.co/image/ab67616d00001e022dbf0cc843a4a0fe8c8f5482",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732dbf0cc843a4a0fe8c8f5482",
+   "url": "https://open.spotify.com/track/0kFM6t9htbB53Dg8frGDGh",
+   "album_url": "https://open.spotify.com/album/5nfd1bXqze24U3EZXP1Qlk",
+   "played_at": "2026-12-22T22:57:06.749Z"
+  },
+  {
+   "name": "Rock & Roll Band",
+   "artist": "Boston",
+   "album": "Boston",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e028c1fadcc997a65384f34d694",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
+   "url": "https://open.spotify.com/track/5E89Izp4YhPyNShoxiOJ1u",
+   "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
+   "played_at": "2026-12-22T22:53:03.047Z"
+  },
+  {
+   "name": "Night Moves",
+   "artist": "Bob Seger",
+   "album": "Night Moves",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e02676a8230a422123e8012557e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273676a8230a422123e8012557e",
+   "url": "https://open.spotify.com/track/6UBjSnyP1O5W5ndJoO9vUk",
+   "album_url": "https://open.spotify.com/album/5QkOpsZupEPLq186YOrBNe",
+   "played_at": "2026-12-22T22:50:02.168Z"
+  },
+  {
+   "name": "Have a Drink on Me",
+   "artist": "AC/DC",
+   "album": "Back In Black",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
+   "url": "https://open.spotify.com/track/4dDurgTN3eGyU0ghzFJ0T1",
+   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
+   "played_at": "2026-12-22T22:44:37.133Z"
+  },
+  {
+   "name": "Manda Bala",
+   "artist": "David Lee Roth",
+   "album": "Manda Bala",
+   "year": 2023,
+   "image": "https://i.scdn.co/image/ab67616d00001e021647e59663ba9497a0b49d5d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731647e59663ba9497a0b49d5d",
+   "url": "https://open.spotify.com/track/61ygKAunaCDpQvJvB74sg4",
+   "album_url": "https://open.spotify.com/album/68q0hjvJdPDmjyPhUFTKH9",
+   "played_at": "2026-12-22T22:40:36.566Z"
+  },
   {
    "name": "Rumour Has It",
    "artist": "Adele",
@@ -471,72 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0cO7JEo8deKuQMWpDyjenY",
    "album_url": "https://open.spotify.com/album/3w0BIqN0uMoOT2l2ppKuXx",
    "played_at": "2026-12-21T17:29:48.769Z"
-  },
-  {
-   "name": "Since I've Been Loving You - (Live at MSG 1973) [Remaster]",
-   "artist": "Led Zeppelin",
-   "album": "The Song Remains the Same (Remaster)",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e021ac4670157a26949de3ba875",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731ac4670157a26949de3ba875",
-   "url": "https://open.spotify.com/track/6Xfw7G8EZXh9QIh8faW6q4",
-   "album_url": "https://open.spotify.com/album/0ui4S0TZghkf1d1Wz0oWpk",
-   "played_at": "2026-12-21T17:26:06.858Z"
-  },
-  {
-   "name": "Cherry Pie",
-   "artist": "Warrant",
-   "album": "Cherry Pie",
-   "year": 1990,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ca00891c544ffcab44bf7a34",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ca00891c544ffcab44bf7a34",
-   "url": "https://open.spotify.com/track/7LygtNjQ65PSdzVjUnHXQb",
-   "album_url": "https://open.spotify.com/album/4LgsHyufRmmcB1HIqTES19",
-   "played_at": "2026-12-21T17:17:42.571Z"
-  },
-  {
-   "name": "Walk This Way (feat. Aerosmith)",
-   "artist": "Run–D.M.C., Aerosmith",
-   "album": "Raising Hell",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e028eba18f886ca46ae6f948c54",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738eba18f886ca46ae6f948c54",
-   "url": "https://open.spotify.com/track/6qUEOWqOzu1rLPUPQ1ECpx",
-   "album_url": "https://open.spotify.com/album/7AFsTiojVaB2I58oZ1tMRg",
-   "played_at": "2026-12-21T17:14:21.070Z"
-  },
-  {
-   "name": "Enter Sandman",
-   "artist": "Alessia Cara, The Warning",
-   "album": "Enter Sandman",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02775200f2ec9e160697f6c1b2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273775200f2ec9e160697f6c1b2",
-   "url": "https://open.spotify.com/track/2XGnAEodeIvFvoH60V251s",
-   "album_url": "https://open.spotify.com/album/7sIrH5m7rD2dxhZVWehQjH",
-   "played_at": "2026-12-21T16:50:43.877Z"
-  },
-  {
-   "name": "Live Like This",
-   "artist": "Return to Dust",
-   "album": "Return to Dust",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e02416863729de216cc315bac0d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273416863729de216cc315bac0d",
-   "url": "https://open.spotify.com/track/3XCi9pzqNzPDb2qqrufi1R",
-   "album_url": "https://open.spotify.com/album/2iMQfRVysuYVHB4UEhT6dB",
-   "played_at": "2026-12-21T16:46:19.654Z"
-  },
-  {
-   "name": "Narcisista",
-   "artist": "The Warning",
-   "album": "Narcisista",
-   "year": 2019,
-   "image": "https://i.scdn.co/image/ab67616d00001e026954a9b87f2b99b031c0920b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736954a9b87f2b99b031c0920b",
-   "url": "https://open.spotify.com/track/7ECZGiOoEPSxnPBU25Tc3f",
-   "album_url": "https://open.spotify.com/album/0hToDKGzPWAXCrr7n2sKlM",
-   "played_at": "2026-12-21T16:42:23.232Z"
   }
  ],
  "top_artists": [
@@ -548,7 +548,7 @@ window.LISTENING = {
   },
   {
    "name": "AC/DC",
-   "plays": 4036,
+   "plays": 4037,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -633,7 +633,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
    "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
    "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "plays": 1598
+   "plays": 1599
   },
   {
    "name": "Material Girl",
@@ -677,7 +677,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
    "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
    "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-   "plays": 1124
+   "plays": 1125
   },
   {
    "name": "Leroy",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28977,
+   "plays": 28979,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -938,7 +938,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
      "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
      "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-     "plays": 1124
+     "plays": 1125
     },
     {
      "name": "Barracuda",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33261,
+   "plays": 33263,
    "covers": [
     {
      "name": "Back In Black",
@@ -1032,7 +1032,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
      "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
      "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-     "plays": 1598
+     "plays": 1599
     },
     {
      "name": "Rocket - Remastered 2017",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9865,
+   "plays": 9866,
    "covers": [
     {
      "name": "Amazing",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18923,
+   "plays": 18924,
    "covers": [
     {
      "name": "ERROR",
