@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-22T16:40:08Z",
- "synced": "2026-12-22T16:40:02Z",
+ "generated": "2026-12-22T17:10:08Z",
+ "synced": "2026-12-22T17:10:02Z",
  "totals": {
-  "plays": 126476,
-  "hours": 8602.1,
+  "plays": 126481,
+  "hours": 8602.4,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Never",
+   "artist": "Heart",
+   "album": "Heart",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e02aac099da610b063763c63117",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273aac099da610b063763c63117",
+   "url": "https://open.spotify.com/track/4yEMyaB6PGBpQvac2yD9wZ",
+   "album_url": "https://open.spotify.com/album/0zM8rTVzPoT7SD4ZMds430",
+   "played_at": "2026-12-22T16:58:42.547Z"
+  },
+  {
+   "name": "Love Walks In",
+   "artist": "Van Halen",
+   "album": "5150",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e0281e66f0aa00989cbe6030d57",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27381e66f0aa00989cbe6030d57",
+   "url": "https://open.spotify.com/track/6FRQGRdhueJGTKiYnirDNy",
+   "album_url": "https://open.spotify.com/album/5Ew5vOg3PYyT9QUPCrdIZq",
+   "played_at": "2026-12-22T16:54:35.460Z"
+  },
+  {
+   "name": "Photograph",
+   "artist": "Def Leppard",
+   "album": "Pyromania",
+   "year": 1983,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e45161990e83649071399525",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e45161990e83649071399525",
+   "url": "https://open.spotify.com/track/18URo35acNKRTHfEdjTcGn",
+   "album_url": "https://open.spotify.com/album/5ab6RIlAGwbVAacV1JIr2d",
+   "played_at": "2026-12-22T16:49:24.039Z"
+  },
+  {
+   "name": "Fight Like A Girl - feat. K.Flay",
+   "artist": "Evanescence, K.Flay",
+   "album": "Fight Like A Girl (feat. K.Flay)",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025012a1ef3e0ad33ebda9eab5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735012a1ef3e0ad33ebda9eab5",
+   "url": "https://open.spotify.com/track/6TUYOU8S2s5l8zgdHeVsjZ",
+   "album_url": "https://open.spotify.com/album/38tIdig9WXv884CFCXuyuG",
+   "played_at": "2026-12-22T16:45:15.560Z"
+  },
+  {
+   "name": "Turn! Turn! Turn! (To Everything There Is a Season)",
+   "artist": "The Byrds",
+   "album": "Turn! Turn! Turn!",
+   "year": 1965,
+   "image": "https://i.scdn.co/image/ab67616d00001e028ebc5d5d4fcf960b083af081",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738ebc5d5d4fcf960b083af081",
+   "url": "https://open.spotify.com/track/5qBqBdfTEIWJwAS0Jm2F5R",
+   "album_url": "https://open.spotify.com/album/3v0i9qyogPoQEQj2bG6Fmn",
+   "played_at": "2026-12-22T16:42:08.958Z"
+  },
   {
    "name": "All Star",
    "artist": "Smash Mouth",
@@ -482,61 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5gCHeEyMtK3AFVDqhN1Ro7",
    "album_url": "https://open.spotify.com/album/5DB1AiZ4PoG0zmlHm19Dv7",
    "played_at": "2026-12-21T16:33:10.141Z"
-  },
-  {
-   "name": "Saltwater",
-   "artist": "Matilda Marigolds",
-   "album": "Union",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d579a612650cec9eb67574e9",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d579a612650cec9eb67574e9",
-   "url": "https://open.spotify.com/track/08kKeLPf4vP33cYltNoMGH",
-   "album_url": "https://open.spotify.com/album/7ofKUTF17SEsGsAuaMhbj7",
-   "played_at": "2026-12-21T15:40:33.448Z"
-  },
-  {
-   "name": "Smooth (feat. Rob Thomas)",
-   "artist": "Santana, Rob Thomas",
-   "album": "Supernatural (Remastered)",
-   "year": 1999,
-   "image": "https://i.scdn.co/image/ab67616d00001e0247eb3ea5a92904c19e102e54",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27347eb3ea5a92904c19e102e54",
-   "url": "https://open.spotify.com/track/0n2SEXB2qoRQg171q7XqeW",
-   "album_url": "https://open.spotify.com/album/10aiDpdFGyfCFEcqpx6XTq",
-   "played_at": "2026-12-21T15:35:10.648Z"
-  },
-  {
-   "name": "Never",
-   "artist": "Heart",
-   "album": "Heart",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e02aac099da610b063763c63117",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273aac099da610b063763c63117",
-   "url": "https://open.spotify.com/track/4yEMyaB6PGBpQvac2yD9wZ",
-   "album_url": "https://open.spotify.com/album/0zM8rTVzPoT7SD4ZMds430",
-   "played_at": "2026-12-21T15:30:15.239Z"
-  },
-  {
-   "name": "Love Hurts",
-   "artist": "Nazareth",
-   "album": "Hair Of The Dog",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e0285bc3b24dd834a6dfbb876da",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27385bc3b24dd834a6dfbb876da",
-   "url": "https://open.spotify.com/track/1i5oEx2vFczQ2sCY3c6Kn5",
-   "album_url": "https://open.spotify.com/album/5Zwyrn62m3Pyc0nvRa9CHF",
-   "played_at": "2026-12-21T15:25:26.050Z"
-  },
-  {
-   "name": "Rock'n Me - Live",
-   "artist": "Steve Miller Band",
-   "album": "Live! Breaking Ground August 3, 1977",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02bb8183e59cd224aa51e51b0f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273bb8183e59cd224aa51e51b0f",
-   "url": "https://open.spotify.com/track/71YCp3wdmVC0ZUGwJm3Npr",
-   "album_url": "https://open.spotify.com/album/1GYpibjfj4EFsTsTI1DDjh",
-   "played_at": "2026-12-21T15:21:32.548Z"
   }
  ],
  "top_artists": [
@@ -572,7 +572,7 @@ window.LISTENING = {
   },
   {
    "name": "Van Halen",
-   "plays": 2068,
+   "plays": 2069,
    "url": "https://open.spotify.com/artist/2cnMpRsOVqtPMfq7YiFE6K",
    "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed"
   },
@@ -584,7 +584,7 @@ window.LISTENING = {
   },
   {
    "name": "Heart",
-   "plays": 1948,
+   "plays": 1949,
    "url": "https://open.spotify.com/artist/34jw2BbxjoYalTp8cJFCPv",
    "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0"
   },
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7134,
+   "plays": 7135,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33258,
+   "plays": 33261,
    "covers": [
     {
      "name": "Back In Black",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18921,
+   "plays": 18922,
    "covers": [
     {
      "name": "ERROR",
