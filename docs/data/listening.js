@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-22T15:40:08Z",
- "synced": "2026-12-22T15:40:02Z",
+ "generated": "2026-12-22T16:40:08Z",
+ "synced": "2026-12-22T16:40:02Z",
  "totals": {
-  "plays": 126471,
-  "hours": 8601.7,
+  "plays": 126476,
+  "hours": 8602.1,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "All Star",
+   "artist": "Smash Mouth",
+   "album": "Astro Lounge",
+   "year": 1999,
+   "image": "https://i.scdn.co/image/ab67616d00001e024f3bbf9631faeb8de9912a23",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734f3bbf9631faeb8de9912a23",
+   "url": "https://open.spotify.com/track/3cfOd4CMv2snFaKAnMdnvK",
+   "album_url": "https://open.spotify.com/album/2kyTLcEZe6nc1s6ve0zW9P",
+   "played_at": "2026-12-22T16:38:19.158Z"
+  },
+  {
+   "name": "T.N.T.",
+   "artist": "AC/DC",
+   "album": "High Voltage",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e028c7f355d649e0a3cfcf6fc39",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c7f355d649e0a3cfcf6fc39",
+   "url": "https://open.spotify.com/track/7LRMbd3LEoV5wZJvXT1Lwb",
+   "album_url": "https://open.spotify.com/album/19AUoKWRAaQYrggVvdQnqq",
+   "played_at": "2026-12-22T16:34:58.326Z"
+  },
+  {
+   "name": "No More Tears",
+   "artist": "O'keefe Music Foundation",
+   "album": "No More Tears",
+   "year": 2020,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ec3c8cbf0a40d8f18ece57cc",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ec3c8cbf0a40d8f18ece57cc",
+   "url": "https://open.spotify.com/track/4Dw1w3bprMS75iedRNka6Y",
+   "album_url": "https://open.spotify.com/album/2rStAGZsPFrPDZ039u8ZUR",
+   "played_at": "2026-12-22T16:31:20.788Z"
+  },
+  {
+   "name": "Fly By Night",
+   "artist": "Rush",
+   "album": "Fly By Night",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e0211079bb97e1f95d1a917ce0b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27311079bb97e1f95d1a917ce0b",
+   "url": "https://open.spotify.com/track/54TaGh2JKs1pO9daXNXI5q",
+   "album_url": "https://open.spotify.com/album/3ZtICWkqezf0bBTUwY1Khe",
+   "played_at": "2026-12-22T16:23:59.760Z"
+  },
+  {
+   "name": "I'd Do Anything For Love (But I Won't Do That) - Single Edit",
+   "artist": "Meat Loaf",
+   "album": "Bat Out Of Hell II: Back Into Hell",
+   "year": 1993,
+   "image": "https://i.scdn.co/image/ab67616d00001e02577bafd70c666aac2e72f69d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273577bafd70c666aac2e72f69d",
+   "url": "https://open.spotify.com/track/391CwgcBxvUHmEKda2b5In",
+   "album_url": "https://open.spotify.com/album/2frbTcZJoMRuAbeXpuOx0Z",
+   "played_at": "2026-12-22T16:20:36.959Z"
+  },
   {
    "name": "Take Me Down",
    "artist": "The Warning",
@@ -482,61 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/71YCp3wdmVC0ZUGwJm3Npr",
    "album_url": "https://open.spotify.com/album/1GYpibjfj4EFsTsTI1DDjh",
    "played_at": "2026-12-21T15:21:32.548Z"
-  },
-  {
-   "name": "Dreamboat Annie - Reprise",
-   "artist": "Heart",
-   "album": "Dreamboat Annie",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e028e8c08ca2feb999bb84f05e6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738e8c08ca2feb999bb84f05e6",
-   "url": "https://open.spotify.com/track/0biAECXd0N3z1pZzkuX109",
-   "album_url": "https://open.spotify.com/album/2N0AgtWbCmVoNUl2GN1opH",
-   "played_at": "2026-12-21T15:14:02.548Z"
-  },
-  {
-   "name": "Fight Like A Girl - feat. K.Flay",
-   "artist": "Evanescence, K.Flay",
-   "album": "Fight Like A Girl (feat. K.Flay)",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e025012a1ef3e0ad33ebda9eab5",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735012a1ef3e0ad33ebda9eab5",
-   "url": "https://open.spotify.com/track/6TUYOU8S2s5l8zgdHeVsjZ",
-   "album_url": "https://open.spotify.com/album/38tIdig9WXv884CFCXuyuG",
-   "played_at": "2026-12-21T15:10:11.948Z"
-  },
-  {
-   "name": "ERROR - Live from Auditorio Nacional, CDMX",
-   "artist": "The Warning",
-   "album": "Live from Auditorio Nacional, CDMX",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
-   "url": "https://open.spotify.com/track/13jql4uJUkPc06JXIC3oiz",
-   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-   "played_at": "2026-12-21T15:07:05.347Z"
-  },
-  {
-   "name": "American Girl",
-   "artist": "Tom Petty and the Heartbreakers",
-   "album": "Tom Petty And The Heartbreakers",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d38733f240ef69763120a469",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d38733f240ef69763120a469",
-   "url": "https://open.spotify.com/track/53LwBS4bovyljsMlLqGfd6",
-   "album_url": "https://open.spotify.com/album/0JBy4lxBlQIxMZ8qPMIJER",
-   "played_at": "2026-12-21T14:47:39.668Z"
-  },
-  {
-   "name": "Turning Back the Time",
-   "artist": "Foreigner",
-   "album": "Turning Back the Time",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e026d2fda7a23fa14e019a60b46",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736d2fda7a23fa14e019a60b46",
-   "url": "https://open.spotify.com/track/0OULlj9KLRXrQCIpF6Y2MB",
-   "album_url": "https://open.spotify.com/album/0OJ57wFQe0A7cGS1RrHyVv",
-   "played_at": "2026-12-21T14:44:04.353Z"
   }
  ],
  "top_artists": [
@@ -548,7 +548,7 @@ window.LISTENING = {
   },
   {
    "name": "AC/DC",
-   "plays": 4035,
+   "plays": 4036,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28975,
+   "plays": 28977,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9863,
+   "plays": 9865,
    "covers": [
     {
      "name": "Amazing",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18920,
+   "plays": 18921,
    "covers": [
     {
      "name": "ERROR",
