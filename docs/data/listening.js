@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-22T01:10:10Z",
- "synced": "2026-12-22T01:10:01Z",
+ "generated": "2026-12-22T01:40:08Z",
+ "synced": "2026-12-22T01:40:02Z",
  "totals": {
   "plays": 126452,
   "hours": 8600.4,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Vice President JD Vance Appears at Turning Point USA’s AmericaFest",
+   "show": "RealClearPolitics Podcast",
+   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
+   "release_date": "2026-12-21",
+   "duration_ms": 3020747,
+   "image": "https://i.scdn.co/image/ab67656300005f1f86727ab5b786fc58a219271d",
+   "first_seen": "2026-12-22T00:10:02Z",
+   "progress_ms": 3020747,
+   "last_seen": "2026-12-22T01:40:03Z",
+   "url": "https://open.spotify.com/episode/6IV4jvjZoiWCZJCffZQDDT",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
+  },
+  {
+   "name": "Jimmy Failla & Bubbles The Chimp",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2026-12-21",
+   "duration_ms": 667370,
+   "image": "https://i.scdn.co/image/ab67656300005f1ff630722ec41f276ff4138690",
+   "first_seen": "2026-12-22T01:40:03Z",
+   "progress_ms": 667370,
+   "last_seen": "2026-12-22T01:40:03Z",
+   "url": "https://open.spotify.com/episode/7tagicpcr1eS6Q0A07xmNB",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
+  {
    "name": "Mara Braun on Recruiting, Leadership & Finding Joy at Minnesota | SheSports the Podcast",
    "show": "SheSports the Podcast",
    "show_uri": "spotify:show:2AmRVAiZIqZc3Emwy8h3Km",
@@ -1503,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-12-22T01:10:02Z",
    "url": "https://open.spotify.com/episode/6djjltgYRzeg554VARvHFK",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc1d2026117d74c675c730fc8"
-  },
-  {
-   "name": "Vice President JD Vance Appears at Turning Point USA’s AmericaFest",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-12-21",
-   "duration_ms": 3020747,
-   "image": "https://i.scdn.co/image/ab67656300005f1f86727ab5b786fc58a219271d",
-   "first_seen": "2026-12-22T00:10:02Z",
-   "progress_ms": 2577480,
-   "last_seen": "2026-12-22T00:40:02Z",
-   "url": "https://open.spotify.com/episode/6IV4jvjZoiWCZJCffZQDDT",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
   },
   {
    "name": "Kate Crawford Thinks AI Is Neither Artificial Nor Intelligent",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-20T16:10:02Z",
    "url": "https://open.spotify.com/episode/2h8zPPZUZpgwhjV2ALzdws",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f886dd25a83ead6abeffe92b0"
-  },
-  {
-   "name": "A Combative Howard Lutnick Faces a Senate Hearing",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-17",
-   "duration_ms": 1639027,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2026-12-18T03:40:02Z",
-   "progress_ms": 1639027,
-   "last_seen": "2026-12-20T14:10:02Z",
-   "url": "https://open.spotify.com/episode/7pTTIMK9BUTenBNz3BEsgU",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   }
  ],
  "top_shows": [
