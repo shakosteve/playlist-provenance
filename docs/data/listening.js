@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-22T13:10:09Z",
- "synced": "2026-12-22T13:10:02Z",
+ "generated": "2026-12-22T13:40:10Z",
+ "synced": "2026-12-22T13:40:02Z",
  "totals": {
   "plays": 126452,
   "hours": 8600.4,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "ADAM CAROLLA GOES OFF ON RACE HUSTLERS, NITHYA RAMAN, MAMDANI! IT’S ALL F**KED!",
+   "show": "Adam Carolla Show",
+   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
+   "release_date": "2026-12-22",
+   "duration_ms": 1957747,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
+   "first_seen": "2026-12-22T13:40:02Z",
+   "progress_ms": 1321396,
+   "last_seen": "2026-12-22T13:40:02Z",
+   "url": "https://open.spotify.com/episode/72sUdNGZ41Cxis9B1kpcX3",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
+  },
+  {
    "name": "THE 2026 ACE AWARDS! Best Impression, Rant of the Year, Guest of the Year, and MORE!",
    "show": "Adam Carolla Show",
    "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-20T23:40:02Z",
    "url": "https://open.spotify.com/episode/2h9re4BCFd02yf16jwc7IO",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
-  },
-  {
-   "name": "In Moscow's Shadows 276: Warfighting Dreams",
-   "show": "In Moscow's Shadows",
-   "show_uri": "spotify:show:1NKCazxYstY6o8vhpGQSjF",
-   "release_date": "2026-12-20",
-   "duration_ms": 3272338,
-   "image": "https://i.scdn.co/image/ab67656300005f1f4b7853764c161308092c5f2c",
-   "first_seen": "2026-12-20T19:10:02Z",
-   "progress_ms": 3225596,
-   "last_seen": "2026-12-20T20:10:02Z",
-   "url": "https://open.spotify.com/episode/26LCp2jBV1APW7JPK3NhJP",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c"
   }
  ],
  "top_shows": [
