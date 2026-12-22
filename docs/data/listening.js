@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-22T22:10:08Z",
- "synced": "2026-12-22T22:10:02Z",
+ "generated": "2026-12-22T22:40:06Z",
+ "synced": "2026-12-22T22:40:02Z",
  "totals": {
-  "plays": 126481,
-  "hours": 8602.4,
+  "plays": 126483,
+  "hours": 8602.5,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Rumour Has It",
+   "artist": "Adele",
+   "album": "21",
+   "year": 2011,
+   "image": "https://i.scdn.co/image/ab67616d00001e027e7e5dd9d1ab19fcded8a17f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2737e7e5dd9d1ab19fcded8a17f",
+   "url": "https://open.spotify.com/track/2A73XBDBQgmdXO8VsXPWIs",
+   "album_url": "https://open.spotify.com/album/0Lg1uZvI312TPqxNWShFXL",
+   "played_at": "2026-12-22T22:37:19.092Z"
+  },
+  {
+   "name": "One Left Standing",
+   "artist": "Freeze the Fall",
+   "album": "One Left Standing",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ea5be30d23d5a1502b3b05ee",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ea5be30d23d5a1502b3b05ee",
+   "url": "https://open.spotify.com/track/14wdnM1uS9pekjzbJwHVEQ",
+   "album_url": "https://open.spotify.com/album/7nNRWe3dMjCD6NeRnJiuVy",
+   "played_at": "2026-12-22T22:33:35.269Z"
+  },
   {
    "name": "Never",
    "artist": "Heart",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/7ECZGiOoEPSxnPBU25Tc3f",
    "album_url": "https://open.spotify.com/album/0hToDKGzPWAXCrr7n2sKlM",
    "played_at": "2026-12-21T16:42:23.232Z"
-  },
-  {
-   "name": "Mean Street - 2015 Remaster",
-   "artist": "Van Halen",
-   "album": "Fair Warning (Remastered)",
-   "year": 1981,
-   "image": "https://i.scdn.co/image/ab67616d00001e0284e08aa87d13451531e72274",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27384e08aa87d13451531e72274",
-   "url": "https://open.spotify.com/track/1eGSgC6ZhJ8D4nrZZ83LyA",
-   "album_url": "https://open.spotify.com/album/4KlqAmR1tA1dERWo7MHhzO",
-   "played_at": "2026-12-21T16:38:11.071Z"
-  },
-  {
-   "name": "Orleans",
-   "artist": "The Standstills",
-   "album": "From The Devil's Porch",
-   "year": 2015,
-   "image": "https://i.scdn.co/image/ab67616d00001e020f9e2820d964cb5cb5c6e6c6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2730f9e2820d964cb5cb5c6e6c6",
-   "url": "https://open.spotify.com/track/5gCHeEyMtK3AFVDqhN1Ro7",
-   "album_url": "https://open.spotify.com/album/5DB1AiZ4PoG0zmlHm19Dv7",
-   "played_at": "2026-12-21T16:33:10.141Z"
   }
  ],
  "top_artists": [
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15926,
+   "plays": 15927,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1380,7 +1380,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2737e7e5dd9d1ab19fcded8a17f",
      "url": "https://open.spotify.com/track/1c8gk2PeTE04A1pIDH9YMk",
      "album_url": "https://open.spotify.com/album/0Lg1uZvI312TPqxNWShFXL",
-     "plays": 472
+     "plays": 473
     },
     {
      "name": "N.I.B.",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18922,
+   "plays": 18923,
    "covers": [
     {
      "name": "ERROR",
