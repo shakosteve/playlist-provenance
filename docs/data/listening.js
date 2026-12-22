@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-22T00:40:09Z",
- "synced": "2026-12-22T00:40:02Z",
+ "generated": "2026-12-22T01:10:10Z",
+ "synced": "2026-12-22T01:10:01Z",
  "totals": {
   "plays": 126452,
   "hours": 8600.4,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Mara Braun on Recruiting, Leadership & Finding Joy at Minnesota | SheSports the Podcast",
+   "show": "SheSports the Podcast",
+   "show_uri": "spotify:show:2AmRVAiZIqZc3Emwy8h3Km",
+   "release_date": "2026-12-21",
+   "duration_ms": 1683915,
+   "image": "https://i.scdn.co/image/ab67656300005f1fc1d2026117d74c675c730fc8",
+   "first_seen": "2026-12-22T01:10:02Z",
+   "progress_ms": 1250912,
+   "last_seen": "2026-12-22T01:10:02Z",
+   "url": "https://open.spotify.com/episode/6djjltgYRzeg554VARvHFK",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc1d2026117d74c675c730fc8"
+  },
+  {
    "name": "Vice President JD Vance Appears at Turning Point USA’s AmericaFest",
    "show": "RealClearPolitics Podcast",
    "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-20T14:10:02Z",
    "url": "https://open.spotify.com/episode/7pTTIMK9BUTenBNz3BEsgU",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "Congress Overrides President Trump’s Veto of the Epstein Files Transparency Act II",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-12-18",
-   "duration_ms": 2997812,
-   "image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38",
-   "first_seen": "2026-12-19T19:40:02Z",
-   "progress_ms": 2997812,
-   "last_seen": "2026-12-19T21:40:03Z",
-   "url": "https://open.spotify.com/episode/3mbTPdQ6SAqezbZmwEprLl",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
   }
  ],
  "top_shows": [
