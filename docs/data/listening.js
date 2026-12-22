@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-22T12:10:08Z",
- "synced": "2026-12-22T12:10:01Z",
+ "generated": "2026-12-22T12:40:07Z",
+ "synced": "2026-12-22T12:40:02Z",
  "totals": {
   "plays": 126452,
   "hours": 8600.4,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "THE 2026 ACE AWARDS! Best Impression, Rant of the Year, Guest of the Year, and MORE!",
+   "show": "Adam Carolla Show",
+   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
+   "release_date": "2026-12-22",
+   "duration_ms": 6346866,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
+   "first_seen": "2026-12-22T12:40:02Z",
+   "progress_ms": 706143,
+   "last_seen": "2026-12-22T12:40:02Z",
+   "url": "https://open.spotify.com/episode/0sJMjFXTFVUZQx1WYGf2Uu",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
+  },
+  {
    "name": "Chapter 2: The Shadow of the Past",
    "show": "The Fellowship of the Ring",
    "show_uri": "spotify:show:5thw29eqjomhIDMY1XKsLk",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-20T20:10:02Z",
    "url": "https://open.spotify.com/episode/26LCp2jBV1APW7JPK3NhJP",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c"
-  },
-  {
-   "name": "#2599 - Lucy Biggers",
-   "show": "The Joe Rogan Experience",
-   "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
-   "release_date": "2026-12-18",
-   "duration_ms": 9772222,
-   "image": "https://i.scdn.co/image/ab67656300005f1f485d6bb04a73c4a7ac7ba8d5",
-   "first_seen": "2026-12-19T20:40:02Z",
-   "progress_ms": 9772222,
-   "last_seen": "2026-12-20T17:40:03Z",
-   "url": "https://open.spotify.com/episode/1WnhvV2vknBnd98Y2DzQNZ",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
   }
  ],
  "top_shows": [
