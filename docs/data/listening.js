@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-22T13:40:10Z",
- "synced": "2026-12-22T13:40:02Z",
+ "generated": "2026-12-22T14:40:08Z",
+ "synced": "2026-12-22T14:40:02Z",
  "totals": {
-  "plays": 126452,
-  "hours": 8600.4,
+  "plays": 126459,
+  "hours": 8600.9,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Automatic Sun",
+   "artist": "The Warning",
+   "album": "Automatic Sun",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c182aaf9aa95dab76259045d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c182aaf9aa95dab76259045d",
+   "url": "https://open.spotify.com/track/3p8SLhMdp3M5cusqAp6H3L",
+   "album_url": "https://open.spotify.com/album/1j7amuuid5B0Hf9I6I1PLZ",
+   "played_at": "2026-12-22T14:36:01.004Z"
+  },
+  {
+   "name": "Oh Well - Live",
+   "artist": "Jimmy Page, The Black Crowes",
+   "album": "Live at the Greek",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fa6e624fbe4dbca748770195",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fa6e624fbe4dbca748770195",
+   "url": "https://open.spotify.com/track/7aXIxImquOi2PkaC6n5CFh",
+   "album_url": "https://open.spotify.com/album/27DJov9N9ian0RrcMO1Iak",
+   "played_at": "2026-12-22T14:32:49.527Z"
+  },
+  {
+   "name": "Surfin' U.S.A. - Remastered 2001",
+   "artist": "The Beach Boys",
+   "album": "Surfin' USA (Remastered)",
+   "year": 1963,
+   "image": "https://i.scdn.co/image/ab67616d00001e027cb33b8fab5302942e6a78fb",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2737cb33b8fab5302942e6a78fb",
+   "url": "https://open.spotify.com/track/0wz1LjDb9ZNEYwOmDJ3Q4b",
+   "album_url": "https://open.spotify.com/album/6u5tGarzvESDsQiIpC4SlI",
+   "played_at": "2026-12-22T14:28:30.323Z"
+  },
+  {
+   "name": "Barracuda",
+   "artist": "Heart",
+   "album": "Little Queen",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
+   "url": "https://open.spotify.com/track/4KfSdst7rW39C0sfhArdrz",
+   "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
+   "played_at": "2026-12-22T14:26:00.435Z"
+  },
+  {
+   "name": "XXI Century Blood",
+   "artist": "The Warning",
+   "album": "XXI Century Blood",
+   "year": 2017,
+   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
+   "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
+   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
+   "played_at": "2026-12-22T14:21:38.492Z"
+  },
+  {
+   "name": "Borderline",
+   "artist": "Madonna",
+   "album": "Borderline",
+   "year": 1984,
+   "image": "https://i.scdn.co/image/ab67616d00001e02562ce96025289488ff8ba4b6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273562ce96025289488ff8ba4b6",
+   "url": "https://open.spotify.com/track/4sfSGt1c19O2LI7lLn272S",
+   "album_url": "https://open.spotify.com/album/6cjHCJvAo9ohp6jsY8QcdQ",
+   "played_at": "2026-12-22T14:17:40.731Z"
+  },
+  {
+   "name": "Big Time - 2012 Remaster",
+   "artist": "Peter Gabriel",
+   "album": "So (25th Anniversary Deluxe Edition)",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e0255ca4eeb9d2b6d51d04f19eb",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27355ca4eeb9d2b6d51d04f19eb",
+   "url": "https://open.spotify.com/track/6IuOHB4yZcU935GKqT1K6I",
+   "album_url": "https://open.spotify.com/album/1vJ8rCzq6BJtKGz9Yf6oT3",
+   "played_at": "2026-12-22T14:13:41.934Z"
+  },
   {
    "name": "The Wizard - 2014 Remaster",
    "artist": "Black Sabbath",
@@ -460,89 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6txWz9UapYHVxEd7dDIHXT",
    "album_url": "https://open.spotify.com/album/55jET4vDioHHd7ztX7OX3h",
    "played_at": "2026-12-20T21:11:20.768Z"
-  },
-  {
-   "name": "Wanted Dead Or Alive",
-   "artist": "Bon Jovi",
-   "album": "Slippery When Wet",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e021336b31b6a1799f0de5807ac",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731336b31b6a1799f0de5807ac",
-   "url": "https://open.spotify.com/track/0oerlffJSzhRVvtDfLcp3N",
-   "album_url": "https://open.spotify.com/album/0kBfgEilUFCMIQY5IOjG4t",
-   "played_at": "2026-12-20T20:58:15.493Z"
-  },
-  {
-   "name": "Nobody's Fault but Mine - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Presence (Remaster)",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e0227f6c518a8e36d45b5e7d95e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27327f6c518a8e36d45b5e7d95e",
-   "url": "https://open.spotify.com/track/6unmtLYQ2LQ1Cg4IdAiU9g",
-   "album_url": "https://open.spotify.com/album/3uhD8hNpb0m3iIZ18RHH5u",
-   "played_at": "2026-12-20T20:53:05.093Z"
-  },
-  {
-   "name": "Addicted To Love",
-   "artist": "Robert Palmer, Eric 'ET' Thorngren",
-   "album": "Riptide",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f3bc80c86bab200ea5ffe10b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f3bc80c86bab200ea5ffe10b",
-   "url": "https://open.spotify.com/track/5izGeTxueiFX1UPFGohY9w",
-   "album_url": "https://open.spotify.com/album/73bPiJRwVPkE8dpyCikfFd",
-   "played_at": "2026-12-20T20:23:41.018Z"
-  },
-  {
-   "name": "These Boots Are Made for Walkin'",
-   "artist": "Nancy Sinatra",
-   "album": "Boots",
-   "year": 1966,
-   "image": "https://i.scdn.co/image/ab67616d00001e0282d92aad3ac1d915434b29d5",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27382d92aad3ac1d915434b29d5",
-   "url": "https://open.spotify.com/track/2PneNdtypG6XcgmWmGd9FI",
-   "album_url": "https://open.spotify.com/album/4qyuqoJb1ffoE11trJgsXc",
-   "played_at": "2026-12-20T20:17:36.916Z"
-  },
-  {
-   "name": "The Sign",
-   "artist": "Ace of Base",
-   "album": "The Sign",
-   "year": 1993,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fda5556cb6981c3113df6175",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fda5556cb6981c3113df6175",
-   "url": "https://open.spotify.com/track/0hrBpAOgrt8RXigk83LLNE",
-   "album_url": "https://open.spotify.com/album/5UwIyIyFzkM7wKeGtRJPgB",
-   "played_at": "2026-12-20T20:14:48.647Z"
-  },
-  {
-   "name": "Barracuda",
-   "artist": "Heart",
-   "album": "Little Queen",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
-   "url": "https://open.spotify.com/track/4KfSdst7rW39C0sfhArdrz",
-   "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
-   "played_at": "2026-12-18T20:50:39.749Z"
-  },
-  {
-   "name": "Holiday Road - National Lampoon's Vacation",
-   "artist": "Lindsey Buckingham",
-   "album": "Gift Wrapped 3 - A Holiday Smörgåsbord",
-   "year": 2015,
-   "image": "https://i.scdn.co/image/ab67616d00001e02df79499dab6ce346e5dd5df9",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273df79499dab6ce346e5dd5df9",
-   "url": "https://open.spotify.com/track/1IatSwgjql4MzdLbUF1JVJ",
-   "album_url": "https://open.spotify.com/album/2xolpIjM01HAQfgObLOE4X",
-   "played_at": "2026-12-18T20:13:06.131Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10805,
+   "plays": 10807,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -566,7 +566,7 @@ window.LISTENING = {
   },
   {
    "name": "Madonna",
-   "plays": 2122,
+   "plays": 2123,
    "url": "https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW",
    "image": "https://i.scdn.co/image/ab67616d00001e026b44fa8f5415cc4c945117be"
   },
@@ -584,7 +584,7 @@ window.LISTENING = {
   },
   {
    "name": "Heart",
-   "plays": 1947,
+   "plays": 1948,
    "url": "https://open.spotify.com/artist/34jw2BbxjoYalTp8cJFCPv",
    "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0"
   },
@@ -611,7 +611,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
    "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
    "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "plays": 3512
+   "plays": 3513
   },
   {
    "name": "Dust to Dust",
@@ -721,7 +721,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
    "url": "https://open.spotify.com/track/4KfSdst7rW39C0sfhArdrz",
    "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
-   "plays": 919
+   "plays": 920
   },
   {
    "name": "Folsom Prison Blues",
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7133,
+   "plays": 7134,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28971,
+   "plays": 28972,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -949,7 +949,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
      "url": "https://open.spotify.com/track/4KfSdst7rW39C0sfhArdrz",
      "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
-     "plays": 919
+     "plays": 920
     },
     {
      "name": "Iron Man - 2012 - Remaster",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33254,
+   "plays": 33256,
    "covers": [
     {
      "name": "Back In Black",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15923,
+   "plays": 15924,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1314,7 +1314,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
      "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
      "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-     "plays": 3512
+     "plays": 3513
     },
     {
      "name": "Dust to Dust",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18915,
+   "plays": 18917,
    "covers": [
     {
      "name": "ERROR",
