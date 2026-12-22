@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-22T15:10:07Z",
- "synced": "2026-12-22T15:10:01Z",
+ "generated": "2026-12-22T15:40:08Z",
+ "synced": "2026-12-22T15:40:02Z",
  "totals": {
-  "plays": 126465,
-  "hours": 8601.3,
+  "plays": 126471,
+  "hours": 8601.7,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Take Me Down",
+   "artist": "The Warning",
+   "album": "ESCAPE THE MIND",
+   "year": 2015,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ebd25082bf514bd05cc4cfd2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
+   "url": "https://open.spotify.com/track/7n2kGq8dsu3JtJUlPSpHS0",
+   "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
+   "played_at": "2026-12-22T15:34:08.951Z"
+  },
+  {
+   "name": "Take Me Down",
+   "artist": "The Pretty Reckless",
+   "album": "Who You Selling For",
+   "year": 2016,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c8c07abc6bd4f9f815a96872",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c8c07abc6bd4f9f815a96872",
+   "url": "https://open.spotify.com/track/2j219ocVSxgt7eZ3KNw9a6",
+   "album_url": "https://open.spotify.com/album/6q2xelSrpNPLJ4KkKgDkRA",
+   "played_at": "2026-12-22T15:30:04.159Z"
+  },
+  {
+   "name": "Gonna Make You Sweat (Everybody Dance Now) (feat. Freedom Williams)",
+   "artist": "C & C Music Factory, Freedom Williams",
+   "album": "Super Hits",
+   "year": 2000,
+   "image": "https://i.scdn.co/image/ab67616d00001e02bf6cc1130a676e73730f6311",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273bf6cc1130a676e73730f6311",
+   "url": "https://open.spotify.com/track/7eheoW4hxrH51ww2QePVwF",
+   "album_url": "https://open.spotify.com/album/7wlnHCWKkBXBWtYgpaCaz7",
+   "played_at": "2026-12-22T15:25:50.458Z"
+  },
+  {
+   "name": "Erotica",
+   "artist": "Madonna",
+   "album": "Erotica",
+   "year": 1992,
+   "image": "https://i.scdn.co/image/ab67616d00001e02bc3f5b9fac4dd2324757257c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273bc3f5b9fac4dd2324757257c",
+   "url": "https://open.spotify.com/track/1eUBaizmRytNQuc55EyqWN",
+   "album_url": "https://open.spotify.com/album/0iK9cBzawSgH4iQcPiPpFD",
+   "played_at": "2026-12-22T15:21:45.948Z"
+  },
+  {
+   "name": "Six Feet Deep - Live from Auditorio Nacional, CDMX",
+   "artist": "The Warning",
+   "album": "Live from Auditorio Nacional, CDMX",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
+   "url": "https://open.spotify.com/track/54SyANvduVctJjUQAsQiGM",
+   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
+   "played_at": "2026-12-22T15:17:11.559Z"
+  },
+  {
+   "name": "Train, Train",
+   "artist": "Blackfoot",
+   "album": "Strikes",
+   "year": 1979,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b0cb99579af59e4a51f7887d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b0cb99579af59e4a51f7887d",
+   "url": "https://open.spotify.com/track/5bSpsKGoGKXOOfg7F3ZtKz",
+   "album_url": "https://open.spotify.com/album/2nI6tciaY3r6CQR8YkXaYM",
+   "played_at": "2026-12-22T15:14:09.311Z"
+  },
   {
    "name": "MONEY",
    "artist": "The Warning",
@@ -471,78 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0OULlj9KLRXrQCIpF6Y2MB",
    "album_url": "https://open.spotify.com/album/0OJ57wFQe0A7cGS1RrHyVv",
    "played_at": "2026-12-21T14:44:04.353Z"
-  },
-  {
-   "name": "Immigrant Song - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Mothership (Remastered)",
-   "year": 2007,
-   "image": "https://i.scdn.co/image/ab67616d00001e0222f1b6c28ce5735646b2e569",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27322f1b6c28ce5735646b2e569",
-   "url": "https://open.spotify.com/track/2uuMXKKmdXrY2XxsqTsGp0",
-   "album_url": "https://open.spotify.com/album/4wExFfncaUIqSgoxnqa3Eh",
-   "played_at": "2026-12-21T14:40:10.359Z"
-  },
-  {
-   "name": "Hungry Eyes - From \"Dirty Dancing\" Soundtrack",
-   "artist": "Eric Carmen",
-   "album": "Dirty Dancing (Original Motion Picture Soundtrack)",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ac19c6552524d207aac1277b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ac19c6552524d207aac1277b",
-   "url": "https://open.spotify.com/track/7eafuv44YprITfOdzfVLoU",
-   "album_url": "https://open.spotify.com/album/0mtLFaQ3hL371jsNraRo9g",
-   "played_at": "2026-12-21T14:37:43.059Z"
-  },
-  {
-   "name": "Wheel in the Sky",
-   "artist": "Journey",
-   "album": "Infinity",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e021b2a9188ac775e16998eb78d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731b2a9188ac775e16998eb78d",
-   "url": "https://open.spotify.com/track/215wUTQQUo2PElJFEFoB0d",
-   "album_url": "https://open.spotify.com/album/7K4Nk5fHkCuzNm5A6mdo2U",
-   "played_at": "2026-12-21T14:33:34.119Z"
-  },
-  {
-   "name": "Little Deuce Coupe - Remastered 2001",
-   "artist": "The Beach Boys",
-   "album": "Surfer Girl (Remastered)",
-   "year": 1963,
-   "image": "https://i.scdn.co/image/ab67616d00001e023149dcf7671f99b4b52f8b91",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733149dcf7671f99b4b52f8b91",
-   "url": "https://open.spotify.com/track/75WMOzv7195ziyx0qEw1yE",
-   "album_url": "https://open.spotify.com/album/1AhsZr98dNCfhO1XC4Ht7C",
-   "played_at": "2026-12-21T14:29:21.422Z"
-  },
-  {
-   "name": "Everything’s Falling",
-   "artist": "The Warning",
-   "album": "Everything’s Falling",
-   "year": 2026,
-   "image": "https://i.scdn.co/image/ab67616d00001e023d3a5263cbb23d7b8866a08c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733d3a5263cbb23d7b8866a08c",
-   "url": "https://open.spotify.com/track/4GVXHZ4QJe1lOvtfLsIORd",
-   "album_url": "https://open.spotify.com/album/0YJACBRXuL7jthY9RBtlS5",
-   "played_at": "2026-12-21T14:27:39.958Z"
-  },
-  {
-   "name": "T.N.T.",
-   "artist": "AC/DC",
-   "album": "High Voltage",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e028c7f355d649e0a3cfcf6fc39",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c7f355d649e0a3cfcf6fc39",
-   "url": "https://open.spotify.com/track/7LRMbd3LEoV5wZJvXT1Lwb",
-   "album_url": "https://open.spotify.com/album/19AUoKWRAaQYrggVvdQnqq",
-   "played_at": "2026-12-21T14:23:49.967Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10808,
+   "plays": 10810,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -566,7 +566,7 @@ window.LISTENING = {
   },
   {
    "name": "Madonna",
-   "plays": 2123,
+   "plays": 2124,
    "url": "https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW",
    "image": "https://i.scdn.co/image/ab67616d00001e026b44fa8f5415cc4c945117be"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28974,
+   "plays": 28975,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9862,
+   "plays": 9863,
    "covers": [
     {
      "name": "Amazing",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12113,
+   "plays": 12114,
    "covers": [
     {
      "name": "Material Girl",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15924,
+   "plays": 15926,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1358,7 +1358,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
      "url": "https://open.spotify.com/track/2drd2oHqFi0PCW13FXQnDG",
      "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
-     "plays": 525
+     "plays": 526
     },
     {
      "name": "If You Want Blood (You've Got It)",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18919,
+   "plays": 18920,
    "covers": [
     {
      "name": "ERROR",
@@ -1441,7 +1441,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
      "url": "https://open.spotify.com/track/3zgbw0cxkS1DQ36O5hGydt",
      "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-     "plays": 511
+     "plays": 512
     },
     {
      "name": "Shot In The Dark",
@@ -1492,19 +1492,6 @@ window.LISTENING = {
  ],
  "episodes": [
   {
-   "name": "ADAM CAROLLA GOES OFF ON RACE HUSTLERS, NITHYA RAMAN, MAMDANI! IT’S ALL F**KED!",
-   "show": "Adam Carolla Show",
-   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
-   "release_date": "2026-12-22",
-   "duration_ms": 1957747,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
-   "first_seen": "2026-12-22T13:40:02Z",
-   "progress_ms": 1321396,
-   "last_seen": "2026-12-22T13:40:02Z",
-   "url": "https://open.spotify.com/episode/72sUdNGZ41Cxis9B1kpcX3",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
-  },
-  {
    "name": "THE 2026 ACE AWARDS! Best Impression, Rant of the Year, Guest of the Year, and MORE!",
    "show": "Adam Carolla Show",
    "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
@@ -1512,9 +1499,22 @@ window.LISTENING = {
    "duration_ms": 6346866,
    "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
    "first_seen": "2026-12-22T12:40:02Z",
-   "progress_ms": 2618458,
-   "last_seen": "2026-12-22T13:10:02Z",
+   "progress_ms": 6054082,
+   "last_seen": "2026-12-22T15:40:03Z",
    "url": "https://open.spotify.com/episode/0sJMjFXTFVUZQx1WYGf2Uu",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
+  },
+  {
+   "name": "ADAM CAROLLA GOES OFF ON RACE HUSTLERS, NITHYA RAMAN, MAMDANI! IT’S ALL F**KED!",
+   "show": "Adam Carolla Show",
+   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
+   "release_date": "2026-12-22",
+   "duration_ms": 1957747,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
+   "first_seen": "2026-12-22T13:40:02Z",
+   "progress_ms": 2009009,
+   "last_seen": "2026-12-22T15:40:03Z",
+   "url": "https://open.spotify.com/episode/72sUdNGZ41Cxis9B1kpcX3",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   },
   {
