@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-22T03:40:10Z",
- "synced": "2026-12-22T03:40:02Z",
+ "generated": "2026-12-22T04:10:08Z",
+ "synced": "2026-12-22T04:10:02Z",
  "totals": {
   "plays": 126452,
   "hours": 8600.4,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Chapter 2: The Shadow of the Past",
+   "show": "The Fellowship of the Ring",
+   "show_uri": "spotify:show:5thw29eqjomhIDMY1XKsLk",
+   "release_date": "0000",
+   "duration_ms": 4710870,
+   "image": "https://i.scdn.co/image/ab6766630000db5bba2d92730db3aaa693bb3479",
+   "first_seen": "2026-12-21T04:10:02Z",
+   "progress_ms": 4710870,
+   "last_seen": "2026-12-22T04:10:02Z",
+   "url": "https://open.spotify.com/episode/1q2IJkLA5HoFX2QBHhzNkN",
+   "show_image": "https://i.scdn.co/image/ab6766630000db5bba2d92730db3aaa693bb3479"
+  },
+  {
    "name": "Mara Braun on Recruiting, Leadership & Finding Joy at Minnesota | SheSports the Podcast",
    "show": "SheSports the Podcast",
    "show_uri": "spotify:show:2AmRVAiZIqZc3Emwy8h3Km",
@@ -1555,19 +1568,6 @@ window.LISTENING = {
    "last_seen": "2026-12-21T20:10:02Z",
    "url": "https://open.spotify.com/episode/1GTLNilfbejlxX17OW8oqQ",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d"
-  },
-  {
-   "name": "Chapter 2: The Shadow of the Past",
-   "show": "The Fellowship of the Ring",
-   "show_uri": "spotify:show:5thw29eqjomhIDMY1XKsLk",
-   "release_date": "0000",
-   "duration_ms": 4710870,
-   "image": "https://i.scdn.co/image/ab6766630000db5bba2d92730db3aaa693bb3479",
-   "first_seen": "2026-12-21T04:10:02Z",
-   "progress_ms": 4710870,
-   "last_seen": "2026-12-21T18:40:02Z",
-   "url": "https://open.spotify.com/episode/1q2IJkLA5HoFX2QBHhzNkN",
-   "show_image": "https://i.scdn.co/image/ab6766630000db5bba2d92730db3aaa693bb3479"
   },
   {
    "name": "ACS w/ ROB SCHNEIDER LIVE from the SAGEBRUSH CANTINA! + Alan Dershowitz!",
