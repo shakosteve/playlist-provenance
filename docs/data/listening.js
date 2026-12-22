@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-22T17:10:08Z",
- "synced": "2026-12-22T17:10:02Z",
+ "generated": "2026-12-22T17:40:07Z",
+ "synced": "2026-12-22T17:40:02Z",
  "totals": {
   "plays": 126481,
   "hours": 8602.4,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Vivaldi’s new season: Ukraine liberates another 100 km² and eliminates 5,000 Russians",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-21",
+   "duration_ms": 2901681,
+   "image": "https://i.scdn.co/image/ab67656300005f1fca3914945cc2fb4dbf51b0a2",
+   "first_seen": "2026-12-22T17:40:02Z",
+   "progress_ms": 717745,
+   "last_seen": "2026-12-22T17:40:02Z",
+   "url": "https://open.spotify.com/episode/6kcQsfEYtfPUrvQ0dhL1lO",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
    "name": "THE 2026 ACE AWARDS! Best Impression, Rant of the Year, Guest of the Year, and MORE!",
    "show": "Adam Carolla Show",
    "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-21T05:10:03Z",
    "url": "https://open.spotify.com/episode/7JX2bUkWnEpTIjv40Q5EI0",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
-  },
-  {
-   "name": "Israel: Dozens injured at violent anti-government protests",
-   "show": "Newshour",
-   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
-   "release_date": "2026-12-20",
-   "duration_ms": 2594168,
-   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
-   "first_seen": "2026-12-20T23:10:02Z",
-   "progress_ms": 962141,
-   "last_seen": "2026-12-20T23:40:02Z",
-   "url": "https://open.spotify.com/episode/2h9re4BCFd02yf16jwc7IO",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
   }
  ],
  "top_shows": [
