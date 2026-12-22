@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-22T14:40:08Z",
- "synced": "2026-12-22T14:40:02Z",
+ "generated": "2026-12-22T15:10:07Z",
+ "synced": "2026-12-22T15:10:01Z",
  "totals": {
-  "plays": 126459,
-  "hours": 8600.9,
+  "plays": 126465,
+  "hours": 8601.3,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "MONEY",
+   "artist": "The Warning",
+   "album": "MONEY",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e6814ae84bffc82b6bd756b4",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e6814ae84bffc82b6bd756b4",
+   "url": "https://open.spotify.com/track/6uEwHhQjA253wuQQ6KDMAj",
+   "album_url": "https://open.spotify.com/album/5kVYC2LhvuwUxVhfLQ9i6T",
+   "played_at": "2026-12-22T15:04:35.773Z"
+  },
+  {
+   "name": "Once in a Lifetime - 2005 Remaster",
+   "artist": "Talking Heads",
+   "album": "Remain in Light (Deluxe Version)",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e56fa8c916dc6ce419dcf557",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e56fa8c916dc6ce419dcf557",
+   "url": "https://open.spotify.com/track/38Ngied9rBORlAbLYNCl4k",
+   "album_url": "https://open.spotify.com/album/3AQgdwMNCiN7awXch5fAaG",
+   "played_at": "2026-12-22T15:01:20.389Z"
+  },
+  {
+   "name": "Peaceful Easy Feeling - 2013 Remaster",
+   "artist": "Eagles",
+   "album": "Eagles (2013 Remaster)",
+   "year": 1972,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c13acd642ba9f6f5f127aa1b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c13acd642ba9f6f5f127aa1b",
+   "url": "https://open.spotify.com/track/40h65HAR8COEoqkMwUUQHu",
+   "album_url": "https://open.spotify.com/album/51B7LbLWgYLKBVSpkan8Z7",
+   "played_at": "2026-12-22T14:57:00.123Z"
+  },
+  {
+   "name": "A Beautiful Life",
+   "artist": "Dorothy",
+   "album": "Gifts From The Holy Ghost",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e021aa1b81fbee5a40d6fb4c8c2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa1b81fbee5a40d6fb4c8c2",
+   "url": "https://open.spotify.com/track/7jabc4dRHaNUBl7SDE881N",
+   "album_url": "https://open.spotify.com/album/258YZ2TUzI1SJBU626eYFc",
+   "played_at": "2026-12-22T14:52:41.528Z"
+  },
+  {
+   "name": "When Doves Cry",
+   "artist": "Prince",
+   "album": "Purple Rain",
+   "year": 1984,
+   "image": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738a2ce3f148f57584269c3782",
+   "url": "https://open.spotify.com/track/6sby78fghipoXHQLeeZFFH",
+   "album_url": "https://open.spotify.com/album/2umoqwMrmjBBPeaqgYu6J9",
+   "played_at": "2026-12-22T14:46:45.930Z"
+  },
+  {
+   "name": "25 or 6 to 4 - 2002 Remaster",
+   "artist": "Chicago",
+   "album": "Chicago II",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e02f97c928726d4abbaed5aebf9",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273f97c928726d4abbaed5aebf9",
+   "url": "https://open.spotify.com/track/7GqIDx2QVGOpd4r1fZaUUW",
+   "album_url": "https://open.spotify.com/album/0PRgsdDXQ8QPaDUetVF7yN",
+   "played_at": "2026-12-22T14:40:51.331Z"
+  },
   {
    "name": "Automatic Sun",
    "artist": "The Warning",
@@ -471,78 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/7LRMbd3LEoV5wZJvXT1Lwb",
    "album_url": "https://open.spotify.com/album/19AUoKWRAaQYrggVvdQnqq",
    "played_at": "2026-12-21T14:23:49.967Z"
-  },
-  {
-   "name": "You Really Got Me - 2015 Remaster",
-   "artist": "Van Halen",
-   "album": "Van Halen (Remastered)",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e0217dd812df38fed44d6d2036e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27317dd812df38fed44d6d2036e",
-   "url": "https://open.spotify.com/track/0upLyFR8Rr52ZpMp5esQoq",
-   "album_url": "https://open.spotify.com/album/7DdEbYFPKTZ8KB4z6L4UnQ",
-   "played_at": "2026-12-21T14:20:14.358Z"
-  },
-  {
-   "name": "Stairway to Heaven - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Led Zeppelin IV (Deluxe Edition)",
-   "year": 1971,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c8a11e48c91a982d086afc69",
-   "url": "https://open.spotify.com/track/5CQ30WqJwcep0pYcV4AMNc",
-   "album_url": "https://open.spotify.com/album/44Ig8dzqOkvkGDzaUof9lK",
-   "played_at": "2026-12-21T14:17:37.760Z"
-  },
-  {
-   "name": "Two Tickets to Paradise (2022 Remaster)",
-   "artist": "Eddie Money",
-   "album": "Eddie Money (2022 Remaster)",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e023678634414f6ced7e0f1a480",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733678634414f6ced7e0f1a480",
-   "url": "https://open.spotify.com/track/22CIOfLZB9z8He7WgHYAgH",
-   "album_url": "https://open.spotify.com/album/5gMrkmI53zEn98WDwU0iye",
-   "played_at": "2026-12-20T22:44:31.297Z"
-  },
-  {
-   "name": "Nobody's Fool",
-   "artist": "Cinderella",
-   "album": "Night Songs",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e028e591199defaa8a0fcfca286",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738e591199defaa8a0fcfca286",
-   "url": "https://open.spotify.com/track/01Q4wU19hamqnhNjtuvTyI",
-   "album_url": "https://open.spotify.com/album/6Af1uU7Di8q9oHyXpgvrmY",
-   "played_at": "2026-12-20T22:40:30.383Z"
-  },
-  {
-   "name": "Who Made Who",
-   "artist": "AC/DC",
-   "album": "Who Made Who",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e024338785835437128f20a57fb",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734338785835437128f20a57fb",
-   "url": "https://open.spotify.com/track/6rvldt6EoZwzogApECUCwd",
-   "album_url": "https://open.spotify.com/album/07EFoHHspqSwsmkbnWaB4A",
-   "played_at": "2026-12-20T21:14:48.269Z"
-  },
-  {
-   "name": "No Rain",
-   "artist": "Blind Melon",
-   "album": "Blind Melon",
-   "year": 1992,
-   "image": "https://i.scdn.co/image/ab67616d00001e027ed1df1690df31d094d7c2bc",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2737ed1df1690df31d094d7c2bc",
-   "url": "https://open.spotify.com/track/6txWz9UapYHVxEd7dDIHXT",
-   "album_url": "https://open.spotify.com/album/55jET4vDioHHd7ztX7OX3h",
-   "played_at": "2026-12-20T21:11:20.768Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10807,
+   "plays": 10808,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28972,
+   "plays": 28974,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1004,7 +1004,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273c13acd642ba9f6f5f127aa1b",
      "url": "https://open.spotify.com/track/4yugZvBYaoREkJKtbG08Qr",
      "album_url": "https://open.spotify.com/album/51B7LbLWgYLKBVSpkan8Z7",
-     "plays": 506
+     "plays": 507
     },
     {
      "name": "Sweet Emotion",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33256,
+   "plays": 33258,
    "covers": [
     {
      "name": "Back In Black",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18917,
+   "plays": 18919,
    "covers": [
     {
      "name": "ERROR",
@@ -1749,7 +1749,7 @@ window.LISTENING = {
     "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa1b81fbee5a40d6fb4c8c2",
     "url": "https://open.spotify.com/track/7jabc4dRHaNUBl7SDE881N",
     "album_url": "https://open.spotify.com/album/258YZ2TUzI1SJBU626eYFc",
-    "plays": 176,
+    "plays": 177,
     "total": 45,
     "run_back": 38,
     "went_back": 6,
