@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-23T11:40:08Z",
- "synced": "2026-12-23T11:40:01Z",
+ "generated": "2026-12-23T12:40:07Z",
+ "synced": "2026-12-23T12:40:02Z",
  "totals": {
   "plays": 126500,
   "hours": 8603.7,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "The Social Security Age Hits 67 Next Week, as Life Expectancy Rises to 79.3",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-22",
+   "duration_ms": 1787193,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2026-12-23T12:40:02Z",
+   "progress_ms": 276856,
+   "last_seen": "2026-12-23T12:40:02Z",
+   "url": "https://open.spotify.com/episode/3UVkMD0lHzYng3UWOZELTr",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
+   "name": "Kennedy Saves You From Holiday Flight Delays",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2026-12-22",
+   "duration_ms": 810717,
+   "image": "https://i.scdn.co/image/ab67656300005f1f08141dc525b3e8a4a19e0888",
+   "first_seen": "2026-12-23T12:40:02Z",
+   "progress_ms": 810717,
+   "last_seen": "2026-12-23T12:40:02Z",
+   "url": "https://open.spotify.com/episode/05yULXXRmXO4lnPWOsRG80",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
+  {
    "name": "Vivaldi’s new season: Ukraine liberates another 100 km² and eliminates 5,000 Russians",
    "show": "Ukraine: The Latest",
    "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
@@ -1620,32 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-21T14:40:03Z",
    "url": "https://open.spotify.com/episode/5Va6jB6VQIn5XJWfyVLwud",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
-  },
-  {
-   "name": "Edward Lucas: Russia Is Heading for Collapse. But First, It's Coming for Europe",
-   "show": "Decoding Geopolitics Podcast with Dominik Presl",
-   "show_uri": "spotify:show:4280ZedhnCYLFurjyzjmco",
-   "release_date": "2026-12-21",
-   "duration_ms": 1711166,
-   "image": "https://i.scdn.co/image/ab67656300005f1f261b2f94e55981f1ecf4a164",
-   "first_seen": "2026-12-21T13:10:02Z",
-   "progress_ms": 1658990,
-   "last_seen": "2026-12-21T13:40:03Z",
-   "url": "https://open.spotify.com/episode/0IoEsOxhMOlc6zmwGav2ja",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fab3cb125200d6c73efdfc670"
-  },
-  {
-   "name": "Goldman's Hatzius and Snider on What Stocks and the Economy Will Do in 2027",
-   "show": "Odd Lots",
-   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
-   "release_date": "2026-12-18",
-   "duration_ms": 3352163,
-   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
-   "first_seen": "2026-12-21T05:10:03Z",
-   "progress_ms": 869230,
-   "last_seen": "2026-12-21T05:10:03Z",
-   "url": "https://open.spotify.com/episode/7JX2bUkWnEpTIjv40Q5EI0",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
   }
  ],
  "top_shows": [
