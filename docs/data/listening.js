@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-23T13:10:09Z",
- "synced": "2026-12-23T13:10:01Z",
+ "generated": "2026-12-23T13:40:07Z",
+ "synced": "2026-12-23T13:40:02Z",
  "totals": {
-  "plays": 126500,
-  "hours": 8603.7,
+  "plays": 126503,
+  "hours": 8603.9,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Shooting Star - 2015 Remaster",
+   "artist": "Bad Company",
+   "album": "Straight Shooter (Remastered)",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e47e0a32972df08dd91ef674",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e47e0a32972df08dd91ef674",
+   "url": "https://open.spotify.com/track/642U3n2uOkip6RIbLcUCwp",
+   "album_url": "https://open.spotify.com/album/7357FQavIXJYY4p1VYQd1Z",
+   "played_at": "2026-12-23T13:30:56.503Z"
+  },
+  {
+   "name": "Ladies And Gentlemen",
+   "artist": "Saliva",
+   "album": "Blood Stained Love Story",
+   "year": 2007,
+   "image": "https://i.scdn.co/image/ab67616d00001e0251de78c6e6de578bd16769bd",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27351de78c6e6de578bd16769bd",
+   "url": "https://open.spotify.com/track/48ncRBVLgiu8MY7O70VVw5",
+   "album_url": "https://open.spotify.com/album/1JA2ZEDY4s6N08dbLCrbAz",
+   "played_at": "2026-12-23T13:24:35.013Z"
+  },
+  {
+   "name": "Narcisista",
+   "artist": "The Warning",
+   "album": "Narcisista",
+   "year": 2019,
+   "image": "https://i.scdn.co/image/ab67616d00001e026954a9b87f2b99b031c0920b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736954a9b87f2b99b031c0920b",
+   "url": "https://open.spotify.com/track/7ECZGiOoEPSxnPBU25Tc3f",
+   "album_url": "https://open.spotify.com/album/0hToDKGzPWAXCrr7n2sKlM",
+   "played_at": "2026-12-23T13:20:57.214Z"
+  },
   {
    "name": "In Your Eyes",
    "artist": "Peter Gabriel",
@@ -504,45 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
    "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
    "played_at": "2026-12-22T14:21:38.492Z"
-  },
-  {
-   "name": "Borderline",
-   "artist": "Madonna",
-   "album": "Borderline",
-   "year": 1984,
-   "image": "https://i.scdn.co/image/ab67616d00001e02562ce96025289488ff8ba4b6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273562ce96025289488ff8ba4b6",
-   "url": "https://open.spotify.com/track/4sfSGt1c19O2LI7lLn272S",
-   "album_url": "https://open.spotify.com/album/6cjHCJvAo9ohp6jsY8QcdQ",
-   "played_at": "2026-12-22T14:17:40.731Z"
-  },
-  {
-   "name": "Big Time - 2012 Remaster",
-   "artist": "Peter Gabriel",
-   "album": "So (25th Anniversary Deluxe Edition)",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e0255ca4eeb9d2b6d51d04f19eb",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27355ca4eeb9d2b6d51d04f19eb",
-   "url": "https://open.spotify.com/track/6IuOHB4yZcU935GKqT1K6I",
-   "album_url": "https://open.spotify.com/album/1vJ8rCzq6BJtKGz9Yf6oT3",
-   "played_at": "2026-12-22T14:13:41.934Z"
-  },
-  {
-   "name": "The Wizard - 2014 Remaster",
-   "artist": "Black Sabbath",
-   "album": "Black Sabbath (2014 Remaster)",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e02975ae67d8fb422586b8e2f83",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273975ae67d8fb422586b8e2f83",
-   "url": "https://open.spotify.com/track/6sjTzevtstOxOMsFsypsEm",
-   "album_url": "https://open.spotify.com/album/4ZLy3U2q17Yjw7jkjXPJQj",
-   "played_at": "2026-12-21T20:42:24.814Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10812,
+   "plays": 10813,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28981,
+   "plays": 28982,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12114,
+   "plays": 12115,
    "covers": [
     {
      "name": "Material Girl",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15930,
+   "plays": 15931,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1764,7 +1764,7 @@ window.LISTENING = {
     "image_large": "https://i.scdn.co/image/ab67616d0000b2736954a9b87f2b99b031c0920b",
     "url": "https://open.spotify.com/track/7ECZGiOoEPSxnPBU25Tc3f",
     "album_url": "https://open.spotify.com/album/0hToDKGzPWAXCrr7n2sKlM",
-    "plays": 324,
+    "plays": 325,
     "total": 44,
     "run_back": 35,
     "went_back": 4,
