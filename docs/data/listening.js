@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-23T13:40:07Z",
- "synced": "2026-12-23T13:40:02Z",
+ "generated": "2026-12-23T14:10:10Z",
+ "synced": "2026-12-23T14:10:02Z",
  "totals": {
-  "plays": 126503,
-  "hours": 8603.9,
+  "plays": 126510,
+  "hours": 8604.3,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Hey You",
+   "artist": "The Rumours",
+   "album": "Suck It",
+   "year": 2020,
+   "image": "https://i.scdn.co/image/ab67616d00001e026eccd72f6088746bbe6505e2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736eccd72f6088746bbe6505e2",
+   "url": "https://open.spotify.com/track/03XEyNTHH7pYBQlGpmx1KN",
+   "album_url": "https://open.spotify.com/album/4vRrW6y94BPhKv7PddBJ38",
+   "played_at": "2026-12-23T14:04:17.470Z"
+  },
+  {
+   "name": "Rock Of Ages",
+   "artist": "Def Leppard",
+   "album": "Pyromania (Deluxe)",
+   "year": 1983,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c56fbdf8c58463a4cced0d03",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c56fbdf8c58463a4cced0d03",
+   "url": "https://open.spotify.com/track/2AmEv442DGwSxMGZ9XEvBA",
+   "album_url": "https://open.spotify.com/album/3MJoDIkQxY0MTXE8fqzmPu",
+   "played_at": "2026-12-23T14:01:42.571Z"
+  },
+  {
+   "name": "Time in a Bottle",
+   "artist": "Jim Croce",
+   "album": "You Don't Mess Around With Jim",
+   "year": 1972,
+   "image": "https://i.scdn.co/image/ab67616d00001e025b7a6cabbcb9fe150966563c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735b7a6cabbcb9fe150966563c",
+   "url": "https://open.spotify.com/track/7uWFUpGuEfmxYeymkV95jn",
+   "album_url": "https://open.spotify.com/album/0dZaHQ0OJlIyVrEuvnXmS9",
+   "played_at": "2026-12-23T13:57:34.167Z"
+  },
+  {
+   "name": "Shot In The Dark",
+   "artist": "AC/DC",
+   "album": "POWER UP",
+   "year": 2020,
+   "image": "https://i.scdn.co/image/ab67616d00001e026ee202215547101d947d4b9f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736ee202215547101d947d4b9f",
+   "url": "https://open.spotify.com/track/0sfdiwck2xr4PteGOdyOfz",
+   "album_url": "https://open.spotify.com/album/3bTNxJYk2bwdWBMtrjBxb0",
+   "played_at": "2026-12-23T13:55:05.214Z"
+  },
+  {
+   "name": "Here I Go Again - Cover",
+   "artist": "Violet Orlandi, Sershen&Zaritskaya",
+   "album": "Ruining Classics (Vol. 3)",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e023b4362147e2b0595d512033e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733b4362147e2b0595d512033e",
+   "url": "https://open.spotify.com/track/6Flq0WsZo430Q9yr5606L7",
+   "album_url": "https://open.spotify.com/album/1HQjquKVJ3gWSwyVaPSyBB",
+   "played_at": "2026-12-23T13:51:59.514Z"
+  },
+  {
+   "name": "Sunrise",
+   "artist": "Norah Jones",
+   "album": "Feels Like Home",
+   "year": 2004,
+   "image": "https://i.scdn.co/image/ab67616d00001e0264026be0e09c1beda2f67c32",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27364026be0e09c1beda2f67c32",
+   "url": "https://open.spotify.com/track/7zkLpY72g6lKQbiHDqri1S",
+   "album_url": "https://open.spotify.com/album/7GaAXgbFSpcJOiLlFGYyOL",
+   "played_at": "2026-12-23T13:47:21.294Z"
+  },
+  {
+   "name": "You Suck, Baby",
+   "artist": "The Rumours",
+   "album": "Suck It",
+   "year": 2020,
+   "image": "https://i.scdn.co/image/ab67616d00001e026eccd72f6088746bbe6505e2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736eccd72f6088746bbe6505e2",
+   "url": "https://open.spotify.com/track/4c9i9qIhwRbajZi1L0rY6a",
+   "album_url": "https://open.spotify.com/album/4vRrW6y94BPhKv7PddBJ38",
+   "played_at": "2026-12-23T13:44:00.117Z"
+  },
   {
    "name": "Shooting Star - 2015 Remaster",
    "artist": "Bad Company",
@@ -460,83 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/7jabc4dRHaNUBl7SDE881N",
    "album_url": "https://open.spotify.com/album/258YZ2TUzI1SJBU626eYFc",
    "played_at": "2026-12-22T14:52:41.528Z"
-  },
-  {
-   "name": "When Doves Cry",
-   "artist": "Prince",
-   "album": "Purple Rain",
-   "year": 1984,
-   "image": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738a2ce3f148f57584269c3782",
-   "url": "https://open.spotify.com/track/6sby78fghipoXHQLeeZFFH",
-   "album_url": "https://open.spotify.com/album/2umoqwMrmjBBPeaqgYu6J9",
-   "played_at": "2026-12-22T14:46:45.930Z"
-  },
-  {
-   "name": "25 or 6 to 4 - 2002 Remaster",
-   "artist": "Chicago",
-   "album": "Chicago II",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f97c928726d4abbaed5aebf9",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f97c928726d4abbaed5aebf9",
-   "url": "https://open.spotify.com/track/7GqIDx2QVGOpd4r1fZaUUW",
-   "album_url": "https://open.spotify.com/album/0PRgsdDXQ8QPaDUetVF7yN",
-   "played_at": "2026-12-22T14:40:51.331Z"
-  },
-  {
-   "name": "Automatic Sun",
-   "artist": "The Warning",
-   "album": "Automatic Sun",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c182aaf9aa95dab76259045d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c182aaf9aa95dab76259045d",
-   "url": "https://open.spotify.com/track/3p8SLhMdp3M5cusqAp6H3L",
-   "album_url": "https://open.spotify.com/album/1j7amuuid5B0Hf9I6I1PLZ",
-   "played_at": "2026-12-22T14:36:01.004Z"
-  },
-  {
-   "name": "Oh Well - Live",
-   "artist": "Jimmy Page, The Black Crowes",
-   "album": "Live at the Greek",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fa6e624fbe4dbca748770195",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fa6e624fbe4dbca748770195",
-   "url": "https://open.spotify.com/track/7aXIxImquOi2PkaC6n5CFh",
-   "album_url": "https://open.spotify.com/album/27DJov9N9ian0RrcMO1Iak",
-   "played_at": "2026-12-22T14:32:49.527Z"
-  },
-  {
-   "name": "Surfin' U.S.A. - Remastered 2001",
-   "artist": "The Beach Boys",
-   "album": "Surfin' USA (Remastered)",
-   "year": 1963,
-   "image": "https://i.scdn.co/image/ab67616d00001e027cb33b8fab5302942e6a78fb",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2737cb33b8fab5302942e6a78fb",
-   "url": "https://open.spotify.com/track/0wz1LjDb9ZNEYwOmDJ3Q4b",
-   "album_url": "https://open.spotify.com/album/6u5tGarzvESDsQiIpC4SlI",
-   "played_at": "2026-12-22T14:28:30.323Z"
-  },
-  {
-   "name": "Barracuda",
-   "artist": "Heart",
-   "album": "Little Queen",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
-   "url": "https://open.spotify.com/track/4KfSdst7rW39C0sfhArdrz",
-   "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
-   "played_at": "2026-12-22T14:26:00.435Z"
-  },
-  {
-   "name": "XXI Century Blood",
-   "artist": "The Warning",
-   "album": "XXI Century Blood",
-   "year": 2017,
-   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
-   "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
-   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "played_at": "2026-12-22T14:21:38.492Z"
   }
  ],
  "top_artists": [
@@ -548,7 +548,7 @@ window.LISTENING = {
   },
   {
    "name": "AC/DC",
-   "plays": 4037,
+   "plays": 4038,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28982,
+   "plays": 28983,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33265,
+   "plays": 33266,
    "covers": [
     {
      "name": "Back In Black",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12115,
+   "plays": 12116,
    "covers": [
     {
      "name": "Material Girl",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18926,
+   "plays": 18930,
    "covers": [
     {
      "name": "ERROR",
@@ -1452,7 +1452,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2736ee202215547101d947d4b9f",
      "url": "https://open.spotify.com/track/0sfdiwck2xr4PteGOdyOfz",
      "album_url": "https://open.spotify.com/album/3bTNxJYk2bwdWBMtrjBxb0",
-     "plays": 481
+     "plays": 482
     },
     {
      "name": "The Barbarians",
@@ -1474,7 +1474,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2736eccd72f6088746bbe6505e2",
      "url": "https://open.spotify.com/track/4c9i9qIhwRbajZi1L0rY6a",
      "album_url": "https://open.spotify.com/album/4vRrW6y94BPhKv7PddBJ38",
-     "plays": 432
+     "plays": 434
     },
     {
      "name": "VENT'ANNI",
@@ -1499,10 +1499,23 @@ window.LISTENING = {
    "duration_ms": 1787193,
    "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
    "first_seen": "2026-12-23T12:40:02Z",
-   "progress_ms": 1562023,
-   "last_seen": "2026-12-23T13:10:02Z",
+   "progress_ms": 1674367,
+   "last_seen": "2026-12-23T14:10:04Z",
    "url": "https://open.spotify.com/episode/3UVkMD0lHzYng3UWOZELTr",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
+   "name": "US won’t protect Ukraine unless Europe makes deal with Putin, says Kushner",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-22",
+   "duration_ms": 3703823,
+   "image": "https://i.scdn.co/image/ab67656300005f1f5654cff1c546c55f03c57c79",
+   "first_seen": "2026-12-23T14:10:02Z",
+   "progress_ms": 168243,
+   "last_seen": "2026-12-23T14:10:02Z",
+   "url": "https://open.spotify.com/episode/7pPPj8ustT3zepGJZ1yDlR",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   },
   {
    "name": "Kennedy Saves You From Holiday Flight Delays",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-21T20:10:02Z",
    "url": "https://open.spotify.com/episode/1GTLNilfbejlxX17OW8oqQ",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d"
-  },
-  {
-   "name": "ACS w/ ROB SCHNEIDER LIVE from the SAGEBRUSH CANTINA! + Alan Dershowitz!",
-   "show": "Adam Carolla Show",
-   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
-   "release_date": "2026-12-21",
-   "duration_ms": 6404205,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
-   "first_seen": "2026-12-21T13:40:03Z",
-   "progress_ms": 6456185,
-   "last_seen": "2026-12-21T14:40:03Z",
-   "url": "https://open.spotify.com/episode/5Va6jB6VQIn5XJWfyVLwud",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   }
  ],
  "top_shows": [
