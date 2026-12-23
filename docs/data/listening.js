@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-23T21:40:09Z",
- "synced": "2026-12-23T21:40:02Z",
+ "generated": "2026-12-23T22:10:36Z",
+ "synced": "2026-12-23T22:10:02Z",
  "totals": {
-  "plays": 126520,
-  "hours": 8605.0,
+  "plays": 126521,
+  "hours": 8605.1,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Sweet Dreams (Are Made of This) - 2005 Remaster",
+   "artist": "Eurythmics, Annie Lennox, Dave Stewart",
+   "album": "Sweet Dreams (Are Made Of This)",
+   "year": 1983,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b3994c94dfb241923664bb4d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b3994c94dfb241923664bb4d",
+   "url": "https://open.spotify.com/track/1TfqLAPs4K3s2rJMoCokcS",
+   "album_url": "https://open.spotify.com/album/5jNDWA19BJbE24x1UUJGRY",
+   "played_at": "2026-12-23T21:54:01.928Z"
+  },
   {
    "name": "Time After Time",
    "artist": "Ozzy Osbourne",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/54TaGh2JKs1pO9daXNXI5q",
    "album_url": "https://open.spotify.com/album/3ZtICWkqezf0bBTUwY1Khe",
    "played_at": "2026-12-22T16:23:59.760Z"
-  },
-  {
-   "name": "I'd Do Anything For Love (But I Won't Do That) - Single Edit",
-   "artist": "Meat Loaf",
-   "album": "Bat Out Of Hell II: Back Into Hell",
-   "year": 1993,
-   "image": "https://i.scdn.co/image/ab67616d00001e02577bafd70c666aac2e72f69d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273577bafd70c666aac2e72f69d",
-   "url": "https://open.spotify.com/track/391CwgcBxvUHmEKda2b5In",
-   "album_url": "https://open.spotify.com/album/2frbTcZJoMRuAbeXpuOx0Z",
-   "played_at": "2026-12-22T16:20:36.959Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33269,
+   "plays": 33270,
    "covers": [
     {
      "name": "Back In Black",
