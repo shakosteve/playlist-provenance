@@ -6,8 +6,8 @@
   "description": "",
   "public": true,
   "followers": 0,
-  "snapshot_id": "AAAC+/z1F+/YvS6cBfxUDFoPvD2HZrTZ",
-  "fetched": "2026-12-17T19:10:15Z",
+  "snapshot_id": "AAAC/LKDJxZQgD71fSimRkOytgDEAb0v",
+  "fetched": "2026-12-23T04:10:14Z",
   "tracks": [
     {
       "uri": "spotify:track:08mG3Y1vljYA6bvDt4Wqkj",
@@ -13142,6 +13142,24 @@
       "isrc": "USSM10011897",
       "added_at": "2026-12-17T18:45:59Z",
       "release_date": "1973-01-05",
+      "explicit": false,
+      "is_local": false
+    },
+    {
+      "uri": "spotify:track:19txMjzbTYvWTBYpsD3URU",
+      "name": "In Your Eyes",
+      "artists": [
+        "Peter Gabriel"
+      ],
+      "artist_uris": [
+        "spotify:artist:7C4sUpWGlTy7IANjruj02I"
+      ],
+      "album": "Rated PG",
+      "album_uri": "spotify:album:2r2ARjGkLgHq9FaZW1ytzO",
+      "duration_ms": 307019,
+      "isrc": "GBCPB1901878",
+      "added_at": "2026-12-23T03:47:18Z",
+      "release_date": "2019-04-26",
       "explicit": false,
       "is_local": false
     }

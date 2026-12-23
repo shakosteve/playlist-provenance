@@ -3,8 +3,17 @@
   <title>Liked Songs</title>
   <creator>Steven</creator>
   <info>https://open.spotify.com/collection/tracks</info>
-  <date>2026-12-17T19:10:24Z</date>
+  <date>2026-12-23T04:10:22Z</date>
   <trackList>
+    <track>
+      <title>In Your Eyes</title>
+      <creator>Peter Gabriel</creator>
+      <album>Rated PG</album>
+      <duration>307019</duration>
+      <identifier>isrc:GBCPB1901878</identifier>
+      <identifier>spotify:track:19txMjzbTYvWTBYpsD3URU</identifier>
+      <info>https://open.spotify.com/track/19txMjzbTYvWTBYpsD3URU</info>
+    </track>
     <track>
       <title>Dream On</title>
       <creator>Aerosmith</creator>

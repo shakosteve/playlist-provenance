@@ -7,8 +7,26 @@
   "public": false,
   "followers": null,
   "snapshot_id": null,
-  "fetched": "2026-12-17T19:10:24Z",
+  "fetched": "2026-12-23T04:10:22Z",
   "tracks": [
+    {
+      "uri": "spotify:track:19txMjzbTYvWTBYpsD3URU",
+      "name": "In Your Eyes",
+      "artists": [
+        "Peter Gabriel"
+      ],
+      "artist_uris": [
+        "spotify:artist:7C4sUpWGlTy7IANjruj02I"
+      ],
+      "album": "Rated PG",
+      "album_uri": "spotify:album:2r2ARjGkLgHq9FaZW1ytzO",
+      "duration_ms": 307019,
+      "isrc": "GBCPB1901878",
+      "added_at": "2026-12-23T03:47:17Z",
+      "release_date": "2019-04-26",
+      "explicit": false,
+      "is_local": false
+    },
     {
       "uri": "spotify:track:5Ih9gbqyxCzTJ43nuSuKnC",
       "name": "Dream On",
