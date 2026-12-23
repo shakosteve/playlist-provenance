@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-23T19:10:09Z",
- "synced": "2026-12-23T19:10:02Z",
+ "generated": "2026-12-23T19:40:09Z",
+ "synced": "2026-12-23T19:40:02Z",
  "totals": {
-  "plays": 126516,
-  "hours": 8604.7,
+  "plays": 126520,
+  "hours": 8605.0,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Time After Time",
+   "artist": "Ozzy Osbourne",
+   "album": "No More Tears (Expanded Edition)",
+   "year": 1991,
+   "image": "https://i.scdn.co/image/ab67616d00001e02509342e69eb341df70e5c2e3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273509342e69eb341df70e5c2e3",
+   "url": "https://open.spotify.com/track/1U7WBCkBxc7bGeP6v5juEq",
+   "album_url": "https://open.spotify.com/album/6eh82ojicL8RSJF7GkYTh7",
+   "played_at": "2026-12-23T19:27:19.019Z"
+  },
+  {
+   "name": "Da Ya Think I'm Sexy?",
+   "artist": "Rod Stewart",
+   "album": "Blondes Have More Fun",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d6806ddfc58bbaa0cb3e9fa5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d6806ddfc58bbaa0cb3e9fa5",
+   "url": "https://open.spotify.com/track/4z7maGZkAonDlXlwo8q69f",
+   "album_url": "https://open.spotify.com/album/38tXOrjXUUfQWWV2DRwMio",
+   "played_at": "2026-12-23T19:22:58.302Z"
+  },
+  {
+   "name": "Love Alive",
+   "artist": "Heart",
+   "album": "Little Queen",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
+   "url": "https://open.spotify.com/track/5tVYmyLGmwJAdyXOGAKdHI",
+   "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
+   "played_at": "2026-12-23T19:17:26.423Z"
+  },
+  {
+   "name": "Southern Cross - 2005 Remaster",
+   "artist": "Crosby, Stills & Nash",
+   "album": "Daylight Again (Deluxe Edition)",
+   "year": 1982,
+   "image": "https://i.scdn.co/image/ab67616d00001e02114c0d586b9e7052518e9d1e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273114c0d586b9e7052518e9d1e",
+   "url": "https://open.spotify.com/track/5AoZknxgY6F25gAcVahO41",
+   "album_url": "https://open.spotify.com/album/7mepsTLhRL4ghKLZ4oB31u",
+   "played_at": "2026-12-23T19:13:04.201Z"
+  },
   {
    "name": "The Power (7\" Version)",
    "artist": "SNAP!",
@@ -493,50 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/391CwgcBxvUHmEKda2b5In",
    "album_url": "https://open.spotify.com/album/2frbTcZJoMRuAbeXpuOx0Z",
    "played_at": "2026-12-22T16:20:36.959Z"
-  },
-  {
-   "name": "Take Me Down",
-   "artist": "The Warning",
-   "album": "ESCAPE THE MIND",
-   "year": 2015,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ebd25082bf514bd05cc4cfd2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
-   "url": "https://open.spotify.com/track/7n2kGq8dsu3JtJUlPSpHS0",
-   "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
-   "played_at": "2026-12-22T15:34:08.951Z"
-  },
-  {
-   "name": "Take Me Down",
-   "artist": "The Pretty Reckless",
-   "album": "Who You Selling For",
-   "year": 2016,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c8c07abc6bd4f9f815a96872",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c8c07abc6bd4f9f815a96872",
-   "url": "https://open.spotify.com/track/2j219ocVSxgt7eZ3KNw9a6",
-   "album_url": "https://open.spotify.com/album/6q2xelSrpNPLJ4KkKgDkRA",
-   "played_at": "2026-12-22T15:30:04.159Z"
-  },
-  {
-   "name": "Gonna Make You Sweat (Everybody Dance Now) (feat. Freedom Williams)",
-   "artist": "C & C Music Factory, Freedom Williams",
-   "album": "Super Hits",
-   "year": 2000,
-   "image": "https://i.scdn.co/image/ab67616d00001e02bf6cc1130a676e73730f6311",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273bf6cc1130a676e73730f6311",
-   "url": "https://open.spotify.com/track/7eheoW4hxrH51ww2QePVwF",
-   "album_url": "https://open.spotify.com/album/7wlnHCWKkBXBWtYgpaCaz7",
-   "played_at": "2026-12-22T15:25:50.458Z"
-  },
-  {
-   "name": "Erotica",
-   "artist": "Madonna",
-   "album": "Erotica",
-   "year": 1992,
-   "image": "https://i.scdn.co/image/ab67616d00001e02bc3f5b9fac4dd2324757257c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273bc3f5b9fac4dd2324757257c",
-   "url": "https://open.spotify.com/track/1eUBaizmRytNQuc55EyqWN",
-   "album_url": "https://open.spotify.com/album/0iK9cBzawSgH4iQcPiPpFD",
-   "played_at": "2026-12-22T15:21:45.948Z"
   }
  ],
  "top_artists": [
@@ -584,7 +584,7 @@ window.LISTENING = {
   },
   {
    "name": "Heart",
-   "plays": 1949,
+   "plays": 1950,
    "url": "https://open.spotify.com/artist/34jw2BbxjoYalTp8cJFCPv",
    "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0"
   },
@@ -721,7 +721,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
    "url": "https://open.spotify.com/track/4KfSdst7rW39C0sfhArdrz",
    "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
-   "plays": 920
+   "plays": 921
   },
   {
    "name": "Folsom Prison Blues",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28983,
+   "plays": 28985,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -949,7 +949,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
      "url": "https://open.spotify.com/track/4KfSdst7rW39C0sfhArdrz",
      "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
-     "plays": 920
+     "plays": 921
     },
     {
      "name": "Iron Man - 2012 - Remaster",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33268,
+   "plays": 33269,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9867,
+   "plays": 9868,
    "covers": [
     {
      "name": "Amazing",
@@ -1137,7 +1137,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273509342e69eb341df70e5c2e3",
      "url": "https://open.spotify.com/track/0S3gpZzlT9Hb7CCSV2owX7",
      "album_url": "https://open.spotify.com/album/6eh82ojicL8RSJF7GkYTh7",
-     "plays": 543
+     "plays": 544
     },
     {
      "name": "Janie's Got A Gun",
