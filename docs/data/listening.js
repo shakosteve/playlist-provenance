@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-23T15:40:08Z",
- "synced": "2026-12-23T15:40:02Z",
+ "generated": "2026-12-23T16:10:07Z",
+ "synced": "2026-12-23T16:10:02Z",
  "totals": {
   "plays": 126510,
   "hours": 8604.3,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "US won’t protect Ukraine unless Europe makes deal with Putin, says Kushner",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-22",
+   "duration_ms": 3703823,
+   "image": "https://i.scdn.co/image/ab67656300005f1f5654cff1c546c55f03c57c79",
+   "first_seen": "2026-12-23T14:10:02Z",
+   "progress_ms": 1849942,
+   "last_seen": "2026-12-23T16:10:02Z",
+   "url": "https://open.spotify.com/episode/7pPPj8ustT3zepGJZ1yDlR",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
    "name": "The Social Security Age Hits 67 Next Week, as Life Expectancy Rises to 79.3",
    "show": "WSJ Opinion: Potomac Watch",
    "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-23T14:10:04Z",
    "url": "https://open.spotify.com/episode/3UVkMD0lHzYng3UWOZELTr",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "US won’t protect Ukraine unless Europe makes deal with Putin, says Kushner",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-22",
-   "duration_ms": 3703823,
-   "image": "https://i.scdn.co/image/ab67656300005f1f5654cff1c546c55f03c57c79",
-   "first_seen": "2026-12-23T14:10:02Z",
-   "progress_ms": 168243,
-   "last_seen": "2026-12-23T14:10:02Z",
-   "url": "https://open.spotify.com/episode/7pPPj8ustT3zepGJZ1yDlR",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   },
   {
    "name": "Kennedy Saves You From Holiday Flight Delays",
