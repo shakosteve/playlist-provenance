@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-23T00:40:08Z",
- "synced": "2026-12-23T00:40:01Z",
+ "generated": "2026-12-23T01:10:08Z",
+ "synced": "2026-12-23T01:10:02Z",
  "totals": {
-  "plays": 126496,
-  "hours": 8603.3,
+  "plays": 126499,
+  "hours": 8603.6,
   "artists": 706,
-  "albums": 1545,
+  "albums": 1546,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Gifts From The Holy Ghost",
+   "artist": "Dorothy",
+   "album": "Gifts From The Holy Ghost",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e021aa1b81fbee5a40d6fb4c8c2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa1b81fbee5a40d6fb4c8c2",
+   "url": "https://open.spotify.com/track/0nO4haW10rA70k1KQqlVdn",
+   "album_url": "https://open.spotify.com/album/258YZ2TUzI1SJBU626eYFc",
+   "played_at": "2026-12-23T00:52:48.226Z"
+  },
+  {
+   "name": "Rocket Man (I Think It's Going To Be A Long, Long Time)",
+   "artist": "Elton John",
+   "album": "Honky Chateau",
+   "year": 1972,
+   "image": "https://i.scdn.co/image/ab67616d00001e023009007708ab5134936a58b3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733009007708ab5134936a58b3",
+   "url": "https://open.spotify.com/track/3gdewACMIVMEWVbyb8O9sY",
+   "album_url": "https://open.spotify.com/album/2ei2X6ghPnw7YRwQtAH075",
+   "played_at": "2026-12-23T00:48:28.528Z"
+  },
+  {
+   "name": "Separate Ways (Worlds Apart) [2023 Remaster]",
+   "artist": "Journey",
+   "album": "Frontiers (2023 Remaster)",
+   "year": 1983,
+   "image": "https://i.scdn.co/image/ab67616d00001e029675b338e1be8f2bf4dae480",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2739675b338e1be8f2bf4dae480",
+   "url": "https://open.spotify.com/track/1pTw2cNrp9L3esxLAvWnN2",
+   "album_url": "https://open.spotify.com/album/3pZ6D15onAaT2YyiTbcHmh",
+   "played_at": "2026-12-23T00:43:46.429Z"
+  },
   {
    "name": "Death By Rock And Roll",
    "artist": "The Pretty Reckless",
@@ -504,39 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1GEOSS415bZVHNuXWlCT6b",
    "album_url": "https://open.spotify.com/album/5Dbax7G8SWrP9xyzkOvy2F",
    "played_at": "2026-12-21T20:27:11.938Z"
-  },
-  {
-   "name": "I'd Do Anything For Love (But I Won't Do That) - Single Edit",
-   "artist": "Meat Loaf",
-   "album": "Bat Out Of Hell II: Back Into Hell",
-   "year": 1993,
-   "image": "https://i.scdn.co/image/ab67616d00001e02577bafd70c666aac2e72f69d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273577bafd70c666aac2e72f69d",
-   "url": "https://open.spotify.com/track/391CwgcBxvUHmEKda2b5In",
-   "album_url": "https://open.spotify.com/album/2frbTcZJoMRuAbeXpuOx0Z",
-   "played_at": "2026-12-21T20:21:36.735Z"
-  },
-  {
-   "name": "Walk This Way",
-   "artist": "Aerosmith",
-   "album": "Toys In The Attic",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e0225edcbfadf4e03b1eb903721",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27325edcbfadf4e03b1eb903721",
-   "url": "https://open.spotify.com/track/01hcW5pT2FIiazcsPIqGNP",
-   "album_url": "https://open.spotify.com/album/5vfG06N1AdovD6awsDcxM2",
-   "played_at": "2026-12-21T20:16:19.714Z"
-  },
-  {
-   "name": "New Sensation",
-   "artist": "INXS",
-   "album": "Kick",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e024053ce7818f114a4e8dde08f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734053ce7818f114a4e8dde08f",
-   "url": "https://open.spotify.com/track/2bxY1baYlyXNzmjOkFvqId",
-   "album_url": "https://open.spotify.com/album/7cuwWzS0oiApEt2fpKafkX",
-   "played_at": "2026-12-21T20:12:36.937Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28980,
+   "plays": 28981,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33264,
+   "plays": 33265,
    "covers": [
     {
      "name": "Back In Black",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18925,
+   "plays": 18926,
    "covers": [
     {
      "name": "ERROR",
@@ -1779,7 +1779,7 @@ window.LISTENING = {
     "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa1b81fbee5a40d6fb4c8c2",
     "url": "https://open.spotify.com/track/0nO4haW10rA70k1KQqlVdn",
     "album_url": "https://open.spotify.com/album/258YZ2TUzI1SJBU626eYFc",
-    "plays": 163,
+    "plays": 164,
     "total": 41,
     "run_back": 37,
     "went_back": 4,
