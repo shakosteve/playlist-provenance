@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-23T03:40:07Z",
- "synced": "2026-12-23T03:40:02Z",
+ "generated": "2026-12-23T04:10:27Z",
+ "synced": "2026-12-23T04:10:02Z",
  "totals": {
-  "plays": 126499,
-  "hours": 8603.6,
+  "plays": 126500,
+  "hours": 8603.7,
   "artists": 706,
-  "albums": 1546,
+  "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "In Your Eyes",
+   "artist": "Peter Gabriel",
+   "album": "Rated PG",
+   "year": 2019,
+   "image": "https://i.scdn.co/image/ab67616d00001e0268d50a4eb5a8ce19a8a06509",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27368d50a4eb5a8ce19a8a06509",
+   "url": "https://open.spotify.com/track/19txMjzbTYvWTBYpsD3URU",
+   "album_url": "https://open.spotify.com/album/2r2ARjGkLgHq9FaZW1ytzO",
+   "played_at": "2026-12-23T03:52:14.881Z"
+  },
   {
    "name": "Gifts From The Holy Ghost",
    "artist": "Dorothy",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6sjTzevtstOxOMsFsypsEm",
    "album_url": "https://open.spotify.com/album/4ZLy3U2q17Yjw7jkjXPJQj",
    "played_at": "2026-12-21T20:42:24.814Z"
-  },
-  {
-   "name": "Mother",
-   "artist": "Pink Floyd",
-   "album": "The Wall",
-   "year": 1979,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b694e89ba937dd2631ff584c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b694e89ba937dd2631ff584c",
-   "url": "https://open.spotify.com/track/1GEOSS415bZVHNuXWlCT6b",
-   "album_url": "https://open.spotify.com/album/5Dbax7G8SWrP9xyzkOvy2F",
-   "played_at": "2026-12-21T20:27:11.938Z"
   }
  ],
  "top_artists": [
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15929,
+   "plays": 15930,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1499,10 +1499,23 @@ window.LISTENING = {
    "duration_ms": 2901681,
    "image": "https://i.scdn.co/image/ab67656300005f1fca3914945cc2fb4dbf51b0a2",
    "first_seen": "2026-12-22T17:40:02Z",
-   "progress_ms": 2795388,
-   "last_seen": "2026-12-23T03:40:02Z",
+   "progress_ms": 2795642,
+   "last_seen": "2026-12-23T04:10:03Z",
    "url": "https://open.spotify.com/episode/6kcQsfEYtfPUrvQ0dhL1lO",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
+   "name": "Chapter 2: The Shadow of the Past",
+   "show": "The Fellowship of the Ring",
+   "show_uri": "spotify:show:5thw29eqjomhIDMY1XKsLk",
+   "release_date": "0000",
+   "duration_ms": 4710870,
+   "image": "https://i.scdn.co/image/ab6766630000db5bba2d92730db3aaa693bb3479",
+   "first_seen": "2026-12-21T04:10:02Z",
+   "progress_ms": 4710870,
+   "last_seen": "2026-12-23T04:10:02Z",
+   "url": "https://open.spotify.com/episode/1q2IJkLA5HoFX2QBHhzNkN",
+   "show_image": "https://i.scdn.co/image/ab6766630000db5bba2d92730db3aaa693bb3479"
   },
   {
    "name": "THE 2026 ACE AWARDS! Best Impression, Rant of the Year, Guest of the Year, and MORE!",
@@ -1529,19 +1542,6 @@ window.LISTENING = {
    "last_seen": "2026-12-22T15:40:03Z",
    "url": "https://open.spotify.com/episode/72sUdNGZ41Cxis9B1kpcX3",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
-  },
-  {
-   "name": "Chapter 2: The Shadow of the Past",
-   "show": "The Fellowship of the Ring",
-   "show_uri": "spotify:show:5thw29eqjomhIDMY1XKsLk",
-   "release_date": "0000",
-   "duration_ms": 4710870,
-   "image": "https://i.scdn.co/image/ab6766630000db5bba2d92730db3aaa693bb3479",
-   "first_seen": "2026-12-21T04:10:02Z",
-   "progress_ms": 4710870,
-   "last_seen": "2026-12-22T04:10:02Z",
-   "url": "https://open.spotify.com/episode/1q2IJkLA5HoFX2QBHhzNkN",
-   "show_image": "https://i.scdn.co/image/ab6766630000db5bba2d92730db3aaa693bb3479"
   },
   {
    "name": "Mara Braun on Recruiting, Leadership & Finding Joy at Minnesota | SheSports the Podcast",
