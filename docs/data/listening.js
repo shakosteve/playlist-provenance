@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-23T21:10:08Z",
- "synced": "2026-12-23T21:10:02Z",
+ "generated": "2026-12-23T21:40:09Z",
+ "synced": "2026-12-23T21:40:02Z",
  "totals": {
   "plays": 126520,
   "hours": 8605.0,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "George Bailey and the Christmas Miracle",
+   "show": "Free Thinking Through the Fourth Turning with Sasha Stone",
+   "show_uri": "spotify:show:6xdDGLYnZkQjDIe4ZXEGdg",
+   "release_date": "2026-12-23",
+   "duration_ms": 2168185,
+   "image": "https://i.scdn.co/image/ab67656300005f1ffb7da183602b3eff9fe11127",
+   "first_seen": "2026-12-23T21:40:02Z",
+   "progress_ms": 14636,
+   "last_seen": "2026-12-23T21:40:02Z",
+   "url": "https://open.spotify.com/episode/7KtjGvEICFKsMmeIyIHZni",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fed63d3d8cfa879f4cd73c37b"
+  },
+  {
    "name": "US won’t protect Ukraine unless Europe makes deal with Putin, says Kushner",
    "show": "Ukraine: The Latest",
    "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-22T01:40:03Z",
    "url": "https://open.spotify.com/episode/6IV4jvjZoiWCZJCffZQDDT",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
-  },
-  {
-   "name": "Jimmy Failla & Bubbles The Chimp",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-12-21",
-   "duration_ms": 667370,
-   "image": "https://i.scdn.co/image/ab67656300005f1ff630722ec41f276ff4138690",
-   "first_seen": "2026-12-22T01:40:03Z",
-   "progress_ms": 667370,
-   "last_seen": "2026-12-22T01:40:03Z",
-   "url": "https://open.spotify.com/episode/7tagicpcr1eS6Q0A07xmNB",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
   }
  ],
  "top_shows": [
