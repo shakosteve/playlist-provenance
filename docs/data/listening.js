@@ -1,9 +1,9 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-23T22:10:36Z",
- "synced": "2026-12-23T22:10:02Z",
+ "generated": "2026-12-23T23:10:09Z",
+ "synced": "2026-12-23T23:10:02Z",
  "totals": {
-  "plays": 126521,
+  "plays": 126522,
   "hours": 8605.1,
   "artists": 706,
   "albums": 1547,
@@ -19,7 +19,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273b3994c94dfb241923664bb4d",
    "url": "https://open.spotify.com/track/1TfqLAPs4K3s2rJMoCokcS",
    "album_url": "https://open.spotify.com/album/5jNDWA19BJbE24x1UUJGRY",
-   "played_at": "2026-12-23T21:54:01.928Z"
+   "played_at": "2026-12-23T22:44:08.028Z"
   },
   {
    "name": "Time After Time",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33270,
+   "plays": 33271,
    "covers": [
     {
      "name": "Back In Black",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "\"Your Vibe Don't Pay the Rent\": Kennedy vs. Freeloaders",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2026-12-23",
+   "duration_ms": 678607,
+   "image": "https://i.scdn.co/image/ab67656300005f1fd3ced26087fe6dd468dfaf29",
+   "first_seen": "2026-12-23T23:10:02Z",
+   "progress_ms": 72640,
+   "last_seen": "2026-12-23T23:10:02Z",
+   "url": "https://open.spotify.com/episode/4k1wg8k36ljSgoWKuynyyn",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
+  {
    "name": "George Bailey and the Christmas Miracle",
    "show": "Free Thinking Through the Fourth Turning with Sasha Stone",
    "show_uri": "spotify:show:6xdDGLYnZkQjDIe4ZXEGdg",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-22T03:40:03Z",
    "url": "https://open.spotify.com/episode/0ivF6bdNwS4OkN932BFe6Z",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6"
-  },
-  {
-   "name": "Vice President JD Vance Appears at Turning Point USA’s AmericaFest",
-   "show": "RealClearPolitics Podcast",
-   "show_uri": "spotify:show:5FkNemg3aIaPPNBImIcW2l",
-   "release_date": "2026-12-21",
-   "duration_ms": 3020747,
-   "image": "https://i.scdn.co/image/ab67656300005f1f86727ab5b786fc58a219271d",
-   "first_seen": "2026-12-22T00:10:02Z",
-   "progress_ms": 3020747,
-   "last_seen": "2026-12-22T01:40:03Z",
-   "url": "https://open.spotify.com/episode/6IV4jvjZoiWCZJCffZQDDT",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe19edf2c6856b8b09c057f38"
   }
  ],
  "top_shows": [
