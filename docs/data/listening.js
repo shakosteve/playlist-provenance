@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-23T18:10:08Z",
- "synced": "2026-12-23T18:10:02Z",
+ "generated": "2026-12-23T19:10:09Z",
+ "synced": "2026-12-23T19:10:02Z",
  "totals": {
-  "plays": 126510,
-  "hours": 8604.3,
+  "plays": 126516,
+  "hours": 8604.7,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "The Power (7\" Version)",
+   "artist": "SNAP!",
+   "album": "The Power",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e02dbdaebc580486417330f2500",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273dbdaebc580486417330f2500",
+   "url": "https://open.spotify.com/track/0gRhXiFgrIz8OfSW4up1k1",
+   "album_url": "https://open.spotify.com/album/02RKBqDzmc2uSo3L1CZM04",
+   "played_at": "2026-12-23T19:08:22.721Z"
+  },
+  {
+   "name": "Ordinary Man (feat. Elton John)",
+   "artist": "Ozzy Osbourne, Elton John",
+   "album": "Ordinary Man",
+   "year": 2020,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c8c26e5b1e8ea007105b1f44",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c8c26e5b1e8ea007105b1f44",
+   "url": "https://open.spotify.com/track/7CR5qGZ2eJwYrFQ8UmHuaR",
+   "album_url": "https://open.spotify.com/album/2x2cG56QicVfymWnRF0Nmj",
+   "played_at": "2026-12-23T19:04:35.122Z"
+  },
+  {
+   "name": "Come Away With Me",
+   "artist": "Norah Jones",
+   "album": "Come Away With Me (Super Deluxe Edition)",
+   "year": 2002,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c648a42b5dad72c8aafceeec",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c648a42b5dad72c8aafceeec",
+   "url": "https://open.spotify.com/track/6jGnykaS6TkWp15utXSAeI",
+   "album_url": "https://open.spotify.com/album/3ArSFkv4OQOosOvYTrZNIl",
+   "played_at": "2026-12-23T18:59:33.021Z"
+  },
+  {
+   "name": "Good Golly, Miss Molly",
+   "artist": "Little Richard",
+   "album": "Good Golly!",
+   "year": 1969,
+   "image": "https://i.scdn.co/image/ab67616d00001e02cc4c510d6d19a2d03e2fc757",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273cc4c510d6d19a2d03e2fc757",
+   "url": "https://open.spotify.com/track/0ZvgXNstN4o2ZXPomtBYVp",
+   "album_url": "https://open.spotify.com/album/18VnWTsdEcofimkOHcWBAu",
+   "played_at": "2026-12-23T18:56:14.171Z"
+  },
+  {
+   "name": "With Or Without You",
+   "artist": "U2",
+   "album": "The Joshua Tree (Super Deluxe)",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b7bea3d01f04e6d0408d2afe",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b7bea3d01f04e6d0408d2afe",
+   "url": "https://open.spotify.com/track/6ADSaE87h8Y3lccZlBJdXH",
+   "album_url": "https://open.spotify.com/album/5y6wlw1LnqFnQFruMeiwGU",
+   "played_at": "2026-12-23T18:54:04.652Z"
+  },
+  {
+   "name": "Close My Eyes Forever",
+   "artist": "Lita Ford, Ozzy Osbourne",
+   "album": "Lita",
+   "year": 1988,
+   "image": "https://i.scdn.co/image/ab67616d00001e022dbf0cc843a4a0fe8c8f5482",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732dbf0cc843a4a0fe8c8f5482",
+   "url": "https://open.spotify.com/track/43thLwzSasUUZEYjYPeJh3",
+   "album_url": "https://open.spotify.com/album/5nfd1bXqze24U3EZXP1Qlk",
+   "played_at": "2026-12-23T18:49:08.594Z"
+  },
   {
    "name": "Hey You",
    "artist": "The Rumours",
@@ -471,72 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1eUBaizmRytNQuc55EyqWN",
    "album_url": "https://open.spotify.com/album/0iK9cBzawSgH4iQcPiPpFD",
    "played_at": "2026-12-22T15:21:45.948Z"
-  },
-  {
-   "name": "Six Feet Deep - Live from Auditorio Nacional, CDMX",
-   "artist": "The Warning",
-   "album": "Live from Auditorio Nacional, CDMX",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
-   "url": "https://open.spotify.com/track/54SyANvduVctJjUQAsQiGM",
-   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-   "played_at": "2026-12-22T15:17:11.559Z"
-  },
-  {
-   "name": "Train, Train",
-   "artist": "Blackfoot",
-   "album": "Strikes",
-   "year": 1979,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b0cb99579af59e4a51f7887d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b0cb99579af59e4a51f7887d",
-   "url": "https://open.spotify.com/track/5bSpsKGoGKXOOfg7F3ZtKz",
-   "album_url": "https://open.spotify.com/album/2nI6tciaY3r6CQR8YkXaYM",
-   "played_at": "2026-12-22T15:14:09.311Z"
-  },
-  {
-   "name": "MONEY",
-   "artist": "The Warning",
-   "album": "MONEY",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e6814ae84bffc82b6bd756b4",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e6814ae84bffc82b6bd756b4",
-   "url": "https://open.spotify.com/track/6uEwHhQjA253wuQQ6KDMAj",
-   "album_url": "https://open.spotify.com/album/5kVYC2LhvuwUxVhfLQ9i6T",
-   "played_at": "2026-12-22T15:04:35.773Z"
-  },
-  {
-   "name": "Once in a Lifetime - 2005 Remaster",
-   "artist": "Talking Heads",
-   "album": "Remain in Light (Deluxe Version)",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e56fa8c916dc6ce419dcf557",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e56fa8c916dc6ce419dcf557",
-   "url": "https://open.spotify.com/track/38Ngied9rBORlAbLYNCl4k",
-   "album_url": "https://open.spotify.com/album/3AQgdwMNCiN7awXch5fAaG",
-   "played_at": "2026-12-22T15:01:20.389Z"
-  },
-  {
-   "name": "Peaceful Easy Feeling - 2013 Remaster",
-   "artist": "Eagles",
-   "album": "Eagles (2013 Remaster)",
-   "year": 1972,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c13acd642ba9f6f5f127aa1b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c13acd642ba9f6f5f127aa1b",
-   "url": "https://open.spotify.com/track/40h65HAR8COEoqkMwUUQHu",
-   "album_url": "https://open.spotify.com/album/51B7LbLWgYLKBVSpkan8Z7",
-   "played_at": "2026-12-22T14:57:00.123Z"
-  },
-  {
-   "name": "A Beautiful Life",
-   "artist": "Dorothy",
-   "album": "Gifts From The Holy Ghost",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e021aa1b81fbee5a40d6fb4c8c2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa1b81fbee5a40d6fb4c8c2",
-   "url": "https://open.spotify.com/track/7jabc4dRHaNUBl7SDE881N",
-   "album_url": "https://open.spotify.com/album/258YZ2TUzI1SJBU626eYFc",
-   "played_at": "2026-12-22T14:52:41.528Z"
   }
  ],
  "top_artists": [
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7137,
+   "plays": 7138,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33266,
+   "plays": 33268,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9866,
+   "plays": 9867,
    "covers": [
     {
      "name": "Amazing",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12116,
+   "plays": 12117,
    "covers": [
     {
      "name": "Material Girl",
@@ -1275,7 +1275,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273c648a42b5dad72c8aafceeec",
      "url": "https://open.spotify.com/track/1zNXF2svmdlNxfS5XeNUgr",
      "album_url": "https://open.spotify.com/album/3ArSFkv4OQOosOvYTrZNIl",
-     "plays": 257
+     "plays": 258
     },
     {
      "name": "Superstition - Single Version",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18930,
+   "plays": 18931,
    "covers": [
     {
      "name": "ERROR",
@@ -1499,9 +1499,22 @@ window.LISTENING = {
    "duration_ms": 3703823,
    "image": "https://i.scdn.co/image/ab67656300005f1f5654cff1c546c55f03c57c79",
    "first_seen": "2026-12-23T14:10:02Z",
-   "progress_ms": 3451086,
-   "last_seen": "2026-12-23T16:40:02Z",
+   "progress_ms": 3703823,
+   "last_seen": "2026-12-23T19:10:03Z",
    "url": "https://open.spotify.com/episode/7pPPj8ustT3zepGJZ1yDlR",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
+   "name": "Russia pummels Ukraine hours before Christmas ceasefire",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-23",
+   "duration_ms": 2377116,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe6c371bf72c9c3a71fcd437",
+   "first_seen": "2026-12-23T19:10:03Z",
+   "progress_ms": 461633,
+   "last_seen": "2026-12-23T19:10:03Z",
+   "url": "https://open.spotify.com/episode/5F3sq4aBrkip2iUjpSRpYC",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   },
   {
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-22T01:40:03Z",
    "url": "https://open.spotify.com/episode/7tagicpcr1eS6Q0A07xmNB",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "Kate Crawford Thinks AI Is Neither Artificial Nor Intelligent",
-   "show": "On with Kara Swisher",
-   "show_uri": "spotify:show:42ntT7XnfdbbYetUQu0vu5",
-   "release_date": "2026-12-21",
-   "duration_ms": 3371784,
-   "image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d",
-   "first_seen": "2026-12-21T17:40:02Z",
-   "progress_ms": 3325218,
-   "last_seen": "2026-12-21T20:10:02Z",
-   "url": "https://open.spotify.com/episode/1GTLNilfbejlxX17OW8oqQ",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d"
   }
  ],
  "top_shows": [
