@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-22T23:10:09Z",
- "synced": "2026-12-22T23:10:02Z",
+ "generated": "2026-12-23T00:40:08Z",
+ "synced": "2026-12-23T00:40:01Z",
  "totals": {
-  "plays": 126489,
-  "hours": 8602.9,
+  "plays": 126496,
+  "hours": 8603.3,
   "artists": 706,
   "albums": 1545,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Death By Rock And Roll",
+   "artist": "The Pretty Reckless",
+   "album": "Death By Rock And Roll",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a8045b6cc934e134e99eddd6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a8045b6cc934e134e99eddd6",
+   "url": "https://open.spotify.com/track/6ISZ6sKcNBdYJS7XYHm5cV",
+   "album_url": "https://open.spotify.com/album/2ysgEIHY4aOMMbbu0uV6ey",
+   "played_at": "2026-12-23T00:38:22.448Z"
+  },
+  {
+   "name": "Crumblin' Down",
+   "artist": "John Mellencamp",
+   "album": "Uh-HUH!",
+   "year": 1983,
+   "image": "https://i.scdn.co/image/ab67616d00001e02cd949894aa0df080ed50ff9b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273cd949894aa0df080ed50ff9b",
+   "url": "https://open.spotify.com/track/4uqmzWlYa0eLKmbcHNgLej",
+   "album_url": "https://open.spotify.com/album/1p4YwrjrP7t6Rfb755yoTQ",
+   "played_at": "2026-12-23T00:34:27.448Z"
+  },
+  {
+   "name": "Rock'n Me",
+   "artist": "Steve Miller Band",
+   "album": "Fly Like An Eagle",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e022fc23e78e87d793054bba090",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732fc23e78e87d793054bba090",
+   "url": "https://open.spotify.com/track/1orVKbp6vqtfAPOmvRofVq",
+   "album_url": "https://open.spotify.com/album/0fjJOLqG3v7vXRYhz2wxPC",
+   "played_at": "2026-12-23T00:30:52.849Z"
+  },
+  {
+   "name": "River's Soul - Live Session",
+   "artist": "The Warning",
+   "album": "XXI Century Blood",
+   "year": 2017,
+   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
+   "url": "https://open.spotify.com/track/22fM8a5JGcAcMHl82bRZOY",
+   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
+   "played_at": "2026-12-23T00:27:45.248Z"
+  },
+  {
+   "name": "The End (Stars Always Seem to Fade)",
+   "artist": "The Warning",
+   "album": "Queen of the Murder Scene",
+   "year": 2018,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e0871bbaad013df7b7e56c2a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
+   "url": "https://open.spotify.com/track/34UQ1XrP5vut9fCgl76H8g",
+   "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
+   "played_at": "2026-12-23T00:23:29.538Z"
+  },
+  {
+   "name": "For Your Love",
+   "artist": "The Yardbirds, Eric Clapton",
+   "album": "For Your Love",
+   "year": 1965,
+   "image": "https://i.scdn.co/image/ab67616d00001e02437491fd6ff4844eb721010c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273437491fd6ff4844eb721010c",
+   "url": "https://open.spotify.com/track/6o21UfW2RHkzzleZGLfFpK",
+   "album_url": "https://open.spotify.com/album/1NQxkuCbddVP1UgmvRhfXp",
+   "played_at": "2026-12-23T00:19:35.753Z"
+  },
   {
    "name": "Up All Night",
    "artist": "Slaughter",
@@ -471,78 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2bxY1baYlyXNzmjOkFvqId",
    "album_url": "https://open.spotify.com/album/7cuwWzS0oiApEt2fpKafkX",
    "played_at": "2026-12-21T20:12:36.937Z"
-  },
-  {
-   "name": "Funky Cold Medina",
-   "artist": "Tone-Loc",
-   "album": "Loc-ed After Dark",
-   "year": 1989,
-   "image": "https://i.scdn.co/image/ab67616d00001e027d02bf7ee36c4c913636a4f3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2737d02bf7ee36c4c913636a4f3",
-   "url": "https://open.spotify.com/track/5YIF6HSOtHN9HdcE5IPzMe",
-   "album_url": "https://open.spotify.com/album/6xE6A0Vwd2LmopR6Mn8UFG",
-   "played_at": "2026-12-21T20:08:56.631Z"
-  },
-  {
-   "name": "Kickstart My Heart",
-   "artist": "Mötley Crüe",
-   "album": "Dr. Feelgood",
-   "year": 1989,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fc30908354ee3be55dc6feb2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fc30908354ee3be55dc6feb2",
-   "url": "https://open.spotify.com/track/4Yqy0GpeDEXLibWJCZyQew",
-   "album_url": "https://open.spotify.com/album/4MDYr65P5RQb6VHt80T3o8",
-   "played_at": "2026-12-21T20:04:48.111Z"
-  },
-  {
-   "name": "Feels So Good",
-   "artist": "Chuck Mangione",
-   "album": "Feels So Good",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e2c1f7c1ee0ee027f41178fd",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e2c1f7c1ee0ee027f41178fd",
-   "url": "https://open.spotify.com/track/2M7EflZCPCqqRLB9hy5MDy",
-   "album_url": "https://open.spotify.com/album/5w0p1F0Q1wBqsX2UiX6CCD",
-   "played_at": "2026-12-21T20:00:04.905Z"
-  },
-  {
-   "name": "Rolling in the Deep",
-   "artist": "Adele",
-   "album": "21",
-   "year": 2011,
-   "image": "https://i.scdn.co/image/ab67616d00001e027e7e5dd9d1ab19fcded8a17f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2737e7e5dd9d1ab19fcded8a17f",
-   "url": "https://open.spotify.com/track/1c8gk2PeTE04A1pIDH9YMk",
-   "album_url": "https://open.spotify.com/album/0Lg1uZvI312TPqxNWShFXL",
-   "played_at": "2026-12-21T19:50:21.638Z"
-  },
-  {
-   "name": "Crazy",
-   "artist": "Aerosmith",
-   "album": "Get A Grip",
-   "year": 1993,
-   "image": "https://i.scdn.co/image/ab67616d00001e0291b246743456e285a20a46ed",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27391b246743456e285a20a46ed",
-   "url": "https://open.spotify.com/track/3QxKpdTB8ZSFn8MGeCCpsQ",
-   "album_url": "https://open.spotify.com/album/180jTzor4W2MQ9HW5h5Fh4",
-   "played_at": "2026-12-21T19:05:12.991Z"
-  },
-  {
-   "name": "Time for Me to Fly",
-   "artist": "REO Speedwagon",
-   "album": "You Can Tune a Piano, But You Can't Tuna Fish",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e0240c8a6ff21a1d52575185f38",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27340c8a6ff21a1d52575185f38",
-   "url": "https://open.spotify.com/track/0cO7JEo8deKuQMWpDyjenY",
-   "album_url": "https://open.spotify.com/album/3w0BIqN0uMoOT2l2ppKuXx",
-   "played_at": "2026-12-21T17:29:48.769Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10810,
+   "plays": 10812,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -578,7 +578,7 @@ window.LISTENING = {
   },
   {
    "name": "Steve Miller Band",
-   "plays": 1974,
+   "plays": 1975,
    "url": "https://open.spotify.com/artist/6QtGlUje9TIkLrgPZrESuk",
    "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780"
   },
@@ -611,7 +611,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
    "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
    "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "plays": 3513
+   "plays": 3514
   },
   {
    "name": "Dust to Dust",
@@ -622,7 +622,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
    "url": "https://open.spotify.com/track/3byoK5Yi2YT9Gcc4xS8qKE",
    "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-   "plays": 1914
+   "plays": 1915
   },
   {
    "name": "Back In Black",
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7135,
+   "plays": 7137,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28979,
+   "plays": 28980,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33263,
+   "plays": 33264,
    "covers": [
     {
      "name": "Back In Black",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15927,
+   "plays": 15929,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1314,7 +1314,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
      "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
      "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-     "plays": 3513
+     "plays": 3514
     },
     {
      "name": "Dust to Dust",
@@ -1325,7 +1325,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
      "url": "https://open.spotify.com/track/3byoK5Yi2YT9Gcc4xS8qKE",
      "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-     "plays": 1914
+     "plays": 1915
     },
     {
      "name": "Rhyme or Reason",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18924,
+   "plays": 18925,
    "covers": [
     {
      "name": "ERROR",
