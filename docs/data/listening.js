@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-24T21:10:08Z",
- "synced": "2026-12-24T21:10:02Z",
+ "generated": "2026-12-24T21:40:08Z",
+ "synced": "2026-12-24T21:40:02Z",
  "totals": {
   "plays": 126569,
   "hours": 8608.3,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Christmas ceasefire ‘holding’ as Musk’s SpaceX admits it throttled Ukraine’s drone forces",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-24",
+   "duration_ms": 2926367,
+   "image": "https://i.scdn.co/image/ab67656300005f1f4a95ee3031b195848ae2a8d3",
+   "first_seen": "2026-12-24T21:40:02Z",
+   "progress_ms": 566077,
+   "last_seen": "2026-12-24T21:40:02Z",
+   "url": "https://open.spotify.com/episode/0uHNHddvDKqIEn2sJBmdok",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
    "name": "From the Archives: Substack’s Billion-Dollar Questions",
    "show": "The Powers That Be: Daily",
    "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-23T19:10:03Z",
    "url": "https://open.spotify.com/episode/5F3sq4aBrkip2iUjpSRpYC",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "The Social Security Age Hits 67 Next Week, as Life Expectancy Rises to 79.3",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-22",
-   "duration_ms": 1787193,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2026-12-23T12:40:02Z",
-   "progress_ms": 1674367,
-   "last_seen": "2026-12-23T14:10:04Z",
-   "url": "https://open.spotify.com/episode/3UVkMD0lHzYng3UWOZELTr",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   }
  ],
  "top_shows": [
