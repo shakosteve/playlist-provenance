@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-24T14:10:09Z",
- "synced": "2026-12-24T14:10:02Z",
+ "generated": "2026-12-24T14:40:06Z",
+ "synced": "2026-12-24T14:40:01Z",
  "totals": {
-  "plays": 126533,
-  "hours": 8605.8,
+  "plays": 126537,
+  "hours": 8606.1,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Black Dog - Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin IV (Deluxe Edition)",
+   "year": 1971,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c8a11e48c91a982d086afc69",
+   "url": "https://open.spotify.com/track/3qT4bUD1MaWpGrTwcvguhb",
+   "album_url": "https://open.spotify.com/album/44Ig8dzqOkvkGDzaUof9lK",
+   "played_at": "2026-12-24T14:22:56.105Z"
+  },
+  {
+   "name": "Let It All Go",
+   "artist": "Beats Antique, Preservation Hall Jazz Band",
+   "album": "Shadowbox",
+   "year": 2016,
+   "image": "https://i.scdn.co/image/ab67616d00001e0200a7c78579418967f80cbfb2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27300a7c78579418967f80cbfb2",
+   "url": "https://open.spotify.com/track/5xDBeP7eDtTIh9xlWG1ZuZ",
+   "album_url": "https://open.spotify.com/album/4a9ZBC1e52r3z79P3MX6zn",
+   "played_at": "2026-12-24T14:18:00.246Z"
+  },
+  {
+   "name": "Going to California",
+   "artist": "Amy Lee",
+   "album": "Recover, Vol. 1",
+   "year": 2016,
+   "image": "https://i.scdn.co/image/ab67616d00001e0247a3ab6a2fc38395411a8dab",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27347a3ab6a2fc38395411a8dab",
+   "url": "https://open.spotify.com/track/7eXlWnLU8UUmocqeQQIPho",
+   "album_url": "https://open.spotify.com/album/2SHC88IMd9ZALI986uJhJH",
+   "played_at": "2026-12-24T14:13:57.414Z"
+  },
+  {
+   "name": "Come Sail Away",
+   "artist": "Styx",
+   "album": "The Grand Illusion",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e0288f0f719259b0dec23a7c367",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27388f0f719259b0dec23a7c367",
+   "url": "https://open.spotify.com/track/0PsbWiVtix5FoTZ1s00mEl",
+   "album_url": "https://open.spotify.com/album/6MFIBPVrZjHjP0pPkVF3IU",
+   "played_at": "2026-12-24T14:10:33.706Z"
+  },
   {
    "name": "Slide",
    "artist": "Plastic Picnic",
@@ -493,50 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0kFM6t9htbB53Dg8frGDGh",
    "album_url": "https://open.spotify.com/album/5nfd1bXqze24U3EZXP1Qlk",
    "played_at": "2026-12-22T22:57:06.749Z"
-  },
-  {
-   "name": "Rock & Roll Band",
-   "artist": "Boston",
-   "album": "Boston",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e028c1fadcc997a65384f34d694",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
-   "url": "https://open.spotify.com/track/5E89Izp4YhPyNShoxiOJ1u",
-   "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-   "played_at": "2026-12-22T22:53:03.047Z"
-  },
-  {
-   "name": "Night Moves",
-   "artist": "Bob Seger",
-   "album": "Night Moves",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e02676a8230a422123e8012557e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273676a8230a422123e8012557e",
-   "url": "https://open.spotify.com/track/6UBjSnyP1O5W5ndJoO9vUk",
-   "album_url": "https://open.spotify.com/album/5QkOpsZupEPLq186YOrBNe",
-   "played_at": "2026-12-22T22:50:02.168Z"
-  },
-  {
-   "name": "Have a Drink on Me",
-   "artist": "AC/DC",
-   "album": "Back In Black",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
-   "url": "https://open.spotify.com/track/4dDurgTN3eGyU0ghzFJ0T1",
-   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "played_at": "2026-12-22T22:44:37.133Z"
-  },
-  {
-   "name": "Manda Bala",
-   "artist": "David Lee Roth",
-   "album": "Manda Bala",
-   "year": 2023,
-   "image": "https://i.scdn.co/image/ab67616d00001e021647e59663ba9497a0b49d5d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731647e59663ba9497a0b49d5d",
-   "url": "https://open.spotify.com/track/61ygKAunaCDpQvJvB74sg4",
-   "album_url": "https://open.spotify.com/album/68q0hjvJdPDmjyPhUFTKH9",
-   "played_at": "2026-12-22T22:40:36.566Z"
   }
  ],
  "top_artists": [
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2346,
+   "plays": 2347,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28988,
+   "plays": 28990,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -982,7 +982,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273c8a11e48c91a982d086afc69",
      "url": "https://open.spotify.com/track/5CQ30WqJwcep0pYcV4AMNc",
      "album_url": "https://open.spotify.com/album/44Ig8dzqOkvkGDzaUof9lK",
-     "plays": 702
+     "plays": 703
     },
     {
      "name": "Jet Airliner",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15932,
+   "plays": 15934,
    "covers": [
     {
      "name": "XXI Century Blood",
