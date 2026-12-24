@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-24T10:40:10Z",
- "synced": "2026-12-24T10:40:02Z",
+ "generated": "2026-12-24T12:10:09Z",
+ "synced": "2026-12-24T12:10:02Z",
  "totals": {
-  "plays": 126522,
-  "hours": 8605.1,
+  "plays": 126527,
+  "hours": 8605.4,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "The Joker",
+   "artist": "Steve Miller Band",
+   "album": "Greatest Hits 1974-78",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273632b907273dba6a6062fb780",
+   "url": "https://open.spotify.com/track/6FKU84JHM1lbiy5Dx0Dyqd",
+   "album_url": "https://open.spotify.com/album/5hLazW5a3Ysgy3dncwGgUn",
+   "played_at": "2026-12-24T12:08:31.749Z"
+  },
+  {
+   "name": "You Really Got Me",
+   "artist": "The Kinks",
+   "album": "Kinks (Deluxe Edition)",
+   "year": 1964,
+   "image": "https://i.scdn.co/image/ab67616d00001e023b662e4bab01440eb4f31793",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733b662e4bab01440eb4f31793",
+   "url": "https://open.spotify.com/track/6tZdL3Zp8JgrfDbsSeSV1S",
+   "album_url": "https://open.spotify.com/album/6HrqKlhAQiv4GjFjwmuxDQ",
+   "played_at": "2026-12-24T12:04:52.228Z"
+  },
+  {
+   "name": "Dreamboat Annie - Reprise",
+   "artist": "Heart",
+   "album": "Dreamboat Annie",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e028e8c08ca2feb999bb84f05e6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738e8c08ca2feb999bb84f05e6",
+   "url": "https://open.spotify.com/track/0biAECXd0N3z1pZzkuX109",
+   "album_url": "https://open.spotify.com/album/2N0AgtWbCmVoNUl2GN1opH",
+   "played_at": "2026-12-24T12:02:37.749Z"
+  },
+  {
+   "name": "All Along the Watchtower",
+   "artist": "Jimi Hendrix",
+   "album": "Electric Ladyland",
+   "year": 1968,
+   "image": "https://i.scdn.co/image/ab67616d00001e02522088789d49e216d9818292",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273522088789d49e216d9818292",
+   "url": "https://open.spotify.com/track/2aoo2jlRnM3A0NyLQqMN2f",
+   "album_url": "https://open.spotify.com/album/5z090LQztiqh13wYspQvKQ",
+   "played_at": "2026-12-24T11:58:47.128Z"
+  },
+  {
+   "name": "Sundown",
+   "artist": "Gordon Lightfoot",
+   "album": "Sundown",
+   "year": 1974,
+   "image": "https://i.scdn.co/image/ab67616d00001e028f2b3a1c0559ca6188de574b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738f2b3a1c0559ca6188de574b",
+   "url": "https://open.spotify.com/track/0SjnBEHZVXgCKvOrpvzL2k",
+   "album_url": "https://open.spotify.com/album/2IPD9EcNjUmsHvqULDMU9Y",
+   "played_at": "2026-12-24T11:54:45.846Z"
+  },
   {
    "name": "Sweet Dreams (Are Made of This) - 2005 Remaster",
    "artist": "Eurythmics, Annie Lennox, Dave Stewart",
@@ -482,61 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6TUYOU8S2s5l8zgdHeVsjZ",
    "album_url": "https://open.spotify.com/album/38tIdig9WXv884CFCXuyuG",
    "played_at": "2026-12-22T16:45:15.560Z"
-  },
-  {
-   "name": "Turn! Turn! Turn! (To Everything There Is a Season)",
-   "artist": "The Byrds",
-   "album": "Turn! Turn! Turn!",
-   "year": 1965,
-   "image": "https://i.scdn.co/image/ab67616d00001e028ebc5d5d4fcf960b083af081",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738ebc5d5d4fcf960b083af081",
-   "url": "https://open.spotify.com/track/5qBqBdfTEIWJwAS0Jm2F5R",
-   "album_url": "https://open.spotify.com/album/3v0i9qyogPoQEQj2bG6Fmn",
-   "played_at": "2026-12-22T16:42:08.958Z"
-  },
-  {
-   "name": "All Star",
-   "artist": "Smash Mouth",
-   "album": "Astro Lounge",
-   "year": 1999,
-   "image": "https://i.scdn.co/image/ab67616d00001e024f3bbf9631faeb8de9912a23",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734f3bbf9631faeb8de9912a23",
-   "url": "https://open.spotify.com/track/3cfOd4CMv2snFaKAnMdnvK",
-   "album_url": "https://open.spotify.com/album/2kyTLcEZe6nc1s6ve0zW9P",
-   "played_at": "2026-12-22T16:38:19.158Z"
-  },
-  {
-   "name": "T.N.T.",
-   "artist": "AC/DC",
-   "album": "High Voltage",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e028c7f355d649e0a3cfcf6fc39",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c7f355d649e0a3cfcf6fc39",
-   "url": "https://open.spotify.com/track/7LRMbd3LEoV5wZJvXT1Lwb",
-   "album_url": "https://open.spotify.com/album/19AUoKWRAaQYrggVvdQnqq",
-   "played_at": "2026-12-22T16:34:58.326Z"
-  },
-  {
-   "name": "No More Tears",
-   "artist": "O'keefe Music Foundation",
-   "album": "No More Tears",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ec3c8cbf0a40d8f18ece57cc",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ec3c8cbf0a40d8f18ece57cc",
-   "url": "https://open.spotify.com/track/4Dw1w3bprMS75iedRNka6Y",
-   "album_url": "https://open.spotify.com/album/2rStAGZsPFrPDZ039u8ZUR",
-   "played_at": "2026-12-22T16:31:20.788Z"
-  },
-  {
-   "name": "Fly By Night",
-   "artist": "Rush",
-   "album": "Fly By Night",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e0211079bb97e1f95d1a917ce0b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27311079bb97e1f95d1a917ce0b",
-   "url": "https://open.spotify.com/track/54TaGh2JKs1pO9daXNXI5q",
-   "album_url": "https://open.spotify.com/album/3ZtICWkqezf0bBTUwY1Khe",
-   "played_at": "2026-12-22T16:23:59.760Z"
   }
  ],
  "top_artists": [
@@ -578,13 +578,13 @@ window.LISTENING = {
   },
   {
    "name": "Steve Miller Band",
-   "plays": 1975,
+   "plays": 1976,
    "url": "https://open.spotify.com/artist/6QtGlUje9TIkLrgPZrESuk",
    "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780"
   },
   {
    "name": "Heart",
-   "plays": 1950,
+   "plays": 1951,
    "url": "https://open.spotify.com/artist/34jw2BbxjoYalTp8cJFCPv",
    "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0"
   },
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7138,
+   "plays": 7140,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -866,7 +866,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273522088789d49e216d9818292",
      "url": "https://open.spotify.com/track/2aoo2jlRnM3A0NyLQqMN2f",
      "album_url": "https://open.spotify.com/album/5z090LQztiqh13wYspQvKQ",
-     "plays": 436
+     "plays": 437
     },
     {
      "name": "White Rabbit",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28985,
+   "plays": 28988,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -971,7 +971,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2738e8c08ca2feb999bb84f05e6",
      "url": "https://open.spotify.com/track/5zH710lFSLtkHbMkslLDjR",
      "album_url": "https://open.spotify.com/album/2N0AgtWbCmVoNUl2GN1opH",
-     "plays": 714
+     "plays": 715
     },
     {
      "name": "Stairway to Heaven - Remaster",
@@ -993,7 +993,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273632b907273dba6a6062fb780",
      "url": "https://open.spotify.com/track/2zI3bUYn2pcF27of6i2oqK",
      "album_url": "https://open.spotify.com/album/5hLazW5a3Ysgy3dncwGgUn",
-     "plays": 669
+     "plays": 670
     },
     {
      "name": "Take It Easy - 2013 Remaster",
