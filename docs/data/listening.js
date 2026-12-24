@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-24T20:40:09Z",
- "synced": "2026-12-24T20:40:02Z",
+ "generated": "2026-12-24T21:10:08Z",
+ "synced": "2026-12-24T21:10:02Z",
  "totals": {
-  "plays": 126568,
-  "hours": 8608.2,
+  "plays": 126569,
+  "hours": 8608.3,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Love In An Elevator - Single Version",
+   "artist": "Aerosmith",
+   "album": "Big Ones",
+   "year": 1994,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d5fdfcb083cb825348505a93",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fdfcb083cb825348505a93",
+   "url": "https://open.spotify.com/track/1l6DV8qhmCdgOKLSAFzPOe",
+   "album_url": "https://open.spotify.com/album/2uT123xlHuqvz14JR0KQSs",
+   "played_at": "2026-12-24T20:26:20.587Z"
+  },
   {
    "name": "Burnout",
    "artist": "The Warning",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1U7WBCkBxc7bGeP6v5juEq",
    "album_url": "https://open.spotify.com/album/6eh82ojicL8RSJF7GkYTh7",
    "played_at": "2026-12-23T19:27:19.019Z"
-  },
-  {
-   "name": "Da Ya Think I'm Sexy?",
-   "artist": "Rod Stewart",
-   "album": "Blondes Have More Fun",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d6806ddfc58bbaa0cb3e9fa5",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d6806ddfc58bbaa0cb3e9fa5",
-   "url": "https://open.spotify.com/track/4z7maGZkAonDlXlwo8q69f",
-   "album_url": "https://open.spotify.com/album/38tXOrjXUUfQWWV2DRwMio",
-   "played_at": "2026-12-23T19:22:58.302Z"
   }
  ],
  "top_artists": [
@@ -554,7 +554,7 @@ window.LISTENING = {
   },
   {
    "name": "Aerosmith",
-   "plays": 2618,
+   "plays": 2619,
    "url": "https://open.spotify.com/artist/7Ey4PD4MYsKc5I2dolUwbH",
    "image": "https://i.scdn.co/image/ab67616d00001e02587b26d49596162397b29ec8"
   },
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9872,
+   "plays": 9873,
    "covers": [
     {
      "name": "Amazing",
@@ -1148,7 +1148,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fdfcb083cb825348505a93",
      "url": "https://open.spotify.com/track/5fMwvrqujbQjUxcNPcYrUF",
      "album_url": "https://open.spotify.com/album/2uT123xlHuqvz14JR0KQSs",
-     "plays": 504
+     "plays": 505
     },
     {
      "name": "Uncle Tom's Cabin",
