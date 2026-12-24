@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-24T13:40:08Z",
- "synced": "2026-12-24T13:40:02Z",
+ "generated": "2026-12-24T14:10:09Z",
+ "synced": "2026-12-24T14:10:02Z",
  "totals": {
-  "plays": 126528,
-  "hours": 8605.5,
+  "plays": 126533,
+  "hours": 8605.8,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Slide",
+   "artist": "Plastic Picnic",
+   "album": "As Long As You Need",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e0233ed65aef7428608f5b33f17",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27333ed65aef7428608f5b33f17",
+   "url": "https://open.spotify.com/track/5Rokkaaomfmom5BOm19A8b",
+   "album_url": "https://open.spotify.com/album/615Oddpje0fnkwigsDZYIU",
+   "played_at": "2026-12-24T14:04:14.065Z"
+  },
+  {
+   "name": "Break In",
+   "artist": "Halestorm",
+   "album": "The Strange Case of... (Deluxe)",
+   "year": 2012,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b03ce145dfc370474ce2757a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b03ce145dfc370474ce2757a",
+   "url": "https://open.spotify.com/track/5Q7pjvFqm4Pk0voGgutt5G",
+   "album_url": "https://open.spotify.com/album/4TyrGrbnsOVKOXVut2huz2",
+   "played_at": "2026-12-24T14:00:31.831Z"
+  },
+  {
+   "name": "Oh Well - Live",
+   "artist": "Jimmy Page, The Black Crowes",
+   "album": "Live at the Greek",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fa6e624fbe4dbca748770195",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fa6e624fbe4dbca748770195",
+   "url": "https://open.spotify.com/track/7aXIxImquOi2PkaC6n5CFh",
+   "album_url": "https://open.spotify.com/album/27DJov9N9ian0RrcMO1Iak",
+   "played_at": "2026-12-24T13:53:34.574Z"
+  },
+  {
+   "name": "I Love Playin' with Fire",
+   "artist": "The Rumours",
+   "album": "I Love Playin' with Fire",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e02cf7d0e252938b2eede111d00",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273cf7d0e252938b2eede111d00",
+   "url": "https://open.spotify.com/track/4gZT93314AIdRIRipyI3wT",
+   "album_url": "https://open.spotify.com/album/59UFk4z6tOxats1KHFklEY",
+   "played_at": "2026-12-24T13:49:15.378Z"
+  },
+  {
+   "name": "Qué Más Quieres",
+   "artist": "The Warning",
+   "album": "Hell You Call A Dream / Qué Más Quieres",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e021de072325338eb79a68f30f5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731de072325338eb79a68f30f5",
+   "url": "https://open.spotify.com/track/41hP8Zj09hdeQywGGIcXxA",
+   "album_url": "https://open.spotify.com/album/0tkvYVQovNWfCE5tf1Viir",
+   "played_at": "2026-12-24T13:46:11.981Z"
+  },
   {
    "name": "Playing with the Boys - From \"Top Gun\" Original Soundtrack",
    "artist": "Kenny Loggins",
@@ -482,67 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/61ygKAunaCDpQvJvB74sg4",
    "album_url": "https://open.spotify.com/album/68q0hjvJdPDmjyPhUFTKH9",
    "played_at": "2026-12-22T22:40:36.566Z"
-  },
-  {
-   "name": "Rumour Has It",
-   "artist": "Adele",
-   "album": "21",
-   "year": 2011,
-   "image": "https://i.scdn.co/image/ab67616d00001e027e7e5dd9d1ab19fcded8a17f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2737e7e5dd9d1ab19fcded8a17f",
-   "url": "https://open.spotify.com/track/2A73XBDBQgmdXO8VsXPWIs",
-   "album_url": "https://open.spotify.com/album/0Lg1uZvI312TPqxNWShFXL",
-   "played_at": "2026-12-22T22:37:19.092Z"
-  },
-  {
-   "name": "One Left Standing",
-   "artist": "Freeze the Fall",
-   "album": "One Left Standing",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ea5be30d23d5a1502b3b05ee",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ea5be30d23d5a1502b3b05ee",
-   "url": "https://open.spotify.com/track/14wdnM1uS9pekjzbJwHVEQ",
-   "album_url": "https://open.spotify.com/album/7nNRWe3dMjCD6NeRnJiuVy",
-   "played_at": "2026-12-22T22:33:35.269Z"
-  },
-  {
-   "name": "Never",
-   "artist": "Heart",
-   "album": "Heart",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e02aac099da610b063763c63117",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273aac099da610b063763c63117",
-   "url": "https://open.spotify.com/track/4yEMyaB6PGBpQvac2yD9wZ",
-   "album_url": "https://open.spotify.com/album/0zM8rTVzPoT7SD4ZMds430",
-   "played_at": "2026-12-22T16:58:42.547Z"
-  },
-  {
-   "name": "Love Walks In",
-   "artist": "Van Halen",
-   "album": "5150",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e0281e66f0aa00989cbe6030d57",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27381e66f0aa00989cbe6030d57",
-   "url": "https://open.spotify.com/track/6FRQGRdhueJGTKiYnirDNy",
-   "album_url": "https://open.spotify.com/album/5Ew5vOg3PYyT9QUPCrdIZq",
-   "played_at": "2026-12-22T16:54:35.460Z"
-  },
-  {
-   "name": "Photograph",
-   "artist": "Def Leppard",
-   "album": "Pyromania",
-   "year": 1983,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e45161990e83649071399525",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e45161990e83649071399525",
-   "url": "https://open.spotify.com/track/18URo35acNKRTHfEdjTcGn",
-   "album_url": "https://open.spotify.com/album/5ab6RIlAGwbVAacV1JIr2d",
-   "played_at": "2026-12-22T16:49:24.039Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10813,
+   "plays": 10814,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15931,
+   "plays": 15932,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18931,
+   "plays": 18935,
    "covers": [
     {
      "name": "ERROR",
