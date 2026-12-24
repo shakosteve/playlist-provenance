@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-24T19:40:07Z",
- "synced": "2026-12-24T19:40:02Z",
+ "generated": "2026-12-24T20:10:09Z",
+ "synced": "2026-12-24T20:10:02Z",
  "totals": {
-  "plays": 126561,
-  "hours": 8607.7,
+  "plays": 126568,
+  "hours": 8608.2,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Burnout",
+   "artist": "The Warning",
+   "album": "Burnout",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e029c02073e690dee5c4b07b047",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2739c02073e690dee5c4b07b047",
+   "url": "https://open.spotify.com/track/3m1XjVSdOzGGedI15JgsMa",
+   "album_url": "https://open.spotify.com/album/5Bjbfx9AELAXq13zH6CsV0",
+   "played_at": "2026-12-24T20:06:55.215Z"
+  },
+  {
+   "name": "Dust in the Wind",
+   "artist": "Kansas",
+   "album": "Point Of Know Return (Expanded Edition)",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e0259f0f56a7cd13526b5b4204c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27359f0f56a7cd13526b5b4204c",
+   "url": "https://open.spotify.com/track/6zeE5tKyr8Nu882DQhhSQI",
+   "album_url": "https://open.spotify.com/album/6oU298pdPTCQnMx1PYwyUA",
+   "played_at": "2026-12-24T20:03:29.801Z"
+  },
+  {
+   "name": "Motherlode",
+   "artist": "The Standstills, Eagles Of Death Metal",
+   "album": "Shockwave",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e0281f48bb5f19fe38eb7c82b89",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27381f48bb5f19fe38eb7c82b89",
+   "url": "https://open.spotify.com/track/1og1HaD8dShBhfxaiMcXtg",
+   "album_url": "https://open.spotify.com/album/6K4IAZRaISujit2wkARm9u",
+   "played_at": "2026-12-24T20:00:02.918Z"
+  },
+  {
+   "name": "Give A Little Bit",
+   "artist": "Supertramp",
+   "album": "Even In The Quietest Moments... (Remastered 2026)",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e02be91795435584ccd90c2a76a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273be91795435584ccd90c2a76a",
+   "url": "https://open.spotify.com/track/1JI4nBu8CZjKYjyADy8kAv",
+   "album_url": "https://open.spotify.com/album/0kW7WYI6RWpplTyzUg048H",
+   "played_at": "2026-12-24T19:57:00.017Z"
+  },
+  {
+   "name": "Dancing Queen",
+   "artist": "ABBA",
+   "album": "Arrival",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e0270f7a1b35d5165c85b95a0e0",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27370f7a1b35d5165c85b95a0e0",
+   "url": "https://open.spotify.com/track/0GjEhVFGZW8afUYGChu3Rr",
+   "album_url": "https://open.spotify.com/album/1V6a99EbTTIegOhWoPxYI9",
+   "played_at": "2026-12-24T19:52:50.491Z"
+  },
+  {
+   "name": "Baker Street",
+   "artist": "Gerry Rafferty",
+   "album": "City to City",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e02dc60cf9a010f86354e6735dd",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273dc60cf9a010f86354e6735dd",
+   "url": "https://open.spotify.com/track/5gOd6zDC8vhlYjqbQdJVWP",
+   "album_url": "https://open.spotify.com/album/35yZZTWeSrszSKjRlFETwf",
+   "played_at": "2026-12-24T19:48:59.697Z"
+  },
+  {
+   "name": "Everything’s Falling",
+   "artist": "The Warning",
+   "album": "Everything’s Falling",
+   "year": 2026,
+   "image": "https://i.scdn.co/image/ab67616d00001e023d3a5263cbb23d7b8866a08c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733d3a5263cbb23d7b8866a08c",
+   "url": "https://open.spotify.com/track/4GVXHZ4QJe1lOvtfLsIORd",
+   "album_url": "https://open.spotify.com/album/0YJACBRXuL7jthY9RBtlS5",
+   "played_at": "2026-12-24T19:42:53.619Z"
+  },
   {
    "name": "Still Got This Thing",
    "artist": "Alannah Myles",
@@ -460,89 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4z7maGZkAonDlXlwo8q69f",
    "album_url": "https://open.spotify.com/album/38tXOrjXUUfQWWV2DRwMio",
    "played_at": "2026-12-23T19:22:58.302Z"
-  },
-  {
-   "name": "Love Alive",
-   "artist": "Heart",
-   "album": "Little Queen",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
-   "url": "https://open.spotify.com/track/5tVYmyLGmwJAdyXOGAKdHI",
-   "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
-   "played_at": "2026-12-23T19:17:26.423Z"
-  },
-  {
-   "name": "Southern Cross - 2005 Remaster",
-   "artist": "Crosby, Stills & Nash",
-   "album": "Daylight Again (Deluxe Edition)",
-   "year": 1982,
-   "image": "https://i.scdn.co/image/ab67616d00001e02114c0d586b9e7052518e9d1e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273114c0d586b9e7052518e9d1e",
-   "url": "https://open.spotify.com/track/5AoZknxgY6F25gAcVahO41",
-   "album_url": "https://open.spotify.com/album/7mepsTLhRL4ghKLZ4oB31u",
-   "played_at": "2026-12-23T19:13:04.201Z"
-  },
-  {
-   "name": "The Power (7\" Version)",
-   "artist": "SNAP!",
-   "album": "The Power",
-   "year": 1990,
-   "image": "https://i.scdn.co/image/ab67616d00001e02dbdaebc580486417330f2500",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273dbdaebc580486417330f2500",
-   "url": "https://open.spotify.com/track/0gRhXiFgrIz8OfSW4up1k1",
-   "album_url": "https://open.spotify.com/album/02RKBqDzmc2uSo3L1CZM04",
-   "played_at": "2026-12-23T19:08:22.721Z"
-  },
-  {
-   "name": "Ordinary Man (feat. Elton John)",
-   "artist": "Ozzy Osbourne, Elton John",
-   "album": "Ordinary Man",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c8c26e5b1e8ea007105b1f44",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c8c26e5b1e8ea007105b1f44",
-   "url": "https://open.spotify.com/track/7CR5qGZ2eJwYrFQ8UmHuaR",
-   "album_url": "https://open.spotify.com/album/2x2cG56QicVfymWnRF0Nmj",
-   "played_at": "2026-12-23T19:04:35.122Z"
-  },
-  {
-   "name": "Come Away With Me",
-   "artist": "Norah Jones",
-   "album": "Come Away With Me (Super Deluxe Edition)",
-   "year": 2002,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c648a42b5dad72c8aafceeec",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c648a42b5dad72c8aafceeec",
-   "url": "https://open.spotify.com/track/6jGnykaS6TkWp15utXSAeI",
-   "album_url": "https://open.spotify.com/album/3ArSFkv4OQOosOvYTrZNIl",
-   "played_at": "2026-12-23T18:59:33.021Z"
-  },
-  {
-   "name": "Good Golly, Miss Molly",
-   "artist": "Little Richard",
-   "album": "Good Golly!",
-   "year": 1969,
-   "image": "https://i.scdn.co/image/ab67616d00001e02cc4c510d6d19a2d03e2fc757",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273cc4c510d6d19a2d03e2fc757",
-   "url": "https://open.spotify.com/track/0ZvgXNstN4o2ZXPomtBYVp",
-   "album_url": "https://open.spotify.com/album/18VnWTsdEcofimkOHcWBAu",
-   "played_at": "2026-12-23T18:56:14.171Z"
-  },
-  {
-   "name": "With Or Without You",
-   "artist": "U2",
-   "album": "The Joshua Tree (Super Deluxe)",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b7bea3d01f04e6d0408d2afe",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b7bea3d01f04e6d0408d2afe",
-   "url": "https://open.spotify.com/track/6ADSaE87h8Y3lccZlBJdXH",
-   "album_url": "https://open.spotify.com/album/5y6wlw1LnqFnQFruMeiwGU",
-   "played_at": "2026-12-23T18:54:04.652Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10815,
+   "plays": 10817,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28995,
+   "plays": 28999,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18940,
+   "plays": 18943,
    "covers": [
     {
      "name": "ERROR",
@@ -1491,6 +1491,19 @@ window.LISTENING = {
   }
  ],
  "episodes": [
+  {
+   "name": "From the Archives: Substack’s Billion-Dollar Questions",
+   "show": "The Powers That Be: Daily",
+   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
+   "release_date": "2026-12-24",
+   "duration_ms": 3476793,
+   "image": "https://i.scdn.co/image/ab67656300005f1fc03bf4e3eacaaac20b753f0d",
+   "first_seen": "2026-12-24T20:10:02Z",
+   "progress_ms": 244376,
+   "last_seen": "2026-12-24T20:10:02Z",
+   "url": "https://open.spotify.com/episode/3peINx4VPpV0zh3gf2Jhft",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
+  },
   {
    "name": "Will Trump Veto Tougher Chips Restrictions on China?",
    "show": "WSJ Opinion: Potomac Watch",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-23T14:10:04Z",
    "url": "https://open.spotify.com/episode/3UVkMD0lHzYng3UWOZELTr",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "Kennedy Saves You From Holiday Flight Delays",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-12-22",
-   "duration_ms": 810717,
-   "image": "https://i.scdn.co/image/ab67656300005f1f08141dc525b3e8a4a19e0888",
-   "first_seen": "2026-12-23T12:40:02Z",
-   "progress_ms": 810717,
-   "last_seen": "2026-12-23T12:40:02Z",
-   "url": "https://open.spotify.com/episode/05yULXXRmXO4lnPWOsRG80",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
   }
  ],
  "top_shows": [
