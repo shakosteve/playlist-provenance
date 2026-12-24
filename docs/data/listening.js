@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-24T12:40:10Z",
- "synced": "2026-12-24T12:40:01Z",
+ "generated": "2026-12-24T13:10:10Z",
+ "synced": "2026-12-24T13:10:02Z",
  "totals": {
   "plays": 126528,
   "hours": 8605.5,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Minnesota Now: Dec. 23, 2026",
+   "show": "Minnesota Now",
+   "show_uri": "spotify:show:61oEbjIMX0lVNvf0MyrEX8",
+   "release_date": "2026-12-23",
+   "duration_ms": 3335340,
+   "image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343",
+   "first_seen": "2026-12-24T13:10:02Z",
+   "progress_ms": 411358,
+   "last_seen": "2026-12-24T13:10:02Z",
+   "url": "https://open.spotify.com/episode/5Tvkr0Xo8nSK6eH08VDc5n",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
+  },
+  {
    "name": "Will Trump Veto Tougher Chips Restrictions on China?",
    "show": "WSJ Opinion: Potomac Watch",
    "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-23T12:40:02Z",
    "url": "https://open.spotify.com/episode/05yULXXRmXO4lnPWOsRG80",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "Vivaldi’s new season: Ukraine liberates another 100 km² and eliminates 5,000 Russians",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-21",
-   "duration_ms": 2901681,
-   "image": "https://i.scdn.co/image/ab67656300005f1fca3914945cc2fb4dbf51b0a2",
-   "first_seen": "2026-12-22T17:40:02Z",
-   "progress_ms": 2795642,
-   "last_seen": "2026-12-23T04:10:03Z",
-   "url": "https://open.spotify.com/episode/6kcQsfEYtfPUrvQ0dhL1lO",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   }
  ],
  "top_shows": [
