@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-23T23:10:09Z",
- "synced": "2026-12-23T23:10:02Z",
+ "generated": "2026-12-24T00:40:08Z",
+ "synced": "2026-12-24T00:40:01Z",
  "totals": {
   "plays": 126522,
   "hours": 8605.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Gary Sick on Iran, War and US Foreign Policy",
+   "show": "Amanpour",
+   "show_uri": "spotify:show:3sLR8M7JchYmhWuf8QtlyO",
+   "release_date": "2026-12-23",
+   "duration_ms": 3140889,
+   "image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6",
+   "first_seen": "2026-12-24T00:40:02Z",
+   "progress_ms": 1256272,
+   "last_seen": "2026-12-24T00:40:02Z",
+   "url": "https://open.spotify.com/episode/0ATdBf4hWzK9DOxl8vwGAJ",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6"
+  },
+  {
    "name": "\"Your Vibe Don't Pay the Rent\": Kennedy vs. Freeloaders",
    "show": "Kennedy Saves the World",
    "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-22T03:40:04Z",
    "url": "https://open.spotify.com/episode/6djjltgYRzeg554VARvHFK",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc1d2026117d74c675c730fc8"
-  },
-  {
-   "name": "Gary Sick on Iran: Lessons From History",
-   "show": "Amanpour",
-   "show_uri": "spotify:show:3sLR8M7JchYmhWuf8QtlyO",
-   "release_date": "2026-12-21",
-   "duration_ms": 3141975,
-   "image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6",
-   "first_seen": "2026-12-22T03:40:03Z",
-   "progress_ms": 11259,
-   "last_seen": "2026-12-22T03:40:03Z",
-   "url": "https://open.spotify.com/episode/0ivF6bdNwS4OkN932BFe6Z",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6"
   }
  ],
  "top_shows": [
