@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-24T14:40:06Z",
- "synced": "2026-12-24T14:40:01Z",
+ "generated": "2026-12-24T15:10:09Z",
+ "synced": "2026-12-24T15:10:02Z",
  "totals": {
   "plays": 126537,
   "hours": 8606.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Will Trump Veto Tougher Chips Restrictions on China?",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-23",
+   "duration_ms": 1753103,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2026-12-24T12:40:02Z",
+   "progress_ms": 1753103,
+   "last_seen": "2026-12-24T15:10:03Z",
+   "url": "https://open.spotify.com/episode/2gBqJb41LzuOHHDZy6efPY",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
    "name": "Minnesota Now: Dec. 23, 2026",
    "show": "Minnesota Now",
    "show_uri": "spotify:show:61oEbjIMX0lVNvf0MyrEX8",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-24T13:40:02Z",
    "url": "https://open.spotify.com/episode/5Tvkr0Xo8nSK6eH08VDc5n",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
-  },
-  {
-   "name": "Will Trump Veto Tougher Chips Restrictions on China?",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-23",
-   "duration_ms": 1753103,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2026-12-24T12:40:02Z",
-   "progress_ms": 1146571,
-   "last_seen": "2026-12-24T12:40:02Z",
-   "url": "https://open.spotify.com/episode/2gBqJb41LzuOHHDZy6efPY",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   },
   {
    "name": "Is Trump facing political obliteration?",
