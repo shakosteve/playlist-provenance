@@ -1,15 +1,103 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-24T18:10:08Z",
- "synced": "2026-12-24T18:10:02Z",
+ "generated": "2026-12-24T18:40:08Z",
+ "synced": "2026-12-24T18:40:02Z",
  "totals": {
-  "plays": 126539,
-  "hours": 8606.2,
+  "plays": 126547,
+  "hours": 8606.8,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Kiss",
+   "artist": "Prince",
+   "album": "Parade - Music from the Motion Picture Under the Cherry Moon",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e0223cc0f0a925845a3de4aca38",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27323cc0f0a925845a3de4aca38",
+   "url": "https://open.spotify.com/track/62LJFaYihsdVrrkgUOJC05",
+   "album_url": "https://open.spotify.com/album/54DjkEN3wdCQgfCTZ9WjdB",
+   "played_at": "2026-12-24T18:39:22.400Z"
+  },
+  {
+   "name": "Señorita",
+   "artist": "Shawn Mendes, Camila Cabello",
+   "album": "Shawn Mendes (Deluxe)",
+   "year": 2019,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c820f033bd82bef4355d1563",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c820f033bd82bef4355d1563",
+   "url": "https://open.spotify.com/track/6v3KW9xbzN5yKLt9YKDYA2",
+   "album_url": "https://open.spotify.com/album/0xzScN8P3hQAz3BT3YYX5w",
+   "played_at": "2026-12-24T18:35:35.693Z"
+  },
+  {
+   "name": "Broken Bells",
+   "artist": "Greta Van Fleet",
+   "album": "Broken Bells",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e029163a72affa104f29fc576fb",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2739163a72affa104f29fc576fb",
+   "url": "https://open.spotify.com/track/2AxlSslgR8v0Hqq079x7vv",
+   "album_url": "https://open.spotify.com/album/1rWkxCNuPFzDRFANL8lLnG",
+   "played_at": "2026-12-24T18:32:24.319Z"
+  },
+  {
+   "name": "Dirty Deeds",
+   "artist": "Joan Jett & the Blackhearts",
+   "album": "The Hit List",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e024762653c281c71d8837d180b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734762653c281c71d8837d180b",
+   "url": "https://open.spotify.com/track/5EmjBlrR2TzVzyveICMllj",
+   "album_url": "https://open.spotify.com/album/2mIFpqxnoM71gHMBKlzZtM",
+   "played_at": "2026-12-24T18:26:33.223Z"
+  },
+  {
+   "name": "EVOLVE",
+   "artist": "The Warning",
+   "album": "ERROR",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e0209fe21cd518d989e0c31224d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
+   "url": "https://open.spotify.com/track/2uzluI26zEowYnMqhyr0BY",
+   "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
+   "played_at": "2026-12-24T18:23:14.910Z"
+  },
+  {
+   "name": "Don't Bring Me Down",
+   "artist": "Electric Light Orchestra",
+   "album": "Discovery",
+   "year": 1979,
+   "image": "https://i.scdn.co/image/ab67616d00001e0237e78b6638f7737adee73d6f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27337e78b6638f7737adee73d6f",
+   "url": "https://open.spotify.com/track/72ahyckBJfTigJCFCviVN7",
+   "album_url": "https://open.spotify.com/album/1CvVSn2MtKDBR6aWMkNkem",
+   "played_at": "2026-12-24T18:19:41.122Z"
+  },
+  {
+   "name": "Video Killed the Radio Star",
+   "artist": "SOPHIE GREY.",
+   "album": "Video Killed the Radio Star",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e02862130cb3fa8842d34b65004",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273862130cb3fa8842d34b65004",
+   "url": "https://open.spotify.com/track/7JxN5xsIgKDmoMPGDBPUBh",
+   "album_url": "https://open.spotify.com/album/7DsEUh835bLktcP9fANDIW",
+   "played_at": "2026-12-24T18:15:37.491Z"
+  },
+  {
+   "name": "Rolling in the Deep",
+   "artist": "Adele",
+   "album": "21",
+   "year": 2011,
+   "image": "https://i.scdn.co/image/ab67616d00001e027e7e5dd9d1ab19fcded8a17f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2737e7e5dd9d1ab19fcded8a17f",
+   "url": "https://open.spotify.com/track/1c8gk2PeTE04A1pIDH9YMk",
+   "album_url": "https://open.spotify.com/album/0Lg1uZvI312TPqxNWShFXL",
+   "played_at": "2026-12-24T18:12:26.389Z"
+  },
   {
    "name": "Once in a Lifetime - 2005 Remaster",
    "artist": "Talking Heads",
@@ -449,100 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3gdewACMIVMEWVbyb8O9sY",
    "album_url": "https://open.spotify.com/album/2ei2X6ghPnw7YRwQtAH075",
    "played_at": "2026-12-23T00:48:28.528Z"
-  },
-  {
-   "name": "Separate Ways (Worlds Apart) [2023 Remaster]",
-   "artist": "Journey",
-   "album": "Frontiers (2023 Remaster)",
-   "year": 1983,
-   "image": "https://i.scdn.co/image/ab67616d00001e029675b338e1be8f2bf4dae480",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2739675b338e1be8f2bf4dae480",
-   "url": "https://open.spotify.com/track/1pTw2cNrp9L3esxLAvWnN2",
-   "album_url": "https://open.spotify.com/album/3pZ6D15onAaT2YyiTbcHmh",
-   "played_at": "2026-12-23T00:43:46.429Z"
-  },
-  {
-   "name": "Death By Rock And Roll",
-   "artist": "The Pretty Reckless",
-   "album": "Death By Rock And Roll",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a8045b6cc934e134e99eddd6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a8045b6cc934e134e99eddd6",
-   "url": "https://open.spotify.com/track/6ISZ6sKcNBdYJS7XYHm5cV",
-   "album_url": "https://open.spotify.com/album/2ysgEIHY4aOMMbbu0uV6ey",
-   "played_at": "2026-12-23T00:38:22.448Z"
-  },
-  {
-   "name": "Crumblin' Down",
-   "artist": "John Mellencamp",
-   "album": "Uh-HUH!",
-   "year": 1983,
-   "image": "https://i.scdn.co/image/ab67616d00001e02cd949894aa0df080ed50ff9b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273cd949894aa0df080ed50ff9b",
-   "url": "https://open.spotify.com/track/4uqmzWlYa0eLKmbcHNgLej",
-   "album_url": "https://open.spotify.com/album/1p4YwrjrP7t6Rfb755yoTQ",
-   "played_at": "2026-12-23T00:34:27.448Z"
-  },
-  {
-   "name": "Rock'n Me",
-   "artist": "Steve Miller Band",
-   "album": "Fly Like An Eagle",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e022fc23e78e87d793054bba090",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732fc23e78e87d793054bba090",
-   "url": "https://open.spotify.com/track/1orVKbp6vqtfAPOmvRofVq",
-   "album_url": "https://open.spotify.com/album/0fjJOLqG3v7vXRYhz2wxPC",
-   "played_at": "2026-12-23T00:30:52.849Z"
-  },
-  {
-   "name": "River's Soul - Live Session",
-   "artist": "The Warning",
-   "album": "XXI Century Blood",
-   "year": 2017,
-   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
-   "url": "https://open.spotify.com/track/22fM8a5JGcAcMHl82bRZOY",
-   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "played_at": "2026-12-23T00:27:45.248Z"
-  },
-  {
-   "name": "The End (Stars Always Seem to Fade)",
-   "artist": "The Warning",
-   "album": "Queen of the Murder Scene",
-   "year": 2018,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e0871bbaad013df7b7e56c2a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
-   "url": "https://open.spotify.com/track/34UQ1XrP5vut9fCgl76H8g",
-   "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-   "played_at": "2026-12-23T00:23:29.538Z"
-  },
-  {
-   "name": "For Your Love",
-   "artist": "The Yardbirds, Eric Clapton",
-   "album": "For Your Love",
-   "year": 1965,
-   "image": "https://i.scdn.co/image/ab67616d00001e02437491fd6ff4844eb721010c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273437491fd6ff4844eb721010c",
-   "url": "https://open.spotify.com/track/6o21UfW2RHkzzleZGLfFpK",
-   "album_url": "https://open.spotify.com/album/1NQxkuCbddVP1UgmvRhfXp",
-   "played_at": "2026-12-23T00:19:35.753Z"
-  },
-  {
-   "name": "Up All Night",
-   "artist": "Slaughter",
-   "album": "Mass Slaughter: The Best Of Slaughter",
-   "year": 1995,
-   "image": "https://i.scdn.co/image/ab67616d00001e0240b90f1a11cfc3f4ec22610f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27340b90f1a11cfc3f4ec22610f",
-   "url": "https://open.spotify.com/track/4AgWfa7qvz3fc1orCPlwNL",
-   "album_url": "https://open.spotify.com/album/3eefJebHQxT81kCOMr41l4",
-   "played_at": "2026-12-22T23:06:24.341Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10814,
+   "plays": 10815,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -666,7 +666,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
    "url": "https://open.spotify.com/track/5On0z2PZjPf5x7eB2afLEf",
    "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-   "plays": 1328
+   "plays": 1329
   },
   {
    "name": "More Than a Feeling",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28990,
+   "plays": 28991,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33273,
+   "plays": 33274,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9869,
+   "plays": 9870,
    "covers": [
     {
      "name": "Amazing",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15934,
+   "plays": 15936,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1380,7 +1380,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2737e7e5dd9d1ab19fcded8a17f",
      "url": "https://open.spotify.com/track/1c8gk2PeTE04A1pIDH9YMk",
      "album_url": "https://open.spotify.com/album/0Lg1uZvI312TPqxNWShFXL",
-     "plays": 473
+     "plays": 474
     },
     {
      "name": "N.I.B.",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18935,
+   "plays": 18938,
    "covers": [
     {
      "name": "ERROR",
@@ -1408,7 +1408,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
      "url": "https://open.spotify.com/track/5On0z2PZjPf5x7eB2afLEf",
      "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-     "plays": 1328
+     "plays": 1329
     },
     {
      "name": "Leroy",
@@ -1430,7 +1430,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2739163a72affa104f29fc576fb",
      "url": "https://open.spotify.com/track/2AxlSslgR8v0Hqq079x7vv",
      "album_url": "https://open.spotify.com/album/1rWkxCNuPFzDRFANL8lLnG",
-     "plays": 534
+     "plays": 535
     },
     {
      "name": "CHOKE - Live from Auditorio Nacional, CDMX",
