@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-24T19:10:09Z",
- "synced": "2026-12-24T19:10:02Z",
+ "generated": "2026-12-24T19:40:07Z",
+ "synced": "2026-12-24T19:40:02Z",
  "totals": {
-  "plays": 126554,
-  "hours": 8607.2,
+  "plays": 126561,
+  "hours": 8607.7,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Still Got This Thing",
+   "artist": "Alannah Myles",
+   "album": "Alannah Myles",
+   "year": 1989,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c45bb46127a23d1beeead273",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c45bb46127a23d1beeead273",
+   "url": "https://open.spotify.com/track/1ogO2Wj9qEMMjo7UDejvsh",
+   "album_url": "https://open.spotify.com/album/552joC0kVpcbJm7LFLqGDm",
+   "played_at": "2026-12-24T19:39:03.423Z"
+  },
+  {
+   "name": "Mexican Moon",
+   "artist": "Concrete Blonde",
+   "album": "Mexican Moon",
+   "year": 1993,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c787b18e75b8f9cde01b548d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c787b18e75b8f9cde01b548d",
+   "url": "https://open.spotify.com/track/0wGXmuLI1BxPngWHVGmCaz",
+   "album_url": "https://open.spotify.com/album/1ID2r3PEzWEVGpvqljPtzO",
+   "played_at": "2026-12-24T19:34:25.723Z"
+  },
+  {
+   "name": "Babylon",
+   "artist": "Faster Pussycat",
+   "album": "Faster Pussycat",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e02044d242cfff617749cd740d7",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273044d242cfff617749cd740d7",
+   "url": "https://open.spotify.com/track/2Mt7VAy2lQLDxRTMtK5Oue",
+   "album_url": "https://open.spotify.com/album/4lFOgddadA9jHAO96kVniB",
+   "played_at": "2026-12-24T19:29:22.222Z"
+  },
+  {
+   "name": "Thrill",
+   "artist": "BAND-MAID",
+   "album": "New Beginning",
+   "year": 2015,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c9d078b963bf1205f26eb90b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c9d078b963bf1205f26eb90b",
+   "url": "https://open.spotify.com/track/7wBVGv4ZncSobd8fCu0WM1",
+   "album_url": "https://open.spotify.com/album/3fGJG29oqHwWqqyV5UGUQa",
+   "played_at": "2026-12-24T19:26:04.522Z"
+  },
+  {
+   "name": "Long Long Time",
+   "artist": "Linda Ronstadt",
+   "album": "Silk Purse",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e024de8bcd79e1f0f4a23b4f007",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734de8bcd79e1f0f4a23b4f007",
+   "url": "https://open.spotify.com/track/1khA4hwhZD4HMecyE1e9U1",
+   "album_url": "https://open.spotify.com/album/33w9uBzKNuGxvJwcMMNs2G",
+   "played_at": "2026-12-24T19:21:58.122Z"
+  },
+  {
+   "name": "Rainbow in the Dark",
+   "artist": "Dio",
+   "album": "Holy Diver",
+   "year": 1983,
+   "image": "https://i.scdn.co/image/ab67616d00001e022457ab409ae106f8ae1dff89",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732457ab409ae106f8ae1dff89",
+   "url": "https://open.spotify.com/track/2PpNgmrS9mAyrkRAwn6YPq",
+   "album_url": "https://open.spotify.com/album/2ivNJLSx8Rbvnsvcn01Yt3",
+   "played_at": "2026-12-24T19:17:34.196Z"
+  },
+  {
+   "name": "Take The Money And Run - Live",
+   "artist": "Steve Miller Band",
+   "album": "Live! Breaking Ground August 3, 1977",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02bb8183e59cd224aa51e51b0f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273bb8183e59cd224aa51e51b0f",
+   "url": "https://open.spotify.com/track/2QG19QsBSBk7SArTPgNN8g",
+   "album_url": "https://open.spotify.com/album/1GYpibjfj4EFsTsTI1DDjh",
+   "played_at": "2026-12-24T19:13:16.696Z"
+  },
   {
    "name": "Crazy On You",
    "artist": "Heart",
@@ -460,83 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6ADSaE87h8Y3lccZlBJdXH",
    "album_url": "https://open.spotify.com/album/5y6wlw1LnqFnQFruMeiwGU",
    "played_at": "2026-12-23T18:54:04.652Z"
-  },
-  {
-   "name": "Close My Eyes Forever",
-   "artist": "Lita Ford, Ozzy Osbourne",
-   "album": "Lita",
-   "year": 1988,
-   "image": "https://i.scdn.co/image/ab67616d00001e022dbf0cc843a4a0fe8c8f5482",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732dbf0cc843a4a0fe8c8f5482",
-   "url": "https://open.spotify.com/track/43thLwzSasUUZEYjYPeJh3",
-   "album_url": "https://open.spotify.com/album/5nfd1bXqze24U3EZXP1Qlk",
-   "played_at": "2026-12-23T18:49:08.594Z"
-  },
-  {
-   "name": "Hey You",
-   "artist": "The Rumours",
-   "album": "Suck It",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e026eccd72f6088746bbe6505e2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736eccd72f6088746bbe6505e2",
-   "url": "https://open.spotify.com/track/03XEyNTHH7pYBQlGpmx1KN",
-   "album_url": "https://open.spotify.com/album/4vRrW6y94BPhKv7PddBJ38",
-   "played_at": "2026-12-23T14:04:17.470Z"
-  },
-  {
-   "name": "Rock Of Ages",
-   "artist": "Def Leppard",
-   "album": "Pyromania (Deluxe)",
-   "year": 1983,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c56fbdf8c58463a4cced0d03",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c56fbdf8c58463a4cced0d03",
-   "url": "https://open.spotify.com/track/2AmEv442DGwSxMGZ9XEvBA",
-   "album_url": "https://open.spotify.com/album/3MJoDIkQxY0MTXE8fqzmPu",
-   "played_at": "2026-12-23T14:01:42.571Z"
-  },
-  {
-   "name": "Time in a Bottle",
-   "artist": "Jim Croce",
-   "album": "You Don't Mess Around With Jim",
-   "year": 1972,
-   "image": "https://i.scdn.co/image/ab67616d00001e025b7a6cabbcb9fe150966563c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735b7a6cabbcb9fe150966563c",
-   "url": "https://open.spotify.com/track/7uWFUpGuEfmxYeymkV95jn",
-   "album_url": "https://open.spotify.com/album/0dZaHQ0OJlIyVrEuvnXmS9",
-   "played_at": "2026-12-23T13:57:34.167Z"
-  },
-  {
-   "name": "Shot In The Dark",
-   "artist": "AC/DC",
-   "album": "POWER UP",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e026ee202215547101d947d4b9f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736ee202215547101d947d4b9f",
-   "url": "https://open.spotify.com/track/0sfdiwck2xr4PteGOdyOfz",
-   "album_url": "https://open.spotify.com/album/3bTNxJYk2bwdWBMtrjBxb0",
-   "played_at": "2026-12-23T13:55:05.214Z"
-  },
-  {
-   "name": "Here I Go Again - Cover",
-   "artist": "Violet Orlandi, Sershen&Zaritskaya",
-   "album": "Ruining Classics (Vol. 3)",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e023b4362147e2b0595d512033e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733b4362147e2b0595d512033e",
-   "url": "https://open.spotify.com/track/6Flq0WsZo430Q9yr5606L7",
-   "album_url": "https://open.spotify.com/album/1HQjquKVJ3gWSwyVaPSyBB",
-   "played_at": "2026-12-23T13:51:59.514Z"
-  },
-  {
-   "name": "Sunrise",
-   "artist": "Norah Jones",
-   "album": "Feels Like Home",
-   "year": 2004,
-   "image": "https://i.scdn.co/image/ab67616d00001e0264026be0e09c1beda2f67c32",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27364026be0e09c1beda2f67c32",
-   "url": "https://open.spotify.com/track/7zkLpY72g6lKQbiHDqri1S",
-   "album_url": "https://open.spotify.com/album/7GaAXgbFSpcJOiLlFGYyOL",
-   "played_at": "2026-12-23T13:47:21.294Z"
   }
  ],
  "top_artists": [
@@ -578,7 +578,7 @@ window.LISTENING = {
   },
   {
    "name": "Steve Miller Band",
-   "plays": 1976,
+   "plays": 1977,
    "url": "https://open.spotify.com/artist/6QtGlUje9TIkLrgPZrESuk",
    "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28994,
+   "plays": 28995,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33275,
+   "plays": 33278,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9871,
+   "plays": 9872,
    "covers": [
     {
      "name": "Amazing",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15936,
+   "plays": 15937,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18939,
+   "plays": 18940,
    "covers": [
     {
      "name": "ERROR",
