@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-24T12:10:09Z",
- "synced": "2026-12-24T12:10:02Z",
+ "generated": "2026-12-24T12:40:10Z",
+ "synced": "2026-12-24T12:40:01Z",
  "totals": {
-  "plays": 126527,
-  "hours": 8605.4,
+  "plays": 126528,
+  "hours": 8605.5,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Playing with the Boys - From \"Top Gun\" Original Soundtrack",
+   "artist": "Kenny Loggins",
+   "album": "Top Gun - Motion Picture Soundtrack (Special Expanded Edition)",
+   "year": 1999,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b8f8d696810d68ce774e3a2f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b8f8d696810d68ce774e3a2f",
+   "url": "https://open.spotify.com/track/5mQYBoGU3BOAqiFq54b51i",
+   "album_url": "https://open.spotify.com/album/6K8iDZW8jPaoiqSzFFebJA",
+   "played_at": "2026-12-24T12:12:31.551Z"
+  },
   {
    "name": "The Joker",
    "artist": "Steve Miller Band",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/18URo35acNKRTHfEdjTcGn",
    "album_url": "https://open.spotify.com/album/5ab6RIlAGwbVAacV1JIr2d",
    "played_at": "2026-12-22T16:49:24.039Z"
-  },
-  {
-   "name": "Fight Like A Girl - feat. K.Flay",
-   "artist": "Evanescence, K.Flay",
-   "album": "Fight Like A Girl (feat. K.Flay)",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e025012a1ef3e0ad33ebda9eab5",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735012a1ef3e0ad33ebda9eab5",
-   "url": "https://open.spotify.com/track/6TUYOU8S2s5l8zgdHeVsjZ",
-   "album_url": "https://open.spotify.com/album/38tIdig9WXv884CFCXuyuG",
-   "played_at": "2026-12-22T16:45:15.560Z"
   }
  ],
  "top_artists": [
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9868,
+   "plays": 9869,
    "covers": [
     {
      "name": "Amazing",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Will Trump Veto Tougher Chips Restrictions on China?",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-23",
+   "duration_ms": 1753103,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2026-12-24T12:40:02Z",
+   "progress_ms": 1146571,
+   "last_seen": "2026-12-24T12:40:02Z",
+   "url": "https://open.spotify.com/episode/2gBqJb41LzuOHHDZy6efPY",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
    "name": "Is Trump facing political obliteration?",
    "show": "Christiane Amanpour Presents: The Ex Files",
    "show_uri": "spotify:show:3ZpgFegm3q3AGjiFbjLV59",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-23T04:10:03Z",
    "url": "https://open.spotify.com/episode/6kcQsfEYtfPUrvQ0dhL1lO",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "Chapter 2: The Shadow of the Past",
-   "show": "The Fellowship of the Ring",
-   "show_uri": "spotify:show:5thw29eqjomhIDMY1XKsLk",
-   "release_date": "0000",
-   "duration_ms": 4710870,
-   "image": "https://i.scdn.co/image/ab6766630000db5bba2d92730db3aaa693bb3479",
-   "first_seen": "2026-12-21T04:10:02Z",
-   "progress_ms": 4710870,
-   "last_seen": "2026-12-23T04:10:02Z",
-   "url": "https://open.spotify.com/episode/1q2IJkLA5HoFX2QBHhzNkN",
-   "show_image": "https://i.scdn.co/image/ab6766630000db5bba2d92730db3aaa693bb3479"
   }
  ],
  "top_shows": [
