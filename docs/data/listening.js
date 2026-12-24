@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-24T03:10:08Z",
- "synced": "2026-12-24T03:10:01Z",
+ "generated": "2026-12-24T03:40:09Z",
+ "synced": "2026-12-24T03:40:01Z",
  "totals": {
   "plays": 126522,
   "hours": 8605.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Is Trump facing political obliteration?",
+   "show": "Christiane Amanpour Presents: The Ex Files",
+   "show_uri": "spotify:show:3ZpgFegm3q3AGjiFbjLV59",
+   "release_date": "2026-12-22",
+   "duration_ms": 2714070,
+   "image": "https://i.scdn.co/image/ab67656300005f1f5a4e319927f9dcfb7453f69d",
+   "first_seen": "2026-12-24T03:40:02Z",
+   "progress_ms": 311041,
+   "last_seen": "2026-12-24T03:40:02Z",
+   "url": "https://open.spotify.com/episode/2WDDvBIZE7Fe5b8iUFqWOR",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f5a4e319927f9dcfb7453f69d"
+  },
+  {
    "name": "The Year AI Got Out of Control: Part 1, Warning Shot",
    "show": "The Journal.",
    "show_uri": "spotify:show:0KxdEdeY2Wb3zr28dMlQva",
@@ -1632,19 +1645,6 @@ window.LISTENING = {
    "progress_ms": 6054082,
    "last_seen": "2026-12-22T15:40:03Z",
    "url": "https://open.spotify.com/episode/0sJMjFXTFVUZQx1WYGf2Uu",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
-  },
-  {
-   "name": "ADAM CAROLLA GOES OFF ON RACE HUSTLERS, NITHYA RAMAN, MAMDANI! IT’S ALL F**KED!",
-   "show": "Adam Carolla Show",
-   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
-   "release_date": "2026-12-22",
-   "duration_ms": 1957747,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
-   "first_seen": "2026-12-22T13:40:02Z",
-   "progress_ms": 2009009,
-   "last_seen": "2026-12-22T15:40:03Z",
-   "url": "https://open.spotify.com/episode/72sUdNGZ41Cxis9B1kpcX3",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   }
  ],
