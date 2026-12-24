@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-24T05:40:10Z",
- "synced": "2026-12-24T05:40:02Z",
+ "generated": "2026-12-24T06:10:28Z",
+ "synced": "2026-12-24T06:10:02Z",
  "totals": {
   "plays": 126522,
   "hours": 8605.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Is Trump facing political obliteration?",
+   "show": "Christiane Amanpour Presents: The Ex Files",
+   "show_uri": "spotify:show:3ZpgFegm3q3AGjiFbjLV59",
+   "release_date": "2026-12-22",
+   "duration_ms": 2714070,
+   "image": "https://i.scdn.co/image/ab67656300005f1f5a4e319927f9dcfb7453f69d",
+   "first_seen": "2026-12-24T03:40:02Z",
+   "progress_ms": 584083,
+   "last_seen": "2026-12-24T06:10:02Z",
+   "url": "https://open.spotify.com/episode/2WDDvBIZE7Fe5b8iUFqWOR",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f5a4e319927f9dcfb7453f69d"
+  },
+  {
    "name": "Adam Tooze on the 20th Anniversary of Wages of Destruction",
    "show": "Odd Lots",
    "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-24T05:40:02Z",
    "url": "https://open.spotify.com/episode/4LUm0J0HsvDjT5XENU50Ir",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
-  },
-  {
-   "name": "Is Trump facing political obliteration?",
-   "show": "Christiane Amanpour Presents: The Ex Files",
-   "show_uri": "spotify:show:3ZpgFegm3q3AGjiFbjLV59",
-   "release_date": "2026-12-22",
-   "duration_ms": 2714070,
-   "image": "https://i.scdn.co/image/ab67656300005f1f5a4e319927f9dcfb7453f69d",
-   "first_seen": "2026-12-24T03:40:02Z",
-   "progress_ms": 311041,
-   "last_seen": "2026-12-24T03:40:02Z",
-   "url": "https://open.spotify.com/episode/2WDDvBIZE7Fe5b8iUFqWOR",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f5a4e319927f9dcfb7453f69d"
   },
   {
    "name": "The Year AI Got Out of Control: Part 1, Warning Shot",
