@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-24T16:40:08Z",
- "synced": "2026-12-24T16:40:02Z",
+ "generated": "2026-12-24T18:10:08Z",
+ "synced": "2026-12-24T18:10:02Z",
  "totals": {
-  "plays": 126537,
-  "hours": 8606.1,
+  "plays": 126539,
+  "hours": 8606.2,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Once in a Lifetime - 2005 Remaster",
+   "artist": "Talking Heads",
+   "album": "Remain in Light (Deluxe Version)",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e56fa8c916dc6ce419dcf557",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e56fa8c916dc6ce419dcf557",
+   "url": "https://open.spotify.com/track/38Ngied9rBORlAbLYNCl4k",
+   "album_url": "https://open.spotify.com/album/3AQgdwMNCiN7awXch5fAaG",
+   "played_at": "2026-12-24T18:08:14.900Z"
+  },
   {
    "name": "Black Dog - Remaster",
    "artist": "Led Zeppelin",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4AgWfa7qvz3fc1orCPlwNL",
    "album_url": "https://open.spotify.com/album/3eefJebHQxT81kCOMr41l4",
    "played_at": "2026-12-22T23:06:24.341Z"
-  },
-  {
-   "name": "Kiss Me Deadly",
-   "artist": "Lita Ford",
-   "album": "Lita",
-   "year": 1988,
-   "image": "https://i.scdn.co/image/ab67616d00001e022dbf0cc843a4a0fe8c8f5482",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732dbf0cc843a4a0fe8c8f5482",
-   "url": "https://open.spotify.com/track/0kFM6t9htbB53Dg8frGDGh",
-   "album_url": "https://open.spotify.com/album/5nfd1bXqze24U3EZXP1Qlk",
-   "played_at": "2026-12-22T22:57:06.749Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33271,
+   "plays": 33273,
    "covers": [
     {
      "name": "Back In Black",
