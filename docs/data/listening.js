@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-24T01:10:09Z",
- "synced": "2026-12-24T01:10:02Z",
+ "generated": "2026-12-24T01:40:08Z",
+ "synced": "2026-12-24T01:40:02Z",
  "totals": {
   "plays": 126522,
   "hours": 8605.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "The Year AI Got Out of Control: Part 1, Warning Shot",
+   "show": "The Journal.",
+   "show_uri": "spotify:show:0KxdEdeY2Wb3zr28dMlQva",
+   "release_date": "2026-12-22",
+   "duration_ms": 1944633,
+   "image": "https://i.scdn.co/image/ab67656300005f1f3ea61866bba88cd2f4a46e11",
+   "first_seen": "2026-12-24T01:40:02Z",
+   "progress_ms": 879197,
+   "last_seen": "2026-12-24T01:40:02Z",
+   "url": "https://open.spotify.com/episode/53sA8qiL3rgZShwCOQoHwE",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409"
+  },
+  {
    "name": "\"Your Vibe Don't Pay the Rent\": Kennedy vs. Freeloaders",
    "show": "Kennedy Saves the World",
    "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-22T15:40:03Z",
    "url": "https://open.spotify.com/episode/72sUdNGZ41Cxis9B1kpcX3",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
-  },
-  {
-   "name": "Mara Braun on Recruiting, Leadership & Finding Joy at Minnesota | SheSports the Podcast",
-   "show": "SheSports the Podcast",
-   "show_uri": "spotify:show:2AmRVAiZIqZc3Emwy8h3Km",
-   "release_date": "2026-12-21",
-   "duration_ms": 1683915,
-   "image": "https://i.scdn.co/image/ab67656300005f1fc1d2026117d74c675c730fc8",
-   "first_seen": "2026-12-22T01:10:02Z",
-   "progress_ms": 1683915,
-   "last_seen": "2026-12-22T03:40:04Z",
-   "url": "https://open.spotify.com/episode/6djjltgYRzeg554VARvHFK",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc1d2026117d74c675c730fc8"
   }
  ],
  "top_shows": [
