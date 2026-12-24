@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-24T03:40:09Z",
- "synced": "2026-12-24T03:40:01Z",
+ "generated": "2026-12-24T04:10:10Z",
+ "synced": "2026-12-24T04:10:02Z",
  "totals": {
   "plays": 126522,
   "hours": 8605.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Adam Tooze on the 20th Anniversary of Wages of Destruction",
+   "show": "Odd Lots",
+   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
+   "release_date": "2026-12-21",
+   "duration_ms": 2302693,
+   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
+   "first_seen": "2026-12-24T04:10:02Z",
+   "progress_ms": 638795,
+   "last_seen": "2026-12-24T04:10:02Z",
+   "url": "https://open.spotify.com/episode/4LUm0J0HsvDjT5XENU50Ir",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
+  },
+  {
    "name": "Is Trump facing political obliteration?",
    "show": "Christiane Amanpour Presents: The Ex Files",
    "show_uri": "spotify:show:3ZpgFegm3q3AGjiFbjLV59",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-23T04:10:02Z",
    "url": "https://open.spotify.com/episode/1q2IJkLA5HoFX2QBHhzNkN",
    "show_image": "https://i.scdn.co/image/ab6766630000db5bba2d92730db3aaa693bb3479"
-  },
-  {
-   "name": "THE 2026 ACE AWARDS! Best Impression, Rant of the Year, Guest of the Year, and MORE!",
-   "show": "Adam Carolla Show",
-   "show_uri": "spotify:show:0YlgjXHWL0Lfxnp1LKdx9P",
-   "release_date": "2026-12-22",
-   "duration_ms": 6346866,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f",
-   "first_seen": "2026-12-22T12:40:02Z",
-   "progress_ms": 6054082,
-   "last_seen": "2026-12-22T15:40:03Z",
-   "url": "https://open.spotify.com/episode/0sJMjFXTFVUZQx1WYGf2Uu",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fd813559e4461e119b4b5082f"
   }
  ],
  "top_shows": [
