@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-24T18:40:08Z",
- "synced": "2026-12-24T18:40:02Z",
+ "generated": "2026-12-24T19:10:09Z",
+ "synced": "2026-12-24T19:10:02Z",
  "totals": {
-  "plays": 126547,
-  "hours": 8606.8,
+  "plays": 126554,
+  "hours": 8607.2,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Crazy On You",
+   "artist": "Heart",
+   "album": "Dreamboat Annie",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e028e8c08ca2feb999bb84f05e6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738e8c08ca2feb999bb84f05e6",
+   "url": "https://open.spotify.com/track/5zH710lFSLtkHbMkslLDjR",
+   "album_url": "https://open.spotify.com/album/2N0AgtWbCmVoNUl2GN1opH",
+   "played_at": "2026-12-24T19:09:00.423Z"
+  },
+  {
+   "name": "The Logical Song - Remastered 2010",
+   "artist": "Supertramp",
+   "album": "Breakfast In America (Deluxe Edition)",
+   "year": 1979,
+   "image": "https://i.scdn.co/image/ab67616d00001e025405ef9e393f5f1e53b4b42e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735405ef9e393f5f1e53b4b42e",
+   "url": "https://open.spotify.com/track/6mHOcVtsHLMuesJkswc0GZ",
+   "album_url": "https://open.spotify.com/album/1zcm3UvHNHpseYOUfd0pna",
+   "played_at": "2026-12-24T19:04:06.523Z"
+  },
+  {
+   "name": "Janie's Got A Gun",
+   "artist": "Aerosmith",
+   "album": "Big Ones",
+   "year": 1994,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d5fdfcb083cb825348505a93",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fdfcb083cb825348505a93",
+   "url": "https://open.spotify.com/track/5fMwvrqujbQjUxcNPcYrUF",
+   "album_url": "https://open.spotify.com/album/2uT123xlHuqvz14JR0KQSs",
+   "played_at": "2026-12-24T18:59:54.784Z"
+  },
+  {
+   "name": "Our Lips Are Sealed - Single Version",
+   "artist": "The Go-Go's",
+   "album": "Beauty And The Beat",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e028a25755534e84d8a604e6b38",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738a25755534e84d8a604e6b38",
+   "url": "https://open.spotify.com/track/1GVnAD8Iz45rux6EC657Yv",
+   "album_url": "https://open.spotify.com/album/1L4HE00En7eNK74voVZums",
+   "played_at": "2026-12-24T18:54:23.670Z"
+  },
+  {
+   "name": "Sundown",
+   "artist": "Gordon Lightfoot",
+   "album": "Sundown",
+   "year": 1974,
+   "image": "https://i.scdn.co/image/ab67616d00001e028f2b3a1c0559ca6188de574b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738f2b3a1c0559ca6188de574b",
+   "url": "https://open.spotify.com/track/0SjnBEHZVXgCKvOrpvzL2k",
+   "album_url": "https://open.spotify.com/album/2IPD9EcNjUmsHvqULDMU9Y",
+   "played_at": "2026-12-24T18:51:35.323Z"
+  },
+  {
+   "name": "Inch by Inch",
+   "artist": "Speed of Light",
+   "album": "Inch by Inch",
+   "year": 2026,
+   "image": "https://i.scdn.co/image/ab67616d00001e02501860aef942c7890cccacf1",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273501860aef942c7890cccacf1",
+   "url": "https://open.spotify.com/track/4tafY6eDdO0JYwgvqwpCrZ",
+   "album_url": "https://open.spotify.com/album/3cW21vOzs4xXk47q6lhkO6",
+   "played_at": "2026-12-24T18:48:01.324Z"
+  },
+  {
+   "name": "Whole Lotta Love - 1990 Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin II (1994 Remaster)",
+   "year": 1969,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fc4f17340773c6c3579fea0d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fc4f17340773c6c3579fea0d",
+   "url": "https://open.spotify.com/track/0hCB0YR03f6AmQaHbwWDe8",
+   "album_url": "https://open.spotify.com/album/70lQYZtypdCALtFVlQAcvx",
+   "played_at": "2026-12-24T18:44:58.222Z"
+  },
   {
    "name": "Kiss",
    "artist": "Prince",
@@ -460,83 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/7zkLpY72g6lKQbiHDqri1S",
    "album_url": "https://open.spotify.com/album/7GaAXgbFSpcJOiLlFGYyOL",
    "played_at": "2026-12-23T13:47:21.294Z"
-  },
-  {
-   "name": "You Suck, Baby",
-   "artist": "The Rumours",
-   "album": "Suck It",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e026eccd72f6088746bbe6505e2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736eccd72f6088746bbe6505e2",
-   "url": "https://open.spotify.com/track/4c9i9qIhwRbajZi1L0rY6a",
-   "album_url": "https://open.spotify.com/album/4vRrW6y94BPhKv7PddBJ38",
-   "played_at": "2026-12-23T13:44:00.117Z"
-  },
-  {
-   "name": "Shooting Star - 2015 Remaster",
-   "artist": "Bad Company",
-   "album": "Straight Shooter (Remastered)",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e47e0a32972df08dd91ef674",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e47e0a32972df08dd91ef674",
-   "url": "https://open.spotify.com/track/642U3n2uOkip6RIbLcUCwp",
-   "album_url": "https://open.spotify.com/album/7357FQavIXJYY4p1VYQd1Z",
-   "played_at": "2026-12-23T13:30:56.503Z"
-  },
-  {
-   "name": "Ladies And Gentlemen",
-   "artist": "Saliva",
-   "album": "Blood Stained Love Story",
-   "year": 2007,
-   "image": "https://i.scdn.co/image/ab67616d00001e0251de78c6e6de578bd16769bd",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27351de78c6e6de578bd16769bd",
-   "url": "https://open.spotify.com/track/48ncRBVLgiu8MY7O70VVw5",
-   "album_url": "https://open.spotify.com/album/1JA2ZEDY4s6N08dbLCrbAz",
-   "played_at": "2026-12-23T13:24:35.013Z"
-  },
-  {
-   "name": "Narcisista",
-   "artist": "The Warning",
-   "album": "Narcisista",
-   "year": 2019,
-   "image": "https://i.scdn.co/image/ab67616d00001e026954a9b87f2b99b031c0920b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736954a9b87f2b99b031c0920b",
-   "url": "https://open.spotify.com/track/7ECZGiOoEPSxnPBU25Tc3f",
-   "album_url": "https://open.spotify.com/album/0hToDKGzPWAXCrr7n2sKlM",
-   "played_at": "2026-12-23T13:20:57.214Z"
-  },
-  {
-   "name": "In Your Eyes",
-   "artist": "Peter Gabriel",
-   "album": "Rated PG",
-   "year": 2019,
-   "image": "https://i.scdn.co/image/ab67616d00001e0268d50a4eb5a8ce19a8a06509",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27368d50a4eb5a8ce19a8a06509",
-   "url": "https://open.spotify.com/track/19txMjzbTYvWTBYpsD3URU",
-   "album_url": "https://open.spotify.com/album/2r2ARjGkLgHq9FaZW1ytzO",
-   "played_at": "2026-12-23T03:52:14.881Z"
-  },
-  {
-   "name": "Gifts From The Holy Ghost",
-   "artist": "Dorothy",
-   "album": "Gifts From The Holy Ghost",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e021aa1b81fbee5a40d6fb4c8c2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa1b81fbee5a40d6fb4c8c2",
-   "url": "https://open.spotify.com/track/0nO4haW10rA70k1KQqlVdn",
-   "album_url": "https://open.spotify.com/album/258YZ2TUzI1SJBU626eYFc",
-   "played_at": "2026-12-23T00:52:48.226Z"
-  },
-  {
-   "name": "Rocket Man (I Think It's Going To Be A Long, Long Time)",
-   "artist": "Elton John",
-   "album": "Honky Chateau",
-   "year": 1972,
-   "image": "https://i.scdn.co/image/ab67616d00001e023009007708ab5134936a58b3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733009007708ab5134936a58b3",
-   "url": "https://open.spotify.com/track/3gdewACMIVMEWVbyb8O9sY",
-   "album_url": "https://open.spotify.com/album/2ei2X6ghPnw7YRwQtAH075",
-   "played_at": "2026-12-23T00:48:28.528Z"
   }
  ],
  "top_artists": [
@@ -554,13 +554,13 @@ window.LISTENING = {
   },
   {
    "name": "Aerosmith",
-   "plays": 2617,
+   "plays": 2618,
    "url": "https://open.spotify.com/artist/7Ey4PD4MYsKc5I2dolUwbH",
    "image": "https://i.scdn.co/image/ab67616d00001e02587b26d49596162397b29ec8"
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2347,
+   "plays": 2348,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -584,7 +584,7 @@ window.LISTENING = {
   },
   {
    "name": "Heart",
-   "plays": 1951,
+   "plays": 1952,
    "url": "https://open.spotify.com/artist/34jw2BbxjoYalTp8cJFCPv",
    "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0"
   },
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7140,
+   "plays": 7141,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -855,7 +855,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273fc4f17340773c6c3579fea0d",
      "url": "https://open.spotify.com/track/0hCB0YR03f6AmQaHbwWDe8",
      "album_url": "https://open.spotify.com/album/70lQYZtypdCALtFVlQAcvx",
-     "plays": 443
+     "plays": 444
     },
     {
      "name": "All Along the Watchtower",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28991,
+   "plays": 28994,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -971,7 +971,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2738e8c08ca2feb999bb84f05e6",
      "url": "https://open.spotify.com/track/5zH710lFSLtkHbMkslLDjR",
      "album_url": "https://open.spotify.com/album/2N0AgtWbCmVoNUl2GN1opH",
-     "plays": 715
+     "plays": 716
     },
     {
      "name": "Stairway to Heaven - Remaster",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33274,
+   "plays": 33275,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9870,
+   "plays": 9871,
    "covers": [
     {
      "name": "Amazing",
@@ -1148,7 +1148,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fdfcb083cb825348505a93",
      "url": "https://open.spotify.com/track/5fMwvrqujbQjUxcNPcYrUF",
      "album_url": "https://open.spotify.com/album/2uT123xlHuqvz14JR0KQSs",
-     "plays": 503
+     "plays": 504
     },
     {
      "name": "Uncle Tom's Cabin",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18938,
+   "plays": 18939,
    "covers": [
     {
      "name": "ERROR",
