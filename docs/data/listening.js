@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-25T16:40:09Z",
- "synced": "2026-12-25T16:40:02Z",
+ "generated": "2026-12-25T17:10:07Z",
+ "synced": "2026-12-25T17:10:02Z",
  "totals": {
   "plays": 126569,
   "hours": 8608.3,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "A Holly, Jolly Happy Hour with Santa Claus",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2026-12-24",
+   "duration_ms": 1168389,
+   "image": "https://i.scdn.co/image/ab67656300005f1f97b777c4049ba38f4001c811",
+   "first_seen": "2026-12-25T17:10:02Z",
+   "progress_ms": 231845,
+   "last_seen": "2026-12-25T17:10:02Z",
+   "url": "https://open.spotify.com/episode/5Cj8u0usSoObwVQ507UXrR",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
+  {
    "name": "Danny Meyer on What It Takes to Scale a Restaurant",
    "show": "Odd Lots",
    "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-24T01:10:03Z",
    "url": "https://open.spotify.com/episode/4k1wg8k36ljSgoWKuynyyn",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "Gary Sick on Iran, War and US Foreign Policy",
-   "show": "Amanpour",
-   "show_uri": "spotify:show:3sLR8M7JchYmhWuf8QtlyO",
-   "release_date": "2026-12-23",
-   "duration_ms": 3140889,
-   "image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6",
-   "first_seen": "2026-12-24T00:40:02Z",
-   "progress_ms": 1256272,
-   "last_seen": "2026-12-24T00:40:02Z",
-   "url": "https://open.spotify.com/episode/0ATdBf4hWzK9DOxl8vwGAJ",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6"
   }
  ],
  "top_shows": [
