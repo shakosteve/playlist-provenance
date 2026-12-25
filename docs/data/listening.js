@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-25T15:10:08Z",
- "synced": "2026-12-25T15:10:02Z",
+ "generated": "2026-12-25T16:10:09Z",
+ "synced": "2026-12-25T16:10:02Z",
  "totals": {
   "plays": 126569,
   "hours": 8608.3,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "After spending last winter hiding from ICE, a Somali immigrant still lives with uncertainty",
+   "show": "Minnesota Now",
+   "show_uri": "spotify:show:61oEbjIMX0lVNvf0MyrEX8",
+   "release_date": "2026-12-24",
+   "duration_ms": 1199908,
+   "image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343",
+   "first_seen": "2026-12-25T16:10:02Z",
+   "progress_ms": 1199908,
+   "last_seen": "2026-12-25T16:10:02Z",
+   "url": "https://open.spotify.com/episode/0MdLQegxEEUpPHCISVoxdf",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
+  },
+  {
    "name": "184. Merry Christmas!",
    "show": "Exploring Tolkien",
    "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-24T00:40:02Z",
    "url": "https://open.spotify.com/episode/0ATdBf4hWzK9DOxl8vwGAJ",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6"
-  },
-  {
-   "name": "George Bailey and the Christmas Miracle",
-   "show": "Free Thinking Through the Fourth Turning with Sasha Stone",
-   "show_uri": "spotify:show:6xdDGLYnZkQjDIe4ZXEGdg",
-   "release_date": "2026-12-23",
-   "duration_ms": 2168185,
-   "image": "https://i.scdn.co/image/ab67656300005f1ffb7da183602b3eff9fe11127",
-   "first_seen": "2026-12-23T21:40:02Z",
-   "progress_ms": 14636,
-   "last_seen": "2026-12-23T21:40:02Z",
-   "url": "https://open.spotify.com/episode/7KtjGvEICFKsMmeIyIHZni",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fed63d3d8cfa879f4cd73c37b"
   }
  ],
  "top_shows": [
