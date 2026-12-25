@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-25T22:40:09Z",
- "synced": "2026-12-25T22:40:02Z",
+ "generated": "2026-12-25T23:10:07Z",
+ "synced": "2026-12-25T23:10:02Z",
  "totals": {
   "plays": 126578,
   "hours": 8609.0,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "The Hunt for Gollum Teaser BREAKDOWN ",
+   "show": "The Mellon Heads Podcast",
+   "show_uri": "spotify:show:2q3fDypKZKdSPCPprU98n6",
+   "release_date": "2026-12-17",
+   "duration_ms": 3625173,
+   "image": "https://i.scdn.co/image/ab67656300005f1f458a890d4b8a9d8617414e83",
+   "first_seen": "2026-12-25T23:10:02Z",
+   "progress_ms": 14825,
+   "last_seen": "2026-12-25T23:10:02Z",
+   "url": "https://open.spotify.com/episode/0YN6WMgnao4fKFONkzbec7",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f458a890d4b8a9d8617414e83"
+  },
+  {
    "name": "Chapter Two: Most Hardy Folk (Part One)",
    "show": "Concerning Hobbits: The Red Book of Westmarch Radio Drama",
    "show_uri": "spotify:show:5GuYoDxfU0tgt0YXGItCus",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-24T06:10:02Z",
    "url": "https://open.spotify.com/episode/2WDDvBIZE7Fe5b8iUFqWOR",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f5a4e319927f9dcfb7453f69d"
-  },
-  {
-   "name": "Adam Tooze on the 20th Anniversary of Wages of Destruction",
-   "show": "Odd Lots",
-   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
-   "release_date": "2026-12-21",
-   "duration_ms": 2302693,
-   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
-   "first_seen": "2026-12-24T04:10:02Z",
-   "progress_ms": 639047,
-   "last_seen": "2026-12-24T05:40:02Z",
-   "url": "https://open.spotify.com/episode/4LUm0J0HsvDjT5XENU50Ir",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
   }
  ],
  "top_shows": [
