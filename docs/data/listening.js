@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-25T17:40:08Z",
- "synced": "2026-12-25T17:40:02Z",
+ "generated": "2026-12-25T18:10:06Z",
+ "synced": "2026-12-25T18:10:02Z",
  "totals": {
-  "plays": 126570,
-  "hours": 8608.4,
+  "plays": 126577,
+  "hours": 8608.9,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Is This Love - 2018 Remaster",
+   "artist": "Whitesnake",
+   "album": "Whitesnake (2018 Remaster)",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e0249113b5921d7a53f49b64bfd",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27349113b5921d7a53f49b64bfd",
+   "url": "https://open.spotify.com/track/6QyWVCLASvvtpKD0KJZs5e",
+   "album_url": "https://open.spotify.com/album/7swyGza0lOXnnkfSupULM5",
+   "played_at": "2026-12-25T18:08:43.994Z"
+  },
+  {
+   "name": "Thunderstruck",
+   "artist": "AC/DC",
+   "album": "Iron Man 2",
+   "year": 2010,
+   "image": "https://i.scdn.co/image/ab67616d00001e0202df8239ad8626aa7acc144b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27302df8239ad8626aa7acc144b",
+   "url": "https://open.spotify.com/track/52UWtKlYjZO3dHoRlWuz9S",
+   "album_url": "https://open.spotify.com/album/4ydl8Ci7OsndhI2ALnrpIv",
+   "played_at": "2026-12-25T18:03:59.007Z"
+  },
+  {
+   "name": "Heart Of Glass",
+   "artist": "Blondie",
+   "album": "Parallel Lines",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ace2bedb8e6cfa04207d5c0f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ace2bedb8e6cfa04207d5c0f",
+   "url": "https://open.spotify.com/track/4v2rkl1mC3zVAz0nXMx9r4",
+   "album_url": "https://open.spotify.com/album/4M6s2jbhKWEcOdXZ8WiHts",
+   "played_at": "2026-12-25T17:59:04.745Z"
+  },
+  {
+   "name": "Shoot to Thrill",
+   "artist": "Halestorm",
+   "album": "ReAniMate 2.0: The CoVeRs eP",
+   "year": 2013,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a4057cd48660f0062a47d61b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a4057cd48660f0062a47d61b",
+   "url": "https://open.spotify.com/track/2MwCQtdvtZGbW2Iu92FfFv",
+   "album_url": "https://open.spotify.com/album/2uCehLMuLbXVqEklFZzfZA",
+   "played_at": "2026-12-25T17:55:14.772Z"
+  },
+  {
+   "name": "Over the Hills and Far Away - Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Houses of the Holy (Remaster)",
+   "year": 1973,
+   "image": "https://i.scdn.co/image/ab67616d00001e021aa47e71c4edfeaddb65cd54",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa47e71c4edfeaddb65cd54",
+   "url": "https://open.spotify.com/track/2eDdFHgqNJltzlvlZFVDWd",
+   "album_url": "https://open.spotify.com/album/0GqpoHJREPp0iuXK3HzrHk",
+   "played_at": "2026-12-25T17:50:07.067Z"
+  },
+  {
+   "name": "XXI Century Blood",
+   "artist": "The Warning",
+   "album": "XXI Century Blood",
+   "year": 2017,
+   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
+   "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
+   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
+   "played_at": "2026-12-25T17:45:15.804Z"
+  },
+  {
+   "name": "Tom Sawyer",
+   "artist": "Rush",
+   "album": "Moving Pictures (2011 Remaster)",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e0272833c1ae3343cbfb4617073",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27372833c1ae3343cbfb4617073",
+   "url": "https://open.spotify.com/track/3QZ7uX97s82HFYSmQUAN1D",
+   "album_url": "https://open.spotify.com/album/2xg7iIKoSqaDNpDbJnyCjY",
+   "played_at": "2026-12-25T17:41:17.916Z"
+  },
   {
    "name": "No More Tears",
    "artist": "O'keefe Music Foundation",
@@ -460,95 +537,18 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/41hP8Zj09hdeQywGGIcXxA",
    "album_url": "https://open.spotify.com/album/0tkvYVQovNWfCE5tf1Viir",
    "played_at": "2026-12-24T13:46:11.981Z"
-  },
-  {
-   "name": "Playing with the Boys - From \"Top Gun\" Original Soundtrack",
-   "artist": "Kenny Loggins",
-   "album": "Top Gun - Motion Picture Soundtrack (Special Expanded Edition)",
-   "year": 1999,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b8f8d696810d68ce774e3a2f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b8f8d696810d68ce774e3a2f",
-   "url": "https://open.spotify.com/track/5mQYBoGU3BOAqiFq54b51i",
-   "album_url": "https://open.spotify.com/album/6K8iDZW8jPaoiqSzFFebJA",
-   "played_at": "2026-12-24T12:12:31.551Z"
-  },
-  {
-   "name": "The Joker",
-   "artist": "Steve Miller Band",
-   "album": "Greatest Hits 1974-78",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273632b907273dba6a6062fb780",
-   "url": "https://open.spotify.com/track/6FKU84JHM1lbiy5Dx0Dyqd",
-   "album_url": "https://open.spotify.com/album/5hLazW5a3Ysgy3dncwGgUn",
-   "played_at": "2026-12-24T12:08:31.749Z"
-  },
-  {
-   "name": "You Really Got Me",
-   "artist": "The Kinks",
-   "album": "Kinks (Deluxe Edition)",
-   "year": 1964,
-   "image": "https://i.scdn.co/image/ab67616d00001e023b662e4bab01440eb4f31793",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733b662e4bab01440eb4f31793",
-   "url": "https://open.spotify.com/track/6tZdL3Zp8JgrfDbsSeSV1S",
-   "album_url": "https://open.spotify.com/album/6HrqKlhAQiv4GjFjwmuxDQ",
-   "played_at": "2026-12-24T12:04:52.228Z"
-  },
-  {
-   "name": "Dreamboat Annie - Reprise",
-   "artist": "Heart",
-   "album": "Dreamboat Annie",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e028e8c08ca2feb999bb84f05e6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738e8c08ca2feb999bb84f05e6",
-   "url": "https://open.spotify.com/track/0biAECXd0N3z1pZzkuX109",
-   "album_url": "https://open.spotify.com/album/2N0AgtWbCmVoNUl2GN1opH",
-   "played_at": "2026-12-24T12:02:37.749Z"
-  },
-  {
-   "name": "All Along the Watchtower",
-   "artist": "Jimi Hendrix",
-   "album": "Electric Ladyland",
-   "year": 1968,
-   "image": "https://i.scdn.co/image/ab67616d00001e02522088789d49e216d9818292",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273522088789d49e216d9818292",
-   "url": "https://open.spotify.com/track/2aoo2jlRnM3A0NyLQqMN2f",
-   "album_url": "https://open.spotify.com/album/5z090LQztiqh13wYspQvKQ",
-   "played_at": "2026-12-24T11:58:47.128Z"
-  },
-  {
-   "name": "Sundown",
-   "artist": "Gordon Lightfoot",
-   "album": "Sundown",
-   "year": 1974,
-   "image": "https://i.scdn.co/image/ab67616d00001e028f2b3a1c0559ca6188de574b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738f2b3a1c0559ca6188de574b",
-   "url": "https://open.spotify.com/track/0SjnBEHZVXgCKvOrpvzL2k",
-   "album_url": "https://open.spotify.com/album/2IPD9EcNjUmsHvqULDMU9Y",
-   "played_at": "2026-12-24T11:54:45.846Z"
-  },
-  {
-   "name": "Sweet Dreams (Are Made of This) - 2005 Remaster",
-   "artist": "Eurythmics, Annie Lennox, Dave Stewart",
-   "album": "Sweet Dreams (Are Made Of This)",
-   "year": 1983,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b3994c94dfb241923664bb4d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b3994c94dfb241923664bb4d",
-   "url": "https://open.spotify.com/track/1TfqLAPs4K3s2rJMoCokcS",
-   "album_url": "https://open.spotify.com/album/5jNDWA19BJbE24x1UUJGRY",
-   "played_at": "2026-12-23T22:44:08.028Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10817,
+   "plays": 10818,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
   {
    "name": "AC/DC",
-   "plays": 4038,
+   "plays": 4039,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2348,
+   "plays": 2349,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -611,7 +611,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
    "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
    "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "plays": 3514
+   "plays": 3515
   },
   {
    "name": "Dust to Dust",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 28999,
+   "plays": 29001,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33278,
+   "plays": 33280,
    "covers": [
     {
      "name": "Back In Black",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15937,
+   "plays": 15940,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1314,7 +1314,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
      "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
      "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-     "plays": 3514
+     "plays": 3515
     },
     {
      "name": "Dust to Dust",
@@ -1369,7 +1369,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27302df8239ad8626aa7acc144b",
      "url": "https://open.spotify.com/track/1V6kRlJnTC4W319N0BvJag",
      "album_url": "https://open.spotify.com/album/4ydl8Ci7OsndhI2ALnrpIv",
-     "plays": 474
+     "plays": 475
     },
     {
      "name": "Rolling in the Deep",
