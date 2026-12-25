@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-25T14:40:08Z",
- "synced": "2026-12-25T14:40:02Z",
+ "generated": "2026-12-25T15:10:08Z",
+ "synced": "2026-12-25T15:10:02Z",
  "totals": {
   "plays": 126569,
   "hours": 8608.3,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "184. Merry Christmas!",
+   "show": "Exploring Tolkien",
+   "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
+   "release_date": "2026-12-24",
+   "duration_ms": 2174208,
+   "image": "https://i.scdn.co/image/ab67656300005f1f6e124aea3e9aeda992bf4034",
+   "first_seen": "2026-12-25T15:10:02Z",
+   "progress_ms": 1326741,
+   "last_seen": "2026-12-25T15:10:02Z",
+   "url": "https://open.spotify.com/episode/1zmrIuOEDMs4lnWkPRYiM7",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
+  },
+  {
    "name": "Danny Meyer on What It Takes to Scale a Restaurant",
    "show": "Odd Lots",
    "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-23T21:40:02Z",
    "url": "https://open.spotify.com/episode/7KtjGvEICFKsMmeIyIHZni",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fed63d3d8cfa879f4cd73c37b"
-  },
-  {
-   "name": "US won’t protect Ukraine unless Europe makes deal with Putin, says Kushner",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-22",
-   "duration_ms": 3703823,
-   "image": "https://i.scdn.co/image/ab67656300005f1f5654cff1c546c55f03c57c79",
-   "first_seen": "2026-12-23T14:10:02Z",
-   "progress_ms": 3703823,
-   "last_seen": "2026-12-23T19:10:03Z",
-   "url": "https://open.spotify.com/episode/7pPPj8ustT3zepGJZ1yDlR",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   }
  ],
  "top_shows": [
