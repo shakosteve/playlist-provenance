@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-25T13:40:08Z",
- "synced": "2026-12-25T13:40:02Z",
+ "generated": "2026-12-25T14:10:09Z",
+ "synced": "2026-12-25T14:10:02Z",
  "totals": {
   "plays": 126569,
   "hours": 8608.3,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Danny Meyer on What It Takes to Scale a Restaurant",
+   "show": "Odd Lots",
+   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
+   "release_date": "2026-12-25",
+   "duration_ms": 3246524,
+   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
+   "first_seen": "2026-12-25T14:10:02Z",
+   "progress_ms": 1498450,
+   "last_seen": "2026-12-25T14:10:02Z",
+   "url": "https://open.spotify.com/episode/4o3qC897oc7Ak4x1FMWAB3",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
+  },
+  {
    "name": "Christmas ceasefire ‘holding’ as Musk’s SpaceX admits it throttled Ukraine’s drone forces",
    "show": "Ukraine: The Latest",
    "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
@@ -1632,19 +1645,6 @@ window.LISTENING = {
    "progress_ms": 3703823,
    "last_seen": "2026-12-23T19:10:03Z",
    "url": "https://open.spotify.com/episode/7pPPj8ustT3zepGJZ1yDlR",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "Russia pummels Ukraine hours before Christmas ceasefire",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-23",
-   "duration_ms": 2377116,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe6c371bf72c9c3a71fcd437",
-   "first_seen": "2026-12-23T19:10:03Z",
-   "progress_ms": 461633,
-   "last_seen": "2026-12-23T19:10:03Z",
-   "url": "https://open.spotify.com/episode/5F3sq4aBrkip2iUjpSRpYC",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   }
  ],
