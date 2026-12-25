@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-25T18:10:06Z",
- "synced": "2026-12-25T18:10:02Z",
+ "generated": "2026-12-25T18:40:09Z",
+ "synced": "2026-12-25T18:40:02Z",
  "totals": {
   "plays": 126577,
   "hours": 8608.9,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Ukraine: Christmas ceasefire largely holding",
+   "show": "Newshour",
+   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
+   "release_date": "2026-12-25",
+   "duration_ms": 2702863,
+   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
+   "first_seen": "2026-12-25T18:40:02Z",
+   "progress_ms": 866618,
+   "last_seen": "2026-12-25T18:40:02Z",
+   "url": "https://open.spotify.com/episode/1JAPe3uOp8SHN7PZMSSus8",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
+  },
+  {
    "name": "184. Merry Christmas!",
    "show": "Exploring Tolkien",
    "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-24T01:40:02Z",
    "url": "https://open.spotify.com/episode/53sA8qiL3rgZShwCOQoHwE",
    "show_image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409"
-  },
-  {
-   "name": "\"Your Vibe Don't Pay the Rent\": Kennedy vs. Freeloaders",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-12-23",
-   "duration_ms": 678607,
-   "image": "https://i.scdn.co/image/ab67656300005f1fd3ced26087fe6dd468dfaf29",
-   "first_seen": "2026-12-23T23:10:02Z",
-   "progress_ms": 651436,
-   "last_seen": "2026-12-24T01:10:03Z",
-   "url": "https://open.spotify.com/episode/4k1wg8k36ljSgoWKuynyyn",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
   }
  ],
  "top_shows": [
