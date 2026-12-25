@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-25T21:40:09Z",
- "synced": "2026-12-25T21:40:02Z",
+ "generated": "2026-12-25T22:40:09Z",
+ "synced": "2026-12-25T22:40:02Z",
  "totals": {
-  "plays": 126577,
-  "hours": 8608.9,
+  "plays": 126578,
+  "hours": 8609.0,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Death Letter Blues",
+   "artist": "Son House",
+   "album": "Father Of The Delta Blues: The Complete 1965 Sessions",
+   "year": 1992,
+   "image": "https://i.scdn.co/image/ab67616d00001e02059c952d7ccc5a617cc9a383",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273059c952d7ccc5a617cc9a383",
+   "url": "https://open.spotify.com/track/0W0euvQlhbcsTydzsD4EQk",
+   "album_url": "https://open.spotify.com/album/5SsZBxF3sRSJnFd0rZ3vcF",
+   "played_at": "2026-12-25T21:58:50.255Z"
+  },
   {
    "name": "Is This Love - 2018 Remaster",
    "artist": "Whitesnake",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4gZT93314AIdRIRipyI3wT",
    "album_url": "https://open.spotify.com/album/59UFk4z6tOxats1KHFklEY",
    "played_at": "2026-12-24T13:49:15.378Z"
-  },
-  {
-   "name": "Qué Más Quieres",
-   "artist": "The Warning",
-   "album": "Hell You Call A Dream / Qué Más Quieres",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e021de072325338eb79a68f30f5",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731de072325338eb79a68f30f5",
-   "url": "https://open.spotify.com/track/41hP8Zj09hdeQywGGIcXxA",
-   "album_url": "https://open.spotify.com/album/0tkvYVQovNWfCE5tf1Viir",
-   "played_at": "2026-12-24T13:46:11.981Z"
   }
  ],
  "top_artists": [
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9873,
+   "plays": 9874,
    "covers": [
     {
      "name": "Amazing",
@@ -1203,7 +1203,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273059c952d7ccc5a617cc9a383",
      "url": "https://open.spotify.com/track/0W0euvQlhbcsTydzsD4EQk",
      "album_url": "https://open.spotify.com/album/5SsZBxF3sRSJnFd0rZ3vcF",
-     "plays": 351
+     "plays": 352
     }
    ]
   },
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Chapter Two: Most Hardy Folk (Part One)",
+   "show": "Concerning Hobbits: The Red Book of Westmarch Radio Drama",
+   "show_uri": "spotify:show:5GuYoDxfU0tgt0YXGItCus",
+   "release_date": "2026-12-25",
+   "duration_ms": 2320056,
+   "image": "https://i.scdn.co/image/ab67656300005f1fc41d51cd381ab745b4608c30",
+   "first_seen": "2026-12-25T22:40:02Z",
+   "progress_ms": 770685,
+   "last_seen": "2026-12-25T22:40:02Z",
+   "url": "https://open.spotify.com/episode/4MyKEJVkrryKfTMnLvQ1hB",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fe4f24f716eda00da22c15cbe"
+  },
+  {
    "name": "Ukraine: Christmas ceasefire largely holding",
    "show": "Newshour",
    "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-24T05:40:02Z",
    "url": "https://open.spotify.com/episode/4LUm0J0HsvDjT5XENU50Ir",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
-  },
-  {
-   "name": "The Year AI Got Out of Control: Part 1, Warning Shot",
-   "show": "The Journal.",
-   "show_uri": "spotify:show:0KxdEdeY2Wb3zr28dMlQva",
-   "release_date": "2026-12-22",
-   "duration_ms": 1944633,
-   "image": "https://i.scdn.co/image/ab67656300005f1f3ea61866bba88cd2f4a46e11",
-   "first_seen": "2026-12-24T01:40:02Z",
-   "progress_ms": 879197,
-   "last_seen": "2026-12-24T01:40:02Z",
-   "url": "https://open.spotify.com/episode/53sA8qiL3rgZShwCOQoHwE",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409"
   }
  ],
  "top_shows": [
