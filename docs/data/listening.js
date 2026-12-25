@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-25T17:10:07Z",
- "synced": "2026-12-25T17:10:02Z",
+ "generated": "2026-12-25T17:40:08Z",
+ "synced": "2026-12-25T17:40:02Z",
  "totals": {
-  "plays": 126569,
-  "hours": 8608.3,
+  "plays": 126570,
+  "hours": 8608.4,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "No More Tears",
+   "artist": "O'keefe Music Foundation",
+   "album": "No More Tears",
+   "year": 2020,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ec3c8cbf0a40d8f18ece57cc",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ec3c8cbf0a40d8f18ece57cc",
+   "url": "https://open.spotify.com/track/4Dw1w3bprMS75iedRNka6Y",
+   "album_url": "https://open.spotify.com/album/2rStAGZsPFrPDZ039u8ZUR",
+   "played_at": "2026-12-25T17:36:40.682Z"
+  },
   {
    "name": "Love In An Elevator - Single Version",
    "artist": "Aerosmith",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1TfqLAPs4K3s2rJMoCokcS",
    "album_url": "https://open.spotify.com/album/5jNDWA19BJbE24x1UUJGRY",
    "played_at": "2026-12-23T22:44:08.028Z"
-  },
-  {
-   "name": "Time After Time",
-   "artist": "Ozzy Osbourne",
-   "album": "No More Tears (Expanded Edition)",
-   "year": 1991,
-   "image": "https://i.scdn.co/image/ab67616d00001e02509342e69eb341df70e5c2e3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273509342e69eb341df70e5c2e3",
-   "url": "https://open.spotify.com/track/1U7WBCkBxc7bGeP6v5juEq",
-   "album_url": "https://open.spotify.com/album/6eh82ojicL8RSJF7GkYTh7",
-   "played_at": "2026-12-23T19:27:19.019Z"
   }
  ],
  "top_artists": [
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18943,
+   "plays": 18944,
    "covers": [
     {
      "name": "ERROR",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "184. Merry Christmas!",
+   "show": "Exploring Tolkien",
+   "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
+   "release_date": "2026-12-24",
+   "duration_ms": 2174208,
+   "image": "https://i.scdn.co/image/ab67656300005f1f6e124aea3e9aeda992bf4034",
+   "first_seen": "2026-12-25T15:10:02Z",
+   "progress_ms": 2174208,
+   "last_seen": "2026-12-25T17:40:02Z",
+   "url": "https://open.spotify.com/episode/1zmrIuOEDMs4lnWkPRYiM7",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
+  },
+  {
    "name": "A Holly, Jolly Happy Hour with Santa Claus",
    "show": "Kennedy Saves the World",
    "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
@@ -1529,19 +1542,6 @@ window.LISTENING = {
    "last_seen": "2026-12-25T16:10:02Z",
    "url": "https://open.spotify.com/episode/0MdLQegxEEUpPHCISVoxdf",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
-  },
-  {
-   "name": "184. Merry Christmas!",
-   "show": "Exploring Tolkien",
-   "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
-   "release_date": "2026-12-24",
-   "duration_ms": 2174208,
-   "image": "https://i.scdn.co/image/ab67656300005f1f6e124aea3e9aeda992bf4034",
-   "first_seen": "2026-12-25T15:10:02Z",
-   "progress_ms": 1326741,
-   "last_seen": "2026-12-25T15:10:02Z",
-   "url": "https://open.spotify.com/episode/1zmrIuOEDMs4lnWkPRYiM7",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
   },
   {
    "name": "Christmas ceasefire ‘holding’ as Musk’s SpaceX admits it throttled Ukraine’s drone forces",
