@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-26T17:40:08Z",
- "synced": "2026-12-26T17:40:02Z",
+ "generated": "2026-12-26T18:10:08Z",
+ "synced": "2026-12-26T18:10:02Z",
  "totals": {
-  "plays": 126597,
-  "hours": 8610.4,
+  "plays": 126599,
+  "hours": 8610.5,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Animal - Remastered 2017",
+   "artist": "Def Leppard",
+   "album": "Hysteria (Super Deluxe)",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e02222cb38afc3b3b47d9df26aa",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
+   "url": "https://open.spotify.com/track/4F12pb0e2KnyLuCMRs0Rd2",
+   "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
+   "played_at": "2026-12-26T17:47:54.274Z"
+  },
+  {
+   "name": "Just a Gigolo / I Ain't Got Nobody - 45 Version",
+   "artist": "David Lee Roth",
+   "album": "Just a Gigolo/I Ain't Got Nobody (45 Version) / Just a Gigolo/I Ain't Got Nobody [Remix]",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e021015021b32117f9df269539c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731015021b32117f9df269539c",
+   "url": "https://open.spotify.com/track/0QcIphdyZIVgFvW7ijEiPX",
+   "album_url": "https://open.spotify.com/album/46LRDmqWRZ3kiPcZ1LuvSc",
+   "played_at": "2026-12-26T17:43:49.235Z"
+  },
   {
    "name": "Limelight",
    "artist": "Rush",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5fMwvrqujbQjUxcNPcYrUF",
    "album_url": "https://open.spotify.com/album/2uT123xlHuqvz14JR0KQSs",
    "played_at": "2026-12-24T18:59:54.784Z"
-  },
-  {
-   "name": "Our Lips Are Sealed - Single Version",
-   "artist": "The Go-Go's",
-   "album": "Beauty And The Beat",
-   "year": 1981,
-   "image": "https://i.scdn.co/image/ab67616d00001e028a25755534e84d8a604e6b38",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738a25755534e84d8a604e6b38",
-   "url": "https://open.spotify.com/track/1GVnAD8Iz45rux6EC657Yv",
-   "album_url": "https://open.spotify.com/album/1L4HE00En7eNK74voVZums",
-   "played_at": "2026-12-24T18:54:23.670Z"
-  },
-  {
-   "name": "Sundown",
-   "artist": "Gordon Lightfoot",
-   "album": "Sundown",
-   "year": 1974,
-   "image": "https://i.scdn.co/image/ab67616d00001e028f2b3a1c0559ca6188de574b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738f2b3a1c0559ca6188de574b",
-   "url": "https://open.spotify.com/track/0SjnBEHZVXgCKvOrpvzL2k",
-   "album_url": "https://open.spotify.com/album/2IPD9EcNjUmsHvqULDMU9Y",
-   "played_at": "2026-12-24T18:51:35.323Z"
   }
  ],
  "top_artists": [
@@ -655,7 +655,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
    "url": "https://open.spotify.com/track/1F1ek5FOLawYoPuZI0GITr",
    "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
-   "plays": 1333
+   "plays": 1334
   },
   {
    "name": "ERROR",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33283,
+   "plays": 33285,
    "covers": [
     {
      "name": "Back In Black",
@@ -1043,7 +1043,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
      "url": "https://open.spotify.com/track/1F1ek5FOLawYoPuZI0GITr",
      "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
-     "plays": 1333
+     "plays": 1334
     },
     {
      "name": "My Kinda Lover - Remastered 2010",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "How Pablo Torre Transformed Sports Media",
+   "show": "Odd Lots",
+   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
+   "release_date": "2026-12-24",
+   "duration_ms": 1748976,
+   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
+   "first_seen": "2026-12-26T18:10:02Z",
+   "progress_ms": 665886,
+   "last_seen": "2026-12-26T18:10:02Z",
+   "url": "https://open.spotify.com/episode/4Kgs2vhqT4y6LQJDL0A8cy",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
+  },
+  {
    "name": "Suspects arrested over deadly blast at Pakistan funeral",
    "show": "Newshour",
    "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-25T16:40:02Z",
    "url": "https://open.spotify.com/episode/4o3qC897oc7Ak4x1FMWAB3",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
-  },
-  {
-   "name": "After spending last winter hiding from ICE, a Somali immigrant still lives with uncertainty",
-   "show": "Minnesota Now",
-   "show_uri": "spotify:show:61oEbjIMX0lVNvf0MyrEX8",
-   "release_date": "2026-12-24",
-   "duration_ms": 1199908,
-   "image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343",
-   "first_seen": "2026-12-25T16:10:02Z",
-   "progress_ms": 1199908,
-   "last_seen": "2026-12-25T16:10:02Z",
-   "url": "https://open.spotify.com/episode/0MdLQegxEEUpPHCISVoxdf",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
   }
  ],
  "top_shows": [
