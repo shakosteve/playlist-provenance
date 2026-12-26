@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-26T16:40:07Z",
- "synced": "2026-12-26T16:40:02Z",
+ "generated": "2026-12-26T17:10:09Z",
+ "synced": "2026-12-26T17:10:02Z",
  "totals": {
-  "plays": 126589,
-  "hours": 8609.8,
+  "plays": 126591,
+  "hours": 8609.9,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "She's Always a Woman",
+   "artist": "Billy Joel",
+   "album": "The Stranger (Legacy Edition)",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e026ce61113662ecf693b605ee5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736ce61113662ecf693b605ee5",
+   "url": "https://open.spotify.com/track/5RgFlk1fcClZd0Y4SGYhqH",
+   "album_url": "https://open.spotify.com/album/1Mhn9VosyjtWn4dMPFlna6",
+   "played_at": "2026-12-26T16:47:37.595Z"
+  },
+  {
+   "name": "In Your Eyes",
+   "artist": "Peter Gabriel",
+   "album": "Rated PG",
+   "year": 2019,
+   "image": "https://i.scdn.co/image/ab67616d00001e0268d50a4eb5a8ce19a8a06509",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27368d50a4eb5a8ce19a8a06509",
+   "url": "https://open.spotify.com/track/19txMjzbTYvWTBYpsD3URU",
+   "album_url": "https://open.spotify.com/album/2r2ARjGkLgHq9FaZW1ytzO",
+   "played_at": "2026-12-26T16:44:15.808Z"
+  },
   {
    "name": "The Rain Song - Remaster",
    "artist": "Led Zeppelin",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5EmjBlrR2TzVzyveICMllj",
    "album_url": "https://open.spotify.com/album/2mIFpqxnoM71gHMBKlzZtM",
    "played_at": "2026-12-24T18:26:33.223Z"
-  },
-  {
-   "name": "EVOLVE",
-   "artist": "The Warning",
-   "album": "ERROR",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e0209fe21cd518d989e0c31224d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
-   "url": "https://open.spotify.com/track/2uzluI26zEowYnMqhyr0BY",
-   "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-   "played_at": "2026-12-24T18:23:14.910Z"
-  },
-  {
-   "name": "Don't Bring Me Down",
-   "artist": "Electric Light Orchestra",
-   "album": "Discovery",
-   "year": 1979,
-   "image": "https://i.scdn.co/image/ab67616d00001e0237e78b6638f7737adee73d6f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27337e78b6638f7737adee73d6f",
-   "url": "https://open.spotify.com/track/72ahyckBJfTigJCFCviVN7",
-   "album_url": "https://open.spotify.com/album/1CvVSn2MtKDBR6aWMkNkem",
-   "played_at": "2026-12-24T18:19:41.122Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29002,
+   "plays": 29003,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15943,
+   "plays": 15944,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Suspects arrested over deadly blast at Pakistan funeral",
+   "show": "Newshour",
+   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
+   "release_date": "2026-12-25",
+   "duration_ms": 2667285,
+   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
+   "first_seen": "2026-12-26T15:10:02Z",
+   "progress_ms": 1332519,
+   "last_seen": "2026-12-26T17:10:03Z",
+   "url": "https://open.spotify.com/episode/6BLY70wjrdjGNKuTFc0qJP",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
+  },
+  {
+   "name": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "show": "Newshour",
+   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
+   "release_date": "2026-12-26",
+   "duration_ms": 2110981,
+   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
+   "first_seen": "2026-12-26T17:10:03Z",
+   "progress_ms": 510042,
+   "last_seen": "2026-12-26T17:10:03Z",
+   "url": "https://open.spotify.com/episode/2bLZhlewnEW1CMXrkYrCbd",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
+  },
+  {
    "name": "#2601 - Brian Redban",
    "show": "The Joe Rogan Experience",
    "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
@@ -1529,19 +1555,6 @@ window.LISTENING = {
    "last_seen": "2026-12-26T15:10:02Z",
    "url": "https://open.spotify.com/episode/4Rr99AjwSRU6FXCeCCy8mx",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
-  },
-  {
-   "name": "Suspects arrested over deadly blast at Pakistan funeral",
-   "show": "Newshour",
-   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
-   "release_date": "2026-12-25",
-   "duration_ms": 2667285,
-   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
-   "first_seen": "2026-12-26T15:10:02Z",
-   "progress_ms": 961381,
-   "last_seen": "2026-12-26T15:10:02Z",
-   "url": "https://open.spotify.com/episode/6BLY70wjrdjGNKuTFc0qJP",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
   },
   {
    "name": "The Hunt for Gollum Teaser BREAKDOWN ",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-25T16:10:02Z",
    "url": "https://open.spotify.com/episode/0MdLQegxEEUpPHCISVoxdf",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
-  },
-  {
-   "name": "Christmas ceasefire ‘holding’ as Musk’s SpaceX admits it throttled Ukraine’s drone forces",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-24",
-   "duration_ms": 2926367,
-   "image": "https://i.scdn.co/image/ab67656300005f1f4a95ee3031b195848ae2a8d3",
-   "first_seen": "2026-12-24T21:40:02Z",
-   "progress_ms": 1535673,
-   "last_seen": "2026-12-25T01:10:03Z",
-   "url": "https://open.spotify.com/episode/0uHNHddvDKqIEn2sJBmdok",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   }
  ],
  "top_shows": [
