@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-26T21:10:09Z",
- "synced": "2026-12-26T21:10:02Z",
+ "generated": "2026-12-26T21:40:07Z",
+ "synced": "2026-12-26T21:40:02Z",
  "totals": {
-  "plays": 126605,
-  "hours": 8611.0,
+  "plays": 126610,
+  "hours": 8611.3,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Handle With Care",
+   "artist": "Traveling Wilburys",
+   "album": "The Traveling Wilburys, Vol. 1",
+   "year": 1988,
+   "image": "https://i.scdn.co/image/ab67616d00001e023689e500e90daf0c4e9cb37f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733689e500e90daf0c4e9cb37f",
+   "url": "https://open.spotify.com/track/1G0ku3TLCGwrAHj9WPudKX",
+   "album_url": "https://open.spotify.com/album/4zcvamWINofMEwG74kvQl1",
+   "played_at": "2026-12-26T21:38:43.554Z"
+  },
+  {
+   "name": "Two Princes",
+   "artist": "Spin Doctors",
+   "album": "Pocket Full Of Kryptonite (Anniversary Edition)",
+   "year": 1991,
+   "image": "https://i.scdn.co/image/ab67616d00001e0290126a3a12ad644fa6d3221c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27390126a3a12ad644fa6d3221c",
+   "url": "https://open.spotify.com/track/0cuq829zRNq4AEdmDJA4aw",
+   "album_url": "https://open.spotify.com/album/3jx5C8Z66FwdjNkqsSDBQh",
+   "played_at": "2026-12-26T21:35:22.049Z"
+  },
+  {
+   "name": "Little Queen",
+   "artist": "Heart",
+   "album": "Little Queen",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
+   "url": "https://open.spotify.com/track/0Mo316Vw5VAKEy2maTlTNS",
+   "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
+   "played_at": "2026-12-26T21:22:28.968Z"
+  },
+  {
+   "name": "Love Alive",
+   "artist": "Heart",
+   "album": "Little Queen",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
+   "url": "https://open.spotify.com/track/5tVYmyLGmwJAdyXOGAKdHI",
+   "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
+   "played_at": "2026-12-26T21:16:47.043Z"
+  },
+  {
+   "name": "Here I Go Again - 1987 Version / 2018 Remaster",
+   "artist": "Whitesnake",
+   "album": "Whitesnake (2018 Remaster)",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e0249113b5921d7a53f49b64bfd",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27349113b5921d7a53f49b64bfd",
+   "url": "https://open.spotify.com/track/58z9sfHe9s9zTvYGKehCWM",
+   "album_url": "https://open.spotify.com/album/7swyGza0lOXnnkfSupULM5",
+   "played_at": "2026-12-26T21:12:24.743Z"
+  },
   {
    "name": "Babe I'm Gonna Leave You - 1990 Remaster",
    "artist": "Led Zeppelin",
@@ -482,61 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5gOd6zDC8vhlYjqbQdJVWP",
    "album_url": "https://open.spotify.com/album/35yZZTWeSrszSKjRlFETwf",
    "played_at": "2026-12-24T19:48:59.697Z"
-  },
-  {
-   "name": "Everything’s Falling",
-   "artist": "The Warning",
-   "album": "Everything’s Falling",
-   "year": 2026,
-   "image": "https://i.scdn.co/image/ab67616d00001e023d3a5263cbb23d7b8866a08c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733d3a5263cbb23d7b8866a08c",
-   "url": "https://open.spotify.com/track/4GVXHZ4QJe1lOvtfLsIORd",
-   "album_url": "https://open.spotify.com/album/0YJACBRXuL7jthY9RBtlS5",
-   "played_at": "2026-12-24T19:42:53.619Z"
-  },
-  {
-   "name": "Still Got This Thing",
-   "artist": "Alannah Myles",
-   "album": "Alannah Myles",
-   "year": 1989,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c45bb46127a23d1beeead273",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c45bb46127a23d1beeead273",
-   "url": "https://open.spotify.com/track/1ogO2Wj9qEMMjo7UDejvsh",
-   "album_url": "https://open.spotify.com/album/552joC0kVpcbJm7LFLqGDm",
-   "played_at": "2026-12-24T19:39:03.423Z"
-  },
-  {
-   "name": "Mexican Moon",
-   "artist": "Concrete Blonde",
-   "album": "Mexican Moon",
-   "year": 1993,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c787b18e75b8f9cde01b548d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c787b18e75b8f9cde01b548d",
-   "url": "https://open.spotify.com/track/0wGXmuLI1BxPngWHVGmCaz",
-   "album_url": "https://open.spotify.com/album/1ID2r3PEzWEVGpvqljPtzO",
-   "played_at": "2026-12-24T19:34:25.723Z"
-  },
-  {
-   "name": "Babylon",
-   "artist": "Faster Pussycat",
-   "album": "Faster Pussycat",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e02044d242cfff617749cd740d7",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273044d242cfff617749cd740d7",
-   "url": "https://open.spotify.com/track/2Mt7VAy2lQLDxRTMtK5Oue",
-   "album_url": "https://open.spotify.com/album/4lFOgddadA9jHAO96kVniB",
-   "played_at": "2026-12-24T19:29:22.222Z"
-  },
-  {
-   "name": "Thrill",
-   "artist": "BAND-MAID",
-   "album": "New Beginning",
-   "year": 2015,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c9d078b963bf1205f26eb90b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c9d078b963bf1205f26eb90b",
-   "url": "https://open.spotify.com/track/7wBVGv4ZncSobd8fCu0WM1",
-   "album_url": "https://open.spotify.com/album/3fGJG29oqHwWqqyV5UGUQa",
-   "played_at": "2026-12-24T19:26:04.522Z"
   }
  ],
  "top_artists": [
@@ -584,7 +584,7 @@ window.LISTENING = {
   },
   {
    "name": "Heart",
-   "plays": 1952,
+   "plays": 1954,
    "url": "https://open.spotify.com/artist/34jw2BbxjoYalTp8cJFCPv",
    "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0"
   },
@@ -721,7 +721,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
    "url": "https://open.spotify.com/track/4KfSdst7rW39C0sfhArdrz",
    "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
-   "plays": 921
+   "plays": 923
   },
   {
    "name": "Folsom Prison Blues",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29008,
+   "plays": 29010,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -949,7 +949,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
      "url": "https://open.spotify.com/track/4KfSdst7rW39C0sfhArdrz",
      "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
-     "plays": 921
+     "plays": 923
     },
     {
      "name": "Iron Man - 2012 - Remaster",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33285,
+   "plays": 33287,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9876,
+   "plays": 9877,
    "covers": [
     {
      "name": "Amazing",
