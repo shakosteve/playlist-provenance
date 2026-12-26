@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-26T19:40:09Z",
- "synced": "2026-12-26T19:40:02Z",
+ "generated": "2026-12-26T20:10:08Z",
+ "synced": "2026-12-26T20:10:02Z",
  "totals": {
   "plays": 126599,
   "hours": 8610.5,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Danny Meyer on What It Takes to Scale a Restaurant",
+   "show": "Odd Lots",
+   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
+   "release_date": "2026-12-25",
+   "duration_ms": 3246524,
+   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
+   "first_seen": "2026-12-25T14:10:02Z",
+   "progress_ms": 3651025,
+   "last_seen": "2026-12-26T20:10:02Z",
+   "url": "https://open.spotify.com/episode/4o3qC897oc7Ak4x1FMWAB3",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
+  },
+  {
    "name": "How Pablo Torre Transformed Sports Media",
    "show": "Odd Lots",
    "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
@@ -1499,8 +1512,8 @@ window.LISTENING = {
    "duration_ms": 1748976,
    "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
    "first_seen": "2026-12-26T18:10:02Z",
-   "progress_ms": 665886,
-   "last_seen": "2026-12-26T18:10:02Z",
+   "progress_ms": 1654710,
+   "last_seen": "2026-12-26T20:10:02Z",
    "url": "https://open.spotify.com/episode/4Kgs2vhqT4y6LQJDL0A8cy",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
   },
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-25T17:10:02Z",
    "url": "https://open.spotify.com/episode/5Cj8u0usSoObwVQ507UXrR",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "Danny Meyer on What It Takes to Scale a Restaurant",
-   "show": "Odd Lots",
-   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
-   "release_date": "2026-12-25",
-   "duration_ms": 3246524,
-   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
-   "first_seen": "2026-12-25T14:10:02Z",
-   "progress_ms": 3649439,
-   "last_seen": "2026-12-25T16:40:02Z",
-   "url": "https://open.spotify.com/episode/4o3qC897oc7Ak4x1FMWAB3",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
   }
  ],
  "top_shows": [
