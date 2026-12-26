@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-26T13:40:09Z",
- "synced": "2026-12-26T13:40:02Z",
+ "generated": "2026-12-26T14:40:08Z",
+ "synced": "2026-12-26T14:40:02Z",
  "totals": {
   "plays": 126578,
   "hours": 8609.0,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Minnesota Now: 2026 year in review",
+   "show": "Minnesota Now",
+   "show_uri": "spotify:show:61oEbjIMX0lVNvf0MyrEX8",
+   "release_date": "2026-12-24",
+   "duration_ms": 3530840,
+   "image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343",
+   "first_seen": "2026-12-26T14:40:02Z",
+   "progress_ms": 1769303,
+   "last_seen": "2026-12-26T14:40:02Z",
+   "url": "https://open.spotify.com/episode/4Rr99AjwSRU6FXCeCCy8mx",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
+  },
+  {
    "name": "The Hunt for Gollum Teaser BREAKDOWN ",
    "show": "The Mellon Heads Podcast",
    "show_uri": "spotify:show:2q3fDypKZKdSPCPprU98n6",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-24T13:40:02Z",
    "url": "https://open.spotify.com/episode/5Tvkr0Xo8nSK6eH08VDc5n",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
-  },
-  {
-   "name": "Is Trump facing political obliteration?",
-   "show": "Christiane Amanpour Presents: The Ex Files",
-   "show_uri": "spotify:show:3ZpgFegm3q3AGjiFbjLV59",
-   "release_date": "2026-12-22",
-   "duration_ms": 2714070,
-   "image": "https://i.scdn.co/image/ab67656300005f1f5a4e319927f9dcfb7453f69d",
-   "first_seen": "2026-12-24T03:40:02Z",
-   "progress_ms": 584083,
-   "last_seen": "2026-12-24T06:10:02Z",
-   "url": "https://open.spotify.com/episode/2WDDvBIZE7Fe5b8iUFqWOR",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f5a4e319927f9dcfb7453f69d"
   }
  ],
  "top_shows": [
