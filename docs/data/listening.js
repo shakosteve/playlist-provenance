@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-26T22:40:09Z",
- "synced": "2026-12-26T22:40:02Z",
+ "generated": "2026-12-26T23:10:09Z",
+ "synced": "2026-12-26T23:10:02Z",
  "totals": {
-  "plays": 126612,
-  "hours": 8611.5,
+  "plays": 126613,
+  "hours": 8611.6,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Shoot to Thrill",
+   "artist": "AC/DC",
+   "album": "Back In Black",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
+   "url": "https://open.spotify.com/track/0C80GCp0mMuBzLf3EAXqxv",
+   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
+   "played_at": "2026-12-26T22:34:55.607Z"
+  },
   {
    "name": "End of You",
    "artist": "Poppy, Amy Lee, Courtney LaPlante",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1og1HaD8dShBhfxaiMcXtg",
    "album_url": "https://open.spotify.com/album/6K4IAZRaISujit2wkARm9u",
    "played_at": "2026-12-24T20:00:02.918Z"
-  },
-  {
-   "name": "Give A Little Bit",
-   "artist": "Supertramp",
-   "album": "Even In The Quietest Moments... (Remastered 2026)",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e02be91795435584ccd90c2a76a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273be91795435584ccd90c2a76a",
-   "url": "https://open.spotify.com/track/1JI4nBu8CZjKYjyADy8kAv",
-   "album_url": "https://open.spotify.com/album/0kW7WYI6RWpplTyzUg048H",
-   "played_at": "2026-12-24T19:57:00.017Z"
   }
  ],
  "top_artists": [
@@ -548,7 +548,7 @@ window.LISTENING = {
   },
   {
    "name": "AC/DC",
-   "plays": 4040,
+   "plays": 4041,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -633,7 +633,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
    "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
    "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "plays": 1599
+   "plays": 1600
   },
   {
    "name": "Material Girl",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33288,
+   "plays": 33289,
    "covers": [
     {
      "name": "Back In Black",
@@ -1032,7 +1032,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
      "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
      "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-     "plays": 1599
+     "plays": 1600
     },
     {
      "name": "Rocket - Remastered 2017",
