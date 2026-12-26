@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-26T14:40:08Z",
- "synced": "2026-12-26T14:40:02Z",
+ "generated": "2026-12-26T15:10:08Z",
+ "synced": "2026-12-26T15:10:02Z",
  "totals": {
   "plays": 126578,
   "hours": 8609.0,
@@ -1499,10 +1499,23 @@ window.LISTENING = {
    "duration_ms": 3530840,
    "image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343",
    "first_seen": "2026-12-26T14:40:02Z",
-   "progress_ms": 1769303,
-   "last_seen": "2026-12-26T14:40:02Z",
+   "progress_ms": 2483300,
+   "last_seen": "2026-12-26T15:10:02Z",
    "url": "https://open.spotify.com/episode/4Rr99AjwSRU6FXCeCCy8mx",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
+  },
+  {
+   "name": "Suspects arrested over deadly blast at Pakistan funeral",
+   "show": "Newshour",
+   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
+   "release_date": "2026-12-25",
+   "duration_ms": 2667285,
+   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
+   "first_seen": "2026-12-26T15:10:02Z",
+   "progress_ms": 961381,
+   "last_seen": "2026-12-26T15:10:02Z",
+   "url": "https://open.spotify.com/episode/6BLY70wjrdjGNKuTFc0qJP",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
   },
   {
    "name": "The Hunt for Gollum Teaser BREAKDOWN ",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-24T15:10:03Z",
    "url": "https://open.spotify.com/episode/2gBqJb41LzuOHHDZy6efPY",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "Minnesota Now: Dec. 23, 2026",
-   "show": "Minnesota Now",
-   "show_uri": "spotify:show:61oEbjIMX0lVNvf0MyrEX8",
-   "release_date": "2026-12-23",
-   "duration_ms": 3335340,
-   "image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343",
-   "first_seen": "2026-12-24T13:10:02Z",
-   "progress_ms": 2442620,
-   "last_seen": "2026-12-24T13:40:02Z",
-   "url": "https://open.spotify.com/episode/5Tvkr0Xo8nSK6eH08VDc5n",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
   }
  ],
  "top_shows": [
