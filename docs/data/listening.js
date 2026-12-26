@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-26T15:40:08Z",
- "synced": "2026-12-26T15:40:02Z",
+ "generated": "2026-12-26T16:10:09Z",
+ "synced": "2026-12-26T16:10:02Z",
  "totals": {
-  "plays": 126578,
-  "hours": 8609.0,
+  "plays": 126582,
+  "hours": 8609.3,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Oh Well feat. Chris Stapleton",
+   "artist": "Slash, Chris Stapleton",
+   "album": "Oh Well feat. Chris Stapleton",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a288a30f4133154538ea5d3d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a288a30f4133154538ea5d3d",
+   "url": "https://open.spotify.com/track/6xvriZfsi9MZ8TAE2wqY2z",
+   "album_url": "https://open.spotify.com/album/0Rl9omLw3rdkK7OiSnHGAG",
+   "played_at": "2026-12-26T16:07:27.899Z"
+  },
+  {
+   "name": "My Generation - Mono Version",
+   "artist": "The Who",
+   "album": "The Who Sings My Generation (U.S. Version)",
+   "year": 1966,
+   "image": "https://i.scdn.co/image/ab67616d00001e02cbee7274742b0471f39bb8c8",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273cbee7274742b0471f39bb8c8",
+   "url": "https://open.spotify.com/track/45s88Xopo6KvHc0PQ05aGg",
+   "album_url": "https://open.spotify.com/album/4upv5ZjkKMIUBjFNthFQih",
+   "played_at": "2026-12-26T16:02:53.485Z"
+  },
+  {
+   "name": "God Only Knows",
+   "artist": "The Beach Boys",
+   "album": "50 Big Ones: Greatest Hits",
+   "year": 2012,
+   "image": "https://i.scdn.co/image/ab67616d00001e0210d709d905d269d37a41d4c4",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27310d709d905d269d37a41d4c4",
+   "url": "https://open.spotify.com/track/1Umw3vhysHBodpBFpFsVgK",
+   "album_url": "https://open.spotify.com/album/6cSZPNsr3tMEHo5QrMjk1F",
+   "played_at": "2026-12-26T15:57:27.509Z"
+  },
+  {
+   "name": "Rhyme or Reason",
+   "artist": "Saving Escape",
+   "album": "Old Soul",
+   "year": 2019,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
+   "url": "https://open.spotify.com/track/7sBi5RImk3idy4kfSkbsMq",
+   "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
+   "played_at": "2026-12-26T15:54:31.084Z"
+  },
   {
    "name": "Death Letter Blues",
    "artist": "Son House",
@@ -493,50 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0PsbWiVtix5FoTZ1s00mEl",
    "album_url": "https://open.spotify.com/album/6MFIBPVrZjHjP0pPkVF3IU",
    "played_at": "2026-12-24T14:10:33.706Z"
-  },
-  {
-   "name": "Slide",
-   "artist": "Plastic Picnic",
-   "album": "As Long As You Need",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e0233ed65aef7428608f5b33f17",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27333ed65aef7428608f5b33f17",
-   "url": "https://open.spotify.com/track/5Rokkaaomfmom5BOm19A8b",
-   "album_url": "https://open.spotify.com/album/615Oddpje0fnkwigsDZYIU",
-   "played_at": "2026-12-24T14:04:14.065Z"
-  },
-  {
-   "name": "Break In",
-   "artist": "Halestorm",
-   "album": "The Strange Case of... (Deluxe)",
-   "year": 2012,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b03ce145dfc370474ce2757a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b03ce145dfc370474ce2757a",
-   "url": "https://open.spotify.com/track/5Q7pjvFqm4Pk0voGgutt5G",
-   "album_url": "https://open.spotify.com/album/4TyrGrbnsOVKOXVut2huz2",
-   "played_at": "2026-12-24T14:00:31.831Z"
-  },
-  {
-   "name": "Oh Well - Live",
-   "artist": "Jimmy Page, The Black Crowes",
-   "album": "Live at the Greek",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fa6e624fbe4dbca748770195",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fa6e624fbe4dbca748770195",
-   "url": "https://open.spotify.com/track/7aXIxImquOi2PkaC6n5CFh",
-   "album_url": "https://open.spotify.com/album/27DJov9N9ian0RrcMO1Iak",
-   "played_at": "2026-12-24T13:53:34.574Z"
-  },
-  {
-   "name": "I Love Playin' with Fire",
-   "artist": "The Rumours",
-   "album": "I Love Playin' with Fire",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e02cf7d0e252938b2eede111d00",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273cf7d0e252938b2eede111d00",
-   "url": "https://open.spotify.com/track/4gZT93314AIdRIRipyI3wT",
-   "album_url": "https://open.spotify.com/album/59UFk4z6tOxats1KHFklEY",
-   "played_at": "2026-12-24T13:49:15.378Z"
   }
  ],
  "top_artists": [
@@ -596,7 +596,7 @@ window.LISTENING = {
   },
   {
    "name": "Saving Escape",
-   "plays": 1702,
+   "plays": 1703,
    "url": "https://open.spotify.com/artist/2VfhnjHV7e3M499VPa1w71",
    "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13"
   }
@@ -699,7 +699,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
    "url": "https://open.spotify.com/track/7sBi5RImk3idy4kfSkbsMq",
    "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
-   "plays": 1014
+   "plays": 1015
   },
   {
    "name": "Escape the Mind",
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7141,
+   "plays": 7142,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -888,7 +888,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273cbee7274742b0471f39bb8c8",
      "url": "https://open.spotify.com/track/45s88Xopo6KvHc0PQ05aGg",
      "album_url": "https://open.spotify.com/album/4upv5ZjkKMIUBjFNthFQih",
-     "plays": 240
+     "plays": 241
     },
     {
      "name": "Oh Well, Pt. 1 - 2013 Remaster",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15940,
+   "plays": 15942,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1336,7 +1336,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
      "url": "https://open.spotify.com/track/7sBi5RImk3idy4kfSkbsMq",
      "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
-     "plays": 1014
+     "plays": 1015
     },
     {
      "name": "Escape the Mind",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18944,
+   "plays": 18945,
    "covers": [
     {
      "name": "ERROR",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "#2601 - Brian Redban",
+   "show": "The Joe Rogan Experience",
+   "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
+   "release_date": "2026-12-24",
+   "duration_ms": 9433768,
+   "image": "https://i.scdn.co/image/ab67656300005f1f37ad1d9353b4e8da96f4cd9d",
+   "first_seen": "2026-12-26T15:40:02Z",
+   "progress_ms": 535923,
+   "last_seen": "2026-12-26T16:10:03Z",
+   "url": "https://open.spotify.com/episode/4IzES2K6QVEEjWDU8bkwim",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
+  },
+  {
    "name": "\"Be Someone Else's Light\" | A Very Merry Kennedy Christmas",
    "show": "Kennedy Saves the World",
    "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-26T15:40:03Z",
    "url": "https://open.spotify.com/episode/4qKsUhUck0xSQEBUACXZb3",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "#2601 - Brian Redban",
-   "show": "The Joe Rogan Experience",
-   "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
-   "release_date": "2026-12-24",
-   "duration_ms": 9433768,
-   "image": "https://i.scdn.co/image/ab67656300005f1f37ad1d9353b4e8da96f4cd9d",
-   "first_seen": "2026-12-26T15:40:02Z",
-   "progress_ms": 128725,
-   "last_seen": "2026-12-26T15:40:02Z",
-   "url": "https://open.spotify.com/episode/4IzES2K6QVEEjWDU8bkwim",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
   },
   {
    "name": "Minnesota Now: 2026 year in review",
