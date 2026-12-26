@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-26T17:10:09Z",
- "synced": "2026-12-26T17:10:02Z",
+ "generated": "2026-12-26T17:40:08Z",
+ "synced": "2026-12-26T17:40:02Z",
  "totals": {
-  "plays": 126591,
-  "hours": 8609.9,
+  "plays": 126597,
+  "hours": 8610.4,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Limelight",
+   "artist": "Rush",
+   "album": "Moving Pictures (2011 Remaster)",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e0272833c1ae3343cbfb4617073",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27372833c1ae3343cbfb4617073",
+   "url": "https://open.spotify.com/track/0K6yUnIKNsFtfIpTgGtcHm",
+   "album_url": "https://open.spotify.com/album/2xg7iIKoSqaDNpDbJnyCjY",
+   "played_at": "2026-12-26T17:39:15.647Z"
+  },
+  {
+   "name": "Love Hurts",
+   "artist": "Nazareth",
+   "album": "Hair Of The Dog",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e0285bc3b24dd834a6dfbb876da",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27385bc3b24dd834a6dfbb876da",
+   "url": "https://open.spotify.com/track/1i5oEx2vFczQ2sCY3c6Kn5",
+   "album_url": "https://open.spotify.com/album/5Zwyrn62m3Pyc0nvRa9CHF",
+   "played_at": "2026-12-26T17:34:55.369Z"
+  },
+  {
+   "name": "Man On The Silver Mountain",
+   "artist": "Rainbow",
+   "album": "Ritchie Blackmore's Rainbow",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e023626f32e555553b537a6493f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733626f32e555553b537a6493f",
+   "url": "https://open.spotify.com/track/52bzQkgk8TznulGvKOPQTK",
+   "album_url": "https://open.spotify.com/album/3LXOrVXLXwRiOguE446OZo",
+   "played_at": "2026-12-26T17:31:01.778Z"
+  },
+  {
+   "name": "Shaker Down",
+   "artist": "The Standstills",
+   "album": "Badlands",
+   "year": 2019,
+   "image": "https://i.scdn.co/image/ab67616d00001e02f5584a416336fb0330429e90",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273f5584a416336fb0330429e90",
+   "url": "https://open.spotify.com/track/1j7ay7ycQuhNMtZysxUPOp",
+   "album_url": "https://open.spotify.com/album/4iNFVjkK0lUEUZClibXrtX",
+   "played_at": "2026-12-26T17:26:24.060Z"
+  },
+  {
+   "name": "Don't Stand So Close To Me",
+   "artist": "The Police",
+   "album": "Zenyatta Mondatta (Remastered 2003)",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fb1bc65edf4717e75fbc70ab",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fb1bc65edf4717e75fbc70ab",
+   "url": "https://open.spotify.com/track/5veJDT0MLsLbhYsx42GXUD",
+   "album_url": "https://open.spotify.com/album/23enz9nXJhH1BR1Rm5CzDJ",
+   "played_at": "2026-12-26T17:23:18.838Z"
+  },
+  {
+   "name": "N.I.B.",
+   "artist": "Black Sabbath",
+   "album": "The Ultimate Collection",
+   "year": 2017,
+   "image": "https://i.scdn.co/image/ab67616d00001e02012d727b175d4a91c792fb4c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273012d727b175d4a91c792fb4c",
+   "url": "https://open.spotify.com/track/2GnVuaoKSkB6Xa07l1BBg8",
+   "album_url": "https://open.spotify.com/album/6TcPqftScGmR0aEgIb43Vv",
+   "played_at": "2026-12-26T17:19:15.639Z"
+  },
   {
    "name": "She's Always a Woman",
    "artist": "Billy Joel",
@@ -471,72 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0SjnBEHZVXgCKvOrpvzL2k",
    "album_url": "https://open.spotify.com/album/2IPD9EcNjUmsHvqULDMU9Y",
    "played_at": "2026-12-24T18:51:35.323Z"
-  },
-  {
-   "name": "Inch by Inch",
-   "artist": "Speed of Light",
-   "album": "Inch by Inch",
-   "year": 2026,
-   "image": "https://i.scdn.co/image/ab67616d00001e02501860aef942c7890cccacf1",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273501860aef942c7890cccacf1",
-   "url": "https://open.spotify.com/track/4tafY6eDdO0JYwgvqwpCrZ",
-   "album_url": "https://open.spotify.com/album/3cW21vOzs4xXk47q6lhkO6",
-   "played_at": "2026-12-24T18:48:01.324Z"
-  },
-  {
-   "name": "Whole Lotta Love - 1990 Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Led Zeppelin II (1994 Remaster)",
-   "year": 1969,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fc4f17340773c6c3579fea0d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fc4f17340773c6c3579fea0d",
-   "url": "https://open.spotify.com/track/0hCB0YR03f6AmQaHbwWDe8",
-   "album_url": "https://open.spotify.com/album/70lQYZtypdCALtFVlQAcvx",
-   "played_at": "2026-12-24T18:44:58.222Z"
-  },
-  {
-   "name": "Kiss",
-   "artist": "Prince",
-   "album": "Parade - Music from the Motion Picture Under the Cherry Moon",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e0223cc0f0a925845a3de4aca38",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27323cc0f0a925845a3de4aca38",
-   "url": "https://open.spotify.com/track/62LJFaYihsdVrrkgUOJC05",
-   "album_url": "https://open.spotify.com/album/54DjkEN3wdCQgfCTZ9WjdB",
-   "played_at": "2026-12-24T18:39:22.400Z"
-  },
-  {
-   "name": "Señorita",
-   "artist": "Shawn Mendes, Camila Cabello",
-   "album": "Shawn Mendes (Deluxe)",
-   "year": 2019,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c820f033bd82bef4355d1563",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c820f033bd82bef4355d1563",
-   "url": "https://open.spotify.com/track/6v3KW9xbzN5yKLt9YKDYA2",
-   "album_url": "https://open.spotify.com/album/0xzScN8P3hQAz3BT3YYX5w",
-   "played_at": "2026-12-24T18:35:35.693Z"
-  },
-  {
-   "name": "Broken Bells",
-   "artist": "Greta Van Fleet",
-   "album": "Broken Bells",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e029163a72affa104f29fc576fb",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2739163a72affa104f29fc576fb",
-   "url": "https://open.spotify.com/track/2AxlSslgR8v0Hqq079x7vv",
-   "album_url": "https://open.spotify.com/album/1rWkxCNuPFzDRFANL8lLnG",
-   "played_at": "2026-12-24T18:32:24.319Z"
-  },
-  {
-   "name": "Dirty Deeds",
-   "artist": "Joan Jett & the Blackhearts",
-   "album": "The Hit List",
-   "year": 1990,
-   "image": "https://i.scdn.co/image/ab67616d00001e024762653c281c71d8837d180b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734762653c281c71d8837d180b",
-   "url": "https://open.spotify.com/track/5EmjBlrR2TzVzyveICMllj",
-   "album_url": "https://open.spotify.com/album/2mIFpqxnoM71gHMBKlzZtM",
-   "played_at": "2026-12-24T18:26:33.223Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29003,
+   "plays": 29005,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33281,
+   "plays": 33283,
    "covers": [
     {
      "name": "Back In Black",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15944,
+   "plays": 15946,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1391,7 +1391,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273012d727b175d4a91c792fb4c",
      "url": "https://open.spotify.com/track/2GnVuaoKSkB6Xa07l1BBg8",
      "album_url": "https://open.spotify.com/album/6TcPqftScGmR0aEgIb43Vv",
-     "plays": 397
+     "plays": 398
     }
    ]
   },
