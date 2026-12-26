@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-26T00:40:08Z",
- "synced": "2026-12-26T00:40:02Z",
+ "generated": "2026-12-26T01:10:13Z",
+ "synced": "2026-12-26T01:10:03Z",
  "totals": {
   "plays": 126578,
   "hours": 8609.0,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Chapter Two: Most Hardy Folk (Part One)",
+   "show": "Concerning Hobbits: The Red Book of Westmarch Radio Drama",
+   "show_uri": "spotify:show:5GuYoDxfU0tgt0YXGItCus",
+   "release_date": "2026-12-25",
+   "duration_ms": 2320056,
+   "image": "https://i.scdn.co/image/ab67656300005f1fc41d51cd381ab745b4608c30",
+   "first_seen": "2026-12-25T22:40:02Z",
+   "progress_ms": 2320056,
+   "last_seen": "2026-12-26T01:10:03Z",
+   "url": "https://open.spotify.com/episode/4MyKEJVkrryKfTMnLvQ1hB",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fe4f24f716eda00da22c15cbe"
+  },
+  {
    "name": "The Hunt for Gollum Teaser BREAKDOWN ",
    "show": "The Mellon Heads Podcast",
    "show_uri": "spotify:show:2q3fDypKZKdSPCPprU98n6",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-25T23:10:02Z",
    "url": "https://open.spotify.com/episode/0YN6WMgnao4fKFONkzbec7",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f458a890d4b8a9d8617414e83"
-  },
-  {
-   "name": "Chapter Two: Most Hardy Folk (Part One)",
-   "show": "Concerning Hobbits: The Red Book of Westmarch Radio Drama",
-   "show_uri": "spotify:show:5GuYoDxfU0tgt0YXGItCus",
-   "release_date": "2026-12-25",
-   "duration_ms": 2320056,
-   "image": "https://i.scdn.co/image/ab67656300005f1fc41d51cd381ab745b4608c30",
-   "first_seen": "2026-12-25T22:40:02Z",
-   "progress_ms": 770685,
-   "last_seen": "2026-12-25T22:40:02Z",
-   "url": "https://open.spotify.com/episode/4MyKEJVkrryKfTMnLvQ1hB",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe4f24f716eda00da22c15cbe"
   },
   {
    "name": "Ukraine: Christmas ceasefire largely holding",
