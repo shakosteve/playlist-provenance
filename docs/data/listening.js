@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-26T20:40:08Z",
- "synced": "2026-12-26T20:40:02Z",
+ "generated": "2026-12-26T21:10:09Z",
+ "synced": "2026-12-26T21:10:02Z",
  "totals": {
-  "plays": 126599,
-  "hours": 8610.5,
+  "plays": 126605,
+  "hours": 8611.0,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Babe I'm Gonna Leave You - 1990 Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin",
+   "year": 1969,
+   "image": "https://i.scdn.co/image/ab67616d00001e026f2f499c1df1f210c9b34b32",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736f2f499c1df1f210c9b34b32",
+   "url": "https://open.spotify.com/track/4OMu5a8sFpcRCPCcsoEaov",
+   "album_url": "https://open.spotify.com/album/3ycjBixZf7S3WpC5WZhhUK",
+   "played_at": "2026-12-26T21:07:48.907Z"
+  },
+  {
+   "name": "Locomotive Breath",
+   "artist": "Jethro Tull",
+   "album": "Aqualung (Special Edition)",
+   "year": 1971,
+   "image": "https://i.scdn.co/image/ab67616d00001e028bc3269ba09264dcf9a5b924",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738bc3269ba09264dcf9a5b924",
+   "url": "https://open.spotify.com/track/0MYNeFsKpzBHwrJGfWZysV",
+   "album_url": "https://open.spotify.com/album/0NGM3Ftwjw0dLNpAowmz3x",
+   "played_at": "2026-12-26T21:01:07.341Z"
+  },
+  {
+   "name": "It's a Long Way to the Top (If You Wanna Rock 'N' Roll)",
+   "artist": "AC/DC",
+   "album": "High Voltage",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e028c7f355d649e0a3cfcf6fc39",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c7f355d649e0a3cfcf6fc39",
+   "url": "https://open.spotify.com/track/7nemcVsXVFZF01iqpIIo2Y",
+   "album_url": "https://open.spotify.com/album/19AUoKWRAaQYrggVvdQnqq",
+   "played_at": "2026-12-26T20:56:40.700Z"
+  },
+  {
+   "name": "Heaven",
+   "artist": "Warrant",
+   "album": "The Best Of Warrant",
+   "year": 1996,
+   "image": "https://i.scdn.co/image/ab67616d00001e02eb323432d9677088c37d7172",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273eb323432d9677088c37d7172",
+   "url": "https://open.spotify.com/track/3ZdccsqhXixCzOkMfbSk3u",
+   "album_url": "https://open.spotify.com/album/23QIqILz8ksSGOS7uUM2Cf",
+   "played_at": "2026-12-26T20:51:37.944Z"
+  },
+  {
+   "name": "Old Sweet Way",
+   "artist": "Matilda Marigolds",
+   "album": "Union",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d579a612650cec9eb67574e9",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d579a612650cec9eb67574e9",
+   "url": "https://open.spotify.com/track/3fmSvPNtA22h1fI3Xw0BAD",
+   "album_url": "https://open.spotify.com/album/7ofKUTF17SEsGsAuaMhbj7",
+   "played_at": "2026-12-26T20:47:41.946Z"
+  },
+  {
+   "name": "Walk This Way",
+   "artist": "Aerosmith",
+   "album": "Toys In The Attic",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e0225edcbfadf4e03b1eb903721",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27325edcbfadf4e03b1eb903721",
+   "url": "https://open.spotify.com/track/01hcW5pT2FIiazcsPIqGNP",
+   "album_url": "https://open.spotify.com/album/5vfG06N1AdovD6awsDcxM2",
+   "played_at": "2026-12-26T20:44:12.242Z"
+  },
   {
    "name": "Animal - Remastered 2017",
    "artist": "Def Leppard",
@@ -471,72 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/7wBVGv4ZncSobd8fCu0WM1",
    "album_url": "https://open.spotify.com/album/3fGJG29oqHwWqqyV5UGUQa",
    "played_at": "2026-12-24T19:26:04.522Z"
-  },
-  {
-   "name": "Long Long Time",
-   "artist": "Linda Ronstadt",
-   "album": "Silk Purse",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e024de8bcd79e1f0f4a23b4f007",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734de8bcd79e1f0f4a23b4f007",
-   "url": "https://open.spotify.com/track/1khA4hwhZD4HMecyE1e9U1",
-   "album_url": "https://open.spotify.com/album/33w9uBzKNuGxvJwcMMNs2G",
-   "played_at": "2026-12-24T19:21:58.122Z"
-  },
-  {
-   "name": "Rainbow in the Dark",
-   "artist": "Dio",
-   "album": "Holy Diver",
-   "year": 1983,
-   "image": "https://i.scdn.co/image/ab67616d00001e022457ab409ae106f8ae1dff89",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732457ab409ae106f8ae1dff89",
-   "url": "https://open.spotify.com/track/2PpNgmrS9mAyrkRAwn6YPq",
-   "album_url": "https://open.spotify.com/album/2ivNJLSx8Rbvnsvcn01Yt3",
-   "played_at": "2026-12-24T19:17:34.196Z"
-  },
-  {
-   "name": "Take The Money And Run - Live",
-   "artist": "Steve Miller Band",
-   "album": "Live! Breaking Ground August 3, 1977",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02bb8183e59cd224aa51e51b0f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273bb8183e59cd224aa51e51b0f",
-   "url": "https://open.spotify.com/track/2QG19QsBSBk7SArTPgNN8g",
-   "album_url": "https://open.spotify.com/album/1GYpibjfj4EFsTsTI1DDjh",
-   "played_at": "2026-12-24T19:13:16.696Z"
-  },
-  {
-   "name": "Crazy On You",
-   "artist": "Heart",
-   "album": "Dreamboat Annie",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e028e8c08ca2feb999bb84f05e6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738e8c08ca2feb999bb84f05e6",
-   "url": "https://open.spotify.com/track/5zH710lFSLtkHbMkslLDjR",
-   "album_url": "https://open.spotify.com/album/2N0AgtWbCmVoNUl2GN1opH",
-   "played_at": "2026-12-24T19:09:00.423Z"
-  },
-  {
-   "name": "The Logical Song - Remastered 2010",
-   "artist": "Supertramp",
-   "album": "Breakfast In America (Deluxe Edition)",
-   "year": 1979,
-   "image": "https://i.scdn.co/image/ab67616d00001e025405ef9e393f5f1e53b4b42e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735405ef9e393f5f1e53b4b42e",
-   "url": "https://open.spotify.com/track/6mHOcVtsHLMuesJkswc0GZ",
-   "album_url": "https://open.spotify.com/album/1zcm3UvHNHpseYOUfd0pna",
-   "played_at": "2026-12-24T19:04:06.523Z"
-  },
-  {
-   "name": "Janie's Got A Gun",
-   "artist": "Aerosmith",
-   "album": "Big Ones",
-   "year": 1994,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d5fdfcb083cb825348505a93",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fdfcb083cb825348505a93",
-   "url": "https://open.spotify.com/track/5fMwvrqujbQjUxcNPcYrUF",
-   "album_url": "https://open.spotify.com/album/2uT123xlHuqvz14JR0KQSs",
-   "played_at": "2026-12-24T18:59:54.784Z"
   }
  ],
  "top_artists": [
@@ -548,19 +548,19 @@ window.LISTENING = {
   },
   {
    "name": "AC/DC",
-   "plays": 4039,
+   "plays": 4040,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
   {
    "name": "Aerosmith",
-   "plays": 2619,
+   "plays": 2620,
    "url": "https://open.spotify.com/artist/7Ey4PD4MYsKc5I2dolUwbH",
    "image": "https://i.scdn.co/image/ab67616d00001e02587b26d49596162397b29ec8"
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2350,
+   "plays": 2351,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -688,7 +688,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273d579a612650cec9eb67574e9",
    "url": "https://open.spotify.com/track/6DWK2Ob0jEsqalt4mbiaLj",
    "album_url": "https://open.spotify.com/album/7ofKUTF17SEsGsAuaMhbj7",
-   "plays": 1073
+   "plays": 1074
   },
   {
    "name": "Rhyme or Reason",
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7142,
+   "plays": 7143,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -844,7 +844,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2736f2f499c1df1f210c9b34b32",
      "url": "https://open.spotify.com/track/3Zr81qUZEhR4vPeUFUsBB0",
      "album_url": "https://open.spotify.com/album/3ycjBixZf7S3WpC5WZhhUK",
-     "plays": 514
+     "plays": 515
     },
     {
      "name": "Whole Lotta Love - 1990 Remaster",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29005,
+   "plays": 29008,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9875,
+   "plays": 9876,
    "covers": [
     {
      "name": "Amazing",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18947,
+   "plays": 18948,
    "covers": [
     {
      "name": "ERROR",
@@ -1419,7 +1419,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273d579a612650cec9eb67574e9",
      "url": "https://open.spotify.com/track/6DWK2Ob0jEsqalt4mbiaLj",
      "album_url": "https://open.spotify.com/album/7ofKUTF17SEsGsAuaMhbj7",
-     "plays": 1073
+     "plays": 1074
     },
     {
      "name": "Broken Bells",
