@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-26T16:10:09Z",
- "synced": "2026-12-26T16:10:02Z",
+ "generated": "2026-12-26T16:40:07Z",
+ "synced": "2026-12-26T16:40:02Z",
  "totals": {
-  "plays": 126582,
-  "hours": 8609.3,
+  "plays": 126589,
+  "hours": 8609.8,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "The Rain Song - Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Houses of the Holy (Remaster)",
+   "year": 1973,
+   "image": "https://i.scdn.co/image/ab67616d00001e021aa47e71c4edfeaddb65cd54",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa47e71c4edfeaddb65cd54",
+   "url": "https://open.spotify.com/track/3JLrri1xSCui3bzITDJbkk",
+   "album_url": "https://open.spotify.com/album/0GqpoHJREPp0iuXK3HzrHk",
+   "played_at": "2026-12-26T16:39:08.201Z"
+  },
+  {
+   "name": "Leaky Little Boat",
+   "artist": "Roger Clyne & The Peacemakers",
+   "album": "Americano",
+   "year": 2004,
+   "image": "https://i.scdn.co/image/ab67616d00001e022b6b176f0dcb55badc2c9458",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732b6b176f0dcb55badc2c9458",
+   "url": "https://open.spotify.com/track/1aStydRWaPMzwjxi5GAnkO",
+   "album_url": "https://open.spotify.com/album/1jbnwCuyLW2PHExqaZpGRJ",
+   "played_at": "2026-12-26T16:31:28.681Z"
+  },
+  {
+   "name": "The End (Stars Always Seem to Fade)",
+   "artist": "The Warning",
+   "album": "Queen of the Murder Scene",
+   "year": 2018,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e0871bbaad013df7b7e56c2a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
+   "url": "https://open.spotify.com/track/34UQ1XrP5vut9fCgl76H8g",
+   "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
+   "played_at": "2026-12-26T16:26:57.597Z"
+  },
+  {
+   "name": "New Religion",
+   "artist": "Return to Dust",
+   "album": "New Religion",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b5a64128299f70fb089f0a81",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b5a64128299f70fb089f0a81",
+   "url": "https://open.spotify.com/track/5ItheWnN7f9EVs7OQ2Bvq1",
+   "album_url": "https://open.spotify.com/album/5DDs6pTK33l5LT0198WmM5",
+   "played_at": "2026-12-26T16:23:03.887Z"
+  },
+  {
+   "name": "Cruel Summer",
+   "artist": "Bananarama",
+   "album": "Bananarama (Collector's Edition)",
+   "year": 1984,
+   "image": "https://i.scdn.co/image/ab67616d00001e029f030ba4bf4974bc0870a9d9",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2739f030ba4bf4974bc0870a9d9",
+   "url": "https://open.spotify.com/track/2EGaDf0cPX789H3LNeB03D",
+   "album_url": "https://open.spotify.com/album/4zHriUoFVrq0YZ2kIEOkIW",
+   "played_at": "2026-12-26T16:19:52.283Z"
+  },
+  {
+   "name": "Give Me One Reason",
+   "artist": "Tracy Chapman",
+   "album": "New Beginning",
+   "year": 1995,
+   "image": "https://i.scdn.co/image/ab67616d00001e026b38571f15487588ed53032f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736b38571f15487588ed53032f",
+   "url": "https://open.spotify.com/track/4vDBJeeQCbhP9FaPPMsYkY",
+   "album_url": "https://open.spotify.com/album/3XsOzkIBoHsxZ7jP3QF2oB",
+   "played_at": "2026-12-26T16:16:16.416Z"
+  },
+  {
+   "name": "Gifts From The Holy Ghost",
+   "artist": "Dorothy",
+   "album": "Gifts From The Holy Ghost",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e021aa1b81fbee5a40d6fb4c8c2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa1b81fbee5a40d6fb4c8c2",
+   "url": "https://open.spotify.com/track/0nO4haW10rA70k1KQqlVdn",
+   "album_url": "https://open.spotify.com/album/258YZ2TUzI1SJBU626eYFc",
+   "played_at": "2026-12-26T16:11:47.598Z"
+  },
   {
    "name": "Oh Well feat. Chris Stapleton",
    "artist": "Slash, Chris Stapleton",
@@ -460,89 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/72ahyckBJfTigJCFCviVN7",
    "album_url": "https://open.spotify.com/album/1CvVSn2MtKDBR6aWMkNkem",
    "played_at": "2026-12-24T18:19:41.122Z"
-  },
-  {
-   "name": "Video Killed the Radio Star",
-   "artist": "SOPHIE GREY.",
-   "album": "Video Killed the Radio Star",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02862130cb3fa8842d34b65004",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273862130cb3fa8842d34b65004",
-   "url": "https://open.spotify.com/track/7JxN5xsIgKDmoMPGDBPUBh",
-   "album_url": "https://open.spotify.com/album/7DsEUh835bLktcP9fANDIW",
-   "played_at": "2026-12-24T18:15:37.491Z"
-  },
-  {
-   "name": "Rolling in the Deep",
-   "artist": "Adele",
-   "album": "21",
-   "year": 2011,
-   "image": "https://i.scdn.co/image/ab67616d00001e027e7e5dd9d1ab19fcded8a17f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2737e7e5dd9d1ab19fcded8a17f",
-   "url": "https://open.spotify.com/track/1c8gk2PeTE04A1pIDH9YMk",
-   "album_url": "https://open.spotify.com/album/0Lg1uZvI312TPqxNWShFXL",
-   "played_at": "2026-12-24T18:12:26.389Z"
-  },
-  {
-   "name": "Once in a Lifetime - 2005 Remaster",
-   "artist": "Talking Heads",
-   "album": "Remain in Light (Deluxe Version)",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e56fa8c916dc6ce419dcf557",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e56fa8c916dc6ce419dcf557",
-   "url": "https://open.spotify.com/track/38Ngied9rBORlAbLYNCl4k",
-   "album_url": "https://open.spotify.com/album/3AQgdwMNCiN7awXch5fAaG",
-   "played_at": "2026-12-24T18:08:14.900Z"
-  },
-  {
-   "name": "Black Dog - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Led Zeppelin IV (Deluxe Edition)",
-   "year": 1971,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c8a11e48c91a982d086afc69",
-   "url": "https://open.spotify.com/track/3qT4bUD1MaWpGrTwcvguhb",
-   "album_url": "https://open.spotify.com/album/44Ig8dzqOkvkGDzaUof9lK",
-   "played_at": "2026-12-24T14:22:56.105Z"
-  },
-  {
-   "name": "Let It All Go",
-   "artist": "Beats Antique, Preservation Hall Jazz Band",
-   "album": "Shadowbox",
-   "year": 2016,
-   "image": "https://i.scdn.co/image/ab67616d00001e0200a7c78579418967f80cbfb2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27300a7c78579418967f80cbfb2",
-   "url": "https://open.spotify.com/track/5xDBeP7eDtTIh9xlWG1ZuZ",
-   "album_url": "https://open.spotify.com/album/4a9ZBC1e52r3z79P3MX6zn",
-   "played_at": "2026-12-24T14:18:00.246Z"
-  },
-  {
-   "name": "Going to California",
-   "artist": "Amy Lee",
-   "album": "Recover, Vol. 1",
-   "year": 2016,
-   "image": "https://i.scdn.co/image/ab67616d00001e0247a3ab6a2fc38395411a8dab",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27347a3ab6a2fc38395411a8dab",
-   "url": "https://open.spotify.com/track/7eXlWnLU8UUmocqeQQIPho",
-   "album_url": "https://open.spotify.com/album/2SHC88IMd9ZALI986uJhJH",
-   "played_at": "2026-12-24T14:13:57.414Z"
-  },
-  {
-   "name": "Come Sail Away",
-   "artist": "Styx",
-   "album": "The Grand Illusion",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e0288f0f719259b0dec23a7c367",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27388f0f719259b0dec23a7c367",
-   "url": "https://open.spotify.com/track/0PsbWiVtix5FoTZ1s00mEl",
-   "album_url": "https://open.spotify.com/album/6MFIBPVrZjHjP0pPkVF3IU",
-   "played_at": "2026-12-24T14:10:33.706Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10818,
+   "plays": 10819,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2349,
+   "plays": 2350,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -622,7 +622,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
    "url": "https://open.spotify.com/track/3byoK5Yi2YT9Gcc4xS8qKE",
    "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-   "plays": 1915
+   "plays": 1916
   },
   {
    "name": "Back In Black",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29001,
+   "plays": 29002,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33280,
+   "plays": 33281,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9874,
+   "plays": 9875,
    "covers": [
     {
      "name": "Amazing",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12117,
+   "plays": 12118,
    "covers": [
     {
      "name": "Material Girl",
@@ -1253,7 +1253,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2732b6b176f0dcb55badc2c9458",
      "url": "https://open.spotify.com/track/19sVCFHM39UPba8BagNqW4",
      "album_url": "https://open.spotify.com/album/1jbnwCuyLW2PHExqaZpGRJ",
-     "plays": 542
+     "plays": 543
     },
     {
      "name": "Tall Cool One - 2006 Remaster",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15942,
+   "plays": 15943,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1325,7 +1325,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
      "url": "https://open.spotify.com/track/3byoK5Yi2YT9Gcc4xS8qKE",
      "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-     "plays": 1915
+     "plays": 1916
     },
     {
      "name": "Rhyme or Reason",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18945,
+   "plays": 18947,
    "covers": [
     {
      "name": "ERROR",
@@ -1779,7 +1779,7 @@ window.LISTENING = {
     "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa1b81fbee5a40d6fb4c8c2",
     "url": "https://open.spotify.com/track/0nO4haW10rA70k1KQqlVdn",
     "album_url": "https://open.spotify.com/album/258YZ2TUzI1SJBU626eYFc",
-    "plays": 164,
+    "plays": 165,
     "total": 41,
     "run_back": 37,
     "went_back": 4,
