@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-26T15:10:08Z",
- "synced": "2026-12-26T15:10:02Z",
+ "generated": "2026-12-26T15:40:08Z",
+ "synced": "2026-12-26T15:40:02Z",
  "totals": {
   "plays": 126578,
   "hours": 8609.0,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "\"Be Someone Else's Light\" | A Very Merry Kennedy Christmas",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2026-12-25",
+   "duration_ms": 775708,
+   "image": "https://i.scdn.co/image/ab67656300005f1f5dec6da9a95ea04723d0e3cf",
+   "first_seen": "2026-12-26T15:40:03Z",
+   "progress_ms": 775708,
+   "last_seen": "2026-12-26T15:40:03Z",
+   "url": "https://open.spotify.com/episode/4qKsUhUck0xSQEBUACXZb3",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
+  {
+   "name": "#2601 - Brian Redban",
+   "show": "The Joe Rogan Experience",
+   "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
+   "release_date": "2026-12-24",
+   "duration_ms": 9433768,
+   "image": "https://i.scdn.co/image/ab67656300005f1f37ad1d9353b4e8da96f4cd9d",
+   "first_seen": "2026-12-26T15:40:02Z",
+   "progress_ms": 128725,
+   "last_seen": "2026-12-26T15:40:02Z",
+   "url": "https://open.spotify.com/episode/4IzES2K6QVEEjWDU8bkwim",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
+  },
+  {
    "name": "Minnesota Now: 2026 year in review",
    "show": "Minnesota Now",
    "show_uri": "spotify:show:61oEbjIMX0lVNvf0MyrEX8",
@@ -1620,32 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-25T01:10:03Z",
    "url": "https://open.spotify.com/episode/0uHNHddvDKqIEn2sJBmdok",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "From the Archives: Substack’s Billion-Dollar Questions",
-   "show": "The Powers That Be: Daily",
-   "show_uri": "spotify:show:5ZChG4x3aogGtKGkxU6nMH",
-   "release_date": "2026-12-24",
-   "duration_ms": 3476793,
-   "image": "https://i.scdn.co/image/ab67656300005f1fc03bf4e3eacaaac20b753f0d",
-   "first_seen": "2026-12-24T20:10:02Z",
-   "progress_ms": 244376,
-   "last_seen": "2026-12-24T20:10:02Z",
-   "url": "https://open.spotify.com/episode/3peINx4VPpV0zh3gf2Jhft",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f55386ae3fe554333e1a85785"
-  },
-  {
-   "name": "Will Trump Veto Tougher Chips Restrictions on China?",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-23",
-   "duration_ms": 1753103,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2026-12-24T12:40:02Z",
-   "progress_ms": 1753103,
-   "last_seen": "2026-12-24T15:10:03Z",
-   "url": "https://open.spotify.com/episode/2gBqJb41LzuOHHDZy6efPY",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   }
  ],
  "top_shows": [
