@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-26T21:40:07Z",
- "synced": "2026-12-26T21:40:02Z",
+ "generated": "2026-12-26T22:10:09Z",
+ "synced": "2026-12-26T22:10:02Z",
  "totals": {
-  "plays": 126610,
-  "hours": 8611.3,
+  "plays": 126612,
+  "hours": 8611.5,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "End of You",
+   "artist": "Poppy, Amy Lee, Courtney LaPlante",
+   "album": "End of You",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e02460c53e36b10048efc49e76c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273460c53e36b10048efc49e76c",
+   "url": "https://open.spotify.com/track/0PsFsv5xUyX06ZhIEtFkeA",
+   "album_url": "https://open.spotify.com/album/7heJiiZpgQXmqVIoz2Fra1",
+   "played_at": "2026-12-26T21:47:20.777Z"
+  },
+  {
+   "name": "Love Song",
+   "artist": "Tesla",
+   "album": "The Great Radio Controversy",
+   "year": 1989,
+   "image": "https://i.scdn.co/image/ab67616d00001e026dca0336b9bde7b08c190209",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736dca0336b9bde7b08c190209",
+   "url": "https://open.spotify.com/track/0vJUdIefT5caKla9H8b1q4",
+   "album_url": "https://open.spotify.com/album/6E84FmjNjs38HXdhtOzbCM",
+   "played_at": "2026-12-26T21:44:07.290Z"
+  },
   {
    "name": "Handle With Care",
    "artist": "Traveling Wilburys",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1JI4nBu8CZjKYjyADy8kAv",
    "album_url": "https://open.spotify.com/album/0kW7WYI6RWpplTyzUg048H",
    "played_at": "2026-12-24T19:57:00.017Z"
-  },
-  {
-   "name": "Dancing Queen",
-   "artist": "ABBA",
-   "album": "Arrival",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e0270f7a1b35d5165c85b95a0e0",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27370f7a1b35d5165c85b95a0e0",
-   "url": "https://open.spotify.com/track/0GjEhVFGZW8afUYGChu3Rr",
-   "album_url": "https://open.spotify.com/album/1V6a99EbTTIegOhWoPxYI9",
-   "played_at": "2026-12-24T19:52:50.491Z"
-  },
-  {
-   "name": "Baker Street",
-   "artist": "Gerry Rafferty",
-   "album": "City to City",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e02dc60cf9a010f86354e6735dd",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273dc60cf9a010f86354e6735dd",
-   "url": "https://open.spotify.com/track/5gOd6zDC8vhlYjqbQdJVWP",
-   "album_url": "https://open.spotify.com/album/35yZZTWeSrszSKjRlFETwf",
-   "played_at": "2026-12-24T19:48:59.697Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33287,
+   "plays": 33288,
    "covers": [
     {
      "name": "Back In Black",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18948,
+   "plays": 18949,
    "covers": [
     {
      "name": "ERROR",
