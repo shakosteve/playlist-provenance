@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-27T22:40:07Z",
- "synced": "2026-12-27T22:40:02Z",
+ "generated": "2026-12-27T23:10:08Z",
+ "synced": "2026-12-27T23:10:02Z",
  "totals": {
-  "plays": 126630,
-  "hours": 8612.9,
+  "plays": 126634,
+  "hours": 8613.2,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Shake Me",
+   "artist": "Cinderella",
+   "album": "Night Songs",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e028e591199defaa8a0fcfca286",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738e591199defaa8a0fcfca286",
+   "url": "https://open.spotify.com/track/1Qjpl8Kav6rrO92ZuG0OK8",
+   "album_url": "https://open.spotify.com/album/6Af1uU7Di8q9oHyXpgvrmY",
+   "played_at": "2026-12-27T23:04:10.823Z"
+  },
+  {
+   "name": "Lyin' Eyes - 2013 Remaster",
+   "artist": "Eagles",
+   "album": "One of These Nights (2013 Remaster)",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e025d0a8e54aba5181c79593b94",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735d0a8e54aba5181c79593b94",
+   "url": "https://open.spotify.com/track/5lQKRR3MdJLtAwNBiT8Cq0",
+   "album_url": "https://open.spotify.com/album/0F77QekrNe8vVAjU2sepja",
+   "played_at": "2026-12-27T22:53:21.278Z"
+  },
+  {
+   "name": "The Joker",
+   "artist": "Steve Miller Band",
+   "album": "Greatest Hits 1974-78",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273632b907273dba6a6062fb780",
+   "url": "https://open.spotify.com/track/6FKU84JHM1lbiy5Dx0Dyqd",
+   "album_url": "https://open.spotify.com/album/5hLazW5a3Ysgy3dncwGgUn",
+   "played_at": "2026-12-27T22:46:58.781Z"
+  },
+  {
+   "name": "Give A Little Bit",
+   "artist": "Supertramp",
+   "album": "Even In The Quietest Moments... (Remastered 2026)",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e02be91795435584ccd90c2a76a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273be91795435584ccd90c2a76a",
+   "url": "https://open.spotify.com/track/1JI4nBu8CZjKYjyADy8kAv",
+   "album_url": "https://open.spotify.com/album/0kW7WYI6RWpplTyzUg048H",
+   "played_at": "2026-12-27T22:43:20.454Z"
+  },
   {
    "name": "Click Click Boom",
    "artist": "Saliva",
@@ -493,50 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5ItheWnN7f9EVs7OQ2Bvq1",
    "album_url": "https://open.spotify.com/album/5DDs6pTK33l5LT0198WmM5",
    "played_at": "2026-12-26T16:23:03.887Z"
-  },
-  {
-   "name": "Cruel Summer",
-   "artist": "Bananarama",
-   "album": "Bananarama (Collector's Edition)",
-   "year": 1984,
-   "image": "https://i.scdn.co/image/ab67616d00001e029f030ba4bf4974bc0870a9d9",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2739f030ba4bf4974bc0870a9d9",
-   "url": "https://open.spotify.com/track/2EGaDf0cPX789H3LNeB03D",
-   "album_url": "https://open.spotify.com/album/4zHriUoFVrq0YZ2kIEOkIW",
-   "played_at": "2026-12-26T16:19:52.283Z"
-  },
-  {
-   "name": "Give Me One Reason",
-   "artist": "Tracy Chapman",
-   "album": "New Beginning",
-   "year": 1995,
-   "image": "https://i.scdn.co/image/ab67616d00001e026b38571f15487588ed53032f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736b38571f15487588ed53032f",
-   "url": "https://open.spotify.com/track/4vDBJeeQCbhP9FaPPMsYkY",
-   "album_url": "https://open.spotify.com/album/3XsOzkIBoHsxZ7jP3QF2oB",
-   "played_at": "2026-12-26T16:16:16.416Z"
-  },
-  {
-   "name": "Gifts From The Holy Ghost",
-   "artist": "Dorothy",
-   "album": "Gifts From The Holy Ghost",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e021aa1b81fbee5a40d6fb4c8c2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa1b81fbee5a40d6fb4c8c2",
-   "url": "https://open.spotify.com/track/0nO4haW10rA70k1KQqlVdn",
-   "album_url": "https://open.spotify.com/album/258YZ2TUzI1SJBU626eYFc",
-   "played_at": "2026-12-26T16:11:47.598Z"
-  },
-  {
-   "name": "Oh Well feat. Chris Stapleton",
-   "artist": "Slash, Chris Stapleton",
-   "album": "Oh Well feat. Chris Stapleton",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a288a30f4133154538ea5d3d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a288a30f4133154538ea5d3d",
-   "url": "https://open.spotify.com/track/6xvriZfsi9MZ8TAE2wqY2z",
-   "album_url": "https://open.spotify.com/album/0Rl9omLw3rdkK7OiSnHGAG",
-   "played_at": "2026-12-26T16:07:27.899Z"
   }
  ],
  "top_artists": [
@@ -578,7 +578,7 @@ window.LISTENING = {
   },
   {
    "name": "Steve Miller Band",
-   "plays": 1978,
+   "plays": 1979,
    "url": "https://open.spotify.com/artist/6QtGlUje9TIkLrgPZrESuk",
    "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29013,
+   "plays": 29016,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -993,7 +993,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273632b907273dba6a6062fb780",
      "url": "https://open.spotify.com/track/2zI3bUYn2pcF27of6i2oqK",
      "album_url": "https://open.spotify.com/album/5hLazW5a3Ysgy3dncwGgUn",
-     "plays": 670
+     "plays": 671
     },
     {
      "name": "Take It Easy - 2013 Remaster",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33294,
+   "plays": 33295,
    "covers": [
     {
      "name": "Back In Black",
