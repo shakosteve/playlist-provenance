@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-27T13:40:08Z",
- "synced": "2026-12-27T13:40:02Z",
+ "generated": "2026-12-27T14:10:09Z",
+ "synced": "2026-12-27T14:10:02Z",
  "totals": {
   "plays": 126613,
   "hours": 8611.6,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "In Moscow's Shadows 277: Orphan Books For Russia Watchers With Lemon Tea",
+   "show": "In Moscow's Shadows",
+   "show_uri": "spotify:show:1NKCazxYstY6o8vhpGQSjF",
+   "release_date": "2026-12-27",
+   "duration_ms": 2405955,
+   "image": "https://i.scdn.co/image/ab67656300005f1f4b7853764c161308092c5f2c",
+   "first_seen": "2026-12-27T14:10:02Z",
+   "progress_ms": 1023105,
+   "last_seen": "2026-12-27T14:10:02Z",
+   "url": "https://open.spotify.com/episode/4WoHojHCXrPuR2XWYOzBFx",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c"
+  },
+  {
    "name": "Sophie on the Indiana Fever’s Coaching Change",
    "show": "No Hesitation with Sophie Cunningham & Drew Hanlen",
    "show_uri": "spotify:show:0wBDPmxsp4ivXog31cGmTX",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-26T15:10:02Z",
    "url": "https://open.spotify.com/episode/4Rr99AjwSRU6FXCeCCy8mx",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
-  },
-  {
-   "name": "The Hunt for Gollum Teaser BREAKDOWN ",
-   "show": "The Mellon Heads Podcast",
-   "show_uri": "spotify:show:2q3fDypKZKdSPCPprU98n6",
-   "release_date": "2026-12-17",
-   "duration_ms": 3625173,
-   "image": "https://i.scdn.co/image/ab67656300005f1f458a890d4b8a9d8617414e83",
-   "first_seen": "2026-12-25T23:10:02Z",
-   "progress_ms": 516251,
-   "last_seen": "2026-12-26T04:40:02Z",
-   "url": "https://open.spotify.com/episode/0YN6WMgnao4fKFONkzbec7",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f458a890d4b8a9d8617414e83"
   }
  ],
  "top_shows": [
