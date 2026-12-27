@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-27T15:10:07Z",
- "synced": "2026-12-27T15:10:02Z",
+ "generated": "2026-12-27T15:40:09Z",
+ "synced": "2026-12-27T15:40:02Z",
  "totals": {
   "plays": 126619,
   "hours": 8612.0,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "#2282 - Bill Murray",
+   "show": "The Joe Rogan Experience",
+   "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
+   "release_date": "2025-03-01",
+   "duration_ms": 8447913,
+   "image": "https://i.scdn.co/image/ab67656300005f1f12a26915fbdb72953c9b4ae3",
+   "first_seen": "2026-12-27T15:40:02Z",
+   "progress_ms": 598808,
+   "last_seen": "2026-12-27T15:40:02Z",
+   "url": "https://open.spotify.com/episode/009uW0o63YHDRBvtm35mnW",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
+  },
+  {
    "name": "In Moscow's Shadows 277: Orphan Books For Russia Watchers With Lemon Tea",
    "show": "In Moscow's Shadows",
    "show_uri": "spotify:show:1NKCazxYstY6o8vhpGQSjF",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-26T16:10:03Z",
    "url": "https://open.spotify.com/episode/4IzES2K6QVEEjWDU8bkwim",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
-  },
-  {
-   "name": "\"Be Someone Else's Light\" | A Very Merry Kennedy Christmas",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-12-25",
-   "duration_ms": 775708,
-   "image": "https://i.scdn.co/image/ab67656300005f1f5dec6da9a95ea04723d0e3cf",
-   "first_seen": "2026-12-26T15:40:03Z",
-   "progress_ms": 775708,
-   "last_seen": "2026-12-26T15:40:03Z",
-   "url": "https://open.spotify.com/episode/4qKsUhUck0xSQEBUACXZb3",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
   }
  ],
  "top_shows": [
