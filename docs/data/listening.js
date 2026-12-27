@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-27T03:10:09Z",
- "synced": "2026-12-27T03:10:02Z",
+ "generated": "2026-12-27T03:40:11Z",
+ "synced": "2026-12-27T03:40:02Z",
  "totals": {
   "plays": 126613,
   "hours": 8611.6,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Cultural Reflections: Unveiling 2026's Defining Moments",
+   "show": "Amanpour",
+   "show_uri": "spotify:show:3sLR8M7JchYmhWuf8QtlyO",
+   "release_date": "2026-12-26",
+   "duration_ms": 2180602,
+   "image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6",
+   "first_seen": "2026-12-27T03:40:04Z",
+   "progress_ms": 680174,
+   "last_seen": "2026-12-27T03:40:04Z",
+   "url": "https://open.spotify.com/episode/447FUWZEs4ISpmCQaNlK9U",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6"
+  },
+  {
+   "name": "Sophie on the Indiana Fever’s Coaching Change",
+   "show": "No Hesitation with Sophie Cunningham & Drew Hanlen",
+   "show_uri": "spotify:show:0wBDPmxsp4ivXog31cGmTX",
+   "release_date": "2026-12-17",
+   "duration_ms": 3971866,
+   "image": "https://i.scdn.co/image/ab67656300005f1fef3a9ddf64200f933afe0183",
+   "first_seen": "2026-12-27T03:40:03Z",
+   "progress_ms": 2863052,
+   "last_seen": "2026-12-27T03:40:03Z",
+   "url": "https://open.spotify.com/episode/74Bgg12qPaD8zDadzahOFS",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1ff71d281479683178fec972fc"
+  },
+  {
    "name": "Is Europe's Future Being Decided at Its Borders?: The Twelve Ideas of Christmas",
    "show": "Intelligence Squared",
    "show_uri": "spotify:show:7gnNY9Fy8QSRbjXZ00A9jW",
@@ -1620,32 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-26T01:10:03Z",
    "url": "https://open.spotify.com/episode/4MyKEJVkrryKfTMnLvQ1hB",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fe4f24f716eda00da22c15cbe"
-  },
-  {
-   "name": "Ukraine: Christmas ceasefire largely holding",
-   "show": "Newshour",
-   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
-   "release_date": "2026-12-25",
-   "duration_ms": 2702863,
-   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
-   "first_seen": "2026-12-25T18:40:02Z",
-   "progress_ms": 866618,
-   "last_seen": "2026-12-25T18:40:02Z",
-   "url": "https://open.spotify.com/episode/1JAPe3uOp8SHN7PZMSSus8",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
-  },
-  {
-   "name": "184. Merry Christmas!",
-   "show": "Exploring Tolkien",
-   "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
-   "release_date": "2026-12-24",
-   "duration_ms": 2174208,
-   "image": "https://i.scdn.co/image/ab67656300005f1f6e124aea3e9aeda992bf4034",
-   "first_seen": "2026-12-25T15:10:02Z",
-   "progress_ms": 2174208,
-   "last_seen": "2026-12-25T17:40:02Z",
-   "url": "https://open.spotify.com/episode/1zmrIuOEDMs4lnWkPRYiM7",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
   }
  ],
  "top_shows": [
