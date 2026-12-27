@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-27T05:40:08Z",
- "synced": "2026-12-27T05:40:01Z",
+ "generated": "2026-12-27T06:10:23Z",
+ "synced": "2026-12-27T06:10:02Z",
  "totals": {
   "plays": 126613,
   "hours": 8611.6,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Sophie on the Indiana Fever’s Coaching Change",
+   "show": "No Hesitation with Sophie Cunningham & Drew Hanlen",
+   "show_uri": "spotify:show:0wBDPmxsp4ivXog31cGmTX",
+   "release_date": "2026-12-17",
+   "duration_ms": 3971866,
+   "image": "https://i.scdn.co/image/ab67656300005f1fef3a9ddf64200f933afe0183",
+   "first_seen": "2026-12-27T03:40:03Z",
+   "progress_ms": 3971866,
+   "last_seen": "2026-12-27T06:10:02Z",
+   "url": "https://open.spotify.com/episode/74Bgg12qPaD8zDadzahOFS",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1ff71d281479683178fec972fc"
+  },
+  {
    "name": "Potomac Watch’s Winners and Losers of 2026",
    "show": "WSJ Opinion: Potomac Watch",
    "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
@@ -1516,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2026-12-27T03:40:04Z",
    "url": "https://open.spotify.com/episode/447FUWZEs4ISpmCQaNlK9U",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6"
-  },
-  {
-   "name": "Sophie on the Indiana Fever’s Coaching Change",
-   "show": "No Hesitation with Sophie Cunningham & Drew Hanlen",
-   "show_uri": "spotify:show:0wBDPmxsp4ivXog31cGmTX",
-   "release_date": "2026-12-17",
-   "duration_ms": 3971866,
-   "image": "https://i.scdn.co/image/ab67656300005f1fef3a9ddf64200f933afe0183",
-   "first_seen": "2026-12-27T03:40:03Z",
-   "progress_ms": 2863052,
-   "last_seen": "2026-12-27T03:40:03Z",
-   "url": "https://open.spotify.com/episode/74Bgg12qPaD8zDadzahOFS",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1ff71d281479683178fec972fc"
   },
   {
    "name": "Is Europe's Future Being Decided at Its Borders?: The Twelve Ideas of Christmas",
