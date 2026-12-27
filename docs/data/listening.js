@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-27T20:10:07Z",
- "synced": "2026-12-27T20:10:02Z",
+ "generated": "2026-12-27T21:10:10Z",
+ "synced": "2026-12-27T21:10:02Z",
  "totals": {
-  "plays": 126619,
-  "hours": 8612.0,
+  "plays": 126626,
+  "hours": 8612.5,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Da Ya Think I'm Sexy?",
+   "artist": "Rod Stewart",
+   "album": "Blondes Have More Fun",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d6806ddfc58bbaa0cb3e9fa5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d6806ddfc58bbaa0cb3e9fa5",
+   "url": "https://open.spotify.com/track/4z7maGZkAonDlXlwo8q69f",
+   "album_url": "https://open.spotify.com/album/38tXOrjXUUfQWWV2DRwMio",
+   "played_at": "2026-12-27T21:08:54.073Z"
+  },
+  {
+   "name": "When Your Heroes Fall",
+   "artist": "Eskobar",
+   "album": "Chapter 2",
+   "year": 2020,
+   "image": "https://i.scdn.co/image/ab67616d00001e024fb039f2c287bb1e78b35755",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734fb039f2c287bb1e78b35755",
+   "url": "https://open.spotify.com/track/19e4LmDxmVdlDFO9baGXFA",
+   "album_url": "https://open.spotify.com/album/5GutrnBQeZVSjxD8gZp1NC",
+   "played_at": "2026-12-27T21:02:39.148Z"
+  },
+  {
+   "name": "Elvis - Acoustic Version",
+   "artist": "DEVORA",
+   "album": "Elvis (Acoustic Version)",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02643cb29125af8c983eb776b3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273643cb29125af8c983eb776b3",
+   "url": "https://open.spotify.com/track/5EQ7ibPf8LyYYOoh1dz6hu",
+   "album_url": "https://open.spotify.com/album/1yQWqUr3RYby8fAHV3ubTR",
+   "played_at": "2026-12-27T20:57:56.119Z"
+  },
+  {
+   "name": "Listen To Your Heart",
+   "artist": "Roxette",
+   "album": "Look Sharp!",
+   "year": 1988,
+   "image": "https://i.scdn.co/image/ab67616d00001e0215c293b9489fa5f5fdad4607",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27315c293b9489fa5f5fdad4607",
+   "url": "https://open.spotify.com/track/2MaBAGBIttgv86bYytdx1f",
+   "album_url": "https://open.spotify.com/album/3ZbAooTInchkC9RH7SPKVb",
+   "played_at": "2026-12-27T20:54:57.271Z"
+  },
+  {
+   "name": "Lady - Remastered 2022",
+   "artist": "Little River Band",
+   "album": "Sleeper Catcher (Remastered 2022)",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ad53be7d2ec379399660c1ec",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ad53be7d2ec379399660c1ec",
+   "url": "https://open.spotify.com/track/23TrwDkYnBPea6i6FPd6Wd",
+   "album_url": "https://open.spotify.com/album/5XXymqS9NunPlUbovZK8WJ",
+   "played_at": "2026-12-27T20:49:27.672Z"
+  },
+  {
+   "name": "23",
+   "artist": "The Warning",
+   "album": "ERROR",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e0209fe21cd518d989e0c31224d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
+   "url": "https://open.spotify.com/track/4WzGpAiyqaJ22ISlx9FDT3",
+   "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
+   "played_at": "2026-12-27T20:44:37.071Z"
+  },
+  {
+   "name": "Owner of a Lonely Heart",
+   "artist": "Yes",
+   "album": "90125 (Deluxe Version)",
+   "year": 1983,
+   "image": "https://i.scdn.co/image/ab67616d00001e022527c93491d39fe7e95b95ac",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732527c93491d39fe7e95b95ac",
+   "url": "https://open.spotify.com/track/0GTK6TesV108Jj5D3MHsYb",
+   "album_url": "https://open.spotify.com/album/6nNlTIiFd3J06W0rJiiwlz",
+   "played_at": "2026-12-27T20:40:36.371Z"
+  },
   {
    "name": "Can I Get It",
    "artist": "Adele",
@@ -460,89 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/7sBi5RImk3idy4kfSkbsMq",
    "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
    "played_at": "2026-12-26T15:54:31.084Z"
-  },
-  {
-   "name": "Death Letter Blues",
-   "artist": "Son House",
-   "album": "Father Of The Delta Blues: The Complete 1965 Sessions",
-   "year": 1992,
-   "image": "https://i.scdn.co/image/ab67616d00001e02059c952d7ccc5a617cc9a383",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273059c952d7ccc5a617cc9a383",
-   "url": "https://open.spotify.com/track/0W0euvQlhbcsTydzsD4EQk",
-   "album_url": "https://open.spotify.com/album/5SsZBxF3sRSJnFd0rZ3vcF",
-   "played_at": "2026-12-25T21:58:50.255Z"
-  },
-  {
-   "name": "Is This Love - 2018 Remaster",
-   "artist": "Whitesnake",
-   "album": "Whitesnake (2018 Remaster)",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e0249113b5921d7a53f49b64bfd",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27349113b5921d7a53f49b64bfd",
-   "url": "https://open.spotify.com/track/6QyWVCLASvvtpKD0KJZs5e",
-   "album_url": "https://open.spotify.com/album/7swyGza0lOXnnkfSupULM5",
-   "played_at": "2026-12-25T18:08:43.994Z"
-  },
-  {
-   "name": "Thunderstruck",
-   "artist": "AC/DC",
-   "album": "Iron Man 2",
-   "year": 2010,
-   "image": "https://i.scdn.co/image/ab67616d00001e0202df8239ad8626aa7acc144b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27302df8239ad8626aa7acc144b",
-   "url": "https://open.spotify.com/track/52UWtKlYjZO3dHoRlWuz9S",
-   "album_url": "https://open.spotify.com/album/4ydl8Ci7OsndhI2ALnrpIv",
-   "played_at": "2026-12-25T18:03:59.007Z"
-  },
-  {
-   "name": "Heart Of Glass",
-   "artist": "Blondie",
-   "album": "Parallel Lines",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ace2bedb8e6cfa04207d5c0f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ace2bedb8e6cfa04207d5c0f",
-   "url": "https://open.spotify.com/track/4v2rkl1mC3zVAz0nXMx9r4",
-   "album_url": "https://open.spotify.com/album/4M6s2jbhKWEcOdXZ8WiHts",
-   "played_at": "2026-12-25T17:59:04.745Z"
-  },
-  {
-   "name": "Shoot to Thrill",
-   "artist": "Halestorm",
-   "album": "ReAniMate 2.0: The CoVeRs eP",
-   "year": 2013,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a4057cd48660f0062a47d61b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a4057cd48660f0062a47d61b",
-   "url": "https://open.spotify.com/track/2MwCQtdvtZGbW2Iu92FfFv",
-   "album_url": "https://open.spotify.com/album/2uCehLMuLbXVqEklFZzfZA",
-   "played_at": "2026-12-25T17:55:14.772Z"
-  },
-  {
-   "name": "Over the Hills and Far Away - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Houses of the Holy (Remaster)",
-   "year": 1973,
-   "image": "https://i.scdn.co/image/ab67616d00001e021aa47e71c4edfeaddb65cd54",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa47e71c4edfeaddb65cd54",
-   "url": "https://open.spotify.com/track/2eDdFHgqNJltzlvlZFVDWd",
-   "album_url": "https://open.spotify.com/album/0GqpoHJREPp0iuXK3HzrHk",
-   "played_at": "2026-12-25T17:50:07.067Z"
-  },
-  {
-   "name": "XXI Century Blood",
-   "artist": "The Warning",
-   "album": "XXI Century Blood",
-   "year": 2017,
-   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
-   "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
-   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "played_at": "2026-12-25T17:45:15.804Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10819,
+   "plays": 10820,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -666,7 +666,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
    "url": "https://open.spotify.com/track/5On0z2PZjPf5x7eB2afLEf",
    "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-   "plays": 1329
+   "plays": 1330
   },
   {
    "name": "More Than a Feeling",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29011,
+   "plays": 29013,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33291,
+   "plays": 33293,
    "covers": [
     {
      "name": "Back In Black",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18952,
+   "plays": 18955,
    "covers": [
     {
      "name": "ERROR",
@@ -1408,7 +1408,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
      "url": "https://open.spotify.com/track/5On0z2PZjPf5x7eB2afLEf",
      "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-     "plays": 1329
+     "plays": 1330
     },
     {
      "name": "Leroy",
