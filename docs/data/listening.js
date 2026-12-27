@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-27T14:40:09Z",
- "synced": "2026-12-27T14:40:02Z",
+ "generated": "2026-12-27T15:10:07Z",
+ "synced": "2026-12-27T15:10:02Z",
  "totals": {
-  "plays": 126613,
-  "hours": 8611.6,
+  "plays": 126619,
+  "hours": 8612.0,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Can I Get It",
+   "artist": "Adele",
+   "album": "30",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c6b577e4c4a6d326354a89f7",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c6b577e4c4a6d326354a89f7",
+   "url": "https://open.spotify.com/track/6w8ZPYdnGajyfPddTWdthN",
+   "album_url": "https://open.spotify.com/album/21jF5jlMtzo94wbxmJ18aa",
+   "played_at": "2026-12-27T15:07:24.065Z"
+  },
+  {
+   "name": "Raspberry Beret",
+   "artist": "Prince",
+   "album": "Around The World In A Day",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e02cc6495584fb0e2261ee95868",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273cc6495584fb0e2261ee95868",
+   "url": "https://open.spotify.com/track/2I1W3hcSsPIsEJfD69pHrW",
+   "album_url": "https://open.spotify.com/album/27SA4Pkelh2pbwbVEORPOM",
+   "played_at": "2026-12-27T15:03:53.143Z"
+  },
+  {
+   "name": "Peaceful Easy Feeling - 2013 Remaster",
+   "artist": "Eagles",
+   "album": "Eagles (2013 Remaster)",
+   "year": 1972,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c13acd642ba9f6f5f127aa1b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c13acd642ba9f6f5f127aa1b",
+   "url": "https://open.spotify.com/track/40h65HAR8COEoqkMwUUQHu",
+   "album_url": "https://open.spotify.com/album/51B7LbLWgYLKBVSpkan8Z7",
+   "played_at": "2026-12-27T15:00:17.467Z"
+  },
+  {
+   "name": "Behind My Eyes 2.0",
+   "artist": "Jackie Evancho",
+   "album": "Behind My Eyes 2.0",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e02bac53c6df98b2b94d6cd6107",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273bac53c6df98b2b94d6cd6107",
+   "url": "https://open.spotify.com/track/2CFumA2qK7AtKxVlMrxZsC",
+   "album_url": "https://open.spotify.com/album/3ITUwSkekIyElh1KCdxGKe",
+   "played_at": "2026-12-27T14:55:59.037Z"
+  },
+  {
+   "name": "Jet Airliner - Live",
+   "artist": "Steve Miller Band",
+   "album": "Live! Breaking Ground August 3, 1977",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02bb8183e59cd224aa51e51b0f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273bb8183e59cd224aa51e51b0f",
+   "url": "https://open.spotify.com/track/6aCk36AO37oOz6lY5KGBpv",
+   "album_url": "https://open.spotify.com/album/1GYpibjfj4EFsTsTI1DDjh",
+   "played_at": "2026-12-27T14:52:59.841Z"
+  },
+  {
+   "name": "Fast Car",
+   "artist": "Tracy Chapman",
+   "album": "Tracy Chapman",
+   "year": 1988,
+   "image": "https://i.scdn.co/image/ab67616d00001e0290b8a540137ee2a718a369f9",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27390b8a540137ee2a718a369f9",
+   "url": "https://open.spotify.com/track/2M9ro2krNb7nr7HSprkEgo",
+   "album_url": "https://open.spotify.com/album/6hmmX5UP4rIvOpGSaPerV8",
+   "played_at": "2026-12-27T14:47:43.828Z"
+  },
   {
    "name": "Shoot to Thrill",
    "artist": "AC/DC",
@@ -471,72 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
    "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
    "played_at": "2026-12-25T17:45:15.804Z"
-  },
-  {
-   "name": "Tom Sawyer",
-   "artist": "Rush",
-   "album": "Moving Pictures (2011 Remaster)",
-   "year": 1981,
-   "image": "https://i.scdn.co/image/ab67616d00001e0272833c1ae3343cbfb4617073",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27372833c1ae3343cbfb4617073",
-   "url": "https://open.spotify.com/track/3QZ7uX97s82HFYSmQUAN1D",
-   "album_url": "https://open.spotify.com/album/2xg7iIKoSqaDNpDbJnyCjY",
-   "played_at": "2026-12-25T17:41:17.916Z"
-  },
-  {
-   "name": "No More Tears",
-   "artist": "O'keefe Music Foundation",
-   "album": "No More Tears",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ec3c8cbf0a40d8f18ece57cc",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ec3c8cbf0a40d8f18ece57cc",
-   "url": "https://open.spotify.com/track/4Dw1w3bprMS75iedRNka6Y",
-   "album_url": "https://open.spotify.com/album/2rStAGZsPFrPDZ039u8ZUR",
-   "played_at": "2026-12-25T17:36:40.682Z"
-  },
-  {
-   "name": "Love In An Elevator - Single Version",
-   "artist": "Aerosmith",
-   "album": "Big Ones",
-   "year": 1994,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d5fdfcb083cb825348505a93",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fdfcb083cb825348505a93",
-   "url": "https://open.spotify.com/track/1l6DV8qhmCdgOKLSAFzPOe",
-   "album_url": "https://open.spotify.com/album/2uT123xlHuqvz14JR0KQSs",
-   "played_at": "2026-12-24T20:26:20.587Z"
-  },
-  {
-   "name": "Burnout",
-   "artist": "The Warning",
-   "album": "Burnout",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e029c02073e690dee5c4b07b047",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2739c02073e690dee5c4b07b047",
-   "url": "https://open.spotify.com/track/3m1XjVSdOzGGedI15JgsMa",
-   "album_url": "https://open.spotify.com/album/5Bjbfx9AELAXq13zH6CsV0",
-   "played_at": "2026-12-24T20:06:55.215Z"
-  },
-  {
-   "name": "Dust in the Wind",
-   "artist": "Kansas",
-   "album": "Point Of Know Return (Expanded Edition)",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e0259f0f56a7cd13526b5b4204c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27359f0f56a7cd13526b5b4204c",
-   "url": "https://open.spotify.com/track/6zeE5tKyr8Nu882DQhhSQI",
-   "album_url": "https://open.spotify.com/album/6oU298pdPTCQnMx1PYwyUA",
-   "played_at": "2026-12-24T20:03:29.801Z"
-  },
-  {
-   "name": "Motherlode",
-   "artist": "The Standstills, Eagles Of Death Metal",
-   "album": "Shockwave",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e0281f48bb5f19fe38eb7c82b89",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27381f48bb5f19fe38eb7c82b89",
-   "url": "https://open.spotify.com/track/1og1HaD8dShBhfxaiMcXtg",
-   "album_url": "https://open.spotify.com/album/6K4IAZRaISujit2wkARm9u",
-   "played_at": "2026-12-24T20:00:02.918Z"
   }
  ],
  "top_artists": [
@@ -578,7 +578,7 @@ window.LISTENING = {
   },
   {
    "name": "Steve Miller Band",
-   "plays": 1977,
+   "plays": 1978,
    "url": "https://open.spotify.com/artist/6QtGlUje9TIkLrgPZrESuk",
    "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29010,
+   "plays": 29011,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1004,7 +1004,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273c13acd642ba9f6f5f127aa1b",
      "url": "https://open.spotify.com/track/4yugZvBYaoREkJKtbG08Qr",
      "album_url": "https://open.spotify.com/album/51B7LbLWgYLKBVSpkan8Z7",
-     "plays": 507
+     "plays": 508
     },
     {
      "name": "Sweet Emotion",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33289,
+   "plays": 33291,
    "covers": [
     {
      "name": "Back In Black",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18949,
+   "plays": 18952,
    "covers": [
     {
      "name": "ERROR",
