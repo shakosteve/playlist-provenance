@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-27T14:10:09Z",
- "synced": "2026-12-27T14:10:02Z",
+ "generated": "2026-12-27T14:40:09Z",
+ "synced": "2026-12-27T14:40:02Z",
  "totals": {
   "plays": 126613,
   "hours": 8611.6,
@@ -1499,10 +1499,23 @@ window.LISTENING = {
    "duration_ms": 2405955,
    "image": "https://i.scdn.co/image/ab67656300005f1f4b7853764c161308092c5f2c",
    "first_seen": "2026-12-27T14:10:02Z",
-   "progress_ms": 1023105,
-   "last_seen": "2026-12-27T14:10:02Z",
+   "progress_ms": 1186715,
+   "last_seen": "2026-12-27T14:40:03Z",
    "url": "https://open.spotify.com/episode/4WoHojHCXrPuR2XWYOzBFx",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c"
+  },
+  {
+   "name": "Isaac Saul on AI, Global Conflict and What Comes Next for America",
+   "show": "The Middle with Jeremy Hobson",
+   "show_uri": "spotify:show:5l5B4IoLnVHnFMLmGSar2f",
+   "release_date": "2026-12-15",
+   "duration_ms": 1637653,
+   "image": "https://i.scdn.co/image/ab67656300005f1f7e2b814775b82ee32b6480e3",
+   "first_seen": "2026-12-27T14:40:02Z",
+   "progress_ms": 1637653,
+   "last_seen": "2026-12-27T14:40:02Z",
+   "url": "https://open.spotify.com/episode/2Nef1vvCrn8Qxc88swWXop",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
   },
   {
    "name": "Sophie on the Indiana Fever’s Coaching Change",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-26T15:40:03Z",
    "url": "https://open.spotify.com/episode/4qKsUhUck0xSQEBUACXZb3",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "Minnesota Now: 2026 year in review",
-   "show": "Minnesota Now",
-   "show_uri": "spotify:show:61oEbjIMX0lVNvf0MyrEX8",
-   "release_date": "2026-12-24",
-   "duration_ms": 3530840,
-   "image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343",
-   "first_seen": "2026-12-26T14:40:02Z",
-   "progress_ms": 2483300,
-   "last_seen": "2026-12-26T15:10:02Z",
-   "url": "https://open.spotify.com/episode/4Rr99AjwSRU6FXCeCCy8mx",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f110dfea289c0685fcc6c4343"
   }
  ],
  "top_shows": [
