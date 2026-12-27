@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-27T21:40:07Z",
- "synced": "2026-12-27T21:40:02Z",
+ "generated": "2026-12-27T22:40:07Z",
+ "synced": "2026-12-27T22:40:02Z",
  "totals": {
-  "plays": 126628,
-  "hours": 8612.7,
+  "plays": 126630,
+  "hours": 8612.9,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Click Click Boom",
+   "artist": "Saliva",
+   "album": "Every Six Seconds",
+   "year": 2001,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c72cc4087da2190116857f37",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c72cc4087da2190116857f37",
+   "url": "https://open.spotify.com/track/2CGDxXXYbkPOyRXHzQbqkT",
+   "album_url": "https://open.spotify.com/album/6gF0b1XROfpwz5bLHM1dRe",
+   "played_at": "2026-12-27T22:39:09.534Z"
+  },
   {
    "name": "The Pot",
    "artist": "TOOL",
@@ -19,7 +30,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273725e469500de9880a320d8cb",
    "url": "https://open.spotify.com/track/1lATXTBJDHwawvT1UfxWu3",
    "album_url": "https://open.spotify.com/album/1fvWYcbjuycyHpzNPH1Vfk",
-   "played_at": "2026-12-27T21:38:40.670Z"
+   "played_at": "2026-12-27T22:34:56.677Z"
   },
   {
    "name": "Jack & Diane",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6xvriZfsi9MZ8TAE2wqY2z",
    "album_url": "https://open.spotify.com/album/0Rl9omLw3rdkK7OiSnHGAG",
    "played_at": "2026-12-26T16:07:27.899Z"
-  },
-  {
-   "name": "My Generation - Mono Version",
-   "artist": "The Who",
-   "album": "The Who Sings My Generation (U.S. Version)",
-   "year": 1966,
-   "image": "https://i.scdn.co/image/ab67616d00001e02cbee7274742b0471f39bb8c8",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273cbee7274742b0471f39bb8c8",
-   "url": "https://open.spotify.com/track/45s88Xopo6KvHc0PQ05aGg",
-   "album_url": "https://open.spotify.com/album/4upv5ZjkKMIUBjFNthFQih",
-   "played_at": "2026-12-26T16:02:53.485Z"
   }
  ],
  "top_artists": [
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12119,
+   "plays": 12121,
    "covers": [
     {
      "name": "Material Girl",
@@ -1839,7 +1839,7 @@ window.LISTENING = {
     "image_large": "https://i.scdn.co/image/ab67616d0000b273725e469500de9880a320d8cb",
     "url": "https://open.spotify.com/track/1lATXTBJDHwawvT1UfxWu3",
     "album_url": "https://open.spotify.com/album/1fvWYcbjuycyHpzNPH1Vfk",
-    "plays": 111,
+    "plays": 112,
     "total": 27,
     "run_back": 26,
     "went_back": 1,
