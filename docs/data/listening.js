@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-27T21:10:10Z",
- "synced": "2026-12-27T21:10:02Z",
+ "generated": "2026-12-27T21:40:07Z",
+ "synced": "2026-12-27T21:40:02Z",
  "totals": {
-  "plays": 126626,
-  "hours": 8612.5,
+  "plays": 126628,
+  "hours": 8612.7,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "The Pot",
+   "artist": "TOOL",
+   "album": "10,000 Days",
+   "year": 2006,
+   "image": "https://i.scdn.co/image/ab67616d00001e02725e469500de9880a320d8cb",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273725e469500de9880a320d8cb",
+   "url": "https://open.spotify.com/track/1lATXTBJDHwawvT1UfxWu3",
+   "album_url": "https://open.spotify.com/album/1fvWYcbjuycyHpzNPH1Vfk",
+   "played_at": "2026-12-27T21:38:40.670Z"
+  },
+  {
+   "name": "Jack & Diane",
+   "artist": "John Mellencamp",
+   "album": "American Fool",
+   "year": 1982,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b1945b44ce8868740f132f8e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b1945b44ce8868740f132f8e",
+   "url": "https://open.spotify.com/track/43btz2xjMKpcmjkuRsvxyg",
+   "album_url": "https://open.spotify.com/album/4gouGcdQn9OvjX42xnWrF0",
+   "played_at": "2026-12-27T21:13:09.101Z"
+  },
   {
    "name": "Da Ya Think I'm Sexy?",
    "artist": "Rod Stewart",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/45s88Xopo6KvHc0PQ05aGg",
    "album_url": "https://open.spotify.com/album/4upv5ZjkKMIUBjFNthFQih",
    "played_at": "2026-12-26T16:02:53.485Z"
-  },
-  {
-   "name": "God Only Knows",
-   "artist": "The Beach Boys",
-   "album": "50 Big Ones: Greatest Hits",
-   "year": 2012,
-   "image": "https://i.scdn.co/image/ab67616d00001e0210d709d905d269d37a41d4c4",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27310d709d905d269d37a41d4c4",
-   "url": "https://open.spotify.com/track/1Umw3vhysHBodpBFpFsVgK",
-   "album_url": "https://open.spotify.com/album/6cSZPNsr3tMEHo5QrMjk1F",
-   "played_at": "2026-12-26T15:57:27.509Z"
-  },
-  {
-   "name": "Rhyme or Reason",
-   "artist": "Saving Escape",
-   "album": "Old Soul",
-   "year": 2019,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
-   "url": "https://open.spotify.com/track/7sBi5RImk3idy4kfSkbsMq",
-   "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
-   "played_at": "2026-12-26T15:54:31.084Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33293,
+   "plays": 33294,
    "covers": [
     {
      "name": "Back In Black",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12118,
+   "plays": 12119,
    "covers": [
     {
      "name": "Material Girl",
@@ -1839,7 +1839,7 @@ window.LISTENING = {
     "image_large": "https://i.scdn.co/image/ab67616d0000b273725e469500de9880a320d8cb",
     "url": "https://open.spotify.com/track/1lATXTBJDHwawvT1UfxWu3",
     "album_url": "https://open.spotify.com/album/1fvWYcbjuycyHpzNPH1Vfk",
-    "plays": 110,
+    "plays": 111,
     "total": 27,
     "run_back": 26,
     "went_back": 1,
