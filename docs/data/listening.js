@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-26T23:10:09Z",
- "synced": "2026-12-26T23:10:02Z",
+ "generated": "2026-12-27T00:40:09Z",
+ "synced": "2026-12-27T00:40:01Z",
  "totals": {
   "plays": 126613,
   "hours": 8611.6,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Is Europe's Future Being Decided at Its Borders?: The Twelve Ideas of Christmas",
+   "show": "Intelligence Squared",
+   "show_uri": "spotify:show:7gnNY9Fy8QSRbjXZ00A9jW",
+   "release_date": "2026-12-27",
+   "duration_ms": 3706174,
+   "image": "https://i.scdn.co/image/ab67656300005f1f5750fef19b168d057baa8f34",
+   "first_seen": "2026-12-27T00:40:02Z",
+   "progress_ms": 302411,
+   "last_seen": "2026-12-27T00:40:02Z",
+   "url": "https://open.spotify.com/episode/7Aa12Gx9ZKzwt5SYMkiZmQ",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f4b328600f6be4cce175cc6b9"
+  },
+  {
    "name": "How Pablo Torre Transformed Sports Media",
    "show": "Odd Lots",
    "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-25T17:40:02Z",
    "url": "https://open.spotify.com/episode/1zmrIuOEDMs4lnWkPRYiM7",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
-  },
-  {
-   "name": "A Holly, Jolly Happy Hour with Santa Claus",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-12-24",
-   "duration_ms": 1168389,
-   "image": "https://i.scdn.co/image/ab67656300005f1f97b777c4049ba38f4001c811",
-   "first_seen": "2026-12-25T17:10:02Z",
-   "progress_ms": 231845,
-   "last_seen": "2026-12-25T17:10:02Z",
-   "url": "https://open.spotify.com/episode/5Cj8u0usSoObwVQ507UXrR",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
   }
  ],
  "top_shows": [
