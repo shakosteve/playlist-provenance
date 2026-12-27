@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-27T03:40:11Z",
- "synced": "2026-12-27T03:40:02Z",
+ "generated": "2026-12-27T04:40:08Z",
+ "synced": "2026-12-27T04:40:02Z",
  "totals": {
   "plays": 126613,
   "hours": 8611.6,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Potomac Watch’s Winners and Losers of 2026",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-23",
+   "duration_ms": 1336084,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2026-12-27T04:40:02Z",
+   "progress_ms": 133738,
+   "last_seen": "2026-12-27T04:40:02Z",
+   "url": "https://open.spotify.com/episode/6ulUBVRhiXE5xpsxHXAhap",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
    "name": "Cultural Reflections: Unveiling 2026's Defining Moments",
    "show": "Amanpour",
    "show_uri": "spotify:show:3sLR8M7JchYmhWuf8QtlyO",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-26T04:40:02Z",
    "url": "https://open.spotify.com/episode/0YN6WMgnao4fKFONkzbec7",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f458a890d4b8a9d8617414e83"
-  },
-  {
-   "name": "Chapter Two: Most Hardy Folk (Part One)",
-   "show": "Concerning Hobbits: The Red Book of Westmarch Radio Drama",
-   "show_uri": "spotify:show:5GuYoDxfU0tgt0YXGItCus",
-   "release_date": "2026-12-25",
-   "duration_ms": 2320056,
-   "image": "https://i.scdn.co/image/ab67656300005f1fc41d51cd381ab745b4608c30",
-   "first_seen": "2026-12-25T22:40:02Z",
-   "progress_ms": 2320056,
-   "last_seen": "2026-12-26T01:10:03Z",
-   "url": "https://open.spotify.com/episode/4MyKEJVkrryKfTMnLvQ1hB",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fe4f24f716eda00da22c15cbe"
   }
  ],
  "top_shows": [
