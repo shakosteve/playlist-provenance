@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-28T19:40:09Z",
- "synced": "2026-12-28T19:40:02Z",
+ "generated": "2026-12-28T20:10:09Z",
+ "synced": "2026-12-28T20:10:02Z",
  "totals": {
-  "plays": 126683,
-  "hours": 8616.6,
+  "plays": 126686,
+  "hours": 8616.8,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Locomotive Breath",
+   "artist": "Jethro Tull",
+   "album": "Aqualung (Special Edition)",
+   "year": 1971,
+   "image": "https://i.scdn.co/image/ab67616d00001e028bc3269ba09264dcf9a5b924",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738bc3269ba09264dcf9a5b924",
+   "url": "https://open.spotify.com/track/0MYNeFsKpzBHwrJGfWZysV",
+   "album_url": "https://open.spotify.com/album/0NGM3Ftwjw0dLNpAowmz3x",
+   "played_at": "2026-12-28T19:49:22.691Z"
+  },
+  {
+   "name": "Leaky Little Boat",
+   "artist": "Roger Clyne & The Peacemakers",
+   "album": "Americano",
+   "year": 2004,
+   "image": "https://i.scdn.co/image/ab67616d00001e022b6b176f0dcb55badc2c9458",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732b6b176f0dcb55badc2c9458",
+   "url": "https://open.spotify.com/track/1aStydRWaPMzwjxi5GAnkO",
+   "album_url": "https://open.spotify.com/album/1jbnwCuyLW2PHExqaZpGRJ",
+   "played_at": "2026-12-28T19:44:56.083Z"
+  },
+  {
+   "name": "Walk Like an Egyptian",
+   "artist": "The Bangles",
+   "album": "Different Light (Expanded Edition)",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e024aaad3bb593721bcaa6827d6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734aaad3bb593721bcaa6827d6",
+   "url": "https://open.spotify.com/track/5L6HNuXN71bfeuKXYtRasF",
+   "album_url": "https://open.spotify.com/album/7qEP3i0f0zfk6JUFW3SyeN",
+   "played_at": "2026-12-28T19:40:24.991Z"
+  },
   {
    "name": "Electric Blues",
    "artist": "The Rumours",
@@ -504,39 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5L6HNuXN71bfeuKXYtRasF",
    "album_url": "https://open.spotify.com/album/7qEP3i0f0zfk6JUFW3SyeN",
    "played_at": "2026-12-28T14:28:28.555Z"
-  },
-  {
-   "name": "Crazy Little Thing Called Love",
-   "artist": "Queen",
-   "album": "The Game",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a4e6eac83c0fe38bf682f643",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a4e6eac83c0fe38bf682f643",
-   "url": "https://open.spotify.com/track/7uON6DWIjXgmLQIfGsWXpV",
-   "album_url": "https://open.spotify.com/album/6l8tOdUItDC01Qmb91Lo8W",
-   "played_at": "2026-12-28T14:25:04.810Z"
-  },
-  {
-   "name": "Fabienk",
-   "artist": "Angine de Poitrine",
-   "album": "Vol.II",
-   "year": 2026,
-   "image": "https://i.scdn.co/image/ab67616d00001e024821b77fd92093513d7634b5",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734821b77fd92093513d7634b5",
-   "url": "https://open.spotify.com/track/1KVkzkmFBx4A8bCma6ruKA",
-   "album_url": "https://open.spotify.com/album/3FqqIeynZXFBcyLS9FlWMo",
-   "played_at": "2026-12-28T14:22:16.355Z"
-  },
-  {
-   "name": "Pour Some Sugar On Me - Remastered 2017",
-   "artist": "Def Leppard",
-   "album": "Hysteria (Super Deluxe)",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e02222cb38afc3b3b47d9df26aa",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
-   "url": "https://open.spotify.com/track/0PdM2a6oIjqepoEfcJo0RO",
-   "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
-   "played_at": "2026-12-28T14:15:44.454Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29026,
+   "plays": 29027,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33303,
+   "plays": 33304,
    "covers": [
     {
      "name": "Back In Black",
@@ -1065,7 +1065,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2734aaad3bb593721bcaa6827d6",
      "url": "https://open.spotify.com/track/00vYs0qZA40Z8AAaN7xmMO",
      "album_url": "https://open.spotify.com/album/7qEP3i0f0zfk6JUFW3SyeN",
-     "plays": 704
+     "plays": 705
     },
     {
      "name": "Panama - 2015 Remaster",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12124,
+   "plays": 12125,
    "covers": [
     {
      "name": "Material Girl",
@@ -1253,7 +1253,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2732b6b176f0dcb55badc2c9458",
      "url": "https://open.spotify.com/track/19sVCFHM39UPba8BagNqW4",
      "album_url": "https://open.spotify.com/album/1jbnwCuyLW2PHExqaZpGRJ",
-     "plays": 543
+     "plays": 544
     },
     {
      "name": "Tall Cool One - 2006 Remaster",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "US military strike on Cuba",
+   "show": "Newshour",
+   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
+   "release_date": "2026-12-28",
+   "duration_ms": 2846302,
+   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
+   "first_seen": "2026-12-28T20:10:02Z",
+   "progress_ms": 554593,
+   "last_seen": "2026-12-28T20:10:02Z",
+   "url": "https://open.spotify.com/episode/4MhxGyh3VBGsedzdxO1Ra4",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
+  },
+  {
    "name": "What Role Should AI Play in Our Democracy?",
    "show": "On with Kara Swisher",
    "show_uri": "spotify:show:42ntT7XnfdbbYetUQu0vu5",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-27T05:40:03Z",
    "url": "https://open.spotify.com/episode/6ulUBVRhiXE5xpsxHXAhap",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "Cultural Reflections: Unveiling 2026's Defining Moments",
-   "show": "Amanpour",
-   "show_uri": "spotify:show:3sLR8M7JchYmhWuf8QtlyO",
-   "release_date": "2026-12-26",
-   "duration_ms": 2180602,
-   "image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6",
-   "first_seen": "2026-12-27T03:40:04Z",
-   "progress_ms": 680174,
-   "last_seen": "2026-12-27T03:40:04Z",
-   "url": "https://open.spotify.com/episode/447FUWZEs4ISpmCQaNlK9U",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6"
   }
  ],
  "top_shows": [
