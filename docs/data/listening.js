@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-28T15:40:09Z",
- "synced": "2026-12-28T15:40:02Z",
+ "generated": "2026-12-28T16:10:08Z",
+ "synced": "2026-12-28T16:10:02Z",
  "totals": {
-  "plays": 126658,
-  "hours": 8614.7,
+  "plays": 126660,
+  "hours": 8614.8,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Lola (2020 Stereo Remaster)",
+   "artist": "The Kinks",
+   "album": "Lola Versus Powerman and the Moneygoround, Pt. 1",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e02da0e0c87f57499b479e7da59",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273da0e0c87f57499b479e7da59",
+   "url": "https://open.spotify.com/track/4Tjs8b6jL1s18sjURJtswp",
+   "album_url": "https://open.spotify.com/album/6cv47fKkAyi9Lm5wwud4It",
+   "played_at": "2026-12-28T15:46:22.819Z"
+  },
+  {
+   "name": "Use My Voice",
+   "artist": "Evanescence",
+   "album": "The Bitter Truth",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e0240e5add4105560830fa644f6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27340e5add4105560830fa644f6",
+   "url": "https://open.spotify.com/track/1Buo891X2sWO0mFEr0VAmm",
+   "album_url": "https://open.spotify.com/album/5KbvYEF5b17V0ofM46iOVY",
+   "played_at": "2026-12-28T15:42:20.332Z"
+  },
   {
    "name": "Rock The Bop",
    "artist": "Brenda Lee",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0PsFsv5xUyX06ZhIEtFkeA",
    "album_url": "https://open.spotify.com/album/7heJiiZpgQXmqVIoz2Fra1",
    "played_at": "2026-12-26T21:47:20.777Z"
-  },
-  {
-   "name": "Love Song",
-   "artist": "Tesla",
-   "album": "The Great Radio Controversy",
-   "year": 1989,
-   "image": "https://i.scdn.co/image/ab67616d00001e026dca0336b9bde7b08c190209",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736dca0336b9bde7b08c190209",
-   "url": "https://open.spotify.com/track/0vJUdIefT5caKla9H8b1q4",
-   "album_url": "https://open.spotify.com/album/6E84FmjNjs38HXdhtOzbCM",
-   "played_at": "2026-12-26T21:44:07.290Z"
-  },
-  {
-   "name": "Handle With Care",
-   "artist": "Traveling Wilburys",
-   "album": "The Traveling Wilburys, Vol. 1",
-   "year": 1988,
-   "image": "https://i.scdn.co/image/ab67616d00001e023689e500e90daf0c4e9cb37f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733689e500e90daf0c4e9cb37f",
-   "url": "https://open.spotify.com/track/1G0ku3TLCGwrAHj9WPudKX",
-   "album_url": "https://open.spotify.com/album/4zcvamWINofMEwG74kvQl1",
-   "played_at": "2026-12-26T21:38:43.554Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29020,
+   "plays": 29021,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18963,
+   "plays": 18964,
    "covers": [
     {
      "name": "ERROR",
