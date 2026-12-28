@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-28T12:40:07Z",
- "synced": "2026-12-28T12:40:01Z",
+ "generated": "2026-12-28T13:10:09Z",
+ "synced": "2026-12-28T13:10:02Z",
  "totals": {
   "plays": 126634,
   "hours": 8613.2,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Bonus Episode: What Will Democrats Do With Power in Washington?",
+   "show": "The Middle with Jeremy Hobson",
+   "show_uri": "spotify:show:5l5B4IoLnVHnFMLmGSar2f",
+   "release_date": "2026-12-28",
+   "duration_ms": 1420520,
+   "image": "https://i.scdn.co/image/ab67656300005f1f32dc61159ed78e480f9f730f",
+   "first_seen": "2026-12-28T13:10:03Z",
+   "progress_ms": 229694,
+   "last_seen": "2026-12-28T13:10:03Z",
+   "url": "https://open.spotify.com/episode/2V7uI7lDgZG20npo6Dq6ip",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
+  },
+  {
+   "name": "Best Christmas Music + The High Speed Rail",
+   "show": "Fly on the Wall with Dana Carvey and David Spade",
+   "show_uri": "spotify:show:5mJq4a7j3fkJ6bJEVZL6zk",
+   "release_date": "2026-12-28",
+   "duration_ms": 3150001,
+   "image": "https://i.scdn.co/image/ab67656300005f1fa4e5aa013fad9a3783757038",
+   "first_seen": "2026-12-28T13:10:02Z",
+   "progress_ms": 233848,
+   "last_seen": "2026-12-28T13:10:02Z",
+   "url": "https://open.spotify.com/episode/0eHCyxV7BSP3iUMRGCo2wk",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fa4e5aa013fad9a3783757038"
+  },
+  {
    "name": "What Role Should AI Play in Our Democracy?",
    "show": "On with Kara Swisher",
    "show_uri": "spotify:show:42ntT7XnfdbbYetUQu0vu5",
@@ -1620,32 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-27T03:10:03Z",
    "url": "https://open.spotify.com/episode/7Aa12Gx9ZKzwt5SYMkiZmQ",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f4b328600f6be4cce175cc6b9"
-  },
-  {
-   "name": "How Pablo Torre Transformed Sports Media",
-   "show": "Odd Lots",
-   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
-   "release_date": "2026-12-24",
-   "duration_ms": 1748976,
-   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
-   "first_seen": "2026-12-26T18:10:02Z",
-   "progress_ms": 1680194,
-   "last_seen": "2026-12-26T22:40:03Z",
-   "url": "https://open.spotify.com/episode/4Kgs2vhqT4y6LQJDL0A8cy",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
-  },
-  {
-   "name": "Danny Meyer on What It Takes to Scale a Restaurant",
-   "show": "Odd Lots",
-   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
-   "release_date": "2026-12-25",
-   "duration_ms": 3246524,
-   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
-   "first_seen": "2026-12-25T14:10:02Z",
-   "progress_ms": 3651025,
-   "last_seen": "2026-12-26T20:10:02Z",
-   "url": "https://open.spotify.com/episode/4o3qC897oc7Ak4x1FMWAB3",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
   }
  ],
  "top_shows": [
