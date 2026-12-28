@@ -1,15 +1,103 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-28T15:10:07Z",
- "synced": "2026-12-28T15:10:02Z",
+ "generated": "2026-12-28T15:40:09Z",
+ "synced": "2026-12-28T15:40:02Z",
  "totals": {
-  "plays": 126650,
-  "hours": 8614.2,
+  "plays": 126658,
+  "hours": 8614.7,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Rock The Bop",
+   "artist": "Brenda Lee",
+   "album": "Love You!",
+   "year": 1963,
+   "image": "https://i.scdn.co/image/ab67616d00001e0286dbb746d8ff18b35dc2cdf3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27386dbb746d8ff18b35dc2cdf3",
+   "url": "https://open.spotify.com/track/3o3zZU5Ib0zd0LpsK1Kfin",
+   "album_url": "https://open.spotify.com/album/4FwaiqI20she40DLrEN4ni",
+   "played_at": "2026-12-28T15:38:18.440Z"
+  },
+  {
+   "name": "Tom Sawyer",
+   "artist": "Rush",
+   "album": "Moving Pictures (2011 Remaster)",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e0272833c1ae3343cbfb4617073",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27372833c1ae3343cbfb4617073",
+   "url": "https://open.spotify.com/track/3QZ7uX97s82HFYSmQUAN1D",
+   "album_url": "https://open.spotify.com/album/2xg7iIKoSqaDNpDbJnyCjY",
+   "played_at": "2026-12-28T15:36:05.847Z"
+  },
+  {
+   "name": "Paralyzer",
+   "artist": "Finger Eleven",
+   "album": "Them Vs. You Vs. Me (Deluxe Edition)",
+   "year": 2007,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e9c3c16b480e1c5a84d7b188",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e9c3c16b480e1c5a84d7b188",
+   "url": "https://open.spotify.com/track/28IEbk5a7twNTbUEvWslUb",
+   "album_url": "https://open.spotify.com/album/2pCfqddO9tLKRz3wzSNGsZ",
+   "played_at": "2026-12-28T15:31:28.422Z"
+  },
+  {
+   "name": "Baker Street",
+   "artist": "Gerry Rafferty",
+   "album": "City to City",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e02dc60cf9a010f86354e6735dd",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273dc60cf9a010f86354e6735dd",
+   "url": "https://open.spotify.com/track/5gOd6zDC8vhlYjqbQdJVWP",
+   "album_url": "https://open.spotify.com/album/35yZZTWeSrszSKjRlFETwf",
+   "played_at": "2026-12-28T15:27:59.954Z"
+  },
+  {
+   "name": "Cold as Ice",
+   "artist": "Foreigner",
+   "album": "Foreigner (Expanded)",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e020ef24611a73e7be48f6c2802",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730ef24611a73e7be48f6c2802",
+   "url": "https://open.spotify.com/track/7vidktgNZFQylTgH1GEnMs",
+   "album_url": "https://open.spotify.com/album/1OU7zJvUfgxxPHgkTClt1M",
+   "played_at": "2026-12-28T15:21:53.735Z"
+  },
+  {
+   "name": "Hard To Handle",
+   "artist": "The Black Crowes",
+   "album": "Shake Your Money Maker",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a4d2cb95d3ea17f773db23ee",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a4d2cb95d3ea17f773db23ee",
+   "url": "https://open.spotify.com/track/05NYcsjJwOYq4jIiKPVj9p",
+   "album_url": "https://open.spotify.com/album/2NRRQLuW6j3EsoWpIl2MR3",
+   "played_at": "2026-12-28T15:18:30.154Z"
+  },
+  {
+   "name": "Time for Me to Fly",
+   "artist": "REO Speedwagon",
+   "album": "You Can Tune a Piano, But You Can't Tuna Fish",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e0240c8a6ff21a1d52575185f38",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27340c8a6ff21a1d52575185f38",
+   "url": "https://open.spotify.com/track/0cO7JEo8deKuQMWpDyjenY",
+   "album_url": "https://open.spotify.com/album/3w0BIqN0uMoOT2l2ppKuXx",
+   "played_at": "2026-12-28T15:15:21.522Z"
+  },
+  {
+   "name": "Runnin' with the Devil - 2015 Remaster",
+   "artist": "Van Halen",
+   "album": "Van Halen (Remastered)",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e0217dd812df38fed44d6d2036e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27317dd812df38fed44d6d2036e",
+   "url": "https://open.spotify.com/track/3KhF2YiNpJvGpfiCW45R6D",
+   "album_url": "https://open.spotify.com/album/7DdEbYFPKTZ8KB4z6L4UnQ",
+   "played_at": "2026-12-28T15:11:39.654Z"
+  },
   {
    "name": "Dany’s Guitar Solo - Live from Auditorio Nacional, CDMX",
    "artist": "The Warning",
@@ -449,94 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1G0ku3TLCGwrAHj9WPudKX",
    "album_url": "https://open.spotify.com/album/4zcvamWINofMEwG74kvQl1",
    "played_at": "2026-12-26T21:38:43.554Z"
-  },
-  {
-   "name": "Two Princes",
-   "artist": "Spin Doctors",
-   "album": "Pocket Full Of Kryptonite (Anniversary Edition)",
-   "year": 1991,
-   "image": "https://i.scdn.co/image/ab67616d00001e0290126a3a12ad644fa6d3221c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27390126a3a12ad644fa6d3221c",
-   "url": "https://open.spotify.com/track/0cuq829zRNq4AEdmDJA4aw",
-   "album_url": "https://open.spotify.com/album/3jx5C8Z66FwdjNkqsSDBQh",
-   "played_at": "2026-12-26T21:35:22.049Z"
-  },
-  {
-   "name": "Little Queen",
-   "artist": "Heart",
-   "album": "Little Queen",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
-   "url": "https://open.spotify.com/track/0Mo316Vw5VAKEy2maTlTNS",
-   "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
-   "played_at": "2026-12-26T21:22:28.968Z"
-  },
-  {
-   "name": "Love Alive",
-   "artist": "Heart",
-   "album": "Little Queen",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e0266e2e0df78c4ec35a8ed20a0",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27366e2e0df78c4ec35a8ed20a0",
-   "url": "https://open.spotify.com/track/5tVYmyLGmwJAdyXOGAKdHI",
-   "album_url": "https://open.spotify.com/album/1LaeNhiUpL3X6N0LcFvuDF",
-   "played_at": "2026-12-26T21:16:47.043Z"
-  },
-  {
-   "name": "Here I Go Again - 1987 Version / 2018 Remaster",
-   "artist": "Whitesnake",
-   "album": "Whitesnake (2018 Remaster)",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e0249113b5921d7a53f49b64bfd",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27349113b5921d7a53f49b64bfd",
-   "url": "https://open.spotify.com/track/58z9sfHe9s9zTvYGKehCWM",
-   "album_url": "https://open.spotify.com/album/7swyGza0lOXnnkfSupULM5",
-   "played_at": "2026-12-26T21:12:24.743Z"
-  },
-  {
-   "name": "Babe I'm Gonna Leave You - 1990 Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Led Zeppelin",
-   "year": 1969,
-   "image": "https://i.scdn.co/image/ab67616d00001e026f2f499c1df1f210c9b34b32",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736f2f499c1df1f210c9b34b32",
-   "url": "https://open.spotify.com/track/4OMu5a8sFpcRCPCcsoEaov",
-   "album_url": "https://open.spotify.com/album/3ycjBixZf7S3WpC5WZhhUK",
-   "played_at": "2026-12-26T21:07:48.907Z"
-  },
-  {
-   "name": "Locomotive Breath",
-   "artist": "Jethro Tull",
-   "album": "Aqualung (Special Edition)",
-   "year": 1971,
-   "image": "https://i.scdn.co/image/ab67616d00001e028bc3269ba09264dcf9a5b924",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738bc3269ba09264dcf9a5b924",
-   "url": "https://open.spotify.com/track/0MYNeFsKpzBHwrJGfWZysV",
-   "album_url": "https://open.spotify.com/album/0NGM3Ftwjw0dLNpAowmz3x",
-   "played_at": "2026-12-26T21:01:07.341Z"
-  },
-  {
-   "name": "It's a Long Way to the Top (If You Wanna Rock 'N' Roll)",
-   "artist": "AC/DC",
-   "album": "High Voltage",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e028c7f355d649e0a3cfcf6fc39",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c7f355d649e0a3cfcf6fc39",
-   "url": "https://open.spotify.com/track/7nemcVsXVFZF01iqpIIo2Y",
-   "album_url": "https://open.spotify.com/album/19AUoKWRAaQYrggVvdQnqq",
-   "played_at": "2026-12-26T20:56:40.700Z"
-  },
-  {
-   "name": "Heaven",
-   "artist": "Warrant",
-   "album": "The Best Of Warrant",
-   "year": 1996,
-   "image": "https://i.scdn.co/image/ab67616d00001e02eb323432d9677088c37d7172",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273eb323432d9677088c37d7172",
-   "url": "https://open.spotify.com/track/3ZdccsqhXixCzOkMfbSk3u",
-   "album_url": "https://open.spotify.com/album/23QIqILz8ksSGOS7uUM2Cf",
-   "played_at": "2026-12-26T20:51:37.944Z"
   }
  ],
  "top_artists": [
@@ -572,7 +572,7 @@ window.LISTENING = {
   },
   {
    "name": "Van Halen",
-   "plays": 2069,
+   "plays": 2070,
    "url": "https://open.spotify.com/artist/2cnMpRsOVqtPMfq7YiFE6K",
    "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed"
   },
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7145,
+   "plays": 7146,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29016,
+   "plays": 29020,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33300,
+   "plays": 33301,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9877,
+   "plays": 9878,
    "covers": [
     {
      "name": "Amazing",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12121,
+   "plays": 12122,
    "covers": [
     {
      "name": "Material Girl",
