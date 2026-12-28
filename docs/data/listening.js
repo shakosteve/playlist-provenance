@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-28T17:10:08Z",
- "synced": "2026-12-28T17:10:01Z",
+ "generated": "2026-12-28T17:40:08Z",
+ "synced": "2026-12-28T17:40:02Z",
  "totals": {
-  "plays": 126666,
-  "hours": 8615.3,
+  "plays": 126672,
+  "hours": 8615.7,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "I Hate Everything About You",
+   "artist": "Three Days Grace",
+   "album": "Three Days Grace",
+   "year": 2003,
+   "image": "https://i.scdn.co/image/ab67616d00001e025d4bd2c345c95e847b586403",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735d4bd2c345c95e847b586403",
+   "url": "https://open.spotify.com/track/0M955bMOoilikPXwKLYpoi",
+   "album_url": "https://open.spotify.com/album/13topfW33NjnACjnRiZBX7",
+   "played_at": "2026-12-28T17:38:39.548Z"
+  },
+  {
+   "name": "Rolling in the Deep",
+   "artist": "Adele",
+   "album": "21",
+   "year": 2011,
+   "image": "https://i.scdn.co/image/ab67616d00001e027e7e5dd9d1ab19fcded8a17f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2737e7e5dd9d1ab19fcded8a17f",
+   "url": "https://open.spotify.com/track/1c8gk2PeTE04A1pIDH9YMk",
+   "album_url": "https://open.spotify.com/album/0Lg1uZvI312TPqxNWShFXL",
+   "played_at": "2026-12-28T17:34:47.556Z"
+  },
+  {
+   "name": "Won't Get Fooled Again - Live At Shepperton Studios",
+   "artist": "The Who",
+   "album": "The Kids Are Alright",
+   "year": 1979,
+   "image": "https://i.scdn.co/image/ab67616d00001e02abef710700c2ff38ef1c463f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273abef710700c2ff38ef1c463f",
+   "url": "https://open.spotify.com/track/3QOitd28s7rOZ0C5OkzIaQ",
+   "album_url": "https://open.spotify.com/album/0dHf3EzHyFV4s1JhOyCjGp",
+   "played_at": "2026-12-28T17:30:58.941Z"
+  },
+  {
+   "name": "Fuera o Más Allá",
+   "artist": "Eruca Sativa",
+   "album": "Blanco",
+   "year": 2012,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fb60d4076cb86adcf2f7383f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fb60d4076cb86adcf2f7383f",
+   "url": "https://open.spotify.com/track/3qQ0TTpIt0OXH7plhxeISL",
+   "album_url": "https://open.spotify.com/album/3MC1mUaL0H7kcVgTEFXLWv",
+   "played_at": "2026-12-28T17:21:38.385Z"
+  },
+  {
+   "name": "Runnin' Down A Dream",
+   "artist": "Tom Petty",
+   "album": "The Best Of Everything - The Definitive Career Spanning Hits Collection 1976-2016",
+   "year": 2019,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a2bc5fd7e51b61a904e7c20c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a2bc5fd7e51b61a904e7c20c",
+   "url": "https://open.spotify.com/track/5yAu4njFSdM47dfsTkQPZ2",
+   "album_url": "https://open.spotify.com/album/32OhZ2CWxc259H9w52JMTH",
+   "played_at": "2026-12-28T17:18:23.984Z"
+  },
+  {
+   "name": "Rhyme or Reason",
+   "artist": "Saving Escape",
+   "album": "Old Soul",
+   "year": 2019,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
+   "url": "https://open.spotify.com/track/7sBi5RImk3idy4kfSkbsMq",
+   "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
+   "played_at": "2026-12-28T17:14:01.752Z"
+  },
   {
    "name": "Fly Away",
    "artist": "Lenny Kravitz",
@@ -471,72 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5EQ7ibPf8LyYYOoh1dz6hu",
    "album_url": "https://open.spotify.com/album/1yQWqUr3RYby8fAHV3ubTR",
    "played_at": "2026-12-27T20:57:56.119Z"
-  },
-  {
-   "name": "Listen To Your Heart",
-   "artist": "Roxette",
-   "album": "Look Sharp!",
-   "year": 1988,
-   "image": "https://i.scdn.co/image/ab67616d00001e0215c293b9489fa5f5fdad4607",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27315c293b9489fa5f5fdad4607",
-   "url": "https://open.spotify.com/track/2MaBAGBIttgv86bYytdx1f",
-   "album_url": "https://open.spotify.com/album/3ZbAooTInchkC9RH7SPKVb",
-   "played_at": "2026-12-27T20:54:57.271Z"
-  },
-  {
-   "name": "Lady - Remastered 2022",
-   "artist": "Little River Band",
-   "album": "Sleeper Catcher (Remastered 2022)",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ad53be7d2ec379399660c1ec",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ad53be7d2ec379399660c1ec",
-   "url": "https://open.spotify.com/track/23TrwDkYnBPea6i6FPd6Wd",
-   "album_url": "https://open.spotify.com/album/5XXymqS9NunPlUbovZK8WJ",
-   "played_at": "2026-12-27T20:49:27.672Z"
-  },
-  {
-   "name": "23",
-   "artist": "The Warning",
-   "album": "ERROR",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e0209fe21cd518d989e0c31224d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27309fe21cd518d989e0c31224d",
-   "url": "https://open.spotify.com/track/4WzGpAiyqaJ22ISlx9FDT3",
-   "album_url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB",
-   "played_at": "2026-12-27T20:44:37.071Z"
-  },
-  {
-   "name": "Owner of a Lonely Heart",
-   "artist": "Yes",
-   "album": "90125 (Deluxe Version)",
-   "year": 1983,
-   "image": "https://i.scdn.co/image/ab67616d00001e022527c93491d39fe7e95b95ac",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732527c93491d39fe7e95b95ac",
-   "url": "https://open.spotify.com/track/0GTK6TesV108Jj5D3MHsYb",
-   "album_url": "https://open.spotify.com/album/6nNlTIiFd3J06W0rJiiwlz",
-   "played_at": "2026-12-27T20:40:36.371Z"
-  },
-  {
-   "name": "Can I Get It",
-   "artist": "Adele",
-   "album": "30",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c6b577e4c4a6d326354a89f7",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c6b577e4c4a6d326354a89f7",
-   "url": "https://open.spotify.com/track/6w8ZPYdnGajyfPddTWdthN",
-   "album_url": "https://open.spotify.com/album/21jF5jlMtzo94wbxmJ18aa",
-   "played_at": "2026-12-27T15:07:24.065Z"
-  },
-  {
-   "name": "Raspberry Beret",
-   "artist": "Prince",
-   "album": "Around The World In A Day",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e02cc6495584fb0e2261ee95868",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273cc6495584fb0e2261ee95868",
-   "url": "https://open.spotify.com/track/2I1W3hcSsPIsEJfD69pHrW",
-   "album_url": "https://open.spotify.com/album/27SA4Pkelh2pbwbVEORPOM",
-   "played_at": "2026-12-27T15:03:53.143Z"
   }
  ],
  "top_artists": [
@@ -596,7 +596,7 @@ window.LISTENING = {
   },
   {
    "name": "Saving Escape",
-   "plays": 1703,
+   "plays": 1704,
    "url": "https://open.spotify.com/artist/2VfhnjHV7e3M499VPa1w71",
    "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13"
   }
@@ -699,7 +699,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
    "url": "https://open.spotify.com/track/7sBi5RImk3idy4kfSkbsMq",
    "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
-   "plays": 1015
+   "plays": 1016
   },
   {
    "name": "Escape the Mind",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29024,
+   "plays": 29025,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12122,
+   "plays": 12123,
    "covers": [
     {
      "name": "Material Girl",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15947,
+   "plays": 15951,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1336,7 +1336,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
      "url": "https://open.spotify.com/track/7sBi5RImk3idy4kfSkbsMq",
      "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
-     "plays": 1015
+     "plays": 1016
     },
     {
      "name": "Escape the Mind",
@@ -1380,7 +1380,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2737e7e5dd9d1ab19fcded8a17f",
      "url": "https://open.spotify.com/track/1c8gk2PeTE04A1pIDH9YMk",
      "album_url": "https://open.spotify.com/album/0Lg1uZvI312TPqxNWShFXL",
-     "plays": 474
+     "plays": 475
     },
     {
      "name": "N.I.B.",
