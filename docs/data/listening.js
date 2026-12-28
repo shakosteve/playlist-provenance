@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-28T17:40:08Z",
- "synced": "2026-12-28T17:40:02Z",
+ "generated": "2026-12-28T18:40:16Z",
+ "synced": "2026-12-28T18:40:02Z",
  "totals": {
-  "plays": 126672,
-  "hours": 8615.7,
+  "plays": 126675,
+  "hours": 8616.0,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Billie Jean",
+   "artist": "Michael Jackson",
+   "album": "Thriller 25 Super Deluxe Edition",
+   "year": 2008,
+   "image": "https://i.scdn.co/image/ab67616d00001e024121faee8df82c526cbab2be",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734121faee8df82c526cbab2be",
+   "url": "https://open.spotify.com/track/5ChkMS8OtdzJeqyybCc9R5",
+   "album_url": "https://open.spotify.com/album/1C2h7mLntPSeVYciMRTF4a",
+   "played_at": "2026-12-28T18:36:55.232Z"
+  },
+  {
+   "name": "Fade Away",
+   "artist": "The Warning",
+   "album": "ESCAPE THE MIND",
+   "year": 2015,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ebd25082bf514bd05cc4cfd2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
+   "url": "https://open.spotify.com/track/5tn18hld9Kj4H4fuLJ2Wck",
+   "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
+   "played_at": "2026-12-28T18:32:00.724Z"
+  },
+  {
+   "name": "99 Luftballons - Remastered 2024",
+   "artist": "Nena",
+   "album": "NENA (Remastered & Selected Works)",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e02aad6c8766ffd364454df5465",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273aad6c8766ffd364454df5465",
+   "url": "https://open.spotify.com/track/3NM2GsEUdDq2QYqXOMXZZW",
+   "album_url": "https://open.spotify.com/album/5OhSZi1hTPDWarLDiUT3Si",
+   "played_at": "2026-12-28T18:28:40.430Z"
+  },
   {
    "name": "I Hate Everything About You",
    "artist": "Three Days Grace",
@@ -504,45 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/43btz2xjMKpcmjkuRsvxyg",
    "album_url": "https://open.spotify.com/album/4gouGcdQn9OvjX42xnWrF0",
    "played_at": "2026-12-27T21:13:09.101Z"
-  },
-  {
-   "name": "Da Ya Think I'm Sexy?",
-   "artist": "Rod Stewart",
-   "album": "Blondes Have More Fun",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d6806ddfc58bbaa0cb3e9fa5",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d6806ddfc58bbaa0cb3e9fa5",
-   "url": "https://open.spotify.com/track/4z7maGZkAonDlXlwo8q69f",
-   "album_url": "https://open.spotify.com/album/38tXOrjXUUfQWWV2DRwMio",
-   "played_at": "2026-12-27T21:08:54.073Z"
-  },
-  {
-   "name": "When Your Heroes Fall",
-   "artist": "Eskobar",
-   "album": "Chapter 2",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e024fb039f2c287bb1e78b35755",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734fb039f2c287bb1e78b35755",
-   "url": "https://open.spotify.com/track/19e4LmDxmVdlDFO9baGXFA",
-   "album_url": "https://open.spotify.com/album/5GutrnBQeZVSjxD8gZp1NC",
-   "played_at": "2026-12-27T21:02:39.148Z"
-  },
-  {
-   "name": "Elvis - Acoustic Version",
-   "artist": "DEVORA",
-   "album": "Elvis (Acoustic Version)",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02643cb29125af8c983eb776b3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273643cb29125af8c983eb776b3",
-   "url": "https://open.spotify.com/track/5EQ7ibPf8LyYYOoh1dz6hu",
-   "album_url": "https://open.spotify.com/album/1yQWqUr3RYby8fAHV3ubTR",
-   "played_at": "2026-12-27T20:57:56.119Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10822,
+   "plays": 10823,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12123,
+   "plays": 12124,
    "covers": [
     {
      "name": "Material Girl",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15951,
+   "plays": 15952,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1358,7 +1358,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
      "url": "https://open.spotify.com/track/2drd2oHqFi0PCW13FXQnDG",
      "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
-     "plays": 526
+     "plays": 527
     },
     {
      "name": "If You Want Blood (You've Got It)",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18966,
+   "plays": 18967,
    "covers": [
     {
      "name": "ERROR",
