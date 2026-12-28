@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-28T11:40:08Z",
- "synced": "2026-12-28T11:40:01Z",
+ "generated": "2026-12-28T12:40:07Z",
+ "synced": "2026-12-28T12:40:01Z",
  "totals": {
   "plays": 126634,
   "hours": 8613.2,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "What Role Should AI Play in Our Democracy?",
+   "show": "On with Kara Swisher",
+   "show_uri": "spotify:show:42ntT7XnfdbbYetUQu0vu5",
+   "release_date": "2026-12-28",
+   "duration_ms": 2559336,
+   "image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d",
+   "first_seen": "2026-12-28T12:40:02Z",
+   "progress_ms": 384165,
+   "last_seen": "2026-12-28T12:40:02Z",
+   "url": "https://open.spotify.com/episode/1WGRWcwDg6bLu2TW0jaP9u",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d"
+  },
+  {
    "name": "What Would Happen If We Met Aliens?: The Twelve Ideas of Christmas",
    "show": "Intelligence Squared",
    "show_uri": "spotify:show:7gnNY9Fy8QSRbjXZ00A9jW",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-26T20:10:02Z",
    "url": "https://open.spotify.com/episode/4o3qC897oc7Ak4x1FMWAB3",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
-  },
-  {
-   "name": "Suspects arrested over deadly blast at Pakistan funeral",
-   "show": "Newshour",
-   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
-   "release_date": "2026-12-25",
-   "duration_ms": 2667285,
-   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
-   "first_seen": "2026-12-26T15:10:02Z",
-   "progress_ms": 1332519,
-   "last_seen": "2026-12-26T17:10:03Z",
-   "url": "https://open.spotify.com/episode/6BLY70wjrdjGNKuTFc0qJP",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
   }
  ],
  "top_shows": [
