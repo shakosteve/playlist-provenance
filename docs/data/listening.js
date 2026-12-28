@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-28T18:40:16Z",
- "synced": "2026-12-28T18:40:02Z",
+ "generated": "2026-12-28T19:10:08Z",
+ "synced": "2026-12-28T19:10:01Z",
  "totals": {
-  "plays": 126675,
-  "hours": 8616.0,
+  "plays": 126678,
+  "hours": 8616.2,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "No More Tears",
+   "artist": "O'keefe Music Foundation",
+   "album": "No More Tears",
+   "year": 2020,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ec3c8cbf0a40d8f18ece57cc",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ec3c8cbf0a40d8f18ece57cc",
+   "url": "https://open.spotify.com/track/4Dw1w3bprMS75iedRNka6Y",
+   "album_url": "https://open.spotify.com/album/2rStAGZsPFrPDZ039u8ZUR",
+   "played_at": "2026-12-28T19:09:27.452Z"
+  },
+  {
+   "name": "Queen of the Murder Scene",
+   "artist": "The Warning",
+   "album": "Queen of the Murder Scene",
+   "year": 2018,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e0871bbaad013df7b7e56c2a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
+   "url": "https://open.spotify.com/track/7HngxvXTrk1leMvF8QNeyl",
+   "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
+   "played_at": "2026-12-28T18:49:57.942Z"
+  },
+  {
+   "name": "Look What The Cat Dragged In",
+   "artist": "Poison",
+   "album": "Look What The Cat Dragged In - 20th Anniversary Edition",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d007e25f2264718c5a9dde34",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d007e25f2264718c5a9dde34",
+   "url": "https://open.spotify.com/track/5DmRCfszmaz7osOPCmAHVI",
+   "album_url": "https://open.spotify.com/album/2SkbSj0eZ2H5uqKYEnMmIe",
+   "played_at": "2026-12-28T18:40:06.483Z"
+  },
   {
    "name": "Billie Jean",
    "artist": "Michael Jackson",
@@ -504,45 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1JI4nBu8CZjKYjyADy8kAv",
    "album_url": "https://open.spotify.com/album/0kW7WYI6RWpplTyzUg048H",
    "played_at": "2026-12-27T22:43:20.454Z"
-  },
-  {
-   "name": "Click Click Boom",
-   "artist": "Saliva",
-   "album": "Every Six Seconds",
-   "year": 2001,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c72cc4087da2190116857f37",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c72cc4087da2190116857f37",
-   "url": "https://open.spotify.com/track/2CGDxXXYbkPOyRXHzQbqkT",
-   "album_url": "https://open.spotify.com/album/6gF0b1XROfpwz5bLHM1dRe",
-   "played_at": "2026-12-27T22:39:09.534Z"
-  },
-  {
-   "name": "The Pot",
-   "artist": "TOOL",
-   "album": "10,000 Days",
-   "year": 2006,
-   "image": "https://i.scdn.co/image/ab67616d00001e02725e469500de9880a320d8cb",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273725e469500de9880a320d8cb",
-   "url": "https://open.spotify.com/track/1lATXTBJDHwawvT1UfxWu3",
-   "album_url": "https://open.spotify.com/album/1fvWYcbjuycyHpzNPH1Vfk",
-   "played_at": "2026-12-27T22:34:56.677Z"
-  },
-  {
-   "name": "Jack & Diane",
-   "artist": "John Mellencamp",
-   "album": "American Fool",
-   "year": 1982,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b1945b44ce8868740f132f8e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b1945b44ce8868740f132f8e",
-   "url": "https://open.spotify.com/track/43btz2xjMKpcmjkuRsvxyg",
-   "album_url": "https://open.spotify.com/album/4gouGcdQn9OvjX42xnWrF0",
-   "played_at": "2026-12-27T21:13:09.101Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10823,
+   "plays": 10824,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -622,7 +622,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
    "url": "https://open.spotify.com/track/3byoK5Yi2YT9Gcc4xS8qKE",
    "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-   "plays": 1916
+   "plays": 1917
   },
   {
    "name": "Back In Black",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33301,
+   "plays": 33302,
    "covers": [
     {
      "name": "Back In Black",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15952,
+   "plays": 15953,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1325,7 +1325,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
      "url": "https://open.spotify.com/track/3byoK5Yi2YT9Gcc4xS8qKE",
      "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-     "plays": 1916
+     "plays": 1917
     },
     {
      "name": "Rhyme or Reason",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18967,
+   "plays": 18968,
    "covers": [
     {
      "name": "ERROR",
