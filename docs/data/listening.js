@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-28T02:10:13Z",
- "synced": "2026-12-28T02:10:02Z",
+ "generated": "2026-12-28T03:40:08Z",
+ "synced": "2026-12-28T03:40:02Z",
  "totals": {
   "plays": 126634,
   "hours": 8613.2,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "What Would Happen If We Met Aliens?: The Twelve Ideas of Christmas",
+   "show": "Intelligence Squared",
+   "show_uri": "spotify:show:7gnNY9Fy8QSRbjXZ00A9jW",
+   "release_date": "2026-12-28",
+   "duration_ms": 2672796,
+   "image": "https://i.scdn.co/image/ab67656300005f1ff9f9d9cb8f0de4ea81ef4b7e",
+   "first_seen": "2026-12-28T03:40:02Z",
+   "progress_ms": 1168709,
+   "last_seen": "2026-12-28T03:40:02Z",
+   "url": "https://open.spotify.com/episode/0OL0HRXDKyD97xj2MJSSil",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f4b328600f6be4cce175cc6b9"
+  },
+  {
+   "name": "The Christmas-ish Episode",
+   "show": "Getting Hammered®",
+   "show_uri": "spotify:show:53vma6orvxtnzLmO5P8yLQ",
+   "release_date": "2026-12-23",
+   "duration_ms": 3828412,
+   "image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8",
+   "first_seen": "2026-12-28T03:40:02Z",
+   "progress_ms": 405997,
+   "last_seen": "2026-12-28T03:40:02Z",
+   "url": "https://open.spotify.com/episode/6ToZWMnG09n9PSRZFFPevX",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8"
+  },
+  {
    "name": "#2282 - Bill Murray",
    "show": "The Joe Rogan Experience",
    "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
@@ -1620,32 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-26T17:10:03Z",
    "url": "https://open.spotify.com/episode/6BLY70wjrdjGNKuTFc0qJP",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
-  },
-  {
-   "name": "Russia resumes strikes across Ukraine after ceasefire ends",
-   "show": "Newshour",
-   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
-   "release_date": "2026-12-26",
-   "duration_ms": 2110981,
-   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
-   "first_seen": "2026-12-26T17:10:03Z",
-   "progress_ms": 510042,
-   "last_seen": "2026-12-26T17:10:03Z",
-   "url": "https://open.spotify.com/episode/2bLZhlewnEW1CMXrkYrCbd",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
-  },
-  {
-   "name": "#2601 - Brian Redban",
-   "show": "The Joe Rogan Experience",
-   "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
-   "release_date": "2026-12-24",
-   "duration_ms": 9433768,
-   "image": "https://i.scdn.co/image/ab67656300005f1f37ad1d9353b4e8da96f4cd9d",
-   "first_seen": "2026-12-26T15:40:02Z",
-   "progress_ms": 535923,
-   "last_seen": "2026-12-26T16:10:03Z",
-   "url": "https://open.spotify.com/episode/4IzES2K6QVEEjWDU8bkwim",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
   }
  ],
  "top_shows": [
