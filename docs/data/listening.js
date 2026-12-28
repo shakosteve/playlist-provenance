@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-28T22:40:08Z",
- "synced": "2026-12-28T22:40:02Z",
+ "generated": "2026-12-28T23:10:08Z",
+ "synced": "2026-12-28T23:10:02Z",
  "totals": {
   "plays": 126686,
   "hours": 8616.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Calling It ‘Phase One,’ Donald Trump Orders a Military Strike on Cuba",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-28",
+   "duration_ms": 1595115,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2026-12-28T23:10:02Z",
+   "progress_ms": 713374,
+   "last_seen": "2026-12-28T23:10:02Z",
+   "url": "https://open.spotify.com/episode/0egK5sQv4dJ4ya7HDGLAw2",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
    "name": "US military strike on Cuba",
    "show": "Newshour",
    "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-27T06:10:02Z",
    "url": "https://open.spotify.com/episode/74Bgg12qPaD8zDadzahOFS",
    "show_image": "https://i.scdn.co/image/ab67656300005f1ff71d281479683178fec972fc"
-  },
-  {
-   "name": "Potomac Watch’s Winners and Losers of 2026",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-23",
-   "duration_ms": 1336084,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2026-12-27T04:40:02Z",
-   "progress_ms": 1436323,
-   "last_seen": "2026-12-27T05:40:03Z",
-   "url": "https://open.spotify.com/episode/6ulUBVRhiXE5xpsxHXAhap",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   }
  ],
  "top_shows": [
