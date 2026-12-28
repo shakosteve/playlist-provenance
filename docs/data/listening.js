@@ -1,15 +1,103 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-28T13:10:09Z",
- "synced": "2026-12-28T13:10:02Z",
+ "generated": "2026-12-28T14:40:08Z",
+ "synced": "2026-12-28T14:40:02Z",
  "totals": {
-  "plays": 126634,
-  "hours": 8613.2,
+  "plays": 126642,
+  "hours": 8613.7,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Guided By Angels",
+   "artist": "Amyl and The Sniffers",
+   "album": "Comfort To Me",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e0241b08b8d9f21f856ede9bbc2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27341b08b8d9f21f856ede9bbc2",
+   "url": "https://open.spotify.com/track/4M7o0cOEvDFiJ7I8PXJ3bA",
+   "album_url": "https://open.spotify.com/album/1zAAQOVEfxCNmtPDtbLC9c",
+   "played_at": "2026-12-28T14:39:08.054Z"
+  },
+  {
+   "name": "True Blue",
+   "artist": "Madonna",
+   "album": "True Blue",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e02de3094d98b62340d3268c7bc",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273de3094d98b62340d3268c7bc",
+   "url": "https://open.spotify.com/track/7azOuDeJGbxt5mvq3GQHXp",
+   "album_url": "https://open.spotify.com/album/6fmnT17jc2Sc69q3nza1eD",
+   "played_at": "2026-12-28T14:36:08.147Z"
+  },
+  {
+   "name": "Fever",
+   "artist": "The Sixsters",
+   "album": "I'm Gonna Be",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e020cde6e1513d7528fb789d708",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730cde6e1513d7528fb789d708",
+   "url": "https://open.spotify.com/track/2UjzN59gFTmybXfT3aeZBh",
+   "album_url": "https://open.spotify.com/album/0Qv3cNebPzkTO8CNcbJLsd",
+   "played_at": "2026-12-28T14:31:50.054Z"
+  },
+  {
+   "name": "Walk Like an Egyptian",
+   "artist": "The Bangles",
+   "album": "Different Light (Expanded Edition)",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e024aaad3bb593721bcaa6827d6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734aaad3bb593721bcaa6827d6",
+   "url": "https://open.spotify.com/track/5L6HNuXN71bfeuKXYtRasF",
+   "album_url": "https://open.spotify.com/album/7qEP3i0f0zfk6JUFW3SyeN",
+   "played_at": "2026-12-28T14:28:28.555Z"
+  },
+  {
+   "name": "Crazy Little Thing Called Love",
+   "artist": "Queen",
+   "album": "The Game",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a4e6eac83c0fe38bf682f643",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a4e6eac83c0fe38bf682f643",
+   "url": "https://open.spotify.com/track/7uON6DWIjXgmLQIfGsWXpV",
+   "album_url": "https://open.spotify.com/album/6l8tOdUItDC01Qmb91Lo8W",
+   "played_at": "2026-12-28T14:25:04.810Z"
+  },
+  {
+   "name": "Fabienk",
+   "artist": "Angine de Poitrine",
+   "album": "Vol.II",
+   "year": 2026,
+   "image": "https://i.scdn.co/image/ab67616d00001e024821b77fd92093513d7634b5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734821b77fd92093513d7634b5",
+   "url": "https://open.spotify.com/track/1KVkzkmFBx4A8bCma6ruKA",
+   "album_url": "https://open.spotify.com/album/3FqqIeynZXFBcyLS9FlWMo",
+   "played_at": "2026-12-28T14:22:16.355Z"
+  },
+  {
+   "name": "Pour Some Sugar On Me - Remastered 2017",
+   "artist": "Def Leppard",
+   "album": "Hysteria (Super Deluxe)",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e02222cb38afc3b3b47d9df26aa",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
+   "url": "https://open.spotify.com/track/0PdM2a6oIjqepoEfcJo0RO",
+   "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
+   "played_at": "2026-12-28T14:15:44.454Z"
+  },
+  {
+   "name": "Under Pressure (feat. David Bowie)",
+   "artist": "Queen, David Bowie",
+   "album": "Hot Space",
+   "year": 1982,
+   "image": "https://i.scdn.co/image/ab67616d00001e0244c0a9843fac69db4d56d14e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27344c0a9843fac69db4d56d14e",
+   "url": "https://open.spotify.com/track/2nrG5UtAcqXbYttu7MXP1p",
+   "album_url": "https://open.spotify.com/album/4pFJdTvK6zNyWOO3W1hkGd",
+   "played_at": "2026-12-28T14:11:16.655Z"
+  },
   {
    "name": "Shake Me",
    "artist": "Cinderella",
@@ -449,94 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1j7ay7ycQuhNMtZysxUPOp",
    "album_url": "https://open.spotify.com/album/4iNFVjkK0lUEUZClibXrtX",
    "played_at": "2026-12-26T17:26:24.060Z"
-  },
-  {
-   "name": "Don't Stand So Close To Me",
-   "artist": "The Police",
-   "album": "Zenyatta Mondatta (Remastered 2003)",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fb1bc65edf4717e75fbc70ab",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fb1bc65edf4717e75fbc70ab",
-   "url": "https://open.spotify.com/track/5veJDT0MLsLbhYsx42GXUD",
-   "album_url": "https://open.spotify.com/album/23enz9nXJhH1BR1Rm5CzDJ",
-   "played_at": "2026-12-26T17:23:18.838Z"
-  },
-  {
-   "name": "N.I.B.",
-   "artist": "Black Sabbath",
-   "album": "The Ultimate Collection",
-   "year": 2017,
-   "image": "https://i.scdn.co/image/ab67616d00001e02012d727b175d4a91c792fb4c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273012d727b175d4a91c792fb4c",
-   "url": "https://open.spotify.com/track/2GnVuaoKSkB6Xa07l1BBg8",
-   "album_url": "https://open.spotify.com/album/6TcPqftScGmR0aEgIb43Vv",
-   "played_at": "2026-12-26T17:19:15.639Z"
-  },
-  {
-   "name": "She's Always a Woman",
-   "artist": "Billy Joel",
-   "album": "The Stranger (Legacy Edition)",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e026ce61113662ecf693b605ee5",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736ce61113662ecf693b605ee5",
-   "url": "https://open.spotify.com/track/5RgFlk1fcClZd0Y4SGYhqH",
-   "album_url": "https://open.spotify.com/album/1Mhn9VosyjtWn4dMPFlna6",
-   "played_at": "2026-12-26T16:47:37.595Z"
-  },
-  {
-   "name": "In Your Eyes",
-   "artist": "Peter Gabriel",
-   "album": "Rated PG",
-   "year": 2019,
-   "image": "https://i.scdn.co/image/ab67616d00001e0268d50a4eb5a8ce19a8a06509",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27368d50a4eb5a8ce19a8a06509",
-   "url": "https://open.spotify.com/track/19txMjzbTYvWTBYpsD3URU",
-   "album_url": "https://open.spotify.com/album/2r2ARjGkLgHq9FaZW1ytzO",
-   "played_at": "2026-12-26T16:44:15.808Z"
-  },
-  {
-   "name": "The Rain Song - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Houses of the Holy (Remaster)",
-   "year": 1973,
-   "image": "https://i.scdn.co/image/ab67616d00001e021aa47e71c4edfeaddb65cd54",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa47e71c4edfeaddb65cd54",
-   "url": "https://open.spotify.com/track/3JLrri1xSCui3bzITDJbkk",
-   "album_url": "https://open.spotify.com/album/0GqpoHJREPp0iuXK3HzrHk",
-   "played_at": "2026-12-26T16:39:08.201Z"
-  },
-  {
-   "name": "Leaky Little Boat",
-   "artist": "Roger Clyne & The Peacemakers",
-   "album": "Americano",
-   "year": 2004,
-   "image": "https://i.scdn.co/image/ab67616d00001e022b6b176f0dcb55badc2c9458",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732b6b176f0dcb55badc2c9458",
-   "url": "https://open.spotify.com/track/1aStydRWaPMzwjxi5GAnkO",
-   "album_url": "https://open.spotify.com/album/1jbnwCuyLW2PHExqaZpGRJ",
-   "played_at": "2026-12-26T16:31:28.681Z"
-  },
-  {
-   "name": "The End (Stars Always Seem to Fade)",
-   "artist": "The Warning",
-   "album": "Queen of the Murder Scene",
-   "year": 2018,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e0871bbaad013df7b7e56c2a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
-   "url": "https://open.spotify.com/track/34UQ1XrP5vut9fCgl76H8g",
-   "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-   "played_at": "2026-12-26T16:26:57.597Z"
-  },
-  {
-   "name": "New Religion",
-   "artist": "Return to Dust",
-   "album": "New Religion",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b5a64128299f70fb089f0a81",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b5a64128299f70fb089f0a81",
-   "url": "https://open.spotify.com/track/5ItheWnN7f9EVs7OQ2Bvq1",
-   "album_url": "https://open.spotify.com/album/5DDs6pTK33l5LT0198WmM5",
-   "played_at": "2026-12-26T16:23:03.887Z"
   }
  ],
  "top_artists": [
@@ -566,7 +566,7 @@ window.LISTENING = {
   },
   {
    "name": "Madonna",
-   "plays": 2124,
+   "plays": 2125,
    "url": "https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW",
    "image": "https://i.scdn.co/image/ab67616d00001e026b44fa8f5415cc4c945117be"
   },
@@ -590,7 +590,7 @@ window.LISTENING = {
   },
   {
    "name": "Queen",
-   "plays": 1933,
+   "plays": 1935,
    "url": "https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d",
    "image": "https://i.scdn.co/image/ab67616d00001e0207744e2ed983efa3e6620a47"
   },
@@ -655,7 +655,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
    "url": "https://open.spotify.com/track/1F1ek5FOLawYoPuZI0GITr",
    "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
-   "plays": 1334
+   "plays": 1335
   },
   {
    "name": "ERROR",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33295,
+   "plays": 33300,
    "covers": [
     {
      "name": "Back In Black",
@@ -1043,7 +1043,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
      "url": "https://open.spotify.com/track/1F1ek5FOLawYoPuZI0GITr",
      "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
-     "plays": 1334
+     "plays": 1335
     },
     {
      "name": "My Kinda Lover - Remastered 2010",
@@ -1065,7 +1065,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2734aaad3bb593721bcaa6827d6",
      "url": "https://open.spotify.com/track/00vYs0qZA40Z8AAaN7xmMO",
      "album_url": "https://open.spotify.com/album/7qEP3i0f0zfk6JUFW3SyeN",
-     "plays": 703
+     "plays": 704
     },
     {
      "name": "Panama - 2015 Remaster",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18955,
+   "plays": 18958,
    "covers": [
     {
      "name": "ERROR",
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "What Role Should AI Play in Our Democracy?",
+   "show": "On with Kara Swisher",
+   "show_uri": "spotify:show:42ntT7XnfdbbYetUQu0vu5",
+   "release_date": "2026-12-28",
+   "duration_ms": 2559336,
+   "image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d",
+   "first_seen": "2026-12-28T12:40:02Z",
+   "progress_ms": 1621175,
+   "last_seen": "2026-12-28T14:40:02Z",
+   "url": "https://open.spotify.com/episode/1WGRWcwDg6bLu2TW0jaP9u",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d"
+  },
+  {
+   "name": "Why We're Still Learning From Perry Mehrling (1959-2026)",
+   "show": "Odd Lots",
+   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
+   "release_date": "2026-12-28",
+   "duration_ms": 4202632,
+   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
+   "first_seen": "2026-12-28T14:40:02Z",
+   "progress_ms": 346351,
+   "last_seen": "2026-12-28T14:40:02Z",
+   "url": "https://open.spotify.com/episode/4ppu8rrisZyCLbgTv8rkvp",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
+  },
+  {
    "name": "Bonus Episode: What Will Democrats Do With Power in Washington?",
    "show": "The Middle with Jeremy Hobson",
    "show_uri": "spotify:show:5l5B4IoLnVHnFMLmGSar2f",
@@ -1516,19 +1542,6 @@ window.LISTENING = {
    "last_seen": "2026-12-28T13:10:02Z",
    "url": "https://open.spotify.com/episode/0eHCyxV7BSP3iUMRGCo2wk",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fa4e5aa013fad9a3783757038"
-  },
-  {
-   "name": "What Role Should AI Play in Our Democracy?",
-   "show": "On with Kara Swisher",
-   "show_uri": "spotify:show:42ntT7XnfdbbYetUQu0vu5",
-   "release_date": "2026-12-28",
-   "duration_ms": 2559336,
-   "image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d",
-   "first_seen": "2026-12-28T12:40:02Z",
-   "progress_ms": 384165,
-   "last_seen": "2026-12-28T12:40:02Z",
-   "url": "https://open.spotify.com/episode/1WGRWcwDg6bLu2TW0jaP9u",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d"
   },
   {
    "name": "What Would Happen If We Met Aliens?: The Twelve Ideas of Christmas",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-27T03:40:04Z",
    "url": "https://open.spotify.com/episode/447FUWZEs4ISpmCQaNlK9U",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f95217901851fcb57728068b6"
-  },
-  {
-   "name": "Is Europe's Future Being Decided at Its Borders?: The Twelve Ideas of Christmas",
-   "show": "Intelligence Squared",
-   "show_uri": "spotify:show:7gnNY9Fy8QSRbjXZ00A9jW",
-   "release_date": "2026-12-27",
-   "duration_ms": 3706174,
-   "image": "https://i.scdn.co/image/ab67656300005f1f5750fef19b168d057baa8f34",
-   "first_seen": "2026-12-27T00:40:02Z",
-   "progress_ms": 4027910,
-   "last_seen": "2026-12-27T03:10:03Z",
-   "url": "https://open.spotify.com/episode/7Aa12Gx9ZKzwt5SYMkiZmQ",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f4b328600f6be4cce175cc6b9"
   }
  ],
  "top_shows": [
