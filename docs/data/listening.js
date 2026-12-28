@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-28T16:10:08Z",
- "synced": "2026-12-28T16:10:02Z",
+ "generated": "2026-12-28T17:10:08Z",
+ "synced": "2026-12-28T17:10:01Z",
  "totals": {
-  "plays": 126660,
-  "hours": 8614.8,
+  "plays": 126666,
+  "hours": 8615.3,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Fly Away",
+   "artist": "Lenny Kravitz",
+   "album": "5",
+   "year": 1998,
+   "image": "https://i.scdn.co/image/ab67616d00001e02f1157b7dcd21bae0c2c75d89",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273f1157b7dcd21bae0c2c75d89",
+   "url": "https://open.spotify.com/track/1OxcIUqVmVYxT6427tbhDW",
+   "album_url": "https://open.spotify.com/album/6MCNMOCRsh6nxs7PNzc0zN",
+   "played_at": "2026-12-28T17:09:43.248Z"
+  },
+  {
+   "name": "Fly Like An Eagle - Live",
+   "artist": "Steve Miller Band",
+   "album": "Live! Breaking Ground August 3, 1977",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02bb8183e59cd224aa51e51b0f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273bb8183e59cd224aa51e51b0f",
+   "url": "https://open.spotify.com/track/5ltZYU8LCCMZVU8CVTY2Jc",
+   "album_url": "https://open.spotify.com/album/1GYpibjfj4EFsTsTI1DDjh",
+   "played_at": "2026-12-28T17:06:01.447Z"
+  },
+  {
+   "name": "Bad News",
+   "artist": "NOAPOLOGY",
+   "album": "Uncovered",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e2128ce797b85ee7de274abb",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e2128ce797b85ee7de274abb",
+   "url": "https://open.spotify.com/track/6WXnv6IZK6ogP6ZJnmQbwr",
+   "album_url": "https://open.spotify.com/album/3xhloSIytfKpvaWWrMHjOs",
+   "played_at": "2026-12-28T16:58:40.647Z"
+  },
+  {
+   "name": "We Are the Champions",
+   "artist": "Queen",
+   "album": "News Of The World",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e026c74d509c1581f8e0a35391b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736c74d509c1581f8e0a35391b",
+   "url": "https://open.spotify.com/track/0saBeiGcu2dECTvAknHPzL",
+   "album_url": "https://open.spotify.com/album/7hq6mnrJ7CWbemk6B3H8PJ",
+   "played_at": "2026-12-28T16:55:38.249Z"
+  },
+  {
+   "name": "The Wizard - 2014 Remaster",
+   "artist": "Black Sabbath",
+   "album": "Black Sabbath (2014 Remaster)",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e02975ae67d8fb422586b8e2f83",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273975ae67d8fb422586b8e2f83",
+   "url": "https://open.spotify.com/track/6sjTzevtstOxOMsFsypsEm",
+   "album_url": "https://open.spotify.com/album/4ZLy3U2q17Yjw7jkjXPJQj",
+   "played_at": "2026-12-28T16:52:37.247Z"
+  },
+  {
+   "name": "Nobody's Fault but Mine - Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Presence (Remaster)",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e0227f6c518a8e36d45b5e7d95e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27327f6c518a8e36d45b5e7d95e",
+   "url": "https://open.spotify.com/track/6unmtLYQ2LQ1Cg4IdAiU9g",
+   "album_url": "https://open.spotify.com/album/3uhD8hNpb0m3iIZ18RHH5u",
+   "played_at": "2026-12-28T16:48:13.934Z"
+  },
   {
    "name": "Lola (2020 Stereo Remaster)",
    "artist": "The Kinks",
@@ -471,72 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2I1W3hcSsPIsEJfD69pHrW",
    "album_url": "https://open.spotify.com/album/27SA4Pkelh2pbwbVEORPOM",
    "played_at": "2026-12-27T15:03:53.143Z"
-  },
-  {
-   "name": "Peaceful Easy Feeling - 2013 Remaster",
-   "artist": "Eagles",
-   "album": "Eagles (2013 Remaster)",
-   "year": 1972,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c13acd642ba9f6f5f127aa1b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c13acd642ba9f6f5f127aa1b",
-   "url": "https://open.spotify.com/track/40h65HAR8COEoqkMwUUQHu",
-   "album_url": "https://open.spotify.com/album/51B7LbLWgYLKBVSpkan8Z7",
-   "played_at": "2026-12-27T15:00:17.467Z"
-  },
-  {
-   "name": "Behind My Eyes 2.0",
-   "artist": "Jackie Evancho",
-   "album": "Behind My Eyes 2.0",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e02bac53c6df98b2b94d6cd6107",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273bac53c6df98b2b94d6cd6107",
-   "url": "https://open.spotify.com/track/2CFumA2qK7AtKxVlMrxZsC",
-   "album_url": "https://open.spotify.com/album/3ITUwSkekIyElh1KCdxGKe",
-   "played_at": "2026-12-27T14:55:59.037Z"
-  },
-  {
-   "name": "Jet Airliner - Live",
-   "artist": "Steve Miller Band",
-   "album": "Live! Breaking Ground August 3, 1977",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02bb8183e59cd224aa51e51b0f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273bb8183e59cd224aa51e51b0f",
-   "url": "https://open.spotify.com/track/6aCk36AO37oOz6lY5KGBpv",
-   "album_url": "https://open.spotify.com/album/1GYpibjfj4EFsTsTI1DDjh",
-   "played_at": "2026-12-27T14:52:59.841Z"
-  },
-  {
-   "name": "Fast Car",
-   "artist": "Tracy Chapman",
-   "album": "Tracy Chapman",
-   "year": 1988,
-   "image": "https://i.scdn.co/image/ab67616d00001e0290b8a540137ee2a718a369f9",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27390b8a540137ee2a718a369f9",
-   "url": "https://open.spotify.com/track/2M9ro2krNb7nr7HSprkEgo",
-   "album_url": "https://open.spotify.com/album/6hmmX5UP4rIvOpGSaPerV8",
-   "played_at": "2026-12-27T14:47:43.828Z"
-  },
-  {
-   "name": "Shoot to Thrill",
-   "artist": "AC/DC",
-   "album": "Back In Black",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
-   "url": "https://open.spotify.com/track/0C80GCp0mMuBzLf3EAXqxv",
-   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "played_at": "2026-12-26T22:34:55.607Z"
-  },
-  {
-   "name": "End of You",
-   "artist": "Poppy, Amy Lee, Courtney LaPlante",
-   "album": "End of You",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02460c53e36b10048efc49e76c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273460c53e36b10048efc49e76c",
-   "url": "https://open.spotify.com/track/0PsFsv5xUyX06ZhIEtFkeA",
-   "album_url": "https://open.spotify.com/album/7heJiiZpgQXmqVIoz2Fra1",
-   "played_at": "2026-12-26T21:47:20.777Z"
   }
  ],
  "top_artists": [
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2352,
+   "plays": 2353,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -578,7 +578,7 @@ window.LISTENING = {
   },
   {
    "name": "Steve Miller Band",
-   "plays": 1979,
+   "plays": 1980,
    "url": "https://open.spotify.com/artist/6QtGlUje9TIkLrgPZrESuk",
    "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780"
   },
@@ -590,7 +590,7 @@ window.LISTENING = {
   },
   {
    "name": "Queen",
-   "plays": 1935,
+   "plays": 1936,
    "url": "https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d",
    "image": "https://i.scdn.co/image/ab67616d00001e0207744e2ed983efa3e6620a47"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29021,
+   "plays": 29024,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9878,
+   "plays": 9879,
    "covers": [
     {
      "name": "Amazing",
@@ -1192,7 +1192,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273f1157b7dcd21bae0c2c75d89",
      "url": "https://open.spotify.com/track/1OxcIUqVmVYxT6427tbhDW",
      "album_url": "https://open.spotify.com/album/6MCNMOCRsh6nxs7PNzc0zN",
-     "plays": 425
+     "plays": 426
     },
     {
      "name": "Death Letter Blues",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18964,
+   "plays": 18966,
    "covers": [
     {
      "name": "ERROR",
@@ -1499,8 +1499,8 @@ window.LISTENING = {
    "duration_ms": 2559336,
    "image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d",
    "first_seen": "2026-12-28T12:40:02Z",
-   "progress_ms": 1621175,
-   "last_seen": "2026-12-28T14:40:02Z",
+   "progress_ms": 1622658,
+   "last_seen": "2026-12-28T17:10:02Z",
    "url": "https://open.spotify.com/episode/1WGRWcwDg6bLu2TW0jaP9u",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d"
   },
