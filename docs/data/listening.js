@@ -1,15 +1,103 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-28T14:40:08Z",
- "synced": "2026-12-28T14:40:02Z",
+ "generated": "2026-12-28T15:10:07Z",
+ "synced": "2026-12-28T15:10:02Z",
  "totals": {
-  "plays": 126642,
-  "hours": 8613.7,
+  "plays": 126650,
+  "hours": 8614.2,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Dany’s Guitar Solo - Live from Auditorio Nacional, CDMX",
+   "artist": "The Warning",
+   "album": "Live from Auditorio Nacional, CDMX",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
+   "url": "https://open.spotify.com/track/7buuAwgtMcwqZTUYSqGNDK",
+   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
+   "played_at": "2026-12-28T15:08:04.154Z"
+  },
+  {
+   "name": "Leroy",
+   "artist": "Matilda Marigolds",
+   "album": "Union",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d579a612650cec9eb67574e9",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d579a612650cec9eb67574e9",
+   "url": "https://open.spotify.com/track/4c0bxhOxnQht1td6vGDJiY",
+   "album_url": "https://open.spotify.com/album/7ofKUTF17SEsGsAuaMhbj7",
+   "played_at": "2026-12-28T15:03:49.729Z"
+  },
+  {
+   "name": "Ramble On - 1990 Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin II (1994 Remaster)",
+   "year": 1969,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fc4f17340773c6c3579fea0d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fc4f17340773c6c3579fea0d",
+   "url": "https://open.spotify.com/track/3MODES4TNtygekLl146Dxd",
+   "album_url": "https://open.spotify.com/album/70lQYZtypdCALtFVlQAcvx",
+   "played_at": "2026-12-28T15:00:13.526Z"
+  },
+  {
+   "name": "this is a banger i swear",
+   "artist": "Jasmine Star",
+   "album": "this is a banger i swear",
+   "year": 2023,
+   "image": "https://i.scdn.co/image/ab67616d00001e021f084aa854887a6a6a8c3d96",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731f084aa854887a6a6a8c3d96",
+   "url": "https://open.spotify.com/track/5XhHIRWPiuoaRN4jV6UfQg",
+   "album_url": "https://open.spotify.com/album/6sPQLEFYkBlgnFIvZCI7YI",
+   "played_at": "2026-12-28T14:55:49.653Z"
+  },
+  {
+   "name": "Walking The Dog",
+   "artist": "The Rolling Stones",
+   "album": "The Rolling Stones",
+   "year": 1964,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e5bd9c16543752620815ebdc",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e5bd9c16543752620815ebdc",
+   "url": "https://open.spotify.com/track/43SkTJJ2xleDaeiE4TIM70",
+   "album_url": "https://open.spotify.com/album/0bJMFJ2XQwpO5nKTrYdUtX",
+   "played_at": "2026-12-28T14:53:13.447Z"
+  },
+  {
+   "name": "La Grange - 2019 Remaster",
+   "artist": "ZZ Top",
+   "album": "Goin' 50",
+   "year": 2019,
+   "image": "https://i.scdn.co/image/ab67616d00001e0266f8b13d81aa47dc66a51c58",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27366f8b13d81aa47dc66a51c58",
+   "url": "https://open.spotify.com/track/1MVqP6dzp0EZ2T4TpAxWnS",
+   "album_url": "https://open.spotify.com/album/3iCffsNF6mYOY87PWhhqcp",
+   "played_at": "2026-12-28T14:50:03.755Z"
+  },
+  {
+   "name": "Kerosene",
+   "artist": "The Warning",
+   "album": "Kerosene",
+   "year": 2026,
+   "image": "https://i.scdn.co/image/ab67616d00001e026bc799c6c712870ffe1d1546",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736bc799c6c712870ffe1d1546",
+   "url": "https://open.spotify.com/track/2xixXiLYi3FsNF0m9vEV2G",
+   "album_url": "https://open.spotify.com/album/65GiY2SnJWKtFIGyFDKSDm",
+   "played_at": "2026-12-28T14:46:10.653Z"
+  },
+  {
+   "name": "A Beautiful Life",
+   "artist": "Dorothy",
+   "album": "Gifts From The Holy Ghost",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e021aa1b81fbee5a40d6fb4c8c2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa1b81fbee5a40d6fb4c8c2",
+   "url": "https://open.spotify.com/track/7jabc4dRHaNUBl7SDE881N",
+   "album_url": "https://open.spotify.com/album/258YZ2TUzI1SJBU626eYFc",
+   "played_at": "2026-12-28T14:42:44.154Z"
+  },
   {
    "name": "Guided By Angels",
    "artist": "Amyl and The Sniffers",
@@ -449,100 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3ZdccsqhXixCzOkMfbSk3u",
    "album_url": "https://open.spotify.com/album/23QIqILz8ksSGOS7uUM2Cf",
    "played_at": "2026-12-26T20:51:37.944Z"
-  },
-  {
-   "name": "Old Sweet Way",
-   "artist": "Matilda Marigolds",
-   "album": "Union",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d579a612650cec9eb67574e9",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d579a612650cec9eb67574e9",
-   "url": "https://open.spotify.com/track/3fmSvPNtA22h1fI3Xw0BAD",
-   "album_url": "https://open.spotify.com/album/7ofKUTF17SEsGsAuaMhbj7",
-   "played_at": "2026-12-26T20:47:41.946Z"
-  },
-  {
-   "name": "Walk This Way",
-   "artist": "Aerosmith",
-   "album": "Toys In The Attic",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e0225edcbfadf4e03b1eb903721",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27325edcbfadf4e03b1eb903721",
-   "url": "https://open.spotify.com/track/01hcW5pT2FIiazcsPIqGNP",
-   "album_url": "https://open.spotify.com/album/5vfG06N1AdovD6awsDcxM2",
-   "played_at": "2026-12-26T20:44:12.242Z"
-  },
-  {
-   "name": "Animal - Remastered 2017",
-   "artist": "Def Leppard",
-   "album": "Hysteria (Super Deluxe)",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e02222cb38afc3b3b47d9df26aa",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
-   "url": "https://open.spotify.com/track/4F12pb0e2KnyLuCMRs0Rd2",
-   "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
-   "played_at": "2026-12-26T17:47:54.274Z"
-  },
-  {
-   "name": "Just a Gigolo / I Ain't Got Nobody - 45 Version",
-   "artist": "David Lee Roth",
-   "album": "Just a Gigolo/I Ain't Got Nobody (45 Version) / Just a Gigolo/I Ain't Got Nobody [Remix]",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e021015021b32117f9df269539c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731015021b32117f9df269539c",
-   "url": "https://open.spotify.com/track/0QcIphdyZIVgFvW7ijEiPX",
-   "album_url": "https://open.spotify.com/album/46LRDmqWRZ3kiPcZ1LuvSc",
-   "played_at": "2026-12-26T17:43:49.235Z"
-  },
-  {
-   "name": "Limelight",
-   "artist": "Rush",
-   "album": "Moving Pictures (2011 Remaster)",
-   "year": 1981,
-   "image": "https://i.scdn.co/image/ab67616d00001e0272833c1ae3343cbfb4617073",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27372833c1ae3343cbfb4617073",
-   "url": "https://open.spotify.com/track/0K6yUnIKNsFtfIpTgGtcHm",
-   "album_url": "https://open.spotify.com/album/2xg7iIKoSqaDNpDbJnyCjY",
-   "played_at": "2026-12-26T17:39:15.647Z"
-  },
-  {
-   "name": "Love Hurts",
-   "artist": "Nazareth",
-   "album": "Hair Of The Dog",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e0285bc3b24dd834a6dfbb876da",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27385bc3b24dd834a6dfbb876da",
-   "url": "https://open.spotify.com/track/1i5oEx2vFczQ2sCY3c6Kn5",
-   "album_url": "https://open.spotify.com/album/5Zwyrn62m3Pyc0nvRa9CHF",
-   "played_at": "2026-12-26T17:34:55.369Z"
-  },
-  {
-   "name": "Man On The Silver Mountain",
-   "artist": "Rainbow",
-   "album": "Ritchie Blackmore's Rainbow",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e023626f32e555553b537a6493f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733626f32e555553b537a6493f",
-   "url": "https://open.spotify.com/track/52bzQkgk8TznulGvKOPQTK",
-   "album_url": "https://open.spotify.com/album/3LXOrVXLXwRiOguE446OZo",
-   "played_at": "2026-12-26T17:31:01.778Z"
-  },
-  {
-   "name": "Shaker Down",
-   "artist": "The Standstills",
-   "album": "Badlands",
-   "year": 2019,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f5584a416336fb0330429e90",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f5584a416336fb0330429e90",
-   "url": "https://open.spotify.com/track/1j7ay7ycQuhNMtZysxUPOp",
-   "album_url": "https://open.spotify.com/album/4iNFVjkK0lUEUZClibXrtX",
-   "played_at": "2026-12-26T17:26:24.060Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10820,
+   "plays": 10822,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2351,
+   "plays": 2352,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -688,7 +688,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273d579a612650cec9eb67574e9",
    "url": "https://open.spotify.com/track/6DWK2Ob0jEsqalt4mbiaLj",
    "album_url": "https://open.spotify.com/album/7ofKUTF17SEsGsAuaMhbj7",
-   "plays": 1074
+   "plays": 1075
   },
   {
    "name": "Rhyme or Reason",
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7143,
+   "plays": 7145,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -855,7 +855,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273fc4f17340773c6c3579fea0d",
      "url": "https://open.spotify.com/track/0hCB0YR03f6AmQaHbwWDe8",
      "album_url": "https://open.spotify.com/album/70lQYZtypdCALtFVlQAcvx",
-     "plays": 444
+     "plays": 445
     },
     {
      "name": "All Along the Watchtower",
@@ -902,17 +902,6 @@ window.LISTENING = {
      "plays": 236
     },
     {
-     "name": "Ring of Fire",
-     "artist": "Johnny Cash",
-     "album": "Ring Of Fire: The Best Of Johnny Cash",
-     "year": 1963,
-     "image": "https://i.scdn.co/image/ab67616d00001e02dfe4bfe695c4192e547e72c7",
-     "image_large": "https://i.scdn.co/image/ab67616d0000b273dfe4bfe695c4192e547e72c7",
-     "url": "https://open.spotify.com/track/6YffUZJ2R06kyxyK6onezL",
-     "album_url": "https://open.spotify.com/album/0ucV57dbnqmrGv9d60r6X2",
-     "plays": 229
-    },
-    {
      "name": "Walking The Dog",
      "artist": "The Rolling Stones",
      "album": "The Rolling Stones",
@@ -921,6 +910,17 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273e5bd9c16543752620815ebdc",
      "url": "https://open.spotify.com/track/43SkTJJ2xleDaeiE4TIM70",
      "album_url": "https://open.spotify.com/album/0bJMFJ2XQwpO5nKTrYdUtX",
+     "plays": 230
+    },
+    {
+     "name": "Ring of Fire",
+     "artist": "Johnny Cash",
+     "album": "Ring Of Fire: The Best Of Johnny Cash",
+     "year": 1963,
+     "image": "https://i.scdn.co/image/ab67616d00001e02dfe4bfe695c4192e547e72c7",
+     "image_large": "https://i.scdn.co/image/ab67616d0000b273dfe4bfe695c4192e547e72c7",
+     "url": "https://open.spotify.com/track/6YffUZJ2R06kyxyK6onezL",
+     "album_url": "https://open.spotify.com/album/0ucV57dbnqmrGv9d60r6X2",
      "plays": 229
     }
    ]
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15946,
+   "plays": 15947,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18958,
+   "plays": 18963,
    "covers": [
     {
      "name": "ERROR",
@@ -1419,7 +1419,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273d579a612650cec9eb67574e9",
      "url": "https://open.spotify.com/track/6DWK2Ob0jEsqalt4mbiaLj",
      "album_url": "https://open.spotify.com/album/7ofKUTF17SEsGsAuaMhbj7",
-     "plays": 1074
+     "plays": 1075
     },
     {
      "name": "Broken Bells",
@@ -1441,7 +1441,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
      "url": "https://open.spotify.com/track/3zgbw0cxkS1DQ36O5hGydt",
      "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-     "plays": 512
+     "plays": 513
     },
     {
      "name": "Shot In The Dark",
@@ -1749,7 +1749,7 @@ window.LISTENING = {
     "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa1b81fbee5a40d6fb4c8c2",
     "url": "https://open.spotify.com/track/7jabc4dRHaNUBl7SDE881N",
     "album_url": "https://open.spotify.com/album/258YZ2TUzI1SJBU626eYFc",
-    "plays": 177,
+    "plays": 178,
     "total": 45,
     "run_back": 38,
     "went_back": 6,
