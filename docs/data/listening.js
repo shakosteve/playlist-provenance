@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-28T19:10:08Z",
- "synced": "2026-12-28T19:10:01Z",
+ "generated": "2026-12-28T19:40:09Z",
+ "synced": "2026-12-28T19:40:02Z",
  "totals": {
-  "plays": 126678,
-  "hours": 8616.2,
+  "plays": 126683,
+  "hours": 8616.6,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Electric Blues",
+   "artist": "The Rumours",
+   "album": "Suck It",
+   "year": 2020,
+   "image": "https://i.scdn.co/image/ab67616d00001e026eccd72f6088746bbe6505e2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736eccd72f6088746bbe6505e2",
+   "url": "https://open.spotify.com/track/1KhhVk0CgXQm1DYCCVJ2M1",
+   "album_url": "https://open.spotify.com/album/4vRrW6y94BPhKv7PddBJ38",
+   "played_at": "2026-12-28T19:37:01.182Z"
+  },
+  {
+   "name": "American Woman",
+   "artist": "Lenny Kravitz",
+   "album": "5",
+   "year": 1998,
+   "image": "https://i.scdn.co/image/ab67616d00001e02f1157b7dcd21bae0c2c75d89",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273f1157b7dcd21bae0c2c75d89",
+   "url": "https://open.spotify.com/track/3X6iIrFuQoCshIWBseEKPl",
+   "album_url": "https://open.spotify.com/album/6MCNMOCRsh6nxs7PNzc0zN",
+   "played_at": "2026-12-28T19:32:40.647Z"
+  },
+  {
+   "name": "46 and 2",
+   "artist": "O'keefe Music Foundation",
+   "album": "46 and 2",
+   "year": 2015,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c953a05b22cfd7dc11d3d7a6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c953a05b22cfd7dc11d3d7a6",
+   "url": "https://open.spotify.com/track/1Mfb4wUz54L6wW900FfWtG",
+   "album_url": "https://open.spotify.com/album/68bP3r8G6e4ej006S1eWmg",
+   "played_at": "2026-12-28T19:28:15.545Z"
+  },
+  {
+   "name": "Dirty Diana - 2012 Remaster",
+   "artist": "Michael Jackson",
+   "album": "Bad (Remastered)",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e02eb2087dcd1eb61f833bdedff",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273eb2087dcd1eb61f833bdedff",
+   "url": "https://open.spotify.com/track/0AcgKF7kbSoCkh3n7vlHwK",
+   "album_url": "https://open.spotify.com/album/3Us57CjssWnHjTUIXBuIeH",
+   "played_at": "2026-12-28T19:22:11.989Z"
+  },
+  {
+   "name": "Stairway to Heaven - Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin IV (Deluxe Edition)",
+   "year": 1971,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c8a11e48c91a982d086afc69",
+   "url": "https://open.spotify.com/track/5CQ30WqJwcep0pYcV4AMNc",
+   "album_url": "https://open.spotify.com/album/44Ig8dzqOkvkGDzaUof9lK",
+   "played_at": "2026-12-28T19:17:30.789Z"
+  },
   {
    "name": "No More Tears",
    "artist": "O'keefe Music Foundation",
@@ -482,61 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0PdM2a6oIjqepoEfcJo0RO",
    "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
    "played_at": "2026-12-28T14:15:44.454Z"
-  },
-  {
-   "name": "Under Pressure (feat. David Bowie)",
-   "artist": "Queen, David Bowie",
-   "album": "Hot Space",
-   "year": 1982,
-   "image": "https://i.scdn.co/image/ab67616d00001e0244c0a9843fac69db4d56d14e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27344c0a9843fac69db4d56d14e",
-   "url": "https://open.spotify.com/track/2nrG5UtAcqXbYttu7MXP1p",
-   "album_url": "https://open.spotify.com/album/4pFJdTvK6zNyWOO3W1hkGd",
-   "played_at": "2026-12-28T14:11:16.655Z"
-  },
-  {
-   "name": "Shake Me",
-   "artist": "Cinderella",
-   "album": "Night Songs",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e028e591199defaa8a0fcfca286",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738e591199defaa8a0fcfca286",
-   "url": "https://open.spotify.com/track/1Qjpl8Kav6rrO92ZuG0OK8",
-   "album_url": "https://open.spotify.com/album/6Af1uU7Di8q9oHyXpgvrmY",
-   "played_at": "2026-12-27T23:04:10.823Z"
-  },
-  {
-   "name": "Lyin' Eyes - 2013 Remaster",
-   "artist": "Eagles",
-   "album": "One of These Nights (2013 Remaster)",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e025d0a8e54aba5181c79593b94",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735d0a8e54aba5181c79593b94",
-   "url": "https://open.spotify.com/track/5lQKRR3MdJLtAwNBiT8Cq0",
-   "album_url": "https://open.spotify.com/album/0F77QekrNe8vVAjU2sepja",
-   "played_at": "2026-12-27T22:53:21.278Z"
-  },
-  {
-   "name": "The Joker",
-   "artist": "Steve Miller Band",
-   "album": "Greatest Hits 1974-78",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273632b907273dba6a6062fb780",
-   "url": "https://open.spotify.com/track/6FKU84JHM1lbiy5Dx0Dyqd",
-   "album_url": "https://open.spotify.com/album/5hLazW5a3Ysgy3dncwGgUn",
-   "played_at": "2026-12-27T22:46:58.781Z"
-  },
-  {
-   "name": "Give A Little Bit",
-   "artist": "Supertramp",
-   "album": "Even In The Quietest Moments... (Remastered 2026)",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e02be91795435584ccd90c2a76a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273be91795435584ccd90c2a76a",
-   "url": "https://open.spotify.com/track/1JI4nBu8CZjKYjyADy8kAv",
-   "album_url": "https://open.spotify.com/album/0kW7WYI6RWpplTyzUg048H",
-   "played_at": "2026-12-27T22:43:20.454Z"
   }
  ],
  "top_artists": [
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2353,
+   "plays": 2354,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29025,
+   "plays": 29026,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -982,7 +982,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273c8a11e48c91a982d086afc69",
      "url": "https://open.spotify.com/track/5CQ30WqJwcep0pYcV4AMNc",
      "album_url": "https://open.spotify.com/album/44Ig8dzqOkvkGDzaUof9lK",
-     "plays": 703
+     "plays": 704
     },
     {
      "name": "Jet Airliner",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33302,
+   "plays": 33303,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9879,
+   "plays": 9880,
    "covers": [
     {
      "name": "Amazing",
@@ -1192,7 +1192,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273f1157b7dcd21bae0c2c75d89",
      "url": "https://open.spotify.com/track/1OxcIUqVmVYxT6427tbhDW",
      "album_url": "https://open.spotify.com/album/6MCNMOCRsh6nxs7PNzc0zN",
-     "plays": 426
+     "plays": 427
     },
     {
      "name": "Death Letter Blues",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15953,
+   "plays": 15954,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18968,
+   "plays": 18969,
    "covers": [
     {
      "name": "ERROR",
@@ -1474,7 +1474,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2736eccd72f6088746bbe6505e2",
      "url": "https://open.spotify.com/track/4c9i9qIhwRbajZi1L0rY6a",
      "album_url": "https://open.spotify.com/album/4vRrW6y94BPhKv7PddBJ38",
-     "plays": 434
+     "plays": 435
     },
     {
      "name": "VENT'ANNI",
