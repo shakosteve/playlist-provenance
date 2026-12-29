@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-29T00:10:09Z",
- "synced": "2026-12-29T00:10:02Z",
+ "generated": "2026-12-29T00:40:10Z",
+ "synced": "2026-12-29T00:40:02Z",
  "totals": {
   "plays": 126686,
   "hours": 8616.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Cuban ordeals: Trump launches strike",
+   "show": "Economist Podcasts",
+   "show_uri": "spotify:show:2ZFDmgDS2Z6xccP51s1zFQ",
+   "release_date": "2026-12-28",
+   "duration_ms": 1283735,
+   "image": "https://i.scdn.co/image/ab67656300005f1f46fa1dcc3690dc9df3d90818",
+   "first_seen": "2026-12-29T00:40:02Z",
+   "progress_ms": 583640,
+   "last_seen": "2026-12-29T00:40:02Z",
+   "url": "https://open.spotify.com/episode/460ut7d2nqdo2XBRnjoaQT",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f3d63c8a3f5c8f7b8b0c1443b"
+  },
+  {
    "name": "Calling It ‘Phase One,’ Donald Trump Orders a Military Strike on Cuba",
    "show": "WSJ Opinion: Potomac Watch",
    "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-27T14:40:02Z",
    "url": "https://open.spotify.com/episode/2Nef1vvCrn8Qxc88swWXop",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
-  },
-  {
-   "name": "Sophie on the Indiana Fever’s Coaching Change",
-   "show": "No Hesitation with Sophie Cunningham & Drew Hanlen",
-   "show_uri": "spotify:show:0wBDPmxsp4ivXog31cGmTX",
-   "release_date": "2026-12-17",
-   "duration_ms": 3971866,
-   "image": "https://i.scdn.co/image/ab67656300005f1fef3a9ddf64200f933afe0183",
-   "first_seen": "2026-12-27T03:40:03Z",
-   "progress_ms": 3971866,
-   "last_seen": "2026-12-27T06:10:02Z",
-   "url": "https://open.spotify.com/episode/74Bgg12qPaD8zDadzahOFS",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1ff71d281479683178fec972fc"
   }
  ],
  "top_shows": [
