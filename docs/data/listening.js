@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-29T21:40:07Z",
- "synced": "2026-12-29T21:40:02Z",
+ "generated": "2026-12-29T22:40:07Z",
+ "synced": "2026-12-29T22:40:02Z",
  "totals": {
-  "plays": 126745,
-  "hours": 8621.0,
+  "plays": 126749,
+  "hours": 8621.2,
   "artists": 706,
   "albums": 1548,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Brown Sugar",
+   "artist": "The Rolling Stones",
+   "album": "Hot Rocks 1964-1971",
+   "year": 1971,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b11b3fc3c89477a7dd473bd7",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b11b3fc3c89477a7dd473bd7",
+   "url": "https://open.spotify.com/track/34K7nU8EWQIRI93RfqhdRJ",
+   "album_url": "https://open.spotify.com/album/0aqZJlugIkTUWW1sa4BANp",
+   "played_at": "2026-12-29T22:39:36.491Z"
+  },
+  {
+   "name": "The Sound of Silence",
+   "artist": "Disturbed",
+   "album": "Immortalized (Deluxe Edition)",
+   "year": 2015,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a58c62e75b82e9c3b47d9ef3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a58c62e75b82e9c3b47d9ef3",
+   "url": "https://open.spotify.com/track/0eZBeB2xFIS65jQHerispi",
+   "album_url": "https://open.spotify.com/album/1ROVEUk4lc2vD4a0IN1TWS",
+   "played_at": "2026-12-29T22:35:46.790Z"
+  },
+  {
+   "name": "Whole Lotta Love - 1990 Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin II (1994 Remaster)",
+   "year": 1969,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fc4f17340773c6c3579fea0d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fc4f17340773c6c3579fea0d",
+   "url": "https://open.spotify.com/track/0hCB0YR03f6AmQaHbwWDe8",
+   "album_url": "https://open.spotify.com/album/70lQYZtypdCALtFVlQAcvx",
+   "played_at": "2026-12-29T22:31:36.576Z"
+  },
+  {
+   "name": "My Generation - Mono Version",
+   "artist": "The Who",
+   "album": "The Who Sings My Generation (U.S. Version)",
+   "year": 1966,
+   "image": "https://i.scdn.co/image/ab67616d00001e02cbee7274742b0471f39bb8c8",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273cbee7274742b0471f39bb8c8",
+   "url": "https://open.spotify.com/track/45s88Xopo6KvHc0PQ05aGg",
+   "album_url": "https://open.spotify.com/album/4upv5ZjkKMIUBjFNthFQih",
+   "played_at": "2026-12-29T22:16:53.722Z"
+  },
   {
    "name": "Crazy",
    "artist": "Aerosmith",
@@ -493,50 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3ZP18us6p6LHOZMG1LLUjF",
    "album_url": "https://open.spotify.com/album/4vAhQeeWkSjVn0p5GAaLBx",
    "played_at": "2026-12-29T14:36:01.982Z"
-  },
-  {
-   "name": "Survive - Live from Auditorio Nacional, CDMX",
-   "artist": "The Warning",
-   "album": "Live from Auditorio Nacional, CDMX",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
-   "url": "https://open.spotify.com/track/5T3GENlcRcJH3caFS2tUj0",
-   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-   "played_at": "2026-12-29T14:32:00.380Z"
-  },
-  {
-   "name": "Dr. Feelgood",
-   "artist": "Mötley Crüe",
-   "album": "Dr. Feelgood",
-   "year": 1989,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fc30908354ee3be55dc6feb2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fc30908354ee3be55dc6feb2",
-   "url": "https://open.spotify.com/track/5dnwXK73BDZ0H2L06ZrKcE",
-   "album_url": "https://open.spotify.com/album/4MDYr65P5RQb6VHt80T3o8",
-   "played_at": "2026-12-29T14:26:49.116Z"
-  },
-  {
-   "name": "Walkin' On The Sun",
-   "artist": "Smash Mouth",
-   "album": "Fush Yu Mang (20th Anniversary Edition)",
-   "year": 1997,
-   "image": "https://i.scdn.co/image/ab67616d00001e0266ec7d795b727cd90bd09690",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27366ec7d795b727cd90bd09690",
-   "url": "https://open.spotify.com/track/4TQeNHx85xcP9YRkvJC6K1",
-   "album_url": "https://open.spotify.com/album/1CsztoJYGwGURMCppulrOt",
-   "played_at": "2026-12-29T14:21:58.703Z"
-  },
-  {
-   "name": "Turning Back the Time",
-   "artist": "Foreigner",
-   "album": "Turning Back the Time",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e026d2fda7a23fa14e019a60b46",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736d2fda7a23fa14e019a60b46",
-   "url": "https://open.spotify.com/track/0OULlj9KLRXrQCIpF6Y2MB",
-   "album_url": "https://open.spotify.com/album/0OJ57wFQe0A7cGS1RrHyVv",
-   "played_at": "2026-12-29T14:18:30.423Z"
   }
  ],
  "top_artists": [
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2357,
+   "plays": 2358,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7151,
+   "plays": 7153,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -855,7 +855,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273fc4f17340773c6c3579fea0d",
      "url": "https://open.spotify.com/track/0hCB0YR03f6AmQaHbwWDe8",
      "album_url": "https://open.spotify.com/album/70lQYZtypdCALtFVlQAcvx",
-     "plays": 446
+     "plays": 447
     },
     {
      "name": "All Along the Watchtower",
@@ -888,7 +888,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273cbee7274742b0471f39bb8c8",
      "url": "https://open.spotify.com/track/45s88Xopo6KvHc0PQ05aGg",
      "album_url": "https://open.spotify.com/album/4upv5ZjkKMIUBjFNthFQih",
-     "plays": 242
+     "plays": 243
     },
     {
      "name": "Oh Well, Pt. 1 - 2013 Remaster",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29040,
+   "plays": 29041,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15962,
+   "plays": 15963,
    "covers": [
     {
      "name": "XXI Century Blood",
