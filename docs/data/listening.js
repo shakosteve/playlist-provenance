@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-29T20:10:07Z",
- "synced": "2026-12-29T20:10:02Z",
+ "generated": "2026-12-29T20:40:09Z",
+ "synced": "2026-12-29T20:40:02Z",
  "totals": {
-  "plays": 126739,
-  "hours": 8620.5,
+  "plays": 126744,
+  "hours": 8620.9,
   "artists": 706,
   "albums": 1548,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "I'd Do Anything For Love (But I Won't Do That) - Single Edit",
+   "artist": "Meat Loaf",
+   "album": "Bat Out Of Hell II: Back Into Hell",
+   "year": 1993,
+   "image": "https://i.scdn.co/image/ab67616d00001e02577bafd70c666aac2e72f69d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273577bafd70c666aac2e72f69d",
+   "url": "https://open.spotify.com/track/391CwgcBxvUHmEKda2b5In",
+   "album_url": "https://open.spotify.com/album/2frbTcZJoMRuAbeXpuOx0Z",
+   "played_at": "2026-12-29T20:26:30.704Z"
+  },
+  {
+   "name": "Eternal Love",
+   "artist": "The Warning",
+   "album": "ESCAPE THE MIND",
+   "year": 2015,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ebd25082bf514bd05cc4cfd2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
+   "url": "https://open.spotify.com/track/53sRcXJjU8aS7cDoHCu8bv",
+   "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
+   "played_at": "2026-12-29T20:21:13.796Z"
+  },
+  {
+   "name": "Uncle Tom's Cabin",
+   "artist": "Warrant",
+   "album": "Cherry Pie",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ca00891c544ffcab44bf7a34",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ca00891c544ffcab44bf7a34",
+   "url": "https://open.spotify.com/track/3WW3g2scq0m7ZY5JCxrdWw",
+   "album_url": "https://open.spotify.com/album/4LgsHyufRmmcB1HIqTES19",
+   "played_at": "2026-12-29T20:17:43.738Z"
+  },
+  {
+   "name": "Small Town",
+   "artist": "John Mellencamp",
+   "album": "Scarecrow",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b46e7ea6a6b2fa45caa23393",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b46e7ea6a6b2fa45caa23393",
+   "url": "https://open.spotify.com/track/2HsjJJL4DhPCzMlnaGv7ap",
+   "album_url": "https://open.spotify.com/album/1BYEhfr8qQGNhbqPAbfnxk",
+   "played_at": "2026-12-29T20:13:41.704Z"
+  },
+  {
+   "name": "Man On The Silver Mountain",
+   "artist": "Rainbow",
+   "album": "Ritchie Blackmore's Rainbow",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e023626f32e555553b537a6493f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733626f32e555553b537a6493f",
+   "url": "https://open.spotify.com/track/52bzQkgk8TznulGvKOPQTK",
+   "album_url": "https://open.spotify.com/album/3LXOrVXLXwRiOguE446OZo",
+   "played_at": "2026-12-29T20:09:59.609Z"
+  },
   {
    "name": "Hell You Call A Dream - Live from Auditorio Nacional, CDMX",
    "artist": "The Warning",
@@ -482,67 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2uuMXKKmdXrY2XxsqTsGp0",
    "album_url": "https://open.spotify.com/album/4wExFfncaUIqSgoxnqa3Eh",
    "played_at": "2026-12-29T13:36:27.133Z"
-  },
-  {
-   "name": "If I Had a Heart",
-   "artist": "Fever Ray",
-   "album": "Fever Ray",
-   "year": 2009,
-   "image": "https://i.scdn.co/image/ab67616d00001e02707831d5303efb3caa6c723e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273707831d5303efb3caa6c723e",
-   "url": "https://open.spotify.com/track/3eJyXwiYepWvEDKABhm7lL",
-   "album_url": "https://open.spotify.com/album/019nA7vSKz0dD5yRKYRpbM",
-   "played_at": "2026-12-29T13:33:59.990Z"
-  },
-  {
-   "name": "XXI Century Blood",
-   "artist": "The Warning",
-   "album": "XXI Century Blood",
-   "year": 2017,
-   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
-   "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
-   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "played_at": "2026-12-29T13:30:09.536Z"
-  },
-  {
-   "name": "Demon Fire",
-   "artist": "AC/DC",
-   "album": "POWER UP",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e026ee202215547101d947d4b9f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736ee202215547101d947d4b9f",
-   "url": "https://open.spotify.com/track/6jtUOVRO4p09Z7E35ERRL7",
-   "album_url": "https://open.spotify.com/album/3bTNxJYk2bwdWBMtrjBxb0",
-   "played_at": "2026-12-29T13:26:11.826Z"
-  },
-  {
-   "name": "Wildfire",
-   "artist": "The Warning",
-   "album": "XXI Century Blood",
-   "year": 2017,
-   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
-   "url": "https://open.spotify.com/track/5z8BrKpxvNqcsSQKzwYODJ",
-   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "played_at": "2026-12-29T13:22:40.956Z"
-  },
-  {
-   "name": "Brown Sugar",
-   "artist": "The Rolling Stones",
-   "album": "Hot Rocks 1964-1971",
-   "year": 1971,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b11b3fc3c89477a7dd473bd7",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b11b3fc3c89477a7dd473bd7",
-   "url": "https://open.spotify.com/track/34K7nU8EWQIRI93RfqhdRJ",
-   "album_url": "https://open.spotify.com/album/0aqZJlugIkTUWW1sa4BANp",
-   "played_at": "2026-12-29T13:19:08.190Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10832,
+   "plays": 10833,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29039,
+   "plays": 29040,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33314,
+   "plays": 33315,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9884,
+   "plays": 9886,
    "covers": [
     {
      "name": "Amazing",
@@ -1159,7 +1159,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ca00891c544ffcab44bf7a34",
      "url": "https://open.spotify.com/track/3WW3g2scq0m7ZY5JCxrdWw",
      "album_url": "https://open.spotify.com/album/4LgsHyufRmmcB1HIqTES19",
-     "plays": 498
+     "plays": 499
     },
     {
      "name": "The Sign",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15961,
+   "plays": 15962,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1358,7 +1358,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
      "url": "https://open.spotify.com/track/2drd2oHqFi0PCW13FXQnDG",
      "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
-     "plays": 527
+     "plays": 528
     },
     {
      "name": "If You Want Blood (You've Got It)",
