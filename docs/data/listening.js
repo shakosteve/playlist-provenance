@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-29T18:10:09Z",
- "synced": "2026-12-29T18:10:02Z",
+ "generated": "2026-12-29T18:40:08Z",
+ "synced": "2026-12-29T18:40:01Z",
  "totals": {
-  "plays": 126723,
-  "hours": 8619.4,
+  "plays": 126726,
+  "hours": 8619.6,
   "artists": 706,
   "albums": 1548,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "End of You",
+   "artist": "Poppy, Amy Lee, Courtney LaPlante",
+   "album": "End of You",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e02460c53e36b10048efc49e76c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273460c53e36b10048efc49e76c",
+   "url": "https://open.spotify.com/track/0PsFsv5xUyX06ZhIEtFkeA",
+   "album_url": "https://open.spotify.com/album/7heJiiZpgQXmqVIoz2Fra1",
+   "played_at": "2026-12-29T18:19:40.972Z"
+  },
+  {
+   "name": "Just Like Paradise",
+   "artist": "David Lee Roth",
+   "album": "Skyscraper",
+   "year": 1988,
+   "image": "https://i.scdn.co/image/ab67616d00001e0296e6dd224811d84e0f3f625f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27396e6dd224811d84e0f3f625f",
+   "url": "https://open.spotify.com/track/5ZY7Gug850kv4heJcWZGHM",
+   "album_url": "https://open.spotify.com/album/2mYFKWSxCYhLHSXsjLDmp4",
+   "played_at": "2026-12-29T18:16:27.583Z"
+  },
+  {
+   "name": "Lola (2020 Stereo Remaster)",
+   "artist": "The Kinks",
+   "album": "Lola Versus Powerman and the Moneygoround, Pt. 1",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e02da0e0c87f57499b479e7da59",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273da0e0c87f57499b479e7da59",
+   "url": "https://open.spotify.com/track/4Tjs8b6jL1s18sjURJtswp",
+   "album_url": "https://open.spotify.com/album/6cv47fKkAyi9Lm5wwud4It",
+   "played_at": "2026-12-29T18:12:23.883Z"
+  },
   {
    "name": "You're in Love",
    "artist": "Ratt",
@@ -504,39 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4Dw1w3bprMS75iedRNka6Y",
    "album_url": "https://open.spotify.com/album/2rStAGZsPFrPDZ039u8ZUR",
    "played_at": "2026-12-28T19:09:27.452Z"
-  },
-  {
-   "name": "Queen of the Murder Scene",
-   "artist": "The Warning",
-   "album": "Queen of the Murder Scene",
-   "year": 2018,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e0871bbaad013df7b7e56c2a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
-   "url": "https://open.spotify.com/track/7HngxvXTrk1leMvF8QNeyl",
-   "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-   "played_at": "2026-12-28T18:49:57.942Z"
-  },
-  {
-   "name": "Look What The Cat Dragged In",
-   "artist": "Poison",
-   "album": "Look What The Cat Dragged In - 20th Anniversary Edition",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d007e25f2264718c5a9dde34",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d007e25f2264718c5a9dde34",
-   "url": "https://open.spotify.com/track/5DmRCfszmaz7osOPCmAHVI",
-   "album_url": "https://open.spotify.com/album/2SkbSj0eZ2H5uqKYEnMmIe",
-   "played_at": "2026-12-28T18:40:06.483Z"
-  },
-  {
-   "name": "Billie Jean",
-   "artist": "Michael Jackson",
-   "album": "Thriller 25 Super Deluxe Edition",
-   "year": 2008,
-   "image": "https://i.scdn.co/image/ab67616d00001e024121faee8df82c526cbab2be",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734121faee8df82c526cbab2be",
-   "url": "https://open.spotify.com/track/5ChkMS8OtdzJeqyybCc9R5",
-   "album_url": "https://open.spotify.com/album/1C2h7mLntPSeVYciMRTF4a",
-   "played_at": "2026-12-28T18:36:55.232Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29034,
+   "plays": 29035,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33309,
+   "plays": 33310,
    "covers": [
     {
      "name": "Back In Black",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18978,
+   "plays": 18979,
    "covers": [
     {
      "name": "ERROR",
