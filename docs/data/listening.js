@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-29T12:10:09Z",
- "synced": "2026-12-29T12:10:02Z",
+ "generated": "2026-12-29T12:40:08Z",
+ "synced": "2026-12-29T12:40:02Z",
  "totals": {
   "plays": 126686,
   "hours": 8616.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Ironing man: rise of the home robots",
+   "show": "Economist Podcasts",
+   "show_uri": "spotify:show:2ZFDmgDS2Z6xccP51s1zFQ",
+   "release_date": "2026-12-29",
+   "duration_ms": 1472130,
+   "image": "https://i.scdn.co/image/ab67656300005f1f3130734859f2140fa3bc9eb8",
+   "first_seen": "2026-12-29T12:40:02Z",
+   "progress_ms": 1454457,
+   "last_seen": "2026-12-29T12:40:02Z",
+   "url": "https://open.spotify.com/episode/41BDVDMbZUp3YcLwsohfS7",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f3d63c8a3f5c8f7b8b0c1443b"
+  },
+  {
    "name": "Wars, AI and the Knicks: Looking Back on 2026",
    "show": "The Journal.",
    "show_uri": "spotify:show:0KxdEdeY2Wb3zr28dMlQva",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-28T04:10:03Z",
    "url": "https://open.spotify.com/episode/0OL0HRXDKyD97xj2MJSSil",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f4b328600f6be4cce175cc6b9"
-  },
-  {
-   "name": "The Christmas-ish Episode",
-   "show": "Getting Hammered®",
-   "show_uri": "spotify:show:53vma6orvxtnzLmO5P8yLQ",
-   "release_date": "2026-12-23",
-   "duration_ms": 3828412,
-   "image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8",
-   "first_seen": "2026-12-28T03:40:02Z",
-   "progress_ms": 405997,
-   "last_seen": "2026-12-28T03:40:02Z",
-   "url": "https://open.spotify.com/episode/6ToZWMnG09n9PSRZFFPevX",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8"
   }
  ],
  "top_shows": [
