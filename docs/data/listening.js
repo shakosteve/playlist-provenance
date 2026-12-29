@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-29T20:40:09Z",
- "synced": "2026-12-29T20:40:02Z",
+ "generated": "2026-12-29T21:40:07Z",
+ "synced": "2026-12-29T21:40:02Z",
  "totals": {
-  "plays": 126744,
-  "hours": 8620.9,
+  "plays": 126745,
+  "hours": 8621.0,
   "artists": 706,
   "albums": 1548,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Crazy",
+   "artist": "Aerosmith",
+   "album": "Get A Grip",
+   "year": 1993,
+   "image": "https://i.scdn.co/image/ab67616d00001e0291b246743456e285a20a46ed",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27391b246743456e285a20a46ed",
+   "url": "https://open.spotify.com/track/3QxKpdTB8ZSFn8MGeCCpsQ",
+   "album_url": "https://open.spotify.com/album/180jTzor4W2MQ9HW5h5Fh4",
+   "played_at": "2026-12-29T21:04:14.021Z"
+  },
   {
    "name": "I'd Do Anything For Love (But I Won't Do That) - Single Edit",
    "artist": "Meat Loaf",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0OULlj9KLRXrQCIpF6Y2MB",
    "album_url": "https://open.spotify.com/album/0OJ57wFQe0A7cGS1RrHyVv",
    "played_at": "2026-12-29T14:18:30.423Z"
-  },
-  {
-   "name": "Immigrant Song - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Mothership (Remastered)",
-   "year": 2007,
-   "image": "https://i.scdn.co/image/ab67616d00001e0222f1b6c28ce5735646b2e569",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27322f1b6c28ce5735646b2e569",
-   "url": "https://open.spotify.com/track/2uuMXKKmdXrY2XxsqTsGp0",
-   "album_url": "https://open.spotify.com/album/4wExFfncaUIqSgoxnqa3Eh",
-   "played_at": "2026-12-29T13:36:27.133Z"
   }
  ],
  "top_artists": [
@@ -554,7 +554,7 @@ window.LISTENING = {
   },
   {
    "name": "Aerosmith",
-   "plays": 2620,
+   "plays": 2621,
    "url": "https://open.spotify.com/artist/7Ey4PD4MYsKc5I2dolUwbH",
    "image": "https://i.scdn.co/image/ab67616d00001e02587b26d49596162397b29ec8"
   },
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9886,
+   "plays": 9887,
    "covers": [
     {
      "name": "Amazing",
