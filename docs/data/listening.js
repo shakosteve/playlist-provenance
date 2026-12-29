@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-29T15:10:08Z",
- "synced": "2026-12-29T15:10:02Z",
+ "generated": "2026-12-29T15:40:09Z",
+ "synced": "2026-12-29T15:40:02Z",
  "totals": {
-  "plays": 126707,
-  "hours": 8618.3,
+  "plays": 126714,
+  "hours": 8618.8,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Long Long Time",
+   "artist": "Linda Ronstadt",
+   "album": "Silk Purse",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e024de8bcd79e1f0f4a23b4f007",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734de8bcd79e1f0f4a23b4f007",
+   "url": "https://open.spotify.com/track/1khA4hwhZD4HMecyE1e9U1",
+   "album_url": "https://open.spotify.com/album/33w9uBzKNuGxvJwcMMNs2G",
+   "played_at": "2026-12-29T15:37:46.511Z"
+  },
+  {
+   "name": "Surfin' U.S.A. - Remastered 2001",
+   "artist": "The Beach Boys",
+   "album": "Surfin' USA (Remastered)",
+   "year": 1963,
+   "image": "https://i.scdn.co/image/ab67616d00001e027cb33b8fab5302942e6a78fb",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2737cb33b8fab5302942e6a78fb",
+   "url": "https://open.spotify.com/track/0wz1LjDb9ZNEYwOmDJ3Q4b",
+   "album_url": "https://open.spotify.com/album/6u5tGarzvESDsQiIpC4SlI",
+   "played_at": "2026-12-29T15:31:03.982Z"
+  },
+  {
+   "name": "You Oughta Know - Live at Sirius XM",
+   "artist": "The Warning, Sumerian Pictures",
+   "album": "Mile End Kicks (Music Inspired by the Motion Picture)",
+   "year": 2026,
+   "image": "https://i.scdn.co/image/ab67616d00001e02426c98d50c807024bfc509a6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273426c98d50c807024bfc509a6",
+   "url": "https://open.spotify.com/track/4TnMnhX1VRWglXugKr9lVq",
+   "album_url": "https://open.spotify.com/album/0OTY8JEbQX6tlrH5eJZG13",
+   "played_at": "2026-12-29T15:28:34.112Z"
+  },
+  {
+   "name": "Let It All Go",
+   "artist": "Beats Antique, Preservation Hall Jazz Band",
+   "album": "Shadowbox",
+   "year": 2016,
+   "image": "https://i.scdn.co/image/ab67616d00001e0200a7c78579418967f80cbfb2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27300a7c78579418967f80cbfb2",
+   "url": "https://open.spotify.com/track/5xDBeP7eDtTIh9xlWG1ZuZ",
+   "album_url": "https://open.spotify.com/album/4a9ZBC1e52r3z79P3MX6zn",
+   "played_at": "2026-12-29T15:24:24.311Z"
+  },
+  {
+   "name": "My Way, Soon",
+   "artist": "Greta Van Fleet",
+   "album": "Broken Bells",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e029163a72affa104f29fc576fb",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2739163a72affa104f29fc576fb",
+   "url": "https://open.spotify.com/track/2IsuiHhWDj8ByvznN04v7S",
+   "album_url": "https://open.spotify.com/album/1rWkxCNuPFzDRFANL8lLnG",
+   "played_at": "2026-12-29T15:20:21.612Z"
+  },
+  {
+   "name": "Rock & Roll Band",
+   "artist": "Boston",
+   "album": "Boston",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e028c1fadcc997a65384f34d694",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
+   "url": "https://open.spotify.com/track/5E89Izp4YhPyNShoxiOJ1u",
+   "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
+   "played_at": "2026-12-29T15:16:05.810Z"
+  },
+  {
+   "name": "Light My Fire",
+   "artist": "The Doors",
+   "album": "The Doors",
+   "year": 1967,
+   "image": "https://i.scdn.co/image/ab67616d00001e0200d037dd3dfb578da4692088",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27300d037dd3dfb578da4692088",
+   "url": "https://open.spotify.com/track/5uvosCdMlFdTXhoazkTI5R",
+   "album_url": "https://open.spotify.com/album/1jWmEhn3ggaL6isoyLfwBn",
+   "played_at": "2026-12-29T15:13:05.028Z"
+  },
   {
    "name": "Reminiscing - Remastered 2010",
    "artist": "Little River Band",
@@ -460,89 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1OxcIUqVmVYxT6427tbhDW",
    "album_url": "https://open.spotify.com/album/6MCNMOCRsh6nxs7PNzc0zN",
    "played_at": "2026-12-28T17:09:43.248Z"
-  },
-  {
-   "name": "Fly Like An Eagle - Live",
-   "artist": "Steve Miller Band",
-   "album": "Live! Breaking Ground August 3, 1977",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02bb8183e59cd224aa51e51b0f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273bb8183e59cd224aa51e51b0f",
-   "url": "https://open.spotify.com/track/5ltZYU8LCCMZVU8CVTY2Jc",
-   "album_url": "https://open.spotify.com/album/1GYpibjfj4EFsTsTI1DDjh",
-   "played_at": "2026-12-28T17:06:01.447Z"
-  },
-  {
-   "name": "Bad News",
-   "artist": "NOAPOLOGY",
-   "album": "Uncovered",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e2128ce797b85ee7de274abb",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e2128ce797b85ee7de274abb",
-   "url": "https://open.spotify.com/track/6WXnv6IZK6ogP6ZJnmQbwr",
-   "album_url": "https://open.spotify.com/album/3xhloSIytfKpvaWWrMHjOs",
-   "played_at": "2026-12-28T16:58:40.647Z"
-  },
-  {
-   "name": "We Are the Champions",
-   "artist": "Queen",
-   "album": "News Of The World",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e026c74d509c1581f8e0a35391b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736c74d509c1581f8e0a35391b",
-   "url": "https://open.spotify.com/track/0saBeiGcu2dECTvAknHPzL",
-   "album_url": "https://open.spotify.com/album/7hq6mnrJ7CWbemk6B3H8PJ",
-   "played_at": "2026-12-28T16:55:38.249Z"
-  },
-  {
-   "name": "The Wizard - 2014 Remaster",
-   "artist": "Black Sabbath",
-   "album": "Black Sabbath (2014 Remaster)",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e02975ae67d8fb422586b8e2f83",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273975ae67d8fb422586b8e2f83",
-   "url": "https://open.spotify.com/track/6sjTzevtstOxOMsFsypsEm",
-   "album_url": "https://open.spotify.com/album/4ZLy3U2q17Yjw7jkjXPJQj",
-   "played_at": "2026-12-28T16:52:37.247Z"
-  },
-  {
-   "name": "Nobody's Fault but Mine - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Presence (Remaster)",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e0227f6c518a8e36d45b5e7d95e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27327f6c518a8e36d45b5e7d95e",
-   "url": "https://open.spotify.com/track/6unmtLYQ2LQ1Cg4IdAiU9g",
-   "album_url": "https://open.spotify.com/album/3uhD8hNpb0m3iIZ18RHH5u",
-   "played_at": "2026-12-28T16:48:13.934Z"
-  },
-  {
-   "name": "Lola (2020 Stereo Remaster)",
-   "artist": "The Kinks",
-   "album": "Lola Versus Powerman and the Moneygoround, Pt. 1",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e02da0e0c87f57499b479e7da59",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273da0e0c87f57499b479e7da59",
-   "url": "https://open.spotify.com/track/4Tjs8b6jL1s18sjURJtswp",
-   "album_url": "https://open.spotify.com/album/6cv47fKkAyi9Lm5wwud4It",
-   "played_at": "2026-12-28T15:46:22.819Z"
-  },
-  {
-   "name": "Use My Voice",
-   "artist": "Evanescence",
-   "album": "The Bitter Truth",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e0240e5add4105560830fa644f6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27340e5add4105560830fa644f6",
-   "url": "https://open.spotify.com/track/1Buo891X2sWO0mFEr0VAmm",
-   "album_url": "https://open.spotify.com/album/5KbvYEF5b17V0ofM46iOVY",
-   "played_at": "2026-12-28T15:42:20.332Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10827,
+   "plays": 10828,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -677,7 +677,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
    "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
    "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-   "plays": 1125
+   "plays": 1126
   },
   {
    "name": "Leroy",
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7148,
+   "plays": 7150,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29031,
+   "plays": 29033,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -938,7 +938,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
      "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
      "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-     "plays": 1125
+     "plays": 1126
     },
     {
      "name": "Barracuda",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15957,
+   "plays": 15958,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18975,
+   "plays": 18977,
    "covers": [
     {
      "name": "ERROR",
@@ -1430,7 +1430,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2739163a72affa104f29fc576fb",
      "url": "https://open.spotify.com/track/2AxlSslgR8v0Hqq079x7vv",
      "album_url": "https://open.spotify.com/album/1rWkxCNuPFzDRFANL8lLnG",
-     "plays": 535
+     "plays": 536
     },
     {
      "name": "CHOKE - Live from Auditorio Nacional, CDMX",
