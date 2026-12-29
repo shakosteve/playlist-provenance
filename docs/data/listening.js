@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-29T16:10:08Z",
- "synced": "2026-12-29T16:10:02Z",
+ "generated": "2026-12-29T17:40:08Z",
+ "synced": "2026-12-29T17:40:02Z",
  "totals": {
-  "plays": 126719,
-  "hours": 8619.1,
+  "plays": 126721,
+  "hours": 8619.3,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "All Summer Long",
+   "artist": "Kid Rock",
+   "album": "Rock n Roll Jesus",
+   "year": 2007,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a3473085a2a48547a5c290a8",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a3473085a2a48547a5c290a8",
+   "url": "https://open.spotify.com/track/5rX6C5QVvvZB7XckETNych",
+   "album_url": "https://open.spotify.com/album/2xChdOg0PvxzHzE1BooUpI",
+   "played_at": "2026-12-29T17:37:54.190Z"
+  },
+  {
+   "name": "Our Mistakes",
+   "artist": "The Warning",
+   "album": "XXI Century Blood",
+   "year": 2017,
+   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
+   "url": "https://open.spotify.com/track/1FY96pASVVaEI32SYk0HHV",
+   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
+   "played_at": "2026-12-29T17:32:55.987Z"
+  },
   {
    "name": "What You See Is What You Get",
    "artist": "Stoney, Meat Loaf",
@@ -515,34 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3NM2GsEUdDq2QYqXOMXZZW",
    "album_url": "https://open.spotify.com/album/5OhSZi1hTPDWarLDiUT3Si",
    "played_at": "2026-12-28T18:28:40.430Z"
-  },
-  {
-   "name": "I Hate Everything About You",
-   "artist": "Three Days Grace",
-   "album": "Three Days Grace",
-   "year": 2003,
-   "image": "https://i.scdn.co/image/ab67616d00001e025d4bd2c345c95e847b586403",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735d4bd2c345c95e847b586403",
-   "url": "https://open.spotify.com/track/0M955bMOoilikPXwKLYpoi",
-   "album_url": "https://open.spotify.com/album/13topfW33NjnACjnRiZBX7",
-   "played_at": "2026-12-28T17:38:39.548Z"
-  },
-  {
-   "name": "Rolling in the Deep",
-   "artist": "Adele",
-   "album": "21",
-   "year": 2011,
-   "image": "https://i.scdn.co/image/ab67616d00001e027e7e5dd9d1ab19fcded8a17f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2737e7e5dd9d1ab19fcded8a17f",
-   "url": "https://open.spotify.com/track/1c8gk2PeTE04A1pIDH9YMk",
-   "album_url": "https://open.spotify.com/album/0Lg1uZvI312TPqxNWShFXL",
-   "played_at": "2026-12-28T17:34:47.556Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10829,
+   "plays": 10830,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -611,7 +611,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
    "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
    "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "plays": 3517
+   "plays": 3518
   },
   {
    "name": "Dust to Dust",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12127,
+   "plays": 12128,
    "covers": [
     {
      "name": "Material Girl",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15960,
+   "plays": 15961,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1314,7 +1314,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
      "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
      "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-     "plays": 3517
+     "plays": 3518
     },
     {
      "name": "Dust to Dust",
