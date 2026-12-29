@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-29T22:40:07Z",
- "synced": "2026-12-29T22:40:02Z",
+ "generated": "2026-12-29T23:10:08Z",
+ "synced": "2026-12-29T23:10:01Z",
  "totals": {
-  "plays": 126749,
-  "hours": 8621.2,
+  "plays": 126751,
+  "hours": 8621.4,
   "artists": 706,
   "albums": 1548,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Demon Fire",
+   "artist": "AC/DC",
+   "album": "POWER UP",
+   "year": 2020,
+   "image": "https://i.scdn.co/image/ab67616d00001e026ee202215547101d947d4b9f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736ee202215547101d947d4b9f",
+   "url": "https://open.spotify.com/track/6jtUOVRO4p09Z7E35ERRL7",
+   "album_url": "https://open.spotify.com/album/3bTNxJYk2bwdWBMtrjBxb0",
+   "played_at": "2026-12-29T22:46:40.084Z"
+  },
+  {
+   "name": "Wildfire",
+   "artist": "The Warning",
+   "album": "XXI Century Blood",
+   "year": 2017,
+   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
+   "url": "https://open.spotify.com/track/5z8BrKpxvNqcsSQKzwYODJ",
+   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
+   "played_at": "2026-12-29T22:43:09.240Z"
+  },
   {
    "name": "Brown Sugar",
    "artist": "The Rolling Stones",
@@ -515,40 +537,18 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1H4idkmruFoJBg1DvUv2tY",
    "album_url": "https://open.spotify.com/album/257oomaawruFknt5wYCPDh",
    "played_at": "2026-12-29T14:47:49.585Z"
-  },
-  {
-   "name": "Shout",
-   "artist": "Tears For Fears",
-   "album": "Songs From The Big Chair",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e025e12c35cb4c848a927ef4b69",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735e12c35cb4c848a927ef4b69",
-   "url": "https://open.spotify.com/track/6UQDkQdtvj3f7F7edAsqda",
-   "album_url": "https://open.spotify.com/album/5STbVtgFy6y7uPshY1RRqb",
-   "played_at": "2026-12-29T14:42:36.155Z"
-  },
-  {
-   "name": "How Deep Is Your Love",
-   "artist": "Bee Gees",
-   "album": "How Can You Mend A Broken Heart",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e02bdcea025a483b9642f17a9f8",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273bdcea025a483b9642f17a9f8",
-   "url": "https://open.spotify.com/track/3ZP18us6p6LHOZMG1LLUjF",
-   "album_url": "https://open.spotify.com/album/4vAhQeeWkSjVn0p5GAaLBx",
-   "played_at": "2026-12-29T14:36:01.982Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10833,
+   "plays": 10834,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
   {
    "name": "AC/DC",
-   "plays": 4043,
+   "plays": 4044,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -611,7 +611,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
    "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
    "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "plays": 3518
+   "plays": 3519
   },
   {
    "name": "Dust to Dust",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15963,
+   "plays": 15964,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1314,7 +1314,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
      "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
      "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-     "plays": 3518
+     "plays": 3519
     },
     {
      "name": "Dust to Dust",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18981,
+   "plays": 18982,
    "covers": [
     {
      "name": "ERROR",
@@ -1452,7 +1452,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2736ee202215547101d947d4b9f",
      "url": "https://open.spotify.com/track/0sfdiwck2xr4PteGOdyOfz",
      "album_url": "https://open.spotify.com/album/3bTNxJYk2bwdWBMtrjBxb0",
-     "plays": 483
+     "plays": 484
     },
     {
      "name": "The Barbarians",
