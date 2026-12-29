@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-29T19:10:07Z",
- "synced": "2026-12-29T19:10:02Z",
+ "generated": "2026-12-29T19:40:09Z",
+ "synced": "2026-12-29T19:40:02Z",
  "totals": {
-  "plays": 126730,
-  "hours": 8620.0,
+  "plays": 126734,
+  "hours": 8620.2,
   "artists": 706,
   "albums": 1548,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Death Letter Blues",
+   "artist": "Son House",
+   "album": "Father Of The Delta Blues: The Complete 1965 Sessions",
+   "year": 1992,
+   "image": "https://i.scdn.co/image/ab67616d00001e02059c952d7ccc5a617cc9a383",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273059c952d7ccc5a617cc9a383",
+   "url": "https://open.spotify.com/track/0W0euvQlhbcsTydzsD4EQk",
+   "album_url": "https://open.spotify.com/album/5SsZBxF3sRSJnFd0rZ3vcF",
+   "played_at": "2026-12-29T19:23:57.096Z"
+  },
+  {
+   "name": "The Joker",
+   "artist": "Steve Miller Band",
+   "album": "Greatest Hits 1974-78",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273632b907273dba6a6062fb780",
+   "url": "https://open.spotify.com/track/6FKU84JHM1lbiy5Dx0Dyqd",
+   "album_url": "https://open.spotify.com/album/5hLazW5a3Ysgy3dncwGgUn",
+   "played_at": "2026-12-29T19:19:37.390Z"
+  },
+  {
+   "name": "Cat's in the Cradle",
+   "artist": "Harry Chapin",
+   "album": "Verities & Balderdash",
+   "year": 1974,
+   "image": "https://i.scdn.co/image/ab67616d00001e026f5f94a57fdb922f98b06e86",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736f5f94a57fdb922f98b06e86",
+   "url": "https://open.spotify.com/track/2obblQ6tcePeOEVJV6nEGD",
+   "album_url": "https://open.spotify.com/album/3nta4nhqWoWjc6LmHIB0kT",
+   "played_at": "2026-12-29T19:15:59.072Z"
+  },
+  {
+   "name": "Dirty Deeds Done Dirt Cheap",
+   "artist": "AC/DC",
+   "album": "Dirty Deeds Done Dirt Cheap",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e02dfce70698f4d925525383c7c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273dfce70698f4d925525383c7c",
+   "url": "https://open.spotify.com/track/2d4e45fmUnguxh6yqC7gNT",
+   "album_url": "https://open.spotify.com/album/76mvVgXOde87B9aOzLXCOI",
+   "played_at": "2026-12-29T19:12:15.691Z"
+  },
   {
    "name": "Groove Is in the Heart",
    "artist": "Deee-Lite",
@@ -493,50 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0MYNeFsKpzBHwrJGfWZysV",
    "album_url": "https://open.spotify.com/album/0NGM3Ftwjw0dLNpAowmz3x",
    "played_at": "2026-12-28T19:49:22.691Z"
-  },
-  {
-   "name": "Leaky Little Boat",
-   "artist": "Roger Clyne & The Peacemakers",
-   "album": "Americano",
-   "year": 2004,
-   "image": "https://i.scdn.co/image/ab67616d00001e022b6b176f0dcb55badc2c9458",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732b6b176f0dcb55badc2c9458",
-   "url": "https://open.spotify.com/track/1aStydRWaPMzwjxi5GAnkO",
-   "album_url": "https://open.spotify.com/album/1jbnwCuyLW2PHExqaZpGRJ",
-   "played_at": "2026-12-28T19:44:56.083Z"
-  },
-  {
-   "name": "Walk Like an Egyptian",
-   "artist": "The Bangles",
-   "album": "Different Light (Expanded Edition)",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e024aaad3bb593721bcaa6827d6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734aaad3bb593721bcaa6827d6",
-   "url": "https://open.spotify.com/track/5L6HNuXN71bfeuKXYtRasF",
-   "album_url": "https://open.spotify.com/album/7qEP3i0f0zfk6JUFW3SyeN",
-   "played_at": "2026-12-28T19:40:24.991Z"
-  },
-  {
-   "name": "Electric Blues",
-   "artist": "The Rumours",
-   "album": "Suck It",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e026eccd72f6088746bbe6505e2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736eccd72f6088746bbe6505e2",
-   "url": "https://open.spotify.com/track/1KhhVk0CgXQm1DYCCVJ2M1",
-   "album_url": "https://open.spotify.com/album/4vRrW6y94BPhKv7PddBJ38",
-   "played_at": "2026-12-28T19:37:01.182Z"
-  },
-  {
-   "name": "American Woman",
-   "artist": "Lenny Kravitz",
-   "album": "5",
-   "year": 1998,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f1157b7dcd21bae0c2c75d89",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f1157b7dcd21bae0c2c75d89",
-   "url": "https://open.spotify.com/track/3X6iIrFuQoCshIWBseEKPl",
-   "album_url": "https://open.spotify.com/album/6MCNMOCRsh6nxs7PNzc0zN",
-   "played_at": "2026-12-28T19:32:40.647Z"
   }
  ],
  "top_artists": [
@@ -548,7 +548,7 @@ window.LISTENING = {
   },
   {
    "name": "AC/DC",
-   "plays": 4042,
+   "plays": 4043,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -578,7 +578,7 @@ window.LISTENING = {
   },
   {
    "name": "Steve Miller Band",
-   "plays": 1980,
+   "plays": 1981,
    "url": "https://open.spotify.com/artist/6QtGlUje9TIkLrgPZrESuk",
    "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29036,
+   "plays": 29039,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -993,7 +993,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273632b907273dba6a6062fb780",
      "url": "https://open.spotify.com/track/2zI3bUYn2pcF27of6i2oqK",
      "album_url": "https://open.spotify.com/album/5hLazW5a3Ysgy3dncwGgUn",
-     "plays": 671
+     "plays": 672
     },
     {
      "name": "Take It Easy - 2013 Remaster",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9883,
+   "plays": 9884,
    "covers": [
     {
      "name": "Amazing",
@@ -1203,7 +1203,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273059c952d7ccc5a617cc9a383",
      "url": "https://open.spotify.com/track/0W0euvQlhbcsTydzsD4EQk",
      "album_url": "https://open.spotify.com/album/5SsZBxF3sRSJnFd0rZ3vcF",
-     "plays": 352
+     "plays": 353
     }
    ]
   },
