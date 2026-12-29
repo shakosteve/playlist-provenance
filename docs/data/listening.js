@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-29T01:40:08Z",
- "synced": "2026-12-29T01:40:02Z",
+ "generated": "2026-12-29T02:10:09Z",
+ "synced": "2026-12-29T02:10:02Z",
  "totals": {
   "plays": 126686,
   "hours": 8616.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Best Christmas Music + The High Speed Rail",
+   "show": "Fly on the Wall with Dana Carvey and David Spade",
+   "show_uri": "spotify:show:5mJq4a7j3fkJ6bJEVZL6zk",
+   "release_date": "2026-12-28",
+   "duration_ms": 3150001,
+   "image": "https://i.scdn.co/image/ab67656300005f1fa4e5aa013fad9a3783757038",
+   "first_seen": "2026-12-28T13:10:02Z",
+   "progress_ms": 1046202,
+   "last_seen": "2026-12-29T02:10:02Z",
+   "url": "https://open.spotify.com/episode/0eHCyxV7BSP3iUMRGCo2wk",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fa4e5aa013fad9a3783757038"
+  },
+  {
    "name": "The U.S. Strikes Cuba",
    "show": "The Journal.",
    "show_uri": "spotify:show:0KxdEdeY2Wb3zr28dMlQva",
@@ -1594,19 +1607,6 @@ window.LISTENING = {
    "last_seen": "2026-12-28T13:10:03Z",
    "url": "https://open.spotify.com/episode/2V7uI7lDgZG20npo6Dq6ip",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
-  },
-  {
-   "name": "Best Christmas Music + The High Speed Rail",
-   "show": "Fly on the Wall with Dana Carvey and David Spade",
-   "show_uri": "spotify:show:5mJq4a7j3fkJ6bJEVZL6zk",
-   "release_date": "2026-12-28",
-   "duration_ms": 3150001,
-   "image": "https://i.scdn.co/image/ab67656300005f1fa4e5aa013fad9a3783757038",
-   "first_seen": "2026-12-28T13:10:02Z",
-   "progress_ms": 233848,
-   "last_seen": "2026-12-28T13:10:02Z",
-   "url": "https://open.spotify.com/episode/0eHCyxV7BSP3iUMRGCo2wk",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fa4e5aa013fad9a3783757038"
   },
   {
    "name": "What Would Happen If We Met Aliens?: The Twelve Ideas of Christmas",
