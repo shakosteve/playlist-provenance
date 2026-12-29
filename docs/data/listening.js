@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-29T19:40:09Z",
- "synced": "2026-12-29T19:40:02Z",
+ "generated": "2026-12-29T20:10:07Z",
+ "synced": "2026-12-29T20:10:02Z",
  "totals": {
-  "plays": 126734,
-  "hours": 8620.2,
+  "plays": 126739,
+  "hours": 8620.5,
   "artists": 706,
   "albums": 1548,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Hell You Call A Dream - Live from Auditorio Nacional, CDMX",
+   "artist": "The Warning",
+   "album": "Live from Auditorio Nacional, CDMX",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
+   "url": "https://open.spotify.com/track/07koXm5HsK6Dm2afr7JvKX",
+   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
+   "played_at": "2026-12-29T20:05:21.908Z"
+  },
+  {
+   "name": "Handle With Care",
+   "artist": "Traveling Wilburys",
+   "album": "The Traveling Wilburys, Vol. 1",
+   "year": 1988,
+   "image": "https://i.scdn.co/image/ab67616d00001e023689e500e90daf0c4e9cb37f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733689e500e90daf0c4e9cb37f",
+   "url": "https://open.spotify.com/track/1G0ku3TLCGwrAHj9WPudKX",
+   "album_url": "https://open.spotify.com/album/4zcvamWINofMEwG74kvQl1",
+   "played_at": "2026-12-29T20:02:18.409Z"
+  },
+  {
+   "name": "California Girls",
+   "artist": "David Lee Roth",
+   "album": "Crazy from the Heat",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e0266e28c0e65ec2e3886a57a6a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27366e28c0e65ec2e3886a57a6a",
+   "url": "https://open.spotify.com/track/4H3vuLX59XPqdtTpIesGyS",
+   "album_url": "https://open.spotify.com/album/2CLt8z7ozftRAx6I37C7rE",
+   "played_at": "2026-12-29T19:58:58.307Z"
+  },
+  {
+   "name": "Rainbow in the Dark",
+   "artist": "Dio",
+   "album": "Holy Diver",
+   "year": 1983,
+   "image": "https://i.scdn.co/image/ab67616d00001e022457ab409ae106f8ae1dff89",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2732457ab409ae106f8ae1dff89",
+   "url": "https://open.spotify.com/track/2PpNgmrS9mAyrkRAwn6YPq",
+   "album_url": "https://open.spotify.com/album/2ivNJLSx8Rbvnsvcn01Yt3",
+   "played_at": "2026-12-29T19:56:06.406Z"
+  },
   {
    "name": "Death Letter Blues",
    "artist": "Son House",
@@ -493,56 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/34K7nU8EWQIRI93RfqhdRJ",
    "album_url": "https://open.spotify.com/album/0aqZJlugIkTUWW1sa4BANp",
    "played_at": "2026-12-29T13:19:08.190Z"
-  },
-  {
-   "name": "The Sound of Silence",
-   "artist": "Disturbed",
-   "album": "Immortalized (Deluxe Edition)",
-   "year": 2015,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a58c62e75b82e9c3b47d9ef3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a58c62e75b82e9c3b47d9ef3",
-   "url": "https://open.spotify.com/track/0eZBeB2xFIS65jQHerispi",
-   "album_url": "https://open.spotify.com/album/1ROVEUk4lc2vD4a0IN1TWS",
-   "played_at": "2026-12-29T13:15:18.492Z"
-  },
-  {
-   "name": "Whole Lotta Love - 1990 Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Led Zeppelin II (1994 Remaster)",
-   "year": 1969,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fc4f17340773c6c3579fea0d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fc4f17340773c6c3579fea0d",
-   "url": "https://open.spotify.com/track/0hCB0YR03f6AmQaHbwWDe8",
-   "album_url": "https://open.spotify.com/album/70lQYZtypdCALtFVlQAcvx",
-   "played_at": "2026-12-29T13:09:26.027Z"
-  },
-  {
-   "name": "My Generation - Mono Version",
-   "artist": "The Who",
-   "album": "The Who Sings My Generation (U.S. Version)",
-   "year": 1966,
-   "image": "https://i.scdn.co/image/ab67616d00001e02cbee7274742b0471f39bb8c8",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273cbee7274742b0471f39bb8c8",
-   "url": "https://open.spotify.com/track/45s88Xopo6KvHc0PQ05aGg",
-   "album_url": "https://open.spotify.com/album/4upv5ZjkKMIUBjFNthFQih",
-   "played_at": "2026-12-29T13:03:50.289Z"
-  },
-  {
-   "name": "Locomotive Breath",
-   "artist": "Jethro Tull",
-   "album": "Aqualung (Special Edition)",
-   "year": 1971,
-   "image": "https://i.scdn.co/image/ab67616d00001e028bc3269ba09264dcf9a5b924",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738bc3269ba09264dcf9a5b924",
-   "url": "https://open.spotify.com/track/0MYNeFsKpzBHwrJGfWZysV",
-   "album_url": "https://open.spotify.com/album/0NGM3Ftwjw0dLNpAowmz3x",
-   "played_at": "2026-12-28T19:49:22.691Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10831,
+   "plays": 10832,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33310,
+   "plays": 33314,
    "covers": [
     {
      "name": "Back In Black",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18980,
+   "plays": 18981,
    "covers": [
     {
      "name": "ERROR",
@@ -1441,7 +1441,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
      "url": "https://open.spotify.com/track/3zgbw0cxkS1DQ36O5hGydt",
      "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-     "plays": 515
+     "plays": 516
     },
     {
      "name": "Shot In The Dark",
