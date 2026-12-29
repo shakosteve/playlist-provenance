@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-29T12:40:08Z",
- "synced": "2026-12-29T12:40:02Z",
+ "generated": "2026-12-29T13:10:08Z",
+ "synced": "2026-12-29T13:10:01Z",
  "totals": {
-  "plays": 126686,
-  "hours": 8616.8,
+  "plays": 126688,
+  "hours": 8617.0,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Whole Lotta Love - 1990 Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin II (1994 Remaster)",
+   "year": 1969,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fc4f17340773c6c3579fea0d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fc4f17340773c6c3579fea0d",
+   "url": "https://open.spotify.com/track/0hCB0YR03f6AmQaHbwWDe8",
+   "album_url": "https://open.spotify.com/album/70lQYZtypdCALtFVlQAcvx",
+   "played_at": "2026-12-29T13:09:26.027Z"
+  },
+  {
+   "name": "My Generation - Mono Version",
+   "artist": "The Who",
+   "album": "The Who Sings My Generation (U.S. Version)",
+   "year": 1966,
+   "image": "https://i.scdn.co/image/ab67616d00001e02cbee7274742b0471f39bb8c8",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273cbee7274742b0471f39bb8c8",
+   "url": "https://open.spotify.com/track/45s88Xopo6KvHc0PQ05aGg",
+   "album_url": "https://open.spotify.com/album/4upv5ZjkKMIUBjFNthFQih",
+   "played_at": "2026-12-29T13:03:50.289Z"
+  },
   {
    "name": "Locomotive Breath",
    "artist": "Jethro Tull",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/7azOuDeJGbxt5mvq3GQHXp",
    "album_url": "https://open.spotify.com/album/6fmnT17jc2Sc69q3nza1eD",
    "played_at": "2026-12-28T14:36:08.147Z"
-  },
-  {
-   "name": "Fever",
-   "artist": "The Sixsters",
-   "album": "I'm Gonna Be",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e020cde6e1513d7528fb789d708",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2730cde6e1513d7528fb789d708",
-   "url": "https://open.spotify.com/track/2UjzN59gFTmybXfT3aeZBh",
-   "album_url": "https://open.spotify.com/album/0Qv3cNebPzkTO8CNcbJLsd",
-   "played_at": "2026-12-28T14:31:50.054Z"
-  },
-  {
-   "name": "Walk Like an Egyptian",
-   "artist": "The Bangles",
-   "album": "Different Light (Expanded Edition)",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e024aaad3bb593721bcaa6827d6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734aaad3bb593721bcaa6827d6",
-   "url": "https://open.spotify.com/track/5L6HNuXN71bfeuKXYtRasF",
-   "album_url": "https://open.spotify.com/album/7qEP3i0f0zfk6JUFW3SyeN",
-   "played_at": "2026-12-28T14:28:28.555Z"
   }
  ],
  "top_artists": [
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2354,
+   "plays": 2355,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7146,
+   "plays": 7148,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -855,7 +855,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273fc4f17340773c6c3579fea0d",
      "url": "https://open.spotify.com/track/0hCB0YR03f6AmQaHbwWDe8",
      "album_url": "https://open.spotify.com/album/70lQYZtypdCALtFVlQAcvx",
-     "plays": 445
+     "plays": 446
     },
     {
      "name": "All Along the Watchtower",
@@ -888,7 +888,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273cbee7274742b0471f39bb8c8",
      "url": "https://open.spotify.com/track/45s88Xopo6KvHc0PQ05aGg",
      "album_url": "https://open.spotify.com/album/4upv5ZjkKMIUBjFNthFQih",
-     "plays": 241
+     "plays": 242
     },
     {
      "name": "Oh Well, Pt. 1 - 2013 Remaster",
@@ -1499,8 +1499,8 @@ window.LISTENING = {
    "duration_ms": 1472130,
    "image": "https://i.scdn.co/image/ab67656300005f1f3130734859f2140fa3bc9eb8",
    "first_seen": "2026-12-29T12:40:02Z",
-   "progress_ms": 1454457,
-   "last_seen": "2026-12-29T12:40:02Z",
+   "progress_ms": 1613229,
+   "last_seen": "2026-12-29T13:10:02Z",
    "url": "https://open.spotify.com/episode/41BDVDMbZUp3YcLwsohfS7",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f3d63c8a3f5c8f7b8b0c1443b"
   },
