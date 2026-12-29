@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-29T15:40:09Z",
- "synced": "2026-12-29T15:40:02Z",
+ "generated": "2026-12-29T16:10:08Z",
+ "synced": "2026-12-29T16:10:02Z",
  "totals": {
-  "plays": 126714,
-  "hours": 8618.8,
+  "plays": 126719,
+  "hours": 8619.1,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "What You See Is What You Get",
+   "artist": "Stoney, Meat Loaf",
+   "album": "Stoney & Meat Loaf",
+   "year": 1971,
+   "image": "https://i.scdn.co/image/ab67616d00001e02db1d9790d3bd1dccc99bc3b2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273db1d9790d3bd1dccc99bc3b2",
+   "url": "https://open.spotify.com/track/5dOBn5FCKl09AQbaIta9yF",
+   "album_url": "https://open.spotify.com/album/5tLyHXx9ZIee5UJV6hdYKw",
+   "played_at": "2026-12-29T15:57:02.311Z"
+  },
+  {
+   "name": "Walking The Dog",
+   "artist": "The Rolling Stones",
+   "album": "The Rolling Stones",
+   "year": 1964,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e5bd9c16543752620815ebdc",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e5bd9c16543752620815ebdc",
+   "url": "https://open.spotify.com/track/43SkTJJ2xleDaeiE4TIM70",
+   "album_url": "https://open.spotify.com/album/0bJMFJ2XQwpO5nKTrYdUtX",
+   "played_at": "2026-12-29T15:54:45.008Z"
+  },
+  {
+   "name": "P.S.Y.C.H.O.T.I.C.",
+   "artist": "The Warning",
+   "album": "Queen of the Murder Scene",
+   "year": 2018,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e0871bbaad013df7b7e56c2a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
+   "url": "https://open.spotify.com/track/0wRHqRHUXgoOXe6H6XS1sJ",
+   "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
+   "played_at": "2026-12-29T15:51:35.291Z"
+  },
+  {
+   "name": "46 and 2",
+   "artist": "O'keefe Music Foundation",
+   "album": "46 and 2",
+   "year": 2015,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c953a05b22cfd7dc11d3d7a6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c953a05b22cfd7dc11d3d7a6",
+   "url": "https://open.spotify.com/track/1Mfb4wUz54L6wW900FfWtG",
+   "album_url": "https://open.spotify.com/album/68bP3r8G6e4ej006S1eWmg",
+   "played_at": "2026-12-29T15:47:55.118Z"
+  },
+  {
+   "name": "Animal - Remastered 2017",
+   "artist": "Def Leppard",
+   "album": "Hysteria (Super Deluxe)",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e02222cb38afc3b3b47d9df26aa",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
+   "url": "https://open.spotify.com/track/4F12pb0e2KnyLuCMRs0Rd2",
+   "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
+   "played_at": "2026-12-29T15:41:51.712Z"
+  },
   {
    "name": "Long Long Time",
    "artist": "Linda Ronstadt",
@@ -482,67 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1c8gk2PeTE04A1pIDH9YMk",
    "album_url": "https://open.spotify.com/album/0Lg1uZvI312TPqxNWShFXL",
    "played_at": "2026-12-28T17:34:47.556Z"
-  },
-  {
-   "name": "Won't Get Fooled Again - Live At Shepperton Studios",
-   "artist": "The Who",
-   "album": "The Kids Are Alright",
-   "year": 1979,
-   "image": "https://i.scdn.co/image/ab67616d00001e02abef710700c2ff38ef1c463f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273abef710700c2ff38ef1c463f",
-   "url": "https://open.spotify.com/track/3QOitd28s7rOZ0C5OkzIaQ",
-   "album_url": "https://open.spotify.com/album/0dHf3EzHyFV4s1JhOyCjGp",
-   "played_at": "2026-12-28T17:30:58.941Z"
-  },
-  {
-   "name": "Fuera o Más Allá",
-   "artist": "Eruca Sativa",
-   "album": "Blanco",
-   "year": 2012,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fb60d4076cb86adcf2f7383f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fb60d4076cb86adcf2f7383f",
-   "url": "https://open.spotify.com/track/3qQ0TTpIt0OXH7plhxeISL",
-   "album_url": "https://open.spotify.com/album/3MC1mUaL0H7kcVgTEFXLWv",
-   "played_at": "2026-12-28T17:21:38.385Z"
-  },
-  {
-   "name": "Runnin' Down A Dream",
-   "artist": "Tom Petty",
-   "album": "The Best Of Everything - The Definitive Career Spanning Hits Collection 1976-2016",
-   "year": 2019,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a2bc5fd7e51b61a904e7c20c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a2bc5fd7e51b61a904e7c20c",
-   "url": "https://open.spotify.com/track/5yAu4njFSdM47dfsTkQPZ2",
-   "album_url": "https://open.spotify.com/album/32OhZ2CWxc259H9w52JMTH",
-   "played_at": "2026-12-28T17:18:23.984Z"
-  },
-  {
-   "name": "Rhyme or Reason",
-   "artist": "Saving Escape",
-   "album": "Old Soul",
-   "year": 2019,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a8e9a07f9110e842adaa5c13",
-   "url": "https://open.spotify.com/track/7sBi5RImk3idy4kfSkbsMq",
-   "album_url": "https://open.spotify.com/album/7MTe3RHk7fkzS75PNoWfRN",
-   "played_at": "2026-12-28T17:14:01.752Z"
-  },
-  {
-   "name": "Fly Away",
-   "artist": "Lenny Kravitz",
-   "album": "5",
-   "year": 1998,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f1157b7dcd21bae0c2c75d89",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f1157b7dcd21bae0c2c75d89",
-   "url": "https://open.spotify.com/track/1OxcIUqVmVYxT6427tbhDW",
-   "album_url": "https://open.spotify.com/album/6MCNMOCRsh6nxs7PNzc0zN",
-   "played_at": "2026-12-28T17:09:43.248Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10828,
+   "plays": 10829,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -622,7 +622,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
    "url": "https://open.spotify.com/track/3byoK5Yi2YT9Gcc4xS8qKE",
    "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-   "plays": 1917
+   "plays": 1918
   },
   {
    "name": "Back In Black",
@@ -655,7 +655,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
    "url": "https://open.spotify.com/track/1F1ek5FOLawYoPuZI0GITr",
    "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
-   "plays": 1335
+   "plays": 1336
   },
   {
    "name": "ERROR",
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7150,
+   "plays": 7151,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -910,7 +910,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273e5bd9c16543752620815ebdc",
      "url": "https://open.spotify.com/track/43SkTJJ2xleDaeiE4TIM70",
      "album_url": "https://open.spotify.com/album/0bJMFJ2XQwpO5nKTrYdUtX",
-     "plays": 230
+     "plays": 231
     },
     {
      "name": "Ring of Fire",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29033,
+   "plays": 29034,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33307,
+   "plays": 33308,
    "covers": [
     {
      "name": "Back In Black",
@@ -1043,7 +1043,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
      "url": "https://open.spotify.com/track/1F1ek5FOLawYoPuZI0GITr",
      "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
-     "plays": 1335
+     "plays": 1336
     },
     {
      "name": "My Kinda Lover - Remastered 2010",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15958,
+   "plays": 15960,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1325,7 +1325,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
      "url": "https://open.spotify.com/track/3byoK5Yi2YT9Gcc4xS8qKE",
      "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-     "plays": 1917
+     "plays": 1918
     },
     {
      "name": "Rhyme or Reason",
