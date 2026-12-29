@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-29T13:10:08Z",
- "synced": "2026-12-29T13:10:01Z",
+ "generated": "2026-12-29T13:40:08Z",
+ "synced": "2026-12-29T13:40:02Z",
  "totals": {
-  "plays": 126688,
-  "hours": 8617.0,
+  "plays": 126695,
+  "hours": 8617.4,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Immigrant Song - Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Mothership (Remastered)",
+   "year": 2007,
+   "image": "https://i.scdn.co/image/ab67616d00001e0222f1b6c28ce5735646b2e569",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27322f1b6c28ce5735646b2e569",
+   "url": "https://open.spotify.com/track/2uuMXKKmdXrY2XxsqTsGp0",
+   "album_url": "https://open.spotify.com/album/4wExFfncaUIqSgoxnqa3Eh",
+   "played_at": "2026-12-29T13:36:27.133Z"
+  },
+  {
+   "name": "If I Had a Heart",
+   "artist": "Fever Ray",
+   "album": "Fever Ray",
+   "year": 2009,
+   "image": "https://i.scdn.co/image/ab67616d00001e02707831d5303efb3caa6c723e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273707831d5303efb3caa6c723e",
+   "url": "https://open.spotify.com/track/3eJyXwiYepWvEDKABhm7lL",
+   "album_url": "https://open.spotify.com/album/019nA7vSKz0dD5yRKYRpbM",
+   "played_at": "2026-12-29T13:33:59.990Z"
+  },
+  {
+   "name": "XXI Century Blood",
+   "artist": "The Warning",
+   "album": "XXI Century Blood",
+   "year": 2017,
+   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
+   "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
+   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
+   "played_at": "2026-12-29T13:30:09.536Z"
+  },
+  {
+   "name": "Demon Fire",
+   "artist": "AC/DC",
+   "album": "POWER UP",
+   "year": 2020,
+   "image": "https://i.scdn.co/image/ab67616d00001e026ee202215547101d947d4b9f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736ee202215547101d947d4b9f",
+   "url": "https://open.spotify.com/track/6jtUOVRO4p09Z7E35ERRL7",
+   "album_url": "https://open.spotify.com/album/3bTNxJYk2bwdWBMtrjBxb0",
+   "played_at": "2026-12-29T13:26:11.826Z"
+  },
+  {
+   "name": "Wildfire",
+   "artist": "The Warning",
+   "album": "XXI Century Blood",
+   "year": 2017,
+   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
+   "url": "https://open.spotify.com/track/5z8BrKpxvNqcsSQKzwYODJ",
+   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
+   "played_at": "2026-12-29T13:22:40.956Z"
+  },
+  {
+   "name": "Brown Sugar",
+   "artist": "The Rolling Stones",
+   "album": "Hot Rocks 1964-1971",
+   "year": 1971,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b11b3fc3c89477a7dd473bd7",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b11b3fc3c89477a7dd473bd7",
+   "url": "https://open.spotify.com/track/34K7nU8EWQIRI93RfqhdRJ",
+   "album_url": "https://open.spotify.com/album/0aqZJlugIkTUWW1sa4BANp",
+   "played_at": "2026-12-29T13:19:08.190Z"
+  },
+  {
+   "name": "The Sound of Silence",
+   "artist": "Disturbed",
+   "album": "Immortalized (Deluxe Edition)",
+   "year": 2015,
+   "image": "https://i.scdn.co/image/ab67616d00001e02a58c62e75b82e9c3b47d9ef3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273a58c62e75b82e9c3b47d9ef3",
+   "url": "https://open.spotify.com/track/0eZBeB2xFIS65jQHerispi",
+   "album_url": "https://open.spotify.com/album/1ROVEUk4lc2vD4a0IN1TWS",
+   "played_at": "2026-12-29T13:15:18.492Z"
+  },
   {
    "name": "Whole Lotta Love - 1990 Remaster",
    "artist": "Led Zeppelin",
@@ -460,95 +537,18 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3MODES4TNtygekLl146Dxd",
    "album_url": "https://open.spotify.com/album/70lQYZtypdCALtFVlQAcvx",
    "played_at": "2026-12-28T15:00:13.526Z"
-  },
-  {
-   "name": "this is a banger i swear",
-   "artist": "Jasmine Star",
-   "album": "this is a banger i swear",
-   "year": 2023,
-   "image": "https://i.scdn.co/image/ab67616d00001e021f084aa854887a6a6a8c3d96",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731f084aa854887a6a6a8c3d96",
-   "url": "https://open.spotify.com/track/5XhHIRWPiuoaRN4jV6UfQg",
-   "album_url": "https://open.spotify.com/album/6sPQLEFYkBlgnFIvZCI7YI",
-   "played_at": "2026-12-28T14:55:49.653Z"
-  },
-  {
-   "name": "Walking The Dog",
-   "artist": "The Rolling Stones",
-   "album": "The Rolling Stones",
-   "year": 1964,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e5bd9c16543752620815ebdc",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e5bd9c16543752620815ebdc",
-   "url": "https://open.spotify.com/track/43SkTJJ2xleDaeiE4TIM70",
-   "album_url": "https://open.spotify.com/album/0bJMFJ2XQwpO5nKTrYdUtX",
-   "played_at": "2026-12-28T14:53:13.447Z"
-  },
-  {
-   "name": "La Grange - 2019 Remaster",
-   "artist": "ZZ Top",
-   "album": "Goin' 50",
-   "year": 2019,
-   "image": "https://i.scdn.co/image/ab67616d00001e0266f8b13d81aa47dc66a51c58",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27366f8b13d81aa47dc66a51c58",
-   "url": "https://open.spotify.com/track/1MVqP6dzp0EZ2T4TpAxWnS",
-   "album_url": "https://open.spotify.com/album/3iCffsNF6mYOY87PWhhqcp",
-   "played_at": "2026-12-28T14:50:03.755Z"
-  },
-  {
-   "name": "Kerosene",
-   "artist": "The Warning",
-   "album": "Kerosene",
-   "year": 2026,
-   "image": "https://i.scdn.co/image/ab67616d00001e026bc799c6c712870ffe1d1546",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736bc799c6c712870ffe1d1546",
-   "url": "https://open.spotify.com/track/2xixXiLYi3FsNF0m9vEV2G",
-   "album_url": "https://open.spotify.com/album/65GiY2SnJWKtFIGyFDKSDm",
-   "played_at": "2026-12-28T14:46:10.653Z"
-  },
-  {
-   "name": "A Beautiful Life",
-   "artist": "Dorothy",
-   "album": "Gifts From The Holy Ghost",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e021aa1b81fbee5a40d6fb4c8c2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731aa1b81fbee5a40d6fb4c8c2",
-   "url": "https://open.spotify.com/track/7jabc4dRHaNUBl7SDE881N",
-   "album_url": "https://open.spotify.com/album/258YZ2TUzI1SJBU626eYFc",
-   "played_at": "2026-12-28T14:42:44.154Z"
-  },
-  {
-   "name": "Guided By Angels",
-   "artist": "Amyl and The Sniffers",
-   "album": "Comfort To Me",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e0241b08b8d9f21f856ede9bbc2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27341b08b8d9f21f856ede9bbc2",
-   "url": "https://open.spotify.com/track/4M7o0cOEvDFiJ7I8PXJ3bA",
-   "album_url": "https://open.spotify.com/album/1zAAQOVEfxCNmtPDtbLC9c",
-   "played_at": "2026-12-28T14:39:08.054Z"
-  },
-  {
-   "name": "True Blue",
-   "artist": "Madonna",
-   "album": "True Blue",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e02de3094d98b62340d3268c7bc",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273de3094d98b62340d3268c7bc",
-   "url": "https://open.spotify.com/track/7azOuDeJGbxt5mvq3GQHXp",
-   "album_url": "https://open.spotify.com/album/6fmnT17jc2Sc69q3nza1eD",
-   "played_at": "2026-12-28T14:36:08.147Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10824,
+   "plays": 10826,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
   {
    "name": "AC/DC",
-   "plays": 4041,
+   "plays": 4042,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2355,
+   "plays": 2356,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -611,7 +611,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
    "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
    "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "plays": 3515
+   "plays": 3517
   },
   {
    "name": "Dust to Dust",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29027,
+   "plays": 29028,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12125,
+   "plays": 12127,
    "covers": [
     {
      "name": "Material Girl",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15954,
+   "plays": 15957,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1314,7 +1314,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
      "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
      "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-     "plays": 3515
+     "plays": 3517
     },
     {
      "name": "Dust to Dust",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18969,
+   "plays": 18970,
    "covers": [
     {
      "name": "ERROR",
@@ -1452,7 +1452,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2736ee202215547101d947d4b9f",
      "url": "https://open.spotify.com/track/0sfdiwck2xr4PteGOdyOfz",
      "album_url": "https://open.spotify.com/album/3bTNxJYk2bwdWBMtrjBxb0",
-     "plays": 482
+     "plays": 483
     },
     {
      "name": "The Barbarians",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Wars, AI and the Knicks: Looking Back on 2026",
+   "show": "The Journal.",
+   "show_uri": "spotify:show:0KxdEdeY2Wb3zr28dMlQva",
+   "release_date": "2026-12-29",
+   "duration_ms": 785110,
+   "image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409",
+   "first_seen": "2026-12-29T12:10:02Z",
+   "progress_ms": 762631,
+   "last_seen": "2026-12-29T13:40:03Z",
+   "url": "https://open.spotify.com/episode/6r6vU8welbtmgmRGfHdHJt",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409"
+  },
+  {
    "name": "Ironing man: rise of the home robots",
    "show": "Economist Podcasts",
    "show_uri": "spotify:show:2ZFDmgDS2Z6xccP51s1zFQ",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2026-12-29T13:10:02Z",
    "url": "https://open.spotify.com/episode/41BDVDMbZUp3YcLwsohfS7",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f3d63c8a3f5c8f7b8b0c1443b"
-  },
-  {
-   "name": "Wars, AI and the Knicks: Looking Back on 2026",
-   "show": "The Journal.",
-   "show_uri": "spotify:show:0KxdEdeY2Wb3zr28dMlQva",
-   "release_date": "2026-12-29",
-   "duration_ms": 785110,
-   "image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409",
-   "first_seen": "2026-12-29T12:10:02Z",
-   "progress_ms": 418615,
-   "last_seen": "2026-12-29T12:10:02Z",
-   "url": "https://open.spotify.com/episode/6r6vU8welbtmgmRGfHdHJt",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409"
   },
   {
    "name": "Best Christmas Music + The High Speed Rail",
