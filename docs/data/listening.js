@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-29T14:40:08Z",
- "synced": "2026-12-29T14:40:02Z",
+ "generated": "2026-12-29T15:10:08Z",
+ "synced": "2026-12-29T15:10:02Z",
  "totals": {
-  "plays": 126701,
-  "hours": 8617.8,
+  "plays": 126707,
+  "hours": 8618.3,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Reminiscing - Remastered 2010",
+   "artist": "Little River Band",
+   "album": "Sleeper Catcher (Remastered 2022)",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ad53be7d2ec379399660c1ec",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ad53be7d2ec379399660c1ec",
+   "url": "https://open.spotify.com/track/7i3xpu7SFWvzhGa9AZyySR",
+   "album_url": "https://open.spotify.com/album/5XXymqS9NunPlUbovZK8WJ",
+   "played_at": "2026-12-29T15:05:54.709Z"
+  },
+  {
+   "name": "Take It Easy - 2013 Remaster",
+   "artist": "Eagles",
+   "album": "Eagles (2013 Remaster)",
+   "year": 1972,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c13acd642ba9f6f5f127aa1b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c13acd642ba9f6f5f127aa1b",
+   "url": "https://open.spotify.com/track/4yugZvBYaoREkJKtbG08Qr",
+   "album_url": "https://open.spotify.com/album/51B7LbLWgYLKBVSpkan8Z7",
+   "played_at": "2026-12-29T15:01:36.402Z"
+  },
+  {
+   "name": "Keep Your Hands to Yourself",
+   "artist": "The Georgia Satellites",
+   "album": "Georgia Satellites",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e026c63e782b91ba2fe04f40fe6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736c63e782b91ba2fe04f40fe6",
+   "url": "https://open.spotify.com/track/5tORtBzHUAnNrIw5Ql3kHZ",
+   "album_url": "https://open.spotify.com/album/0obHqsEpkaCWGWGjxcdXel",
+   "played_at": "2026-12-29T14:58:04.420Z"
+  },
+  {
+   "name": "Nobody's Fault but Mine - Live",
+   "artist": "Jimmy Page, The Black Crowes",
+   "album": "Live at the Greek",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fa6e624fbe4dbca748770195",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fa6e624fbe4dbca748770195",
+   "url": "https://open.spotify.com/track/1KhLSm4UqVIqxPgja2oX3O",
+   "album_url": "https://open.spotify.com/album/27DJov9N9ian0RrcMO1Iak",
+   "played_at": "2026-12-29T14:54:38.809Z"
+  },
+  {
+   "name": "Band On The Run - 2010 Remaster",
+   "artist": "Paul McCartney, Wings",
+   "album": "Band On The Run",
+   "year": 1973,
+   "image": "https://i.scdn.co/image/ab67616d00001e02be7a3a1e2d663eea2918e5a3",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273be7a3a1e2d663eea2918e5a3",
+   "url": "https://open.spotify.com/track/1H4idkmruFoJBg1DvUv2tY",
+   "album_url": "https://open.spotify.com/album/257oomaawruFknt5wYCPDh",
+   "played_at": "2026-12-29T14:47:49.585Z"
+  },
+  {
+   "name": "Shout",
+   "artist": "Tears For Fears",
+   "album": "Songs From The Big Chair",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e025e12c35cb4c848a927ef4b69",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735e12c35cb4c848a927ef4b69",
+   "url": "https://open.spotify.com/track/6UQDkQdtvj3f7F7edAsqda",
+   "album_url": "https://open.spotify.com/album/5STbVtgFy6y7uPshY1RRqb",
+   "played_at": "2026-12-29T14:42:36.155Z"
+  },
   {
    "name": "How Deep Is Your Love",
    "artist": "Bee Gees",
@@ -471,72 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1Buo891X2sWO0mFEr0VAmm",
    "album_url": "https://open.spotify.com/album/5KbvYEF5b17V0ofM46iOVY",
    "played_at": "2026-12-28T15:42:20.332Z"
-  },
-  {
-   "name": "Rock The Bop",
-   "artist": "Brenda Lee",
-   "album": "Love You!",
-   "year": 1963,
-   "image": "https://i.scdn.co/image/ab67616d00001e0286dbb746d8ff18b35dc2cdf3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27386dbb746d8ff18b35dc2cdf3",
-   "url": "https://open.spotify.com/track/3o3zZU5Ib0zd0LpsK1Kfin",
-   "album_url": "https://open.spotify.com/album/4FwaiqI20she40DLrEN4ni",
-   "played_at": "2026-12-28T15:38:18.440Z"
-  },
-  {
-   "name": "Tom Sawyer",
-   "artist": "Rush",
-   "album": "Moving Pictures (2011 Remaster)",
-   "year": 1981,
-   "image": "https://i.scdn.co/image/ab67616d00001e0272833c1ae3343cbfb4617073",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27372833c1ae3343cbfb4617073",
-   "url": "https://open.spotify.com/track/3QZ7uX97s82HFYSmQUAN1D",
-   "album_url": "https://open.spotify.com/album/2xg7iIKoSqaDNpDbJnyCjY",
-   "played_at": "2026-12-28T15:36:05.847Z"
-  },
-  {
-   "name": "Paralyzer",
-   "artist": "Finger Eleven",
-   "album": "Them Vs. You Vs. Me (Deluxe Edition)",
-   "year": 2007,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e9c3c16b480e1c5a84d7b188",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e9c3c16b480e1c5a84d7b188",
-   "url": "https://open.spotify.com/track/28IEbk5a7twNTbUEvWslUb",
-   "album_url": "https://open.spotify.com/album/2pCfqddO9tLKRz3wzSNGsZ",
-   "played_at": "2026-12-28T15:31:28.422Z"
-  },
-  {
-   "name": "Baker Street",
-   "artist": "Gerry Rafferty",
-   "album": "City to City",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e02dc60cf9a010f86354e6735dd",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273dc60cf9a010f86354e6735dd",
-   "url": "https://open.spotify.com/track/5gOd6zDC8vhlYjqbQdJVWP",
-   "album_url": "https://open.spotify.com/album/35yZZTWeSrszSKjRlFETwf",
-   "played_at": "2026-12-28T15:27:59.954Z"
-  },
-  {
-   "name": "Cold as Ice",
-   "artist": "Foreigner",
-   "album": "Foreigner (Expanded)",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e020ef24611a73e7be48f6c2802",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2730ef24611a73e7be48f6c2802",
-   "url": "https://open.spotify.com/track/7vidktgNZFQylTgH1GEnMs",
-   "album_url": "https://open.spotify.com/album/1OU7zJvUfgxxPHgkTClt1M",
-   "played_at": "2026-12-28T15:21:53.735Z"
-  },
-  {
-   "name": "Hard To Handle",
-   "artist": "The Black Crowes",
-   "album": "Shake Your Money Maker",
-   "year": 1990,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a4d2cb95d3ea17f773db23ee",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a4d2cb95d3ea17f773db23ee",
-   "url": "https://open.spotify.com/track/05NYcsjJwOYq4jIiKPVj9p",
-   "album_url": "https://open.spotify.com/album/2NRRQLuW6j3EsoWpIl2MR3",
-   "played_at": "2026-12-28T15:18:30.154Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29028,
+   "plays": 29031,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1004,7 +1004,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273c13acd642ba9f6f5f127aa1b",
      "url": "https://open.spotify.com/track/4yugZvBYaoREkJKtbG08Qr",
      "album_url": "https://open.spotify.com/album/51B7LbLWgYLKBVSpkan8Z7",
-     "plays": 508
+     "plays": 509
     },
     {
      "name": "Sweet Emotion",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33305,
+   "plays": 33307,
    "covers": [
     {
      "name": "Back In Black",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18974,
+   "plays": 18975,
    "covers": [
     {
      "name": "ERROR",
