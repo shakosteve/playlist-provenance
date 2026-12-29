@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-29T23:10:08Z",
- "synced": "2026-12-29T23:10:01Z",
+ "generated": "2026-12-29T23:40:09Z",
+ "synced": "2026-12-29T23:40:02Z",
  "totals": {
-  "plays": 126751,
+  "plays": 126752,
   "hours": 8621.4,
   "artists": 706,
   "albums": 1548,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "XXI Century Blood",
+   "artist": "The Warning",
+   "album": "XXI Century Blood",
+   "year": 2017,
+   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
+   "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
+   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
+   "played_at": "2026-12-29T23:31:24.359Z"
+  },
   {
    "name": "Demon Fire",
    "artist": "AC/DC",
@@ -526,23 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1KhLSm4UqVIqxPgja2oX3O",
    "album_url": "https://open.spotify.com/album/27DJov9N9ian0RrcMO1Iak",
    "played_at": "2026-12-29T14:54:38.809Z"
-  },
-  {
-   "name": "Band On The Run - 2010 Remaster",
-   "artist": "Paul McCartney, Wings",
-   "album": "Band On The Run",
-   "year": 1973,
-   "image": "https://i.scdn.co/image/ab67616d00001e02be7a3a1e2d663eea2918e5a3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273be7a3a1e2d663eea2918e5a3",
-   "url": "https://open.spotify.com/track/1H4idkmruFoJBg1DvUv2tY",
-   "album_url": "https://open.spotify.com/album/257oomaawruFknt5wYCPDh",
-   "played_at": "2026-12-29T14:47:49.585Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10834,
+   "plays": 10835,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -611,7 +611,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
    "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
    "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "plays": 3519
+   "plays": 3520
   },
   {
    "name": "Dust to Dust",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15964,
+   "plays": 15965,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1314,7 +1314,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
      "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
      "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-     "plays": 3519
+     "plays": 3520
     },
     {
      "name": "Dust to Dust",
