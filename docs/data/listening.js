@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-29T11:10:09Z",
- "synced": "2026-12-29T11:10:02Z",
+ "generated": "2026-12-29T12:10:09Z",
+ "synced": "2026-12-29T12:10:02Z",
  "totals": {
   "plays": 126686,
   "hours": 8616.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Wars, AI and the Knicks: Looking Back on 2026",
+   "show": "The Journal.",
+   "show_uri": "spotify:show:0KxdEdeY2Wb3zr28dMlQva",
+   "release_date": "2026-12-29",
+   "duration_ms": 785110,
+   "image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409",
+   "first_seen": "2026-12-29T12:10:02Z",
+   "progress_ms": 418615,
+   "last_seen": "2026-12-29T12:10:02Z",
+   "url": "https://open.spotify.com/episode/6r6vU8welbtmgmRGfHdHJt",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409"
+  },
+  {
    "name": "Best Christmas Music + The High Speed Rail",
    "show": "Fly on the Wall with Dana Carvey and David Spade",
    "show_uri": "spotify:show:5mJq4a7j3fkJ6bJEVZL6zk",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-28T03:40:02Z",
    "url": "https://open.spotify.com/episode/6ToZWMnG09n9PSRZFFPevX",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f8bf9513ccc1d86122c3261c8"
-  },
-  {
-   "name": "#2282 - Bill Murray",
-   "show": "The Joe Rogan Experience",
-   "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
-   "release_date": "2025-03-01",
-   "duration_ms": 8447913,
-   "image": "https://i.scdn.co/image/ab67656300005f1f12a26915fbdb72953c9b4ae3",
-   "first_seen": "2026-12-27T15:40:02Z",
-   "progress_ms": 7606977,
-   "last_seen": "2026-12-27T17:40:02Z",
-   "url": "https://open.spotify.com/episode/009uW0o63YHDRBvtm35mnW",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
   }
  ],
  "top_shows": [
