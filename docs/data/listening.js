@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-29T17:40:08Z",
- "synced": "2026-12-29T17:40:02Z",
+ "generated": "2026-12-29T18:10:09Z",
+ "synced": "2026-12-29T18:10:02Z",
  "totals": {
-  "plays": 126721,
-  "hours": 8619.3,
+  "plays": 126723,
+  "hours": 8619.4,
   "artists": 706,
-  "albums": 1547,
+  "albums": 1548,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "You're in Love",
+   "artist": "Ratt",
+   "album": "Invasion of Your Privacy",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d744a32534330d601e07f9c4",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d744a32534330d601e07f9c4",
+   "url": "https://open.spotify.com/track/6kphSiKWhau3ROo1VCfEDy",
+   "album_url": "https://open.spotify.com/album/0i1DXTqMnQIB7ejHoCuLFt",
+   "played_at": "2026-12-29T18:08:21.267Z"
+  },
+  {
+   "name": "The Rising",
+   "artist": "Nancy Wilson",
+   "album": "You and Me",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e024ae88005fe5fd668a790ecd9",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734ae88005fe5fd668a790ecd9",
+   "url": "https://open.spotify.com/track/4tO5HLhqVekDZW1Vei8YP0",
+   "album_url": "https://open.spotify.com/album/6MJVXfxXFzYp9kvSaPtEsY",
+   "played_at": "2026-12-29T18:00:45.913Z"
+  },
   {
    "name": "All Summer Long",
    "artist": "Kid Rock",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5ChkMS8OtdzJeqyybCc9R5",
    "album_url": "https://open.spotify.com/album/1C2h7mLntPSeVYciMRTF4a",
    "played_at": "2026-12-28T18:36:55.232Z"
-  },
-  {
-   "name": "Fade Away",
-   "artist": "The Warning",
-   "album": "ESCAPE THE MIND",
-   "year": 2015,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ebd25082bf514bd05cc4cfd2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
-   "url": "https://open.spotify.com/track/5tn18hld9Kj4H4fuLJ2Wck",
-   "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
-   "played_at": "2026-12-28T18:32:00.724Z"
-  },
-  {
-   "name": "99 Luftballons - Remastered 2024",
-   "artist": "Nena",
-   "album": "NENA (Remastered & Selected Works)",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e02aad6c8766ffd364454df5465",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273aad6c8766ffd364454df5465",
-   "url": "https://open.spotify.com/track/3NM2GsEUdDq2QYqXOMXZZW",
-   "album_url": "https://open.spotify.com/album/5OhSZi1hTPDWarLDiUT3Si",
-   "played_at": "2026-12-28T18:28:40.430Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33308,
+   "plays": 33309,
    "covers": [
     {
      "name": "Back In Black",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18977,
+   "plays": 18978,
    "covers": [
     {
      "name": "ERROR",
