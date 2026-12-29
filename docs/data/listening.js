@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-29T18:40:08Z",
- "synced": "2026-12-29T18:40:01Z",
+ "generated": "2026-12-29T19:10:07Z",
+ "synced": "2026-12-29T19:10:02Z",
  "totals": {
-  "plays": 126726,
-  "hours": 8619.6,
+  "plays": 126730,
+  "hours": 8620.0,
   "artists": 706,
   "albums": 1548,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Groove Is in the Heart",
+   "artist": "Deee-Lite",
+   "album": "World Clique",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e02cbcb5083c56df2a557625bca",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273cbcb5083c56df2a557625bca",
+   "url": "https://open.spotify.com/track/2He3NOyqtLNE3RQPpeDdSb",
+   "album_url": "https://open.spotify.com/album/4sTAgYLZy5zwqR3kT1g0oh",
+   "played_at": "2026-12-29T19:08:21.340Z"
+  },
+  {
+   "name": "MARTIRIO - Live from Auditorio Nacional, CDMX",
+   "artist": "The Warning",
+   "album": "Live from Auditorio Nacional, CDMX",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
+   "url": "https://open.spotify.com/track/1SwvAnu67PRbV6NxwrwrNE",
+   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
+   "played_at": "2026-12-29T19:04:29.091Z"
+  },
+  {
+   "name": "Suicide Blonde",
+   "artist": "INXS",
+   "album": "X",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e02232a7dbebc9249b8c2fc1b4c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273232a7dbebc9249b8c2fc1b4c",
+   "url": "https://open.spotify.com/track/3DPyS3odFIWQ3E2IFqHEdG",
+   "album_url": "https://open.spotify.com/album/688l8IJXR4cmgGj0Ekl0DR",
+   "played_at": "2026-12-29T18:58:55.890Z"
+  },
+  {
+   "name": "Nobody's Fault but Mine - Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Presence (Remaster)",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e0227f6c518a8e36d45b5e7d95e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27327f6c518a8e36d45b5e7d95e",
+   "url": "https://open.spotify.com/track/6unmtLYQ2LQ1Cg4IdAiU9g",
+   "album_url": "https://open.spotify.com/album/3uhD8hNpb0m3iIZ18RHH5u",
+   "played_at": "2026-12-29T18:55:03.379Z"
+  },
   {
    "name": "End of You",
    "artist": "Poppy, Amy Lee, Courtney LaPlante",
@@ -493,56 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3X6iIrFuQoCshIWBseEKPl",
    "album_url": "https://open.spotify.com/album/6MCNMOCRsh6nxs7PNzc0zN",
    "played_at": "2026-12-28T19:32:40.647Z"
-  },
-  {
-   "name": "46 and 2",
-   "artist": "O'keefe Music Foundation",
-   "album": "46 and 2",
-   "year": 2015,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c953a05b22cfd7dc11d3d7a6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c953a05b22cfd7dc11d3d7a6",
-   "url": "https://open.spotify.com/track/1Mfb4wUz54L6wW900FfWtG",
-   "album_url": "https://open.spotify.com/album/68bP3r8G6e4ej006S1eWmg",
-   "played_at": "2026-12-28T19:28:15.545Z"
-  },
-  {
-   "name": "Dirty Diana - 2012 Remaster",
-   "artist": "Michael Jackson",
-   "album": "Bad (Remastered)",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e02eb2087dcd1eb61f833bdedff",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273eb2087dcd1eb61f833bdedff",
-   "url": "https://open.spotify.com/track/0AcgKF7kbSoCkh3n7vlHwK",
-   "album_url": "https://open.spotify.com/album/3Us57CjssWnHjTUIXBuIeH",
-   "played_at": "2026-12-28T19:22:11.989Z"
-  },
-  {
-   "name": "Stairway to Heaven - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Led Zeppelin IV (Deluxe Edition)",
-   "year": 1971,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c8a11e48c91a982d086afc69",
-   "url": "https://open.spotify.com/track/5CQ30WqJwcep0pYcV4AMNc",
-   "album_url": "https://open.spotify.com/album/44Ig8dzqOkvkGDzaUof9lK",
-   "played_at": "2026-12-28T19:17:30.789Z"
-  },
-  {
-   "name": "No More Tears",
-   "artist": "O'keefe Music Foundation",
-   "album": "No More Tears",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ec3c8cbf0a40d8f18ece57cc",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ec3c8cbf0a40d8f18ece57cc",
-   "url": "https://open.spotify.com/track/4Dw1w3bprMS75iedRNka6Y",
-   "album_url": "https://open.spotify.com/album/2rStAGZsPFrPDZ039u8ZUR",
-   "played_at": "2026-12-28T19:09:27.452Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10830,
+   "plays": 10831,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2356,
+   "plays": 2357,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29035,
+   "plays": 29036,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9881,
+   "plays": 9883,
    "covers": [
     {
      "name": "Amazing",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18979,
+   "plays": 18980,
    "covers": [
     {
      "name": "ERROR",
@@ -1441,7 +1441,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
      "url": "https://open.spotify.com/track/3zgbw0cxkS1DQ36O5hGydt",
      "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-     "plays": 514
+     "plays": 515
     },
     {
      "name": "Shot In The Dark",
