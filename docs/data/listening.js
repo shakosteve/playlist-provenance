@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-29T00:40:10Z",
- "synced": "2026-12-29T00:40:02Z",
+ "generated": "2026-12-29T01:10:08Z",
+ "synced": "2026-12-29T01:10:01Z",
  "totals": {
   "plays": 126686,
   "hours": 8616.8,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": " What Is Happening In Cuba?",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2026-12-28",
+   "duration_ms": 704627,
+   "image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be",
+   "first_seen": "2026-12-29T01:10:03Z",
+   "progress_ms": 704627,
+   "last_seen": "2026-12-29T01:10:03Z",
+   "url": "https://open.spotify.com/episode/3GvyOpGL3oXtB0MO3vx0fG",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
+  {
    "name": "Cuban ordeals: Trump launches strike",
    "show": "Economist Podcasts",
    "show_uri": "spotify:show:2ZFDmgDS2Z6xccP51s1zFQ",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-27T14:40:03Z",
    "url": "https://open.spotify.com/episode/4WoHojHCXrPuR2XWYOzBFx",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fd2dd1e74bffcd7cabc91a62c"
-  },
-  {
-   "name": "Isaac Saul on AI, Global Conflict and What Comes Next for America",
-   "show": "The Middle with Jeremy Hobson",
-   "show_uri": "spotify:show:5l5B4IoLnVHnFMLmGSar2f",
-   "release_date": "2026-12-15",
-   "duration_ms": 1637653,
-   "image": "https://i.scdn.co/image/ab67656300005f1f7e2b814775b82ee32b6480e3",
-   "first_seen": "2026-12-27T14:40:02Z",
-   "progress_ms": 1637653,
-   "last_seen": "2026-12-27T14:40:02Z",
-   "url": "https://open.spotify.com/episode/2Nef1vvCrn8Qxc88swWXop",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
   }
  ],
  "top_shows": [
