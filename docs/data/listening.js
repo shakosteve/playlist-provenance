@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-29T13:40:08Z",
- "synced": "2026-12-29T13:40:02Z",
+ "generated": "2026-12-29T14:40:08Z",
+ "synced": "2026-12-29T14:40:02Z",
  "totals": {
-  "plays": 126695,
-  "hours": 8617.4,
+  "plays": 126701,
+  "hours": 8617.8,
   "artists": 706,
   "albums": 1547,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "How Deep Is Your Love",
+   "artist": "Bee Gees",
+   "album": "How Can You Mend A Broken Heart",
+   "year": 2020,
+   "image": "https://i.scdn.co/image/ab67616d00001e02bdcea025a483b9642f17a9f8",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273bdcea025a483b9642f17a9f8",
+   "url": "https://open.spotify.com/track/3ZP18us6p6LHOZMG1LLUjF",
+   "album_url": "https://open.spotify.com/album/4vAhQeeWkSjVn0p5GAaLBx",
+   "played_at": "2026-12-29T14:36:01.982Z"
+  },
+  {
+   "name": "Survive - Live from Auditorio Nacional, CDMX",
+   "artist": "The Warning",
+   "album": "Live from Auditorio Nacional, CDMX",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
+   "url": "https://open.spotify.com/track/5T3GENlcRcJH3caFS2tUj0",
+   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
+   "played_at": "2026-12-29T14:32:00.380Z"
+  },
+  {
+   "name": "Dr. Feelgood",
+   "artist": "Mötley Crüe",
+   "album": "Dr. Feelgood",
+   "year": 1989,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fc30908354ee3be55dc6feb2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fc30908354ee3be55dc6feb2",
+   "url": "https://open.spotify.com/track/5dnwXK73BDZ0H2L06ZrKcE",
+   "album_url": "https://open.spotify.com/album/4MDYr65P5RQb6VHt80T3o8",
+   "played_at": "2026-12-29T14:26:49.116Z"
+  },
+  {
+   "name": "Walkin' On The Sun",
+   "artist": "Smash Mouth",
+   "album": "Fush Yu Mang (20th Anniversary Edition)",
+   "year": 1997,
+   "image": "https://i.scdn.co/image/ab67616d00001e0266ec7d795b727cd90bd09690",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27366ec7d795b727cd90bd09690",
+   "url": "https://open.spotify.com/track/4TQeNHx85xcP9YRkvJC6K1",
+   "album_url": "https://open.spotify.com/album/1CsztoJYGwGURMCppulrOt",
+   "played_at": "2026-12-29T14:21:58.703Z"
+  },
+  {
+   "name": "Turning Back the Time",
+   "artist": "Foreigner",
+   "album": "Turning Back the Time",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e026d2fda7a23fa14e019a60b46",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736d2fda7a23fa14e019a60b46",
+   "url": "https://open.spotify.com/track/0OULlj9KLRXrQCIpF6Y2MB",
+   "album_url": "https://open.spotify.com/album/0OJ57wFQe0A7cGS1RrHyVv",
+   "played_at": "2026-12-29T14:18:30.423Z"
+  },
   {
    "name": "Immigrant Song - Remaster",
    "artist": "Led Zeppelin",
@@ -482,67 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/05NYcsjJwOYq4jIiKPVj9p",
    "album_url": "https://open.spotify.com/album/2NRRQLuW6j3EsoWpIl2MR3",
    "played_at": "2026-12-28T15:18:30.154Z"
-  },
-  {
-   "name": "Time for Me to Fly",
-   "artist": "REO Speedwagon",
-   "album": "You Can Tune a Piano, But You Can't Tuna Fish",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e0240c8a6ff21a1d52575185f38",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27340c8a6ff21a1d52575185f38",
-   "url": "https://open.spotify.com/track/0cO7JEo8deKuQMWpDyjenY",
-   "album_url": "https://open.spotify.com/album/3w0BIqN0uMoOT2l2ppKuXx",
-   "played_at": "2026-12-28T15:15:21.522Z"
-  },
-  {
-   "name": "Runnin' with the Devil - 2015 Remaster",
-   "artist": "Van Halen",
-   "album": "Van Halen (Remastered)",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e0217dd812df38fed44d6d2036e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27317dd812df38fed44d6d2036e",
-   "url": "https://open.spotify.com/track/3KhF2YiNpJvGpfiCW45R6D",
-   "album_url": "https://open.spotify.com/album/7DdEbYFPKTZ8KB4z6L4UnQ",
-   "played_at": "2026-12-28T15:11:39.654Z"
-  },
-  {
-   "name": "Dany’s Guitar Solo - Live from Auditorio Nacional, CDMX",
-   "artist": "The Warning",
-   "album": "Live from Auditorio Nacional, CDMX",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
-   "url": "https://open.spotify.com/track/7buuAwgtMcwqZTUYSqGNDK",
-   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-   "played_at": "2026-12-28T15:08:04.154Z"
-  },
-  {
-   "name": "Leroy",
-   "artist": "Matilda Marigolds",
-   "album": "Union",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d579a612650cec9eb67574e9",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d579a612650cec9eb67574e9",
-   "url": "https://open.spotify.com/track/4c0bxhOxnQht1td6vGDJiY",
-   "album_url": "https://open.spotify.com/album/7ofKUTF17SEsGsAuaMhbj7",
-   "played_at": "2026-12-28T15:03:49.729Z"
-  },
-  {
-   "name": "Ramble On - 1990 Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Led Zeppelin II (1994 Remaster)",
-   "year": 1969,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fc4f17340773c6c3579fea0d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fc4f17340773c6c3579fea0d",
-   "url": "https://open.spotify.com/track/3MODES4TNtygekLl146Dxd",
-   "album_url": "https://open.spotify.com/album/70lQYZtypdCALtFVlQAcvx",
-   "played_at": "2026-12-28T15:00:13.526Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10826,
+   "plays": 10827,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33304,
+   "plays": 33305,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9880,
+   "plays": 9881,
    "covers": [
     {
      "name": "Amazing",
@@ -1181,7 +1181,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27366ec7d795b727cd90bd09690",
      "url": "https://open.spotify.com/track/4TQeNHx85xcP9YRkvJC6K1",
      "album_url": "https://open.spotify.com/album/1CsztoJYGwGURMCppulrOt",
-     "plays": 441
+     "plays": 442
     },
     {
      "name": "Fly Away",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18970,
+   "plays": 18974,
    "covers": [
     {
      "name": "ERROR",
@@ -1441,7 +1441,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
      "url": "https://open.spotify.com/track/3zgbw0cxkS1DQ36O5hGydt",
      "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-     "plays": 513
+     "plays": 514
     },
     {
      "name": "Shot In The Dark",
