@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-30T14:40:08Z",
- "synced": "2026-12-30T14:40:02Z",
+ "generated": "2026-12-30T15:10:08Z",
+ "synced": "2026-12-30T15:10:01Z",
  "totals": {
-  "plays": 126758,
-  "hours": 8621.9,
+  "plays": 126765,
+  "hours": 8622.4,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Africa",
+   "artist": "TOTO",
+   "album": "Toto IV",
+   "year": 1982,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ebd6d20c0082524244ef83df",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd6d20c0082524244ef83df",
+   "url": "https://open.spotify.com/track/2374M0fQpWi3dLnB54qaLX",
+   "album_url": "https://open.spotify.com/album/62U7xIHcID94o20Of5ea4D",
+   "played_at": "2026-12-30T15:07:45.579Z"
+  },
+  {
+   "name": "Kickstart My Heart",
+   "artist": "Mötley Crüe",
+   "album": "Dr. Feelgood",
+   "year": 1989,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fc30908354ee3be55dc6feb2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fc30908354ee3be55dc6feb2",
+   "url": "https://open.spotify.com/track/4Yqy0GpeDEXLibWJCZyQew",
+   "album_url": "https://open.spotify.com/album/4MDYr65P5RQb6VHt80T3o8",
+   "played_at": "2026-12-30T15:02:49.880Z"
+  },
+  {
+   "name": "Dream On",
+   "artist": "Aerosmith",
+   "album": "Aerosmith",
+   "year": 1973,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e0c7891bd7c7ea49d69512e2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e0c7891bd7c7ea49d69512e2",
+   "url": "https://open.spotify.com/track/5Ih9gbqyxCzTJ43nuSuKnC",
+   "album_url": "https://open.spotify.com/album/0ocLl8oBd8kOqNsViTVVAr",
+   "played_at": "2026-12-30T14:58:06.694Z"
+  },
+  {
+   "name": "Givin the Dog a Bone",
+   "artist": "AC/DC",
+   "album": "Back In Black",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
+   "url": "https://open.spotify.com/track/6rAy2MsMUabbqu2VygrblP",
+   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
+   "played_at": "2026-12-30T14:53:38.480Z"
+  },
+  {
+   "name": "The End (Stars Always Seem to Fade)",
+   "artist": "The Warning",
+   "album": "Queen of the Murder Scene",
+   "year": 2018,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e0871bbaad013df7b7e56c2a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
+   "url": "https://open.spotify.com/track/34UQ1XrP5vut9fCgl76H8g",
+   "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
+   "played_at": "2026-12-30T14:50:05.670Z"
+  },
+  {
+   "name": "Hot Blooded",
+   "artist": "Foreigner",
+   "album": "Double Vision (Expanded)",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e025627aa0842d6287bbb223cbf",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735627aa0842d6287bbb223cbf",
+   "url": "https://open.spotify.com/track/6xMHglHoafdDFGXS6qfwSH",
+   "album_url": "https://open.spotify.com/album/6lu6DYE0eHHp1gd3QGUYhu",
+   "played_at": "2026-12-30T14:46:12.059Z"
+  },
+  {
+   "name": "Little Martha",
+   "artist": "Allman Brothers Band",
+   "album": "Eat A Peach",
+   "year": 1972,
+   "image": "https://i.scdn.co/image/ab67616d00001e024bc9f9e91d7562e4b08493f5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734bc9f9e91d7562e4b08493f5",
+   "url": "https://open.spotify.com/track/2WPLFvAldG0GG6Ad3Xa0TO",
+   "album_url": "https://open.spotify.com/album/6D9I7GZsqc3pwDg3DFrtjs",
+   "played_at": "2026-12-30T14:41:42.879Z"
+  },
   {
    "name": "I Won't Back Down",
    "artist": "Tom Petty",
@@ -460,101 +537,24 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0wRHqRHUXgoOXe6H6XS1sJ",
    "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
    "played_at": "2026-12-29T15:51:35.291Z"
-  },
-  {
-   "name": "46 and 2",
-   "artist": "O'keefe Music Foundation",
-   "album": "46 and 2",
-   "year": 2015,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c953a05b22cfd7dc11d3d7a6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c953a05b22cfd7dc11d3d7a6",
-   "url": "https://open.spotify.com/track/1Mfb4wUz54L6wW900FfWtG",
-   "album_url": "https://open.spotify.com/album/68bP3r8G6e4ej006S1eWmg",
-   "played_at": "2026-12-29T15:47:55.118Z"
-  },
-  {
-   "name": "Animal - Remastered 2017",
-   "artist": "Def Leppard",
-   "album": "Hysteria (Super Deluxe)",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e02222cb38afc3b3b47d9df26aa",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
-   "url": "https://open.spotify.com/track/4F12pb0e2KnyLuCMRs0Rd2",
-   "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
-   "played_at": "2026-12-29T15:41:51.712Z"
-  },
-  {
-   "name": "Long Long Time",
-   "artist": "Linda Ronstadt",
-   "album": "Silk Purse",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e024de8bcd79e1f0f4a23b4f007",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734de8bcd79e1f0f4a23b4f007",
-   "url": "https://open.spotify.com/track/1khA4hwhZD4HMecyE1e9U1",
-   "album_url": "https://open.spotify.com/album/33w9uBzKNuGxvJwcMMNs2G",
-   "played_at": "2026-12-29T15:37:46.511Z"
-  },
-  {
-   "name": "Surfin' U.S.A. - Remastered 2001",
-   "artist": "The Beach Boys",
-   "album": "Surfin' USA (Remastered)",
-   "year": 1963,
-   "image": "https://i.scdn.co/image/ab67616d00001e027cb33b8fab5302942e6a78fb",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2737cb33b8fab5302942e6a78fb",
-   "url": "https://open.spotify.com/track/0wz1LjDb9ZNEYwOmDJ3Q4b",
-   "album_url": "https://open.spotify.com/album/6u5tGarzvESDsQiIpC4SlI",
-   "played_at": "2026-12-29T15:31:03.982Z"
-  },
-  {
-   "name": "You Oughta Know - Live at Sirius XM",
-   "artist": "The Warning, Sumerian Pictures",
-   "album": "Mile End Kicks (Music Inspired by the Motion Picture)",
-   "year": 2026,
-   "image": "https://i.scdn.co/image/ab67616d00001e02426c98d50c807024bfc509a6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273426c98d50c807024bfc509a6",
-   "url": "https://open.spotify.com/track/4TnMnhX1VRWglXugKr9lVq",
-   "album_url": "https://open.spotify.com/album/0OTY8JEbQX6tlrH5eJZG13",
-   "played_at": "2026-12-29T15:28:34.112Z"
-  },
-  {
-   "name": "Let It All Go",
-   "artist": "Beats Antique, Preservation Hall Jazz Band",
-   "album": "Shadowbox",
-   "year": 2016,
-   "image": "https://i.scdn.co/image/ab67616d00001e0200a7c78579418967f80cbfb2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27300a7c78579418967f80cbfb2",
-   "url": "https://open.spotify.com/track/5xDBeP7eDtTIh9xlWG1ZuZ",
-   "album_url": "https://open.spotify.com/album/4a9ZBC1e52r3z79P3MX6zn",
-   "played_at": "2026-12-29T15:24:24.311Z"
-  },
-  {
-   "name": "My Way, Soon",
-   "artist": "Greta Van Fleet",
-   "album": "Broken Bells",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e029163a72affa104f29fc576fb",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2739163a72affa104f29fc576fb",
-   "url": "https://open.spotify.com/track/2IsuiHhWDj8ByvznN04v7S",
-   "album_url": "https://open.spotify.com/album/1rWkxCNuPFzDRFANL8lLnG",
-   "played_at": "2026-12-29T15:20:21.612Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10835,
+   "plays": 10836,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
   {
    "name": "AC/DC",
-   "plays": 4044,
+   "plays": 4045,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
   {
    "name": "Aerosmith",
-   "plays": 2621,
+   "plays": 2622,
    "url": "https://open.spotify.com/artist/7Ey4PD4MYsKc5I2dolUwbH",
    "image": "https://i.scdn.co/image/ab67616d00001e02587b26d49596162397b29ec8"
   },
@@ -622,7 +622,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
    "url": "https://open.spotify.com/track/3byoK5Yi2YT9Gcc4xS8qKE",
    "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-   "plays": 1918
+   "plays": 1919
   },
   {
    "name": "Back In Black",
@@ -633,7 +633,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
    "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
    "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "plays": 1600
+   "plays": 1601
   },
   {
    "name": "Material Girl",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29041,
+   "plays": 29044,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33318,
+   "plays": 33321,
    "covers": [
     {
      "name": "Back In Black",
@@ -1032,7 +1032,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
      "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
      "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-     "plays": 1600
+     "plays": 1601
     },
     {
      "name": "Rocket - Remastered 2017",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15965,
+   "plays": 15966,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1325,7 +1325,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
      "url": "https://open.spotify.com/track/3byoK5Yi2YT9Gcc4xS8qKE",
      "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-     "plays": 1918
+     "plays": 1919
     },
     {
      "name": "Rhyme or Reason",
