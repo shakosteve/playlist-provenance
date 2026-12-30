@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-30T17:40:07Z",
- "synced": "2026-12-30T17:40:02Z",
+ "generated": "2026-12-30T18:40:08Z",
+ "synced": "2026-12-30T18:40:01Z",
  "totals": {
-  "plays": 126784,
-  "hours": 8623.8,
+  "plays": 126785,
+  "hours": 8623.9,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Smoking Gun",
+   "artist": "Jackie Evancho",
+   "album": "Smoking Gun",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e029b00a3a62d6125cbdce08575",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2739b00a3a62d6125cbdce08575",
+   "url": "https://open.spotify.com/track/7EGTm5wU1WWPWIO4GBWq2P",
+   "album_url": "https://open.spotify.com/album/1nfnX7vJQcGK0SBWcOr7mv",
+   "played_at": "2026-12-30T18:37:25.702Z"
+  },
   {
    "name": "Age of Machine",
    "artist": "Greta Van Fleet",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4H3vuLX59XPqdtTpIesGyS",
    "album_url": "https://open.spotify.com/album/2CLt8z7ozftRAx6I37C7rE",
    "played_at": "2026-12-29T19:58:58.307Z"
-  },
-  {
-   "name": "Rainbow in the Dark",
-   "artist": "Dio",
-   "album": "Holy Diver",
-   "year": 1983,
-   "image": "https://i.scdn.co/image/ab67616d00001e022457ab409ae106f8ae1dff89",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2732457ab409ae106f8ae1dff89",
-   "url": "https://open.spotify.com/track/2PpNgmrS9mAyrkRAwn6YPq",
-   "album_url": "https://open.spotify.com/album/2ivNJLSx8Rbvnsvcn01Yt3",
-   "played_at": "2026-12-29T19:56:06.406Z"
   }
  ],
  "top_artists": [
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18988,
+   "plays": 18989,
    "covers": [
     {
      "name": "ERROR",
