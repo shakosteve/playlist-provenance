@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-30T03:40:08Z",
- "synced": "2026-12-30T03:40:02Z",
+ "generated": "2026-12-30T04:40:08Z",
+ "synced": "2026-12-30T04:40:02Z",
  "totals": {
   "plays": 126752,
   "hours": 8621.4,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Condemnation of US attack on Cuba at emergency UN meeting",
+   "show": "Newshour",
+   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
+   "release_date": "2026-12-29",
+   "duration_ms": 2850011,
+   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
+   "first_seen": "2026-12-30T04:40:02Z",
+   "progress_ms": 568059,
+   "last_seen": "2026-12-30T04:40:02Z",
+   "url": "https://open.spotify.com/episode/5Euck5vXCtAArrZwoyKjjR",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
+  },
+  {
    "name": "A Gigantic New Year for School Choice, as Federal Scholarships Launch on Jan. 1",
    "show": "WSJ Opinion: Potomac Watch",
    "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-28T17:10:02Z",
    "url": "https://open.spotify.com/episode/1WGRWcwDg6bLu2TW0jaP9u",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d"
-  },
-  {
-   "name": "Why We're Still Learning From Perry Mehrling (1959-2026)",
-   "show": "Odd Lots",
-   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
-   "release_date": "2026-12-28",
-   "duration_ms": 4202632,
-   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
-   "first_seen": "2026-12-28T14:40:02Z",
-   "progress_ms": 346351,
-   "last_seen": "2026-12-28T14:40:02Z",
-   "url": "https://open.spotify.com/episode/4ppu8rrisZyCLbgTv8rkvp",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
   }
  ],
  "top_shows": [
