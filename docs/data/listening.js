@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-30T15:10:08Z",
- "synced": "2026-12-30T15:10:01Z",
+ "generated": "2026-12-30T15:40:10Z",
+ "synced": "2026-12-30T15:40:02Z",
  "totals": {
-  "plays": 126765,
-  "hours": 8622.4,
+  "plays": 126771,
+  "hours": 8622.8,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Rocket - Remastered 2017",
+   "artist": "Def Leppard",
+   "album": "Hysteria (Super Deluxe)",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e02222cb38afc3b3b47d9df26aa",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
+   "url": "https://open.spotify.com/track/1F1ek5FOLawYoPuZI0GITr",
+   "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
+   "played_at": "2026-12-30T15:36:18.584Z"
+  },
+  {
+   "name": "Turn! Turn! Turn! (To Everything There Is a Season)",
+   "artist": "The Byrds",
+   "album": "Turn! Turn! Turn!",
+   "year": 1965,
+   "image": "https://i.scdn.co/image/ab67616d00001e028ebc5d5d4fcf960b083af081",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738ebc5d5d4fcf960b083af081",
+   "url": "https://open.spotify.com/track/5qBqBdfTEIWJwAS0Jm2F5R",
+   "album_url": "https://open.spotify.com/album/3v0i9qyogPoQEQj2bG6Fmn",
+   "played_at": "2026-12-30T15:29:41.329Z"
+  },
+  {
+   "name": "River's Soul - Live Session",
+   "artist": "The Warning",
+   "album": "XXI Century Blood",
+   "year": 2017,
+   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
+   "url": "https://open.spotify.com/track/22fM8a5JGcAcMHl82bRZOY",
+   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
+   "played_at": "2026-12-30T15:25:51.568Z"
+  },
+  {
+   "name": "Silent Lucidity",
+   "artist": "Queensrÿche",
+   "album": "Empire (20th Anniversary Edition)",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e02eeb8caa4fee70e9f8ec15d3b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273eeb8caa4fee70e9f8ec15d3b",
+   "url": "https://open.spotify.com/track/6OSyCAmXT4Gkd3OQ2aPOaF",
+   "album_url": "https://open.spotify.com/album/6jmesEKzKTLAa3oI96jWow",
+   "played_at": "2026-12-30T15:21:36.878Z"
+  },
+  {
+   "name": "Magic Carpet Ride",
+   "artist": "Steppenwolf",
+   "album": "The Second",
+   "year": 1968,
+   "image": "https://i.scdn.co/image/ab67616d00001e02626d1849afa1bc27a8743dfe",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273626d1849afa1bc27a8743dfe",
+   "url": "https://open.spotify.com/track/4c4jJJoaiY21t2TyRZgdWS",
+   "album_url": "https://open.spotify.com/album/2Y5GORWYwVAZ8msuEuh5FN",
+   "played_at": "2026-12-30T15:15:48.462Z"
+  },
+  {
+   "name": "Can I Get It",
+   "artist": "Adele",
+   "album": "30",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c6b577e4c4a6d326354a89f7",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c6b577e4c4a6d326354a89f7",
+   "url": "https://open.spotify.com/track/6w8ZPYdnGajyfPddTWdthN",
+   "album_url": "https://open.spotify.com/album/21jF5jlMtzo94wbxmJ18aa",
+   "played_at": "2026-12-30T15:11:16.478Z"
+  },
   {
    "name": "Africa",
    "artist": "TOTO",
@@ -471,78 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6kphSiKWhau3ROo1VCfEDy",
    "album_url": "https://open.spotify.com/album/0i1DXTqMnQIB7ejHoCuLFt",
    "played_at": "2026-12-29T18:08:21.267Z"
-  },
-  {
-   "name": "The Rising",
-   "artist": "Nancy Wilson",
-   "album": "You and Me",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e024ae88005fe5fd668a790ecd9",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734ae88005fe5fd668a790ecd9",
-   "url": "https://open.spotify.com/track/4tO5HLhqVekDZW1Vei8YP0",
-   "album_url": "https://open.spotify.com/album/6MJVXfxXFzYp9kvSaPtEsY",
-   "played_at": "2026-12-29T18:00:45.913Z"
-  },
-  {
-   "name": "All Summer Long",
-   "artist": "Kid Rock",
-   "album": "Rock n Roll Jesus",
-   "year": 2007,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a3473085a2a48547a5c290a8",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a3473085a2a48547a5c290a8",
-   "url": "https://open.spotify.com/track/5rX6C5QVvvZB7XckETNych",
-   "album_url": "https://open.spotify.com/album/2xChdOg0PvxzHzE1BooUpI",
-   "played_at": "2026-12-29T17:37:54.190Z"
-  },
-  {
-   "name": "Our Mistakes",
-   "artist": "The Warning",
-   "album": "XXI Century Blood",
-   "year": 2017,
-   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
-   "url": "https://open.spotify.com/track/1FY96pASVVaEI32SYk0HHV",
-   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "played_at": "2026-12-29T17:32:55.987Z"
-  },
-  {
-   "name": "What You See Is What You Get",
-   "artist": "Stoney, Meat Loaf",
-   "album": "Stoney & Meat Loaf",
-   "year": 1971,
-   "image": "https://i.scdn.co/image/ab67616d00001e02db1d9790d3bd1dccc99bc3b2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273db1d9790d3bd1dccc99bc3b2",
-   "url": "https://open.spotify.com/track/5dOBn5FCKl09AQbaIta9yF",
-   "album_url": "https://open.spotify.com/album/5tLyHXx9ZIee5UJV6hdYKw",
-   "played_at": "2026-12-29T15:57:02.311Z"
-  },
-  {
-   "name": "Walking The Dog",
-   "artist": "The Rolling Stones",
-   "album": "The Rolling Stones",
-   "year": 1964,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e5bd9c16543752620815ebdc",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e5bd9c16543752620815ebdc",
-   "url": "https://open.spotify.com/track/43SkTJJ2xleDaeiE4TIM70",
-   "album_url": "https://open.spotify.com/album/0bJMFJ2XQwpO5nKTrYdUtX",
-   "played_at": "2026-12-29T15:54:45.008Z"
-  },
-  {
-   "name": "P.S.Y.C.H.O.T.I.C.",
-   "artist": "The Warning",
-   "album": "Queen of the Murder Scene",
-   "year": 2018,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e0871bbaad013df7b7e56c2a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
-   "url": "https://open.spotify.com/track/0wRHqRHUXgoOXe6H6XS1sJ",
-   "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-   "played_at": "2026-12-29T15:51:35.291Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10836,
+   "plays": 10837,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -611,7 +611,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
    "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
    "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "plays": 3520
+   "plays": 3521
   },
   {
    "name": "Dust to Dust",
@@ -655,7 +655,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
    "url": "https://open.spotify.com/track/1F1ek5FOLawYoPuZI0GITr",
    "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
-   "plays": 1336
+   "plays": 1337
   },
   {
    "name": "ERROR",
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7153,
+   "plays": 7155,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33321,
+   "plays": 33322,
    "covers": [
     {
      "name": "Back In Black",
@@ -1043,7 +1043,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
      "url": "https://open.spotify.com/track/1F1ek5FOLawYoPuZI0GITr",
      "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
-     "plays": 1336
+     "plays": 1337
     },
     {
      "name": "My Kinda Lover - Remastered 2010",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9887,
+   "plays": 9888,
    "covers": [
     {
      "name": "Amazing",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15966,
+   "plays": 15967,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1314,7 +1314,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
      "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
      "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-     "plays": 3520
+     "plays": 3521
     },
     {
      "name": "Dust to Dust",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18983,
+   "plays": 18984,
    "covers": [
     {
      "name": "ERROR",
