@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-30T18:40:08Z",
- "synced": "2026-12-30T18:40:01Z",
+ "generated": "2026-12-30T19:10:09Z",
+ "synced": "2026-12-30T19:10:02Z",
  "totals": {
-  "plays": 126785,
-  "hours": 8623.9,
+  "plays": 126787,
+  "hours": 8624.0,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "We Got The Beat",
+   "artist": "The Go-Go's",
+   "album": "Beauty And The Beat",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e028a25755534e84d8a604e6b38",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738a25755534e84d8a604e6b38",
+   "url": "https://open.spotify.com/track/5kz9GDBTX846OXwqWoyKzF",
+   "album_url": "https://open.spotify.com/album/1L4HE00En7eNK74voVZums",
+   "played_at": "2026-12-30T19:04:36.687Z"
+  },
   {
    "name": "Smoking Gun",
    "artist": "Jackie Evancho",
@@ -19,7 +30,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b2739b00a3a62d6125cbdce08575",
    "url": "https://open.spotify.com/track/7EGTm5wU1WWPWIO4GBWq2P",
    "album_url": "https://open.spotify.com/album/1nfnX7vJQcGK0SBWcOr7mv",
-   "played_at": "2026-12-30T18:37:25.702Z"
+   "played_at": "2026-12-30T19:02:02.872Z"
   },
   {
    "name": "Age of Machine",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1G0ku3TLCGwrAHj9WPudKX",
    "album_url": "https://open.spotify.com/album/4zcvamWINofMEwG74kvQl1",
    "played_at": "2026-12-29T20:02:18.409Z"
-  },
-  {
-   "name": "California Girls",
-   "artist": "David Lee Roth",
-   "album": "Crazy from the Heat",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e0266e28c0e65ec2e3886a57a6a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27366e28c0e65ec2e3886a57a6a",
-   "url": "https://open.spotify.com/track/4H3vuLX59XPqdtTpIesGyS",
-   "album_url": "https://open.spotify.com/album/2CLt8z7ozftRAx6I37C7rE",
-   "played_at": "2026-12-29T19:58:58.307Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33326,
+   "plays": 33327,
    "covers": [
     {
      "name": "Back In Black",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18989,
+   "plays": 18990,
    "covers": [
     {
      "name": "ERROR",
