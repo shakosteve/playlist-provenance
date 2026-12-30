@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-30T03:10:08Z",
- "synced": "2026-12-30T03:10:02Z",
+ "generated": "2026-12-30T03:40:08Z",
+ "synced": "2026-12-30T03:40:02Z",
  "totals": {
   "plays": 126752,
   "hours": 8621.4,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "A Gigantic New Year for School Choice, as Federal Scholarships Launch on Jan. 1",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-29",
+   "duration_ms": 1814125,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2026-12-30T03:40:03Z",
+   "progress_ms": 118860,
+   "last_seen": "2026-12-30T03:40:03Z",
+   "url": "https://open.spotify.com/episode/5HFvjnIoqPnxwz1leIRJGq",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
    "name": "Two-faced Putin apologises for Finnish airspace violation with 'thinly veiled nuclear threat'",
    "show": "Ukraine: The Latest",
    "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-28T14:40:02Z",
    "url": "https://open.spotify.com/episode/4ppu8rrisZyCLbgTv8rkvp",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
-  },
-  {
-   "name": "Bonus Episode: What Will Democrats Do With Power in Washington?",
-   "show": "The Middle with Jeremy Hobson",
-   "show_uri": "spotify:show:5l5B4IoLnVHnFMLmGSar2f",
-   "release_date": "2026-12-28",
-   "duration_ms": 1420520,
-   "image": "https://i.scdn.co/image/ab67656300005f1f32dc61159ed78e480f9f730f",
-   "first_seen": "2026-12-28T13:10:03Z",
-   "progress_ms": 229694,
-   "last_seen": "2026-12-28T13:10:03Z",
-   "url": "https://open.spotify.com/episode/2V7uI7lDgZG20npo6Dq6ip",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
   }
  ],
  "top_shows": [
