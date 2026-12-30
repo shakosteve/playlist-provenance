@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-30T17:10:10Z",
- "synced": "2026-12-30T17:10:01Z",
+ "generated": "2026-12-30T17:40:07Z",
+ "synced": "2026-12-30T17:40:02Z",
  "totals": {
-  "plays": 126781,
-  "hours": 8623.6,
+  "plays": 126784,
+  "hours": 8623.8,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Age of Machine",
+   "artist": "Greta Van Fleet",
+   "album": "The Battle at Garden’s Gate",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02339cc033bcc476d11dffba4c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273339cc033bcc476d11dffba4c",
+   "url": "https://open.spotify.com/track/6XALorRRo9aQdBIQN0UWyn",
+   "album_url": "https://open.spotify.com/album/7kjLKy9JLbwM9F7eDQEnd2",
+   "played_at": "2026-12-30T17:21:42.163Z"
+  },
+  {
+   "name": "You're in Love",
+   "artist": "Ratt",
+   "album": "Invasion of Your Privacy",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d744a32534330d601e07f9c4",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d744a32534330d601e07f9c4",
+   "url": "https://open.spotify.com/track/6kphSiKWhau3ROo1VCfEDy",
+   "album_url": "https://open.spotify.com/album/0i1DXTqMnQIB7ejHoCuLFt",
+   "played_at": "2026-12-30T17:14:48.083Z"
+  },
+  {
+   "name": "Peace of Mind",
+   "artist": "Boston",
+   "album": "Boston",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e028c1fadcc997a65384f34d694",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
+   "url": "https://open.spotify.com/track/1GqlvSEtMx5xbGptxOTTyk",
+   "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
+   "played_at": "2026-12-30T17:11:33.467Z"
+  },
   {
    "name": "Harden My Heart",
    "artist": "Quarterflash",
@@ -504,39 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2PpNgmrS9mAyrkRAwn6YPq",
    "album_url": "https://open.spotify.com/album/2ivNJLSx8Rbvnsvcn01Yt3",
    "played_at": "2026-12-29T19:56:06.406Z"
-  },
-  {
-   "name": "Death Letter Blues",
-   "artist": "Son House",
-   "album": "Father Of The Delta Blues: The Complete 1965 Sessions",
-   "year": 1992,
-   "image": "https://i.scdn.co/image/ab67616d00001e02059c952d7ccc5a617cc9a383",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273059c952d7ccc5a617cc9a383",
-   "url": "https://open.spotify.com/track/0W0euvQlhbcsTydzsD4EQk",
-   "album_url": "https://open.spotify.com/album/5SsZBxF3sRSJnFd0rZ3vcF",
-   "played_at": "2026-12-29T19:23:57.096Z"
-  },
-  {
-   "name": "The Joker",
-   "artist": "Steve Miller Band",
-   "album": "Greatest Hits 1974-78",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273632b907273dba6a6062fb780",
-   "url": "https://open.spotify.com/track/6FKU84JHM1lbiy5Dx0Dyqd",
-   "album_url": "https://open.spotify.com/album/5hLazW5a3Ysgy3dncwGgUn",
-   "played_at": "2026-12-29T19:19:37.390Z"
-  },
-  {
-   "name": "Cat's in the Cradle",
-   "artist": "Harry Chapin",
-   "album": "Verities & Balderdash",
-   "year": 1974,
-   "image": "https://i.scdn.co/image/ab67616d00001e026f5f94a57fdb922f98b06e86",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736f5f94a57fdb922f98b06e86",
-   "url": "https://open.spotify.com/track/2obblQ6tcePeOEVJV6nEGD",
-   "album_url": "https://open.spotify.com/album/3nta4nhqWoWjc6LmHIB0kT",
-   "played_at": "2026-12-29T19:15:59.072Z"
   }
  ],
  "top_artists": [
@@ -677,7 +677,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
    "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
    "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-   "plays": 1126
+   "plays": 1127
   },
   {
    "name": "Leroy",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29045,
+   "plays": 29046,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -938,7 +938,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
      "url": "https://open.spotify.com/track/1QEEqeFIZktqIpPI4jSVSF",
      "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-     "plays": 1126
+     "plays": 1127
     },
     {
      "name": "Barracuda",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33325,
+   "plays": 33326,
    "covers": [
     {
      "name": "Back In Black",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18987,
+   "plays": 18988,
    "covers": [
     {
      "name": "ERROR",
@@ -1463,7 +1463,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273339cc033bcc476d11dffba4c",
      "url": "https://open.spotify.com/track/3RQjHiFJnKQKFKjQ7XI8DD",
      "album_url": "https://open.spotify.com/album/7kjLKy9JLbwM9F7eDQEnd2",
-     "plays": 448
+     "plays": 449
     },
     {
      "name": "You Suck, Baby",
