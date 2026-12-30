@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-30T14:10:08Z",
- "synced": "2026-12-30T14:10:02Z",
+ "generated": "2026-12-30T14:40:08Z",
+ "synced": "2026-12-30T14:40:02Z",
  "totals": {
-  "plays": 126752,
-  "hours": 8621.4,
+  "plays": 126758,
+  "hours": 8621.9,
   "artists": 706,
-  "albums": 1548,
+  "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "I Won't Back Down",
+   "artist": "Tom Petty",
+   "album": "Full Moon Fever",
+   "year": 1989,
+   "image": "https://i.scdn.co/image/ab67616d00001e0236572e6726714544f5bed456",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27336572e6726714544f5bed456",
+   "url": "https://open.spotify.com/track/7gSQv1OHpkIoAdUiRLdmI6",
+   "album_url": "https://open.spotify.com/album/5d71Imt5CIb7LpQwDMQ093",
+   "played_at": "2026-12-30T14:39:34.682Z"
+  },
+  {
+   "name": "Oubliette",
+   "artist": "Freeze the Fall",
+   "album": "Oubliette",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fa8d757a857de3f51bbcfd6a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fa8d757a857de3f51bbcfd6a",
+   "url": "https://open.spotify.com/track/21yMSodGqrS6nZyexAy3t1",
+   "album_url": "https://open.spotify.com/album/6TCEBF0TNbc5PmkZn1C5DW",
+   "played_at": "2026-12-30T14:36:35.741Z"
+  },
+  {
+   "name": "Round and Round",
+   "artist": "Ratt",
+   "album": "Out of the Cellar",
+   "year": 1984,
+   "image": "https://i.scdn.co/image/ab67616d00001e021e984d4b0b8728881e573d81",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731e984d4b0b8728881e573d81",
+   "url": "https://open.spotify.com/track/6QKToMy6096oooFMGEXije",
+   "album_url": "https://open.spotify.com/album/1UvSwinO43R792hOmi0off",
+   "played_at": "2026-12-30T14:32:26.080Z"
+  },
+  {
+   "name": "When I'm Gone",
+   "artist": "3 Doors Down",
+   "album": "Away From The Sun",
+   "year": 2002,
+   "image": "https://i.scdn.co/image/ab67616d00001e0283c39b0d32eb4a2064e1e228",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27383c39b0d32eb4a2064e1e228",
+   "url": "https://open.spotify.com/track/3WbphvawbMZ8FyqDxYGdSQ",
+   "album_url": "https://open.spotify.com/album/72olNArm75vOycSziqIX9Y",
+   "played_at": "2026-12-30T14:27:59.679Z"
+  },
+  {
+   "name": "Are You Gonna Be My Girl",
+   "artist": "Jet",
+   "album": "Get Born (Deluxe Edition)",
+   "year": 2003,
+   "image": "https://i.scdn.co/image/ab67616d00001e0201fe3e94ab830a543d8f6a93",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27301fe3e94ab830a543d8f6a93",
+   "url": "https://open.spotify.com/track/72zZfHPYx43shcP3eKkYi5",
+   "album_url": "https://open.spotify.com/album/6svS1vGX5qyK9mhz8ijzxs",
+   "played_at": "2026-12-30T14:23:38.940Z"
+  },
+  {
+   "name": "Purple Rain",
+   "artist": "Prince",
+   "album": "Purple Rain",
+   "year": 1984,
+   "image": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738a2ce3f148f57584269c3782",
+   "url": "https://open.spotify.com/track/1uvyZBs4IZYRebHIB1747m",
+   "album_url": "https://open.spotify.com/album/2umoqwMrmjBBPeaqgYu6J9",
+   "played_at": "2026-12-30T14:20:04.580Z"
+  },
   {
    "name": "XXI Century Blood",
    "artist": "The Warning",
@@ -471,72 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2IsuiHhWDj8ByvznN04v7S",
    "album_url": "https://open.spotify.com/album/1rWkxCNuPFzDRFANL8lLnG",
    "played_at": "2026-12-29T15:20:21.612Z"
-  },
-  {
-   "name": "Rock & Roll Band",
-   "artist": "Boston",
-   "album": "Boston",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e028c1fadcc997a65384f34d694",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
-   "url": "https://open.spotify.com/track/5E89Izp4YhPyNShoxiOJ1u",
-   "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-   "played_at": "2026-12-29T15:16:05.810Z"
-  },
-  {
-   "name": "Light My Fire",
-   "artist": "The Doors",
-   "album": "The Doors",
-   "year": 1967,
-   "image": "https://i.scdn.co/image/ab67616d00001e0200d037dd3dfb578da4692088",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27300d037dd3dfb578da4692088",
-   "url": "https://open.spotify.com/track/5uvosCdMlFdTXhoazkTI5R",
-   "album_url": "https://open.spotify.com/album/1jWmEhn3ggaL6isoyLfwBn",
-   "played_at": "2026-12-29T15:13:05.028Z"
-  },
-  {
-   "name": "Reminiscing - Remastered 2010",
-   "artist": "Little River Band",
-   "album": "Sleeper Catcher (Remastered 2022)",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ad53be7d2ec379399660c1ec",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ad53be7d2ec379399660c1ec",
-   "url": "https://open.spotify.com/track/7i3xpu7SFWvzhGa9AZyySR",
-   "album_url": "https://open.spotify.com/album/5XXymqS9NunPlUbovZK8WJ",
-   "played_at": "2026-12-29T15:05:54.709Z"
-  },
-  {
-   "name": "Take It Easy - 2013 Remaster",
-   "artist": "Eagles",
-   "album": "Eagles (2013 Remaster)",
-   "year": 1972,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c13acd642ba9f6f5f127aa1b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c13acd642ba9f6f5f127aa1b",
-   "url": "https://open.spotify.com/track/4yugZvBYaoREkJKtbG08Qr",
-   "album_url": "https://open.spotify.com/album/51B7LbLWgYLKBVSpkan8Z7",
-   "played_at": "2026-12-29T15:01:36.402Z"
-  },
-  {
-   "name": "Keep Your Hands to Yourself",
-   "artist": "The Georgia Satellites",
-   "album": "Georgia Satellites",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e026c63e782b91ba2fe04f40fe6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736c63e782b91ba2fe04f40fe6",
-   "url": "https://open.spotify.com/track/5tORtBzHUAnNrIw5Ql3kHZ",
-   "album_url": "https://open.spotify.com/album/0obHqsEpkaCWGWGjxcdXel",
-   "played_at": "2026-12-29T14:58:04.420Z"
-  },
-  {
-   "name": "Nobody's Fault but Mine - Live",
-   "artist": "Jimmy Page, The Black Crowes",
-   "album": "Live at the Greek",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fa6e624fbe4dbca748770195",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fa6e624fbe4dbca748770195",
-   "url": "https://open.spotify.com/track/1KhLSm4UqVIqxPgja2oX3O",
-   "album_url": "https://open.spotify.com/album/27DJov9N9ian0RrcMO1Iak",
-   "played_at": "2026-12-29T14:54:38.809Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33315,
+   "plays": 33318,
    "covers": [
     {
      "name": "Back In Black",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12128,
+   "plays": 12130,
    "covers": [
     {
      "name": "Material Girl",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18982,
+   "plays": 18983,
    "covers": [
     {
      "name": "ERROR",
@@ -1491,6 +1491,19 @@ window.LISTENING = {
   }
  ],
  "episodes": [
+  {
+   "name": "What’s Your Legacy? | Kennedy on “Timberlake” and the Lives Lost in 2026",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2026-12-29",
+   "duration_ms": 1119029,
+   "image": "https://i.scdn.co/image/ab67656300005f1fab0d2abd44d0e4cc7c432902",
+   "first_seen": "2026-12-30T14:40:04Z",
+   "progress_ms": 539900,
+   "last_seen": "2026-12-30T14:40:04Z",
+   "url": "https://open.spotify.com/episode/0ZAU2j0nG0auqxeoBHOHnn",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
   {
    "name": "Island’s in the scheme: what next in Cuba?",
    "show": "Economist Podcasts",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-29T00:10:03Z",
    "url": "https://open.spotify.com/episode/0egK5sQv4dJ4ya7HDGLAw2",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "US military strike on Cuba",
-   "show": "Newshour",
-   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
-   "release_date": "2026-12-28",
-   "duration_ms": 2846302,
-   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
-   "first_seen": "2026-12-28T20:10:02Z",
-   "progress_ms": 1762350,
-   "last_seen": "2026-12-28T21:10:02Z",
-   "url": "https://open.spotify.com/episode/4MhxGyh3VBGsedzdxO1Ra4",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
   }
  ],
  "top_shows": [
