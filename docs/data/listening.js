@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-30T21:10:08Z",
- "synced": "2026-12-30T21:10:02Z",
+ "generated": "2026-12-30T22:10:09Z",
+ "synced": "2026-12-30T22:10:02Z",
  "totals": {
-  "plays": 126790,
-  "hours": 8624.2,
+  "plays": 126791,
+  "hours": 8624.3,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "American Woman - 2024 Remaster",
+   "artist": "The Guess Who",
+   "album": "American Woman (2024 Remaster)",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e0266997bea96acd48cb2ed15e6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27366997bea96acd48cb2ed15e6",
+   "url": "https://open.spotify.com/track/4GoldMP2p0yYNSsvHasZgo",
+   "album_url": "https://open.spotify.com/album/3AHpOJBIj8eUBbEUmTxsGQ",
+   "played_at": "2026-12-30T21:57:10.298Z"
+  },
   {
    "name": "Afterlife (from the Netflix Series \"Devil May Cry\")",
    "artist": "Evanescence",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3WW3g2scq0m7ZY5JCxrdWw",
    "album_url": "https://open.spotify.com/album/4LgsHyufRmmcB1HIqTES19",
    "played_at": "2026-12-29T20:17:43.738Z"
-  },
-  {
-   "name": "Small Town",
-   "artist": "John Mellencamp",
-   "album": "Scarecrow",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b46e7ea6a6b2fa45caa23393",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b46e7ea6a6b2fa45caa23393",
-   "url": "https://open.spotify.com/track/2HsjJJL4DhPCzMlnaGv7ap",
-   "album_url": "https://open.spotify.com/album/1BYEhfr8qQGNhbqPAbfnxk",
-   "played_at": "2026-12-29T20:13:41.704Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29046,
+   "plays": 29047,
    "covers": [
     {
      "name": "More Than a Feeling",
