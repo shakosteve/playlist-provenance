@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-30T15:40:10Z",
- "synced": "2026-12-30T15:40:02Z",
+ "generated": "2026-12-30T16:10:09Z",
+ "synced": "2026-12-30T16:10:01Z",
  "totals": {
-  "plays": 126771,
-  "hours": 8622.8,
+  "plays": 126776,
+  "hours": 8623.2,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Kerosene",
+   "artist": "The Warning",
+   "album": "Kerosene",
+   "year": 2026,
+   "image": "https://i.scdn.co/image/ab67616d00001e026bc799c6c712870ffe1d1546",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736bc799c6c712870ffe1d1546",
+   "url": "https://open.spotify.com/track/2xixXiLYi3FsNF0m9vEV2G",
+   "album_url": "https://open.spotify.com/album/65GiY2SnJWKtFIGyFDKSDm",
+   "played_at": "2026-12-30T15:59:28.579Z"
+  },
+  {
+   "name": "Venus",
+   "artist": "Bananarama",
+   "album": "True Confessions (Collector's Edition)",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e020978395d5800c9e7b6f6ffbd",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730978395d5800c9e7b6f6ffbd",
+   "url": "https://open.spotify.com/track/4XX1pFUkQOZTYp6Hb6a6Ae",
+   "album_url": "https://open.spotify.com/album/6CVuruIUWoYViZM97wgq9h",
+   "played_at": "2026-12-30T15:56:02.046Z"
+  },
+  {
+   "name": "Jungle Love",
+   "artist": "Steve Miller Band",
+   "album": "Book Of Dreams",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e020d9826176c32372e81a8a6cf",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730d9826176c32372e81a8a6cf",
+   "url": "https://open.spotify.com/track/1EuqRlDP9RuzeCRVcjr1PY",
+   "album_url": "https://open.spotify.com/album/36G9sqbDXXbE7Mv9GTDMXd",
+   "played_at": "2026-12-30T15:52:12.481Z"
+  },
+  {
+   "name": "Nobody's Fault but Mine - Live",
+   "artist": "Jimmy Page, The Black Crowes",
+   "album": "Live at the Greek",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e02fa6e624fbe4dbca748770195",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273fa6e624fbe4dbca748770195",
+   "url": "https://open.spotify.com/track/1KhLSm4UqVIqxPgja2oX3O",
+   "album_url": "https://open.spotify.com/album/27DJov9N9ian0RrcMO1Iak",
+   "played_at": "2026-12-30T15:49:04.279Z"
+  },
+  {
+   "name": "Sweet Child O' Mine",
+   "artist": "Guns N' Roses",
+   "album": "Appetite For Destruction",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e0221ebf49b3292c3f0f575f0f5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27321ebf49b3292c3f0f575f0f5",
+   "url": "https://open.spotify.com/track/7snQQk1zcKl8gZ92AnueZW",
+   "album_url": "https://open.spotify.com/album/28yHV3Gdg30AiB8h8em1eW",
+   "played_at": "2026-12-30T15:42:15.152Z"
+  },
   {
    "name": "Rocket - Remastered 2017",
    "artist": "Def Leppard",
@@ -482,67 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3DPyS3odFIWQ3E2IFqHEdG",
    "album_url": "https://open.spotify.com/album/688l8IJXR4cmgGj0Ekl0DR",
    "played_at": "2026-12-29T18:58:55.890Z"
-  },
-  {
-   "name": "Nobody's Fault but Mine - Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Presence (Remaster)",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e0227f6c518a8e36d45b5e7d95e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27327f6c518a8e36d45b5e7d95e",
-   "url": "https://open.spotify.com/track/6unmtLYQ2LQ1Cg4IdAiU9g",
-   "album_url": "https://open.spotify.com/album/3uhD8hNpb0m3iIZ18RHH5u",
-   "played_at": "2026-12-29T18:55:03.379Z"
-  },
-  {
-   "name": "End of You",
-   "artist": "Poppy, Amy Lee, Courtney LaPlante",
-   "album": "End of You",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02460c53e36b10048efc49e76c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273460c53e36b10048efc49e76c",
-   "url": "https://open.spotify.com/track/0PsFsv5xUyX06ZhIEtFkeA",
-   "album_url": "https://open.spotify.com/album/7heJiiZpgQXmqVIoz2Fra1",
-   "played_at": "2026-12-29T18:19:40.972Z"
-  },
-  {
-   "name": "Just Like Paradise",
-   "artist": "David Lee Roth",
-   "album": "Skyscraper",
-   "year": 1988,
-   "image": "https://i.scdn.co/image/ab67616d00001e0296e6dd224811d84e0f3f625f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27396e6dd224811d84e0f3f625f",
-   "url": "https://open.spotify.com/track/5ZY7Gug850kv4heJcWZGHM",
-   "album_url": "https://open.spotify.com/album/2mYFKWSxCYhLHSXsjLDmp4",
-   "played_at": "2026-12-29T18:16:27.583Z"
-  },
-  {
-   "name": "Lola (2020 Stereo Remaster)",
-   "artist": "The Kinks",
-   "album": "Lola Versus Powerman and the Moneygoround, Pt. 1",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e02da0e0c87f57499b479e7da59",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273da0e0c87f57499b479e7da59",
-   "url": "https://open.spotify.com/track/4Tjs8b6jL1s18sjURJtswp",
-   "album_url": "https://open.spotify.com/album/6cv47fKkAyi9Lm5wwud4It",
-   "played_at": "2026-12-29T18:12:23.883Z"
-  },
-  {
-   "name": "You're in Love",
-   "artist": "Ratt",
-   "album": "Invasion of Your Privacy",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d744a32534330d601e07f9c4",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d744a32534330d601e07f9c4",
-   "url": "https://open.spotify.com/track/6kphSiKWhau3ROo1VCfEDy",
-   "album_url": "https://open.spotify.com/album/0i1DXTqMnQIB7ejHoCuLFt",
-   "played_at": "2026-12-29T18:08:21.267Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10837,
+   "plays": 10838,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -578,7 +578,7 @@ window.LISTENING = {
   },
   {
    "name": "Steve Miller Band",
-   "plays": 1981,
+   "plays": 1982,
    "url": "https://open.spotify.com/artist/6QtGlUje9TIkLrgPZrESuk",
    "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29044,
+   "plays": 29045,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33322,
+   "plays": 33324,
    "covers": [
     {
      "name": "Back In Black",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18984,
+   "plays": 18986,
    "covers": [
     {
      "name": "ERROR",
