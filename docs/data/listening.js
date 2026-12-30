@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-30T13:40:07Z",
- "synced": "2026-12-30T13:40:02Z",
+ "generated": "2026-12-30T14:10:08Z",
+ "synced": "2026-12-30T14:10:02Z",
  "totals": {
   "plays": 126752,
   "hours": 8621.4,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Island’s in the scheme: what next in Cuba?",
+   "show": "Economist Podcasts",
+   "show_uri": "spotify:show:2ZFDmgDS2Z6xccP51s1zFQ",
+   "release_date": "2026-12-30",
+   "duration_ms": 1480176,
+   "image": "https://i.scdn.co/image/ab67656300005f1fa667286734feb358de543ec6",
+   "first_seen": "2026-12-30T14:10:02Z",
+   "progress_ms": 1226585,
+   "last_seen": "2026-12-30T14:10:02Z",
+   "url": "https://open.spotify.com/episode/5R9VqmlAf9ylte6uFk5lwK",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f3d63c8a3f5c8f7b8b0c1443b"
+  },
+  {
    "name": "A Gigantic New Year for School Choice, as Federal Scholarships Launch on Jan. 1",
    "show": "WSJ Opinion: Potomac Watch",
    "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-28T21:10:02Z",
    "url": "https://open.spotify.com/episode/4MhxGyh3VBGsedzdxO1Ra4",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
-  },
-  {
-   "name": "What Role Should AI Play in Our Democracy?",
-   "show": "On with Kara Swisher",
-   "show_uri": "spotify:show:42ntT7XnfdbbYetUQu0vu5",
-   "release_date": "2026-12-28",
-   "duration_ms": 2559336,
-   "image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d",
-   "first_seen": "2026-12-28T12:40:02Z",
-   "progress_ms": 1622658,
-   "last_seen": "2026-12-28T17:10:02Z",
-   "url": "https://open.spotify.com/episode/1WGRWcwDg6bLu2TW0jaP9u",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d"
   }
  ],
  "top_shows": [
