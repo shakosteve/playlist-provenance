@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-30T16:10:09Z",
- "synced": "2026-12-30T16:10:01Z",
+ "generated": "2026-12-30T17:10:10Z",
+ "synced": "2026-12-30T17:10:01Z",
  "totals": {
-  "plays": 126776,
-  "hours": 8623.2,
+  "plays": 126781,
+  "hours": 8623.6,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Harden My Heart",
+   "artist": "Quarterflash",
+   "album": "Quarterflash",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e0247a69991d05f42d80594a61f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27347a69991d05f42d80594a61f",
+   "url": "https://open.spotify.com/track/3CSLUIrI2KPMulHR5bh17O",
+   "album_url": "https://open.spotify.com/album/4kW6CPrK2OPc0OrEcwOFQN",
+   "played_at": "2026-12-30T17:06:29.412Z"
+  },
+  {
+   "name": "Dirty Deeds",
+   "artist": "Joan Jett & the Blackhearts",
+   "album": "The Hit List",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e024762653c281c71d8837d180b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734762653c281c71d8837d180b",
+   "url": "https://open.spotify.com/track/5EmjBlrR2TzVzyveICMllj",
+   "album_url": "https://open.spotify.com/album/2mIFpqxnoM71gHMBKlzZtM",
+   "played_at": "2026-12-30T17:02:36.363Z"
+  },
+  {
+   "name": "You Suck, Baby",
+   "artist": "The Rumours",
+   "album": "Suck It",
+   "year": 2020,
+   "image": "https://i.scdn.co/image/ab67616d00001e026eccd72f6088746bbe6505e2",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736eccd72f6088746bbe6505e2",
+   "url": "https://open.spotify.com/track/4c9i9qIhwRbajZi1L0rY6a",
+   "album_url": "https://open.spotify.com/album/4vRrW6y94BPhKv7PddBJ38",
+   "played_at": "2026-12-30T16:59:17.934Z"
+  },
+  {
+   "name": "Mexican Moon",
+   "artist": "Concrete Blonde",
+   "album": "Mexican Moon",
+   "year": 1993,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c787b18e75b8f9cde01b548d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c787b18e75b8f9cde01b548d",
+   "url": "https://open.spotify.com/track/0wGXmuLI1BxPngWHVGmCaz",
+   "album_url": "https://open.spotify.com/album/1ID2r3PEzWEVGpvqljPtzO",
+   "played_at": "2026-12-30T16:55:54.764Z"
+  },
   {
    "name": "Kerosene",
    "artist": "The Warning",
@@ -493,50 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2obblQ6tcePeOEVJV6nEGD",
    "album_url": "https://open.spotify.com/album/3nta4nhqWoWjc6LmHIB0kT",
    "played_at": "2026-12-29T19:15:59.072Z"
-  },
-  {
-   "name": "Dirty Deeds Done Dirt Cheap",
-   "artist": "AC/DC",
-   "album": "Dirty Deeds Done Dirt Cheap",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e02dfce70698f4d925525383c7c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273dfce70698f4d925525383c7c",
-   "url": "https://open.spotify.com/track/2d4e45fmUnguxh6yqC7gNT",
-   "album_url": "https://open.spotify.com/album/76mvVgXOde87B9aOzLXCOI",
-   "played_at": "2026-12-29T19:12:15.691Z"
-  },
-  {
-   "name": "Groove Is in the Heart",
-   "artist": "Deee-Lite",
-   "album": "World Clique",
-   "year": 1990,
-   "image": "https://i.scdn.co/image/ab67616d00001e02cbcb5083c56df2a557625bca",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273cbcb5083c56df2a557625bca",
-   "url": "https://open.spotify.com/track/2He3NOyqtLNE3RQPpeDdSb",
-   "album_url": "https://open.spotify.com/album/4sTAgYLZy5zwqR3kT1g0oh",
-   "played_at": "2026-12-29T19:08:21.340Z"
-  },
-  {
-   "name": "MARTIRIO - Live from Auditorio Nacional, CDMX",
-   "artist": "The Warning",
-   "album": "Live from Auditorio Nacional, CDMX",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
-   "url": "https://open.spotify.com/track/1SwvAnu67PRbV6NxwrwrNE",
-   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-   "played_at": "2026-12-29T19:04:29.091Z"
-  },
-  {
-   "name": "Suicide Blonde",
-   "artist": "INXS",
-   "album": "X",
-   "year": 1990,
-   "image": "https://i.scdn.co/image/ab67616d00001e02232a7dbebc9249b8c2fc1b4c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273232a7dbebc9249b8c2fc1b4c",
-   "url": "https://open.spotify.com/track/3DPyS3odFIWQ3E2IFqHEdG",
-   "album_url": "https://open.spotify.com/album/688l8IJXR4cmgGj0Ekl0DR",
-   "played_at": "2026-12-29T18:58:55.890Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33324,
+   "plays": 33325,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9888,
+   "plays": 9891,
    "covers": [
     {
      "name": "Amazing",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18986,
+   "plays": 18987,
    "covers": [
     {
      "name": "ERROR",
@@ -1474,7 +1474,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2736eccd72f6088746bbe6505e2",
      "url": "https://open.spotify.com/track/4c9i9qIhwRbajZi1L0rY6a",
      "album_url": "https://open.spotify.com/album/4vRrW6y94BPhKv7PddBJ38",
-     "plays": 435
+     "plays": 436
     },
     {
      "name": "VENT'ANNI",
