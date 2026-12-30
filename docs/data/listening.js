@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-30T19:10:09Z",
- "synced": "2026-12-30T19:10:02Z",
+ "generated": "2026-12-30T19:40:09Z",
+ "synced": "2026-12-30T19:40:02Z",
  "totals": {
-  "plays": 126787,
-  "hours": 8624.0,
+  "plays": 126790,
+  "hours": 8624.2,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Afterlife (from the Netflix Series \"Devil May Cry\")",
+   "artist": "Evanescence",
+   "album": "Afterlife (from the Netflix Series \"Devil May Cry\")",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e020fbc201add7acc724b32d62f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730fbc201add7acc724b32d62f",
+   "url": "https://open.spotify.com/track/3GAqddcV0nwMHQI5RfMXoI",
+   "album_url": "https://open.spotify.com/album/4pwZVViuVYftrIiZa0ROjY",
+   "played_at": "2026-12-30T19:26:38.604Z"
+  },
+  {
+   "name": "Wanted Dead Or Alive",
+   "artist": "Bon Jovi",
+   "album": "Slippery When Wet",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e021336b31b6a1799f0de5807ac",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731336b31b6a1799f0de5807ac",
+   "url": "https://open.spotify.com/track/0oerlffJSzhRVvtDfLcp3N",
+   "album_url": "https://open.spotify.com/album/0kBfgEilUFCMIQY5IOjG4t",
+   "played_at": "2026-12-30T19:14:50.507Z"
+  },
+  {
+   "name": "Good Traveler",
+   "artist": "Saving Escape",
+   "album": "Good Traveler",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e024b786fec5eb9124b289cc587",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734b786fec5eb9124b289cc587",
+   "url": "https://open.spotify.com/track/13Xm7eVN59gjVTUaIN3O59",
+   "album_url": "https://open.spotify.com/album/68yAqNSfaFPL1ZkcJhsTgG",
+   "played_at": "2026-12-30T19:09:41.255Z"
+  },
   {
    "name": "We Got The Beat",
    "artist": "The Go-Go's",
@@ -504,39 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2HsjJJL4DhPCzMlnaGv7ap",
    "album_url": "https://open.spotify.com/album/1BYEhfr8qQGNhbqPAbfnxk",
    "played_at": "2026-12-29T20:13:41.704Z"
-  },
-  {
-   "name": "Man On The Silver Mountain",
-   "artist": "Rainbow",
-   "album": "Ritchie Blackmore's Rainbow",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e023626f32e555553b537a6493f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733626f32e555553b537a6493f",
-   "url": "https://open.spotify.com/track/52bzQkgk8TznulGvKOPQTK",
-   "album_url": "https://open.spotify.com/album/3LXOrVXLXwRiOguE446OZo",
-   "played_at": "2026-12-29T20:09:59.609Z"
-  },
-  {
-   "name": "Hell You Call A Dream - Live from Auditorio Nacional, CDMX",
-   "artist": "The Warning",
-   "album": "Live from Auditorio Nacional, CDMX",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
-   "url": "https://open.spotify.com/track/07koXm5HsK6Dm2afr7JvKX",
-   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-   "played_at": "2026-12-29T20:05:21.908Z"
-  },
-  {
-   "name": "Handle With Care",
-   "artist": "Traveling Wilburys",
-   "album": "The Traveling Wilburys, Vol. 1",
-   "year": 1988,
-   "image": "https://i.scdn.co/image/ab67616d00001e023689e500e90daf0c4e9cb37f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733689e500e90daf0c4e9cb37f",
-   "url": "https://open.spotify.com/track/1G0ku3TLCGwrAHj9WPudKX",
-   "album_url": "https://open.spotify.com/album/4zcvamWINofMEwG74kvQl1",
-   "played_at": "2026-12-29T20:02:18.409Z"
   }
  ],
  "top_artists": [
@@ -596,7 +596,7 @@ window.LISTENING = {
   },
   {
    "name": "Saving Escape",
-   "plays": 1704,
+   "plays": 1705,
    "url": "https://open.spotify.com/artist/2VfhnjHV7e3M499VPa1w71",
    "image": "https://i.scdn.co/image/ab67616d00001e02a8e9a07f9110e842adaa5c13"
   }
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33327,
+   "plays": 33328,
    "covers": [
     {
      "name": "Back In Black",
@@ -1087,7 +1087,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2731336b31b6a1799f0de5807ac",
      "url": "https://open.spotify.com/track/0rmGAIH9LNJewFw7nKzZnc",
      "album_url": "https://open.spotify.com/album/0kBfgEilUFCMIQY5IOjG4t",
-     "plays": 691
+     "plays": 692
     },
     {
      "name": "Sharp Dressed Man - 2008 Remaster",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18990,
+   "plays": 18992,
    "covers": [
     {
      "name": "ERROR",
