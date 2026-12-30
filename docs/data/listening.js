@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-30T22:10:09Z",
- "synced": "2026-12-30T22:10:02Z",
+ "generated": "2026-12-30T23:40:08Z",
+ "synced": "2026-12-30T23:40:02Z",
  "totals": {
   "plays": 126791,
   "hours": 8624.3,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "A Democratic Rush to Condemn the Cuba Strike / Trump Says Taiwan is China?",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-30",
+   "duration_ms": 1963180,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2026-12-30T23:40:02Z",
+   "progress_ms": 1480538,
+   "last_seen": "2026-12-30T23:40:02Z",
+   "url": "https://open.spotify.com/episode/4hhbpEt1BhDS7bIfSuCtJE",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
    "name": "What’s Your Legacy? | Kennedy on “Timberlake” and the Lives Lost in 2026",
    "show": "Kennedy Saves the World",
    "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-29T00:40:02Z",
    "url": "https://open.spotify.com/episode/460ut7d2nqdo2XBRnjoaQT",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f3d63c8a3f5c8f7b8b0c1443b"
-  },
-  {
-   "name": "Calling It ‘Phase One,’ Donald Trump Orders a Military Strike on Cuba",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-28",
-   "duration_ms": 1595115,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2026-12-28T23:10:02Z",
-   "progress_ms": 1595115,
-   "last_seen": "2026-12-29T00:10:03Z",
-   "url": "https://open.spotify.com/episode/0egK5sQv4dJ4ya7HDGLAw2",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   }
  ],
  "top_shows": [
