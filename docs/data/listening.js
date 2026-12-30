@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-30T01:10:10Z",
- "synced": "2026-12-30T01:10:02Z",
+ "generated": "2026-12-30T01:40:09Z",
+ "synced": "2026-12-30T01:40:02Z",
  "totals": {
   "plays": 126752,
   "hours": 8621.4,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Two-faced Putin apologises for Finnish airspace violation with 'thinly veiled nuclear threat'",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-29",
+   "duration_ms": 3140310,
+   "image": "https://i.scdn.co/image/ab67656300005f1ff3988f124617bb075e537185",
+   "first_seen": "2026-12-30T01:40:02Z",
+   "progress_ms": 3140310,
+   "last_seen": "2026-12-30T01:40:02Z",
+   "url": "https://open.spotify.com/episode/18IMJSSPn0KkF8GhwwQmK1",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
    "name": "Wars, AI and the Knicks: Looking Back on 2026",
    "show": "The Journal.",
    "show_uri": "spotify:show:0KxdEdeY2Wb3zr28dMlQva",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-28T13:10:03Z",
    "url": "https://open.spotify.com/episode/2V7uI7lDgZG20npo6Dq6ip",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f083f152347124d54a12d4ca0"
-  },
-  {
-   "name": "What Would Happen If We Met Aliens?: The Twelve Ideas of Christmas",
-   "show": "Intelligence Squared",
-   "show_uri": "spotify:show:7gnNY9Fy8QSRbjXZ00A9jW",
-   "release_date": "2026-12-28",
-   "duration_ms": 2672796,
-   "image": "https://i.scdn.co/image/ab67656300005f1ff9f9d9cb8f0de4ea81ef4b7e",
-   "first_seen": "2026-12-28T03:40:02Z",
-   "progress_ms": 2881834,
-   "last_seen": "2026-12-28T04:10:03Z",
-   "url": "https://open.spotify.com/episode/0OL0HRXDKyD97xj2MJSSil",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f4b328600f6be4cce175cc6b9"
   }
  ],
  "top_shows": [
