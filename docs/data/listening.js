@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-31T20:10:09Z",
- "synced": "2026-12-31T20:10:02Z",
+ "generated": "2026-12-31T20:40:09Z",
+ "synced": "2026-12-31T20:40:02Z",
  "totals": {
-  "plays": 126844,
-  "hours": 8628.0,
+  "plays": 126847,
+  "hours": 8628.2,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Take The Money And Run - Live",
+   "artist": "Steve Miller Band",
+   "album": "Live! Breaking Ground August 3, 1977",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02bb8183e59cd224aa51e51b0f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273bb8183e59cd224aa51e51b0f",
+   "url": "https://open.spotify.com/track/2QG19QsBSBk7SArTPgNN8g",
+   "album_url": "https://open.spotify.com/album/1GYpibjfj4EFsTsTI1DDjh",
+   "played_at": "2026-12-31T20:20:42.079Z"
+  },
+  {
+   "name": "Lonesome Loser - Remastered 2022",
+   "artist": "Little River Band",
+   "album": "First Under The Wire (Remastered 2022)",
+   "year": 1979,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d45ea4a21fa17a4e3bf9b378",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d45ea4a21fa17a4e3bf9b378",
+   "url": "https://open.spotify.com/track/0EOTFIX60ua9qt8pel84tA",
+   "album_url": "https://open.spotify.com/album/1pPsslUdE1HeBxdlgXJ7Yp",
+   "played_at": "2026-12-31T20:16:24.581Z"
+  },
+  {
+   "name": "Cradle Of Love",
+   "artist": "Billy Idol",
+   "album": "Charmed Life",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e029290a5f1a7e0e3e9ddb11073",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2739290a5f1a7e0e3e9ddb11073",
+   "url": "https://open.spotify.com/track/5TSANSqPTD6nBG0NSJWmVB",
+   "album_url": "https://open.spotify.com/album/4GCciwt8efweJZ4AEEvnTQ",
+   "played_at": "2026-12-31T20:12:22.683Z"
+  },
   {
    "name": "Werewolves of London",
    "artist": "Warren Zevon",
@@ -504,39 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5gOd6zDC8vhlYjqbQdJVWP",
    "album_url": "https://open.spotify.com/album/35yZZTWeSrszSKjRlFETwf",
    "played_at": "2026-12-31T14:30:28.982Z"
-  },
-  {
-   "name": "N.I.B.",
-   "artist": "Black Sabbath",
-   "album": "The Ultimate Collection",
-   "year": 2017,
-   "image": "https://i.scdn.co/image/ab67616d00001e02012d727b175d4a91c792fb4c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273012d727b175d4a91c792fb4c",
-   "url": "https://open.spotify.com/track/2GnVuaoKSkB6Xa07l1BBg8",
-   "album_url": "https://open.spotify.com/album/6TcPqftScGmR0aEgIb43Vv",
-   "played_at": "2026-12-31T14:05:05.050Z"
-  },
-  {
-   "name": "Jack & Diane",
-   "artist": "John Mellencamp",
-   "album": "American Fool",
-   "year": 1982,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b1945b44ce8868740f132f8e",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b1945b44ce8868740f132f8e",
-   "url": "https://open.spotify.com/track/43btz2xjMKpcmjkuRsvxyg",
-   "album_url": "https://open.spotify.com/album/4gouGcdQn9OvjX42xnWrF0",
-   "played_at": "2026-12-31T00:15:05.984Z"
-  },
-  {
-   "name": "Cocaine",
-   "artist": "Eric Clapton",
-   "album": "Slowhand 35th Anniversary (Super Deluxe)",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e026f093a6ae88a5ca8ed53b9f7",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736f093a6ae88a5ca8ed53b9f7",
-   "url": "https://open.spotify.com/track/3ykSdTGmYPFl8pDBXer1zG",
-   "album_url": "https://open.spotify.com/album/5MAL7e4EnKXW1hFg6NbFqP",
-   "played_at": "2026-12-31T00:14:27.147Z"
   }
  ],
  "top_artists": [
@@ -578,7 +578,7 @@ window.LISTENING = {
   },
   {
    "name": "Steve Miller Band",
-   "plays": 1984,
+   "plays": 1985,
    "url": "https://open.spotify.com/artist/6QtGlUje9TIkLrgPZrESuk",
    "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29058,
+   "plays": 29059,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9899,
+   "plays": 9900,
    "covers": [
     {
      "name": "Amazing",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 19000,
+   "plays": 19001,
    "covers": [
     {
      "name": "ERROR",
