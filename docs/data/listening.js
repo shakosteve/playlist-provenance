@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-31T20:40:09Z",
- "synced": "2026-12-31T20:40:02Z",
+ "generated": "2026-12-31T21:10:08Z",
+ "synced": "2026-12-31T21:10:02Z",
  "totals": {
-  "plays": 126847,
-  "hours": 8628.2,
+  "plays": 126848,
+  "hours": 8628.3,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Train, Train",
+   "artist": "Blackfoot",
+   "album": "Strikes",
+   "year": 1979,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b0cb99579af59e4a51f7887d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b0cb99579af59e4a51f7887d",
+   "url": "https://open.spotify.com/track/5bSpsKGoGKXOOfg7F3ZtKz",
+   "album_url": "https://open.spotify.com/album/2nI6tciaY3r6CQR8YkXaYM",
+   "played_at": "2026-12-31T20:46:47.604Z"
+  },
   {
    "name": "Take The Money And Run - Live",
    "artist": "Steve Miller Band",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0NJKX45ZZnGWyDcEnoH7C5",
    "album_url": "https://open.spotify.com/album/4Qp0INJYYCPCOnUpOREZnb",
    "played_at": "2026-12-31T14:34:34.974Z"
-  },
-  {
-   "name": "Baker Street",
-   "artist": "Gerry Rafferty",
-   "album": "City to City",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e02dc60cf9a010f86354e6735dd",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273dc60cf9a010f86354e6735dd",
-   "url": "https://open.spotify.com/track/5gOd6zDC8vhlYjqbQdJVWP",
-   "album_url": "https://open.spotify.com/album/35yZZTWeSrszSKjRlFETwf",
-   "played_at": "2026-12-31T14:30:28.982Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29059,
+   "plays": 29060,
    "covers": [
     {
      "name": "More Than a Feeling",
