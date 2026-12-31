@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-31T14:40:07Z",
- "synced": "2026-12-31T14:40:01Z",
+ "generated": "2026-12-31T15:10:08Z",
+ "synced": "2026-12-31T15:10:02Z",
  "totals": {
-  "plays": 126801,
-  "hours": 8625.0,
+  "plays": 126808,
+  "hours": 8625.6,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Forty Six & 2",
+   "artist": "TOOL",
+   "album": "Ænima",
+   "year": 1996,
+   "image": "https://i.scdn.co/image/ab67616d00001e0247daa44983fa6079910ed295",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27347daa44983fa6079910ed295",
+   "url": "https://open.spotify.com/track/6AioOohg4bQZFA4jIYQQ2r",
+   "album_url": "https://open.spotify.com/album/6yWMN087PgSimbcVmHLEwG",
+   "played_at": "2026-12-31T15:07:55.062Z"
+  },
+  {
+   "name": "Amanda",
+   "artist": "Boston",
+   "album": "Third Stage",
+   "year": 1986,
+   "image": "https://i.scdn.co/image/ab67616d00001e0290134cd3281b98365af6d5c6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27390134cd3281b98365af6d5c6",
+   "url": "https://open.spotify.com/track/4gpext9x0CbdD9NWaa4nDj",
+   "album_url": "https://open.spotify.com/album/3ZjhhUHc4jFc6ZOTchjXsv",
+   "played_at": "2026-12-31T15:01:50.079Z"
+  },
+  {
+   "name": "Erotica",
+   "artist": "Madonna",
+   "album": "Erotica",
+   "year": 1992,
+   "image": "https://i.scdn.co/image/ab67616d00001e02bc3f5b9fac4dd2324757257c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273bc3f5b9fac4dd2324757257c",
+   "url": "https://open.spotify.com/track/1eUBaizmRytNQuc55EyqWN",
+   "album_url": "https://open.spotify.com/album/0iK9cBzawSgH4iQcPiPpFD",
+   "played_at": "2026-12-31T14:57:33.264Z"
+  },
+  {
+   "name": "Survive",
+   "artist": "The Warning",
+   "album": "XXI Century Blood",
+   "year": 2017,
+   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
+   "url": "https://open.spotify.com/track/1eJbsnmix2Y3k3ymp6R5Rs",
+   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
+   "played_at": "2026-12-31T14:52:58.988Z"
+  },
+  {
+   "name": "50 Ways to Leave Your Lover",
+   "artist": "Paul Simon",
+   "album": "Still Crazy After All These Years",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e02f081c7a1a21fb8f983a9d3cb",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273f081c7a1a21fb8f983a9d3cb",
+   "url": "https://open.spotify.com/track/6Qb7gtV6Q4MnUjSbkFcopl",
+   "album_url": "https://open.spotify.com/album/4A366gjTrYQwmRtkTezF2W",
+   "played_at": "2026-12-31T14:47:50.150Z"
+  },
+  {
+   "name": "Reminiscing - Remastered 2010",
+   "artist": "Little River Band",
+   "album": "Sleeper Catcher (Remastered 2022)",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ad53be7d2ec379399660c1ec",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ad53be7d2ec379399660c1ec",
+   "url": "https://open.spotify.com/track/7i3xpu7SFWvzhGa9AZyySR",
+   "album_url": "https://open.spotify.com/album/5XXymqS9NunPlUbovZK8WJ",
+   "played_at": "2026-12-31T14:44:11.978Z"
+  },
+  {
+   "name": "Shoot to Thrill",
+   "artist": "AC/DC",
+   "album": "Back In Black",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
+   "url": "https://open.spotify.com/track/0C80GCp0mMuBzLf3EAXqxv",
+   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
+   "played_at": "2026-12-31T14:39:53.779Z"
+  },
   {
    "name": "Legendary",
    "artist": "Bon Jovi",
@@ -460,95 +537,18 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/2WPLFvAldG0GG6Ad3Xa0TO",
    "album_url": "https://open.spotify.com/album/6D9I7GZsqc3pwDg3DFrtjs",
    "played_at": "2026-12-30T14:41:42.879Z"
-  },
-  {
-   "name": "I Won't Back Down",
-   "artist": "Tom Petty",
-   "album": "Full Moon Fever",
-   "year": 1989,
-   "image": "https://i.scdn.co/image/ab67616d00001e0236572e6726714544f5bed456",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27336572e6726714544f5bed456",
-   "url": "https://open.spotify.com/track/7gSQv1OHpkIoAdUiRLdmI6",
-   "album_url": "https://open.spotify.com/album/5d71Imt5CIb7LpQwDMQ093",
-   "played_at": "2026-12-30T14:39:34.682Z"
-  },
-  {
-   "name": "Oubliette",
-   "artist": "Freeze the Fall",
-   "album": "Oubliette",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fa8d757a857de3f51bbcfd6a",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fa8d757a857de3f51bbcfd6a",
-   "url": "https://open.spotify.com/track/21yMSodGqrS6nZyexAy3t1",
-   "album_url": "https://open.spotify.com/album/6TCEBF0TNbc5PmkZn1C5DW",
-   "played_at": "2026-12-30T14:36:35.741Z"
-  },
-  {
-   "name": "Round and Round",
-   "artist": "Ratt",
-   "album": "Out of the Cellar",
-   "year": 1984,
-   "image": "https://i.scdn.co/image/ab67616d00001e021e984d4b0b8728881e573d81",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731e984d4b0b8728881e573d81",
-   "url": "https://open.spotify.com/track/6QKToMy6096oooFMGEXije",
-   "album_url": "https://open.spotify.com/album/1UvSwinO43R792hOmi0off",
-   "played_at": "2026-12-30T14:32:26.080Z"
-  },
-  {
-   "name": "When I'm Gone",
-   "artist": "3 Doors Down",
-   "album": "Away From The Sun",
-   "year": 2002,
-   "image": "https://i.scdn.co/image/ab67616d00001e0283c39b0d32eb4a2064e1e228",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27383c39b0d32eb4a2064e1e228",
-   "url": "https://open.spotify.com/track/3WbphvawbMZ8FyqDxYGdSQ",
-   "album_url": "https://open.spotify.com/album/72olNArm75vOycSziqIX9Y",
-   "played_at": "2026-12-30T14:27:59.679Z"
-  },
-  {
-   "name": "Are You Gonna Be My Girl",
-   "artist": "Jet",
-   "album": "Get Born (Deluxe Edition)",
-   "year": 2003,
-   "image": "https://i.scdn.co/image/ab67616d00001e0201fe3e94ab830a543d8f6a93",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27301fe3e94ab830a543d8f6a93",
-   "url": "https://open.spotify.com/track/72zZfHPYx43shcP3eKkYi5",
-   "album_url": "https://open.spotify.com/album/6svS1vGX5qyK9mhz8ijzxs",
-   "played_at": "2026-12-30T14:23:38.940Z"
-  },
-  {
-   "name": "Purple Rain",
-   "artist": "Prince",
-   "album": "Purple Rain",
-   "year": 1984,
-   "image": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738a2ce3f148f57584269c3782",
-   "url": "https://open.spotify.com/track/1uvyZBs4IZYRebHIB1747m",
-   "album_url": "https://open.spotify.com/album/2umoqwMrmjBBPeaqgYu6J9",
-   "played_at": "2026-12-30T14:20:04.580Z"
-  },
-  {
-   "name": "XXI Century Blood",
-   "artist": "The Warning",
-   "album": "XXI Century Blood",
-   "year": 2017,
-   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
-   "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
-   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "played_at": "2026-12-29T23:31:24.359Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10838,
+   "plays": 10839,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
   {
    "name": "AC/DC",
-   "plays": 4045,
+   "plays": 4046,
    "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
    "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b"
   },
@@ -566,7 +566,7 @@ window.LISTENING = {
   },
   {
    "name": "Madonna",
-   "plays": 2125,
+   "plays": 2126,
    "url": "https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW",
    "image": "https://i.scdn.co/image/ab67616d00001e026b44fa8f5415cc4c945117be"
   },
@@ -611,7 +611,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
    "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
    "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "plays": 3521
+   "plays": 3522
   },
   {
    "name": "Dust to Dust",
@@ -633,7 +633,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
    "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
    "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "plays": 1601
+   "plays": 1602
   },
   {
    "name": "Material Girl",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29050,
+   "plays": 29052,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33330,
+   "plays": 33332,
    "covers": [
     {
      "name": "Back In Black",
@@ -1032,7 +1032,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
      "url": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
      "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-     "plays": 1601
+     "plays": 1602
     },
     {
      "name": "Rocket - Remastered 2017",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9891,
+   "plays": 9893,
    "covers": [
     {
      "name": "Amazing",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15969,
+   "plays": 15970,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1314,7 +1314,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
      "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
      "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-     "plays": 3521
+     "plays": 3522
     },
     {
      "name": "Dust to Dust",
@@ -1492,17 +1492,17 @@ window.LISTENING = {
  ],
  "episodes": [
   {
-   "name": "State of repair: our country of the year",
-   "show": "Economist Podcasts",
-   "show_uri": "spotify:show:2ZFDmgDS2Z6xccP51s1zFQ",
+   "name": "AI Anxiety, Social Media’s Reckoning & Nvidia Chaos: Tech in 2026 ",
+   "show": "On with Kara Swisher",
+   "show_uri": "spotify:show:42ntT7XnfdbbYetUQu0vu5",
    "release_date": "2026-12-31",
-   "duration_ms": 1613949,
-   "image": "https://i.scdn.co/image/ab67656300005f1f4c79693c8c508102e6cd4a05",
-   "first_seen": "2026-12-31T13:40:02Z",
-   "progress_ms": 521819,
-   "last_seen": "2026-12-31T13:40:02Z",
-   "url": "https://open.spotify.com/episode/6Y6tbGIB2sIs6uV4efVBZN",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f3d63c8a3f5c8f7b8b0c1443b"
+   "duration_ms": 3677448,
+   "image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d",
+   "first_seen": "2026-12-31T12:10:02Z",
+   "progress_ms": 3792898,
+   "last_seen": "2026-12-31T15:10:02Z",
+   "url": "https://open.spotify.com/episode/58JAvkyfw9ubOrg6H17YUK",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d"
   },
   {
    "name": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
@@ -1512,23 +1512,23 @@ window.LISTENING = {
    "duration_ms": 3997100,
    "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
    "first_seen": "2026-12-31T13:10:02Z",
-   "progress_ms": 831626,
-   "last_seen": "2026-12-31T13:10:02Z",
+   "progress_ms": 2107872,
+   "last_seen": "2026-12-31T15:10:02Z",
    "url": "https://open.spotify.com/episode/3XPc22vR7wZCliv2IgXkCr",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
   },
   {
-   "name": "AI Anxiety, Social Media’s Reckoning & Nvidia Chaos: Tech in 2026 ",
-   "show": "On with Kara Swisher",
-   "show_uri": "spotify:show:42ntT7XnfdbbYetUQu0vu5",
+   "name": "State of repair: our country of the year",
+   "show": "Economist Podcasts",
+   "show_uri": "spotify:show:2ZFDmgDS2Z6xccP51s1zFQ",
    "release_date": "2026-12-31",
-   "duration_ms": 3677448,
-   "image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d",
-   "first_seen": "2026-12-31T12:10:02Z",
-   "progress_ms": 2938881,
-   "last_seen": "2026-12-31T12:40:02Z",
-   "url": "https://open.spotify.com/episode/58JAvkyfw9ubOrg6H17YUK",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d"
+   "duration_ms": 1613949,
+   "image": "https://i.scdn.co/image/ab67656300005f1f4c79693c8c508102e6cd4a05",
+   "first_seen": "2026-12-31T13:40:02Z",
+   "progress_ms": 1282823,
+   "last_seen": "2026-12-31T15:10:02Z",
+   "url": "https://open.spotify.com/episode/6Y6tbGIB2sIs6uV4efVBZN",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f3d63c8a3f5c8f7b8b0c1443b"
   },
   {
    "name": "JRE MMA Show #192 - John Danaher & Gordon Ryan",
@@ -1824,7 +1824,7 @@ window.LISTENING = {
     "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
     "url": "https://open.spotify.com/track/1eJbsnmix2Y3k3ymp6R5Rs",
     "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-    "plays": 294,
+    "plays": 295,
     "total": 27,
     "run_back": 21,
     "went_back": 4,
