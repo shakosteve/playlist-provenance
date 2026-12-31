@@ -1,15 +1,81 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-31T19:10:09Z",
- "synced": "2026-12-31T19:10:02Z",
+ "generated": "2026-12-31T19:40:09Z",
+ "synced": "2026-12-31T19:40:02Z",
  "totals": {
-  "plays": 126831,
-  "hours": 8627.2,
+  "plays": 126837,
+  "hours": 8627.6,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Hell You Call A Dream - Live from Auditorio Nacional, CDMX",
+   "artist": "The Warning",
+   "album": "Live from Auditorio Nacional, CDMX",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
+   "url": "https://open.spotify.com/track/07koXm5HsK6Dm2afr7JvKX",
+   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
+   "played_at": "2026-12-31T19:31:05.538Z"
+  },
+  {
+   "name": "Take Me Down",
+   "artist": "The Pretty Reckless",
+   "album": "Who You Selling For",
+   "year": 2016,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c8c07abc6bd4f9f815a96872",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c8c07abc6bd4f9f815a96872",
+   "url": "https://open.spotify.com/track/2j219ocVSxgt7eZ3KNw9a6",
+   "album_url": "https://open.spotify.com/album/6q2xelSrpNPLJ4KkKgDkRA",
+   "played_at": "2026-12-31T19:28:02.036Z"
+  },
+  {
+   "name": "Going to California",
+   "artist": "Amy Lee",
+   "album": "Recover, Vol. 1",
+   "year": 2016,
+   "image": "https://i.scdn.co/image/ab67616d00001e0247a3ab6a2fc38395411a8dab",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27347a3ab6a2fc38395411a8dab",
+   "url": "https://open.spotify.com/track/7eXlWnLU8UUmocqeQQIPho",
+   "album_url": "https://open.spotify.com/album/2SHC88IMd9ZALI986uJhJH",
+   "played_at": "2026-12-31T19:23:48.264Z"
+  },
+  {
+   "name": "Sweet Dreams (Are Made of This) - 2005 Remaster",
+   "artist": "Eurythmics, Annie Lennox, Dave Stewart",
+   "album": "Sweet Dreams (Are Made Of This)",
+   "year": 1983,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b3994c94dfb241923664bb4d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b3994c94dfb241923664bb4d",
+   "url": "https://open.spotify.com/track/1TfqLAPs4K3s2rJMoCokcS",
+   "album_url": "https://open.spotify.com/album/5jNDWA19BJbE24x1UUJGRY",
+   "played_at": "2026-12-31T19:20:24.539Z"
+  },
+  {
+   "name": "Where There's a Whip There's a Way",
+   "artist": "Faster Pussycat",
+   "album": "Wake Me When It's Over",
+   "year": 1989,
+   "image": "https://i.scdn.co/image/ab67616d00001e028ab5ed6d08f40e7924f4b446",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738ab5ed6d08f40e7924f4b446",
+   "url": "https://open.spotify.com/track/0TmjXlfLcOq1jUpdiWVTKp",
+   "album_url": "https://open.spotify.com/album/37X0TI6pz7fSg2aUREHzys",
+   "played_at": "2026-12-31T19:16:30.238Z"
+  },
+  {
+   "name": "You're in Love",
+   "artist": "Ratt",
+   "album": "Invasion of Your Privacy",
+   "year": 1985,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d744a32534330d601e07f9c4",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d744a32534330d601e07f9c4",
+   "url": "https://open.spotify.com/track/6kphSiKWhau3ROo1VCfEDy",
+   "album_url": "https://open.spotify.com/album/0i1DXTqMnQIB7ejHoCuLFt",
+   "played_at": "2026-12-31T19:09:44.938Z"
+  },
   {
    "name": "Qué Más Quieres",
    "artist": "The Warning",
@@ -471,78 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3GAqddcV0nwMHQI5RfMXoI",
    "album_url": "https://open.spotify.com/album/4pwZVViuVYftrIiZa0ROjY",
    "played_at": "2026-12-30T19:26:38.604Z"
-  },
-  {
-   "name": "Wanted Dead Or Alive",
-   "artist": "Bon Jovi",
-   "album": "Slippery When Wet",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e021336b31b6a1799f0de5807ac",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2731336b31b6a1799f0de5807ac",
-   "url": "https://open.spotify.com/track/0oerlffJSzhRVvtDfLcp3N",
-   "album_url": "https://open.spotify.com/album/0kBfgEilUFCMIQY5IOjG4t",
-   "played_at": "2026-12-30T19:14:50.507Z"
-  },
-  {
-   "name": "Good Traveler",
-   "artist": "Saving Escape",
-   "album": "Good Traveler",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e024b786fec5eb9124b289cc587",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734b786fec5eb9124b289cc587",
-   "url": "https://open.spotify.com/track/13Xm7eVN59gjVTUaIN3O59",
-   "album_url": "https://open.spotify.com/album/68yAqNSfaFPL1ZkcJhsTgG",
-   "played_at": "2026-12-30T19:09:41.255Z"
-  },
-  {
-   "name": "We Got The Beat",
-   "artist": "The Go-Go's",
-   "album": "Beauty And The Beat",
-   "year": 1981,
-   "image": "https://i.scdn.co/image/ab67616d00001e028a25755534e84d8a604e6b38",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738a25755534e84d8a604e6b38",
-   "url": "https://open.spotify.com/track/5kz9GDBTX846OXwqWoyKzF",
-   "album_url": "https://open.spotify.com/album/1L4HE00En7eNK74voVZums",
-   "played_at": "2026-12-30T19:04:36.687Z"
-  },
-  {
-   "name": "Smoking Gun",
-   "artist": "Jackie Evancho",
-   "album": "Smoking Gun",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e029b00a3a62d6125cbdce08575",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2739b00a3a62d6125cbdce08575",
-   "url": "https://open.spotify.com/track/7EGTm5wU1WWPWIO4GBWq2P",
-   "album_url": "https://open.spotify.com/album/1nfnX7vJQcGK0SBWcOr7mv",
-   "played_at": "2026-12-30T19:02:02.872Z"
-  },
-  {
-   "name": "Age of Machine",
-   "artist": "Greta Van Fleet",
-   "album": "The Battle at Garden’s Gate",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02339cc033bcc476d11dffba4c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273339cc033bcc476d11dffba4c",
-   "url": "https://open.spotify.com/track/6XALorRRo9aQdBIQN0UWyn",
-   "album_url": "https://open.spotify.com/album/7kjLKy9JLbwM9F7eDQEnd2",
-   "played_at": "2026-12-30T17:21:42.163Z"
-  },
-  {
-   "name": "You're in Love",
-   "artist": "Ratt",
-   "album": "Invasion of Your Privacy",
-   "year": 1985,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d744a32534330d601e07f9c4",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d744a32534330d601e07f9c4",
-   "url": "https://open.spotify.com/track/6kphSiKWhau3ROo1VCfEDy",
-   "album_url": "https://open.spotify.com/album/0i1DXTqMnQIB7ejHoCuLFt",
-   "played_at": "2026-12-30T17:14:48.083Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10841,
+   "plays": 10842,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33337,
+   "plays": 33340,
    "covers": [
     {
      "name": "Back In Black",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15972,
+   "plays": 15974,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18999,
+   "plays": 19000,
    "covers": [
     {
      "name": "ERROR",
@@ -1441,7 +1441,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
      "url": "https://open.spotify.com/track/3zgbw0cxkS1DQ36O5hGydt",
      "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-     "plays": 516
+     "plays": 517
     },
     {
      "name": "Shot In The Dark",
