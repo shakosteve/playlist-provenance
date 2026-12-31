@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-31T17:10:08Z",
- "synced": "2026-12-31T17:10:02Z",
+ "generated": "2026-12-31T17:40:09Z",
+ "synced": "2026-12-31T17:40:02Z",
  "totals": {
-  "plays": 126827,
-  "hours": 8626.9,
+  "plays": 126828,
+  "hours": 8627.0,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "The Power (7\" Version)",
+   "artist": "SNAP!",
+   "album": "The Power",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e02dbdaebc580486417330f2500",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273dbdaebc580486417330f2500",
+   "url": "https://open.spotify.com/track/0gRhXiFgrIz8OfSW4up1k1",
+   "album_url": "https://open.spotify.com/album/02RKBqDzmc2uSo3L1CZM04",
+   "played_at": "2026-12-31T17:30:53.835Z"
+  },
   {
    "name": "Love In An Elevator - Single Version",
    "artist": "Aerosmith",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5EmjBlrR2TzVzyveICMllj",
    "album_url": "https://open.spotify.com/album/2mIFpqxnoM71gHMBKlzZtM",
    "played_at": "2026-12-30T17:02:36.363Z"
-  },
-  {
-   "name": "You Suck, Baby",
-   "artist": "The Rumours",
-   "album": "Suck It",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e026eccd72f6088746bbe6505e2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736eccd72f6088746bbe6505e2",
-   "url": "https://open.spotify.com/track/4c9i9qIhwRbajZi1L0rY6a",
-   "album_url": "https://open.spotify.com/album/4vRrW6y94BPhKv7PddBJ38",
-   "played_at": "2026-12-30T16:59:17.934Z"
   }
  ],
  "top_artists": [
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9898,
+   "plays": 9899,
    "covers": [
     {
      "name": "Amazing",
