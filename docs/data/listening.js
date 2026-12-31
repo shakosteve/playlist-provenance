@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-31T21:40:08Z",
- "synced": "2026-12-31T21:40:02Z",
+ "generated": "2026-12-31T22:10:07Z",
+ "synced": "2026-12-31T22:10:02Z",
  "totals": {
-  "plays": 126851,
-  "hours": 8628.5,
+  "plays": 126856,
+  "hours": 8628.9,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "American Woman - 2024 Remaster",
+   "artist": "The Guess Who",
+   "album": "American Woman (2024 Remaster)",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e0266997bea96acd48cb2ed15e6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27366997bea96acd48cb2ed15e6",
+   "url": "https://open.spotify.com/track/4GoldMP2p0yYNSsvHasZgo",
+   "album_url": "https://open.spotify.com/album/3AHpOJBIj8eUBbEUmTxsGQ",
+   "played_at": "2026-12-31T22:03:56.224Z"
+  },
+  {
+   "name": "Automatic Sun - Live from Auditorio Nacional, CDMX",
+   "artist": "The Warning",
+   "album": "Live from Auditorio Nacional, CDMX",
+   "year": 2025,
+   "image": "https://i.scdn.co/image/ab67616d00001e025cda6d880ec3968aa6b6ac2f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
+   "url": "https://open.spotify.com/track/1uAE4zTbb8SllBNx7wf1DS",
+   "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
+   "played_at": "2026-12-31T21:58:45.825Z"
+  },
+  {
+   "name": "Borderline",
+   "artist": "Madonna",
+   "album": "Borderline",
+   "year": 1984,
+   "image": "https://i.scdn.co/image/ab67616d00001e02562ce96025289488ff8ba4b6",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273562ce96025289488ff8ba4b6",
+   "url": "https://open.spotify.com/track/4sfSGt1c19O2LI7lLn272S",
+   "album_url": "https://open.spotify.com/album/6cjHCJvAo9ohp6jsY8QcdQ",
+   "played_at": "2026-12-31T21:54:52.373Z"
+  },
+  {
+   "name": "Runnin' with the Devil - 2015 Remaster",
+   "artist": "Van Halen",
+   "album": "Van Halen (Remastered)",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e0217dd812df38fed44d6d2036e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27317dd812df38fed44d6d2036e",
+   "url": "https://open.spotify.com/track/3KhF2YiNpJvGpfiCW45R6D",
+   "album_url": "https://open.spotify.com/album/7DdEbYFPKTZ8KB4z6L4UnQ",
+   "played_at": "2026-12-31T21:48:02.775Z"
+  },
+  {
+   "name": "Cool Change - Remastered 2022",
+   "artist": "Little River Band",
+   "album": "First Under The Wire (Remastered 2022)",
+   "year": 1979,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d45ea4a21fa17a4e3bf9b378",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d45ea4a21fa17a4e3bf9b378",
+   "url": "https://open.spotify.com/track/2SEGYVnWImKLUOkU3Qa8sX",
+   "album_url": "https://open.spotify.com/album/1pPsslUdE1HeBxdlgXJ7Yp",
+   "played_at": "2026-12-31T21:44:27.278Z"
+  },
   {
    "name": "Nobody's Fault but Mine - Remaster",
    "artist": "Led Zeppelin",
@@ -482,67 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6AioOohg4bQZFA4jIYQQ2r",
    "album_url": "https://open.spotify.com/album/6yWMN087PgSimbcVmHLEwG",
    "played_at": "2026-12-31T15:07:55.062Z"
-  },
-  {
-   "name": "Amanda",
-   "artist": "Boston",
-   "album": "Third Stage",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e0290134cd3281b98365af6d5c6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27390134cd3281b98365af6d5c6",
-   "url": "https://open.spotify.com/track/4gpext9x0CbdD9NWaa4nDj",
-   "album_url": "https://open.spotify.com/album/3ZjhhUHc4jFc6ZOTchjXsv",
-   "played_at": "2026-12-31T15:01:50.079Z"
-  },
-  {
-   "name": "Erotica",
-   "artist": "Madonna",
-   "album": "Erotica",
-   "year": 1992,
-   "image": "https://i.scdn.co/image/ab67616d00001e02bc3f5b9fac4dd2324757257c",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273bc3f5b9fac4dd2324757257c",
-   "url": "https://open.spotify.com/track/1eUBaizmRytNQuc55EyqWN",
-   "album_url": "https://open.spotify.com/album/0iK9cBzawSgH4iQcPiPpFD",
-   "played_at": "2026-12-31T14:57:33.264Z"
-  },
-  {
-   "name": "Survive",
-   "artist": "The Warning",
-   "album": "XXI Century Blood",
-   "year": 2017,
-   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
-   "url": "https://open.spotify.com/track/1eJbsnmix2Y3k3ymp6R5Rs",
-   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "played_at": "2026-12-31T14:52:58.988Z"
-  },
-  {
-   "name": "50 Ways to Leave Your Lover",
-   "artist": "Paul Simon",
-   "album": "Still Crazy After All These Years",
-   "year": 1975,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f081c7a1a21fb8f983a9d3cb",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f081c7a1a21fb8f983a9d3cb",
-   "url": "https://open.spotify.com/track/6Qb7gtV6Q4MnUjSbkFcopl",
-   "album_url": "https://open.spotify.com/album/4A366gjTrYQwmRtkTezF2W",
-   "played_at": "2026-12-31T14:47:50.150Z"
-  },
-  {
-   "name": "Reminiscing - Remastered 2010",
-   "artist": "Little River Band",
-   "album": "Sleeper Catcher (Remastered 2022)",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ad53be7d2ec379399660c1ec",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ad53be7d2ec379399660c1ec",
-   "url": "https://open.spotify.com/track/7i3xpu7SFWvzhGa9AZyySR",
-   "album_url": "https://open.spotify.com/album/5XXymqS9NunPlUbovZK8WJ",
-   "played_at": "2026-12-31T14:44:11.978Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10843,
+   "plays": 10844,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -566,13 +566,13 @@ window.LISTENING = {
   },
   {
    "name": "Madonna",
-   "plays": 2126,
+   "plays": 2127,
    "url": "https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW",
    "image": "https://i.scdn.co/image/ab67616d00001e026b44fa8f5415cc4c945117be"
   },
   {
    "name": "Van Halen",
-   "plays": 2070,
+   "plays": 2071,
    "url": "https://open.spotify.com/artist/2cnMpRsOVqtPMfq7YiFE6K",
    "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29062,
+   "plays": 29065,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33343,
+   "plays": 33344,
    "covers": [
     {
      "name": "Back In Black",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 19001,
+   "plays": 19002,
    "covers": [
     {
      "name": "ERROR",
@@ -1441,7 +1441,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2735cda6d880ec3968aa6b6ac2f",
      "url": "https://open.spotify.com/track/3zgbw0cxkS1DQ36O5hGydt",
      "album_url": "https://open.spotify.com/album/0LhKnnsC3qOLCgtlQUUGIS",
-     "plays": 517
+     "plays": 518
     },
     {
      "name": "Shot In The Dark",
