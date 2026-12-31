@@ -1,15 +1,92 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-31T19:40:09Z",
- "synced": "2026-12-31T19:40:02Z",
+ "generated": "2026-12-31T20:10:09Z",
+ "synced": "2026-12-31T20:10:02Z",
  "totals": {
-  "plays": 126837,
-  "hours": 8627.6,
+  "plays": 126844,
+  "hours": 8628.0,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Werewolves of London",
+   "artist": "Warren Zevon",
+   "album": "Excitable Boy",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e02719d1d37e0e4ecf4d01c99cb",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273719d1d37e0e4ecf4d01c99cb",
+   "url": "https://open.spotify.com/track/6kotXaSQaGYxE62hVpdHWu",
+   "album_url": "https://open.spotify.com/album/03WJAI8NnJHvCNqnlLw8kg",
+   "played_at": "2026-12-31T20:07:40.759Z"
+  },
+  {
+   "name": "Limelight",
+   "artist": "Rush",
+   "album": "Moving Pictures (2011 Remaster)",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e0272833c1ae3343cbfb4617073",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27372833c1ae3343cbfb4617073",
+   "url": "https://open.spotify.com/track/0K6yUnIKNsFtfIpTgGtcHm",
+   "album_url": "https://open.spotify.com/album/2xg7iIKoSqaDNpDbJnyCjY",
+   "played_at": "2026-12-31T20:04:10.775Z"
+  },
+  {
+   "name": "Unmendable",
+   "artist": "The Warning",
+   "album": "XXI Century Blood",
+   "year": 2017,
+   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
+   "url": "https://open.spotify.com/track/3YPWoSTTdI97QeyjV9t68F",
+   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
+   "played_at": "2026-12-31T19:59:50.245Z"
+  },
+  {
+   "name": "Handle With Care",
+   "artist": "Traveling Wilburys",
+   "album": "The Traveling Wilburys, Vol. 1",
+   "year": 1988,
+   "image": "https://i.scdn.co/image/ab67616d00001e023689e500e90daf0c4e9cb37f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733689e500e90daf0c4e9cb37f",
+   "url": "https://open.spotify.com/track/1G0ku3TLCGwrAHj9WPudKX",
+   "album_url": "https://open.spotify.com/album/4zcvamWINofMEwG74kvQl1",
+   "played_at": "2026-12-31T19:56:14.678Z"
+  },
+  {
+   "name": "White Rabbit",
+   "artist": "Jefferson Airplane",
+   "album": "Surrealistic Pillow",
+   "year": 1967,
+   "image": "https://i.scdn.co/image/ab67616d00001e026a74089537c2dbd548c4a95e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736a74089537c2dbd548c4a95e",
+   "url": "https://open.spotify.com/track/4vpeKl0vMGdAXpZiQB2Dtd",
+   "album_url": "https://open.spotify.com/album/6lPb7Eoon6QPbscWbMsk6a",
+   "played_at": "2026-12-31T19:52:54.638Z"
+  },
+  {
+   "name": "Love Hurts",
+   "artist": "Nazareth",
+   "album": "Hair Of The Dog",
+   "year": 1975,
+   "image": "https://i.scdn.co/image/ab67616d00001e0285bc3b24dd834a6dfbb876da",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27385bc3b24dd834a6dfbb876da",
+   "url": "https://open.spotify.com/track/1i5oEx2vFczQ2sCY3c6Kn5",
+   "album_url": "https://open.spotify.com/album/5Zwyrn62m3Pyc0nvRa9CHF",
+   "played_at": "2026-12-31T19:50:23.479Z"
+  },
+  {
+   "name": "Mother",
+   "artist": "Pink Floyd",
+   "album": "The Wall",
+   "year": 1979,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b694e89ba937dd2631ff584c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b694e89ba937dd2631ff584c",
+   "url": "https://open.spotify.com/track/1GEOSS415bZVHNuXWlCT6b",
+   "album_url": "https://open.spotify.com/album/5Dbax7G8SWrP9xyzkOvy2F",
+   "played_at": "2026-12-31T19:46:29.879Z"
+  },
   {
    "name": "Hell You Call A Dream - Live from Auditorio Nacional, CDMX",
    "artist": "The Warning",
@@ -460,89 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3ykSdTGmYPFl8pDBXer1zG",
    "album_url": "https://open.spotify.com/album/5MAL7e4EnKXW1hFg6NbFqP",
    "played_at": "2026-12-31T00:14:27.147Z"
-  },
-  {
-   "name": "Good Golly, Miss Molly",
-   "artist": "Little Richard",
-   "album": "Good Golly!",
-   "year": 1969,
-   "image": "https://i.scdn.co/image/ab67616d00001e02cc4c510d6d19a2d03e2fc757",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273cc4c510d6d19a2d03e2fc757",
-   "url": "https://open.spotify.com/track/0ZvgXNstN4o2ZXPomtBYVp",
-   "album_url": "https://open.spotify.com/album/18VnWTsdEcofimkOHcWBAu",
-   "played_at": "2026-12-31T00:10:45.019Z"
-  },
-  {
-   "name": "Don't Know Why",
-   "artist": "Norah Jones",
-   "album": "Come Away With Me (Super Deluxe Edition)",
-   "year": 2002,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c648a42b5dad72c8aafceeec",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c648a42b5dad72c8aafceeec",
-   "url": "https://open.spotify.com/track/1zNXF2svmdlNxfS5XeNUgr",
-   "album_url": "https://open.spotify.com/album/3ArSFkv4OQOosOvYTrZNIl",
-   "played_at": "2026-12-31T00:08:35.333Z"
-  },
-  {
-   "name": "Happy - From \"Despicable Me 2\"",
-   "artist": "Pharrell Williams",
-   "album": "G I R L",
-   "year": 2014,
-   "image": "https://i.scdn.co/image/ab67616d00001e02e89d2c2a3db129062b3b4e4f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273e89d2c2a3db129062b3b4e4f",
-   "url": "https://open.spotify.com/track/60nZcImufyMA1MKQY3dcCH",
-   "album_url": "https://open.spotify.com/album/0lrmy4pJINsFzycJvttX2W",
-   "played_at": "2026-12-31T00:05:28.617Z"
-  },
-  {
-   "name": "If You Could Read My Mind",
-   "artist": "Gordon Lightfoot",
-   "album": "If You Could Read My Mind",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e028fd7eec31ed567629f4ab420",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738fd7eec31ed567629f4ab420",
-   "url": "https://open.spotify.com/track/57ct8jKi6trntXiRV0NnXi",
-   "album_url": "https://open.spotify.com/album/6bzqUICBtzct7TiQC8if9s",
-   "played_at": "2026-12-31T00:01:34.837Z"
-  },
-  {
-   "name": "Take It On the Run",
-   "artist": "REO Speedwagon",
-   "album": "Hi Infidelity (30th Anniversary Edition)",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d514470784e3d02ee0bcdb80",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d514470784e3d02ee0bcdb80",
-   "url": "https://open.spotify.com/track/5gys5nzVQIYhgHIfiOJYva",
-   "album_url": "https://open.spotify.com/album/0X4ZNTZw7SYgrp5rlBQC3N",
-   "played_at": "2026-12-30T23:57:45.424Z"
-  },
-  {
-   "name": "American Woman - 2024 Remaster",
-   "artist": "The Guess Who",
-   "album": "American Woman (2024 Remaster)",
-   "year": 1970,
-   "image": "https://i.scdn.co/image/ab67616d00001e0266997bea96acd48cb2ed15e6",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27366997bea96acd48cb2ed15e6",
-   "url": "https://open.spotify.com/track/4GoldMP2p0yYNSsvHasZgo",
-   "album_url": "https://open.spotify.com/album/3AHpOJBIj8eUBbEUmTxsGQ",
-   "played_at": "2026-12-30T21:57:10.298Z"
-  },
-  {
-   "name": "Afterlife (from the Netflix Series \"Devil May Cry\")",
-   "artist": "Evanescence",
-   "album": "Afterlife (from the Netflix Series \"Devil May Cry\")",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e020fbc201add7acc724b32d62f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2730fbc201add7acc724b32d62f",
-   "url": "https://open.spotify.com/track/3GAqddcV0nwMHQI5RfMXoI",
-   "album_url": "https://open.spotify.com/album/4pwZVViuVYftrIiZa0ROjY",
-   "played_at": "2026-12-30T19:26:38.604Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10842,
+   "plays": 10843,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -611,7 +611,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
    "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
    "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "plays": 3522
+   "plays": 3523
   },
   {
    "name": "Dust to Dust",
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7157,
+   "plays": 7158,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -877,7 +877,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b2736a74089537c2dbd548c4a95e",
      "url": "https://open.spotify.com/track/4vpeKl0vMGdAXpZiQB2Dtd",
      "album_url": "https://open.spotify.com/album/6lPb7Eoon6QPbscWbMsk6a",
-     "plays": 421
+     "plays": 422
     },
     {
      "name": "My Generation - Mono Version",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29055,
+   "plays": 29058,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33340,
+   "plays": 33342,
    "covers": [
     {
      "name": "Back In Black",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15974,
+   "plays": 15975,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1314,7 +1314,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
      "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
      "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-     "plays": 3522
+     "plays": 3523
     },
     {
      "name": "Dust to Dust",
