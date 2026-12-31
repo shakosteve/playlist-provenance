@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-31T22:10:07Z",
- "synced": "2026-12-31T22:10:02Z",
+ "generated": "2026-12-31T22:40:08Z",
+ "synced": "2026-12-31T22:40:02Z",
  "totals": {
-  "plays": 126856,
-  "hours": 8628.9,
+  "plays": 126860,
+  "hours": 8629.2,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Everybody Wants Some!! - 2015 Remaster",
+   "artist": "Van Halen",
+   "album": "Women and Children First (Remastered)",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02407b86c2aeb293ba57f61d92",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273407b86c2aeb293ba57f61d92",
+   "url": "https://open.spotify.com/track/5TnzOUFWoZHUEtOWlxrIlY",
+   "album_url": "https://open.spotify.com/album/7fRy246Xzz3gez6stjTgKk",
+   "played_at": "2026-12-31T22:36:52.485Z"
+  },
+  {
+   "name": "Ordinary Man (feat. Elton John)",
+   "artist": "Ozzy Osbourne, Elton John",
+   "album": "Ordinary Man",
+   "year": 2020,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c8c26e5b1e8ea007105b1f44",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c8c26e5b1e8ea007105b1f44",
+   "url": "https://open.spotify.com/track/7CR5qGZ2eJwYrFQ8UmHuaR",
+   "album_url": "https://open.spotify.com/album/2x2cG56QicVfymWnRF0Nmj",
+   "played_at": "2026-12-31T22:31:45.937Z"
+  },
+  {
+   "name": "2120 South Michigan Avenue - Long Version",
+   "artist": "The Rolling Stones",
+   "album": "12 X 5",
+   "year": 1964,
+   "image": "https://i.scdn.co/image/ab67616d00001e029d6ee4590d050ec9563daa92",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2739d6ee4590d050ec9563daa92",
+   "url": "https://open.spotify.com/track/4KoBKbnRh4BywqvY5VPkts",
+   "album_url": "https://open.spotify.com/album/2Hnje5QVKaPVNuGJ5yHC7Z",
+   "played_at": "2026-12-31T22:26:42.174Z"
+  },
+  {
+   "name": "Sir Duke",
+   "artist": "Stevie Wonder",
+   "album": "Songs In The Key Of Life",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e020f1fe539dd4b582349e39e4c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730f1fe539dd4b582349e39e4c",
+   "url": "https://open.spotify.com/track/5C4Rolkoq8kqcsUibowcOu",
+   "album_url": "https://open.spotify.com/album/4wC0XLEoaivBh8wFbYI6xx",
+   "played_at": "2026-12-31T22:23:03.244Z"
+  },
   {
    "name": "American Woman - 2024 Remaster",
    "artist": "The Guess Who",
@@ -493,50 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4dDurgTN3eGyU0ghzFJ0T1",
    "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
    "played_at": "2026-12-31T15:24:18.778Z"
-  },
-  {
-   "name": "Playing with the Boys - From \"Top Gun\" Original Soundtrack",
-   "artist": "Kenny Loggins",
-   "album": "Top Gun - Motion Picture Soundtrack (Special Expanded Edition)",
-   "year": 1999,
-   "image": "https://i.scdn.co/image/ab67616d00001e02b8f8d696810d68ce774e3a2f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273b8f8d696810d68ce774e3a2f",
-   "url": "https://open.spotify.com/track/5mQYBoGU3BOAqiFq54b51i",
-   "album_url": "https://open.spotify.com/album/6K8iDZW8jPaoiqSzFFebJA",
-   "played_at": "2026-12-31T15:20:19.180Z"
-  },
-  {
-   "name": "Right Down the Line",
-   "artist": "Gerry Rafferty",
-   "album": "City to City",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e02dc60cf9a010f86354e6735dd",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273dc60cf9a010f86354e6735dd",
-   "url": "https://open.spotify.com/track/2Xb6wJYGi0QXwURw5WWvI5",
-   "album_url": "https://open.spotify.com/album/35yZZTWeSrszSKjRlFETwf",
-   "played_at": "2026-12-31T15:16:19.379Z"
-  },
-  {
-   "name": "Du hast",
-   "artist": "Rammstein",
-   "album": "Sehnsucht (Remastered 2023)",
-   "year": 1997,
-   "image": "https://i.scdn.co/image/ab67616d00001e02030cda12ffbebd6561c1c0f0",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273030cda12ffbebd6561c1c0f0",
-   "url": "https://open.spotify.com/track/6XcoiOYiNbIxzpt8WRxq8Z",
-   "album_url": "https://open.spotify.com/album/6hh5ax5BomINXGoi4q7FDP",
-   "played_at": "2026-12-31T15:11:51.079Z"
-  },
-  {
-   "name": "Forty Six & 2",
-   "artist": "TOOL",
-   "album": "Ænima",
-   "year": 1996,
-   "image": "https://i.scdn.co/image/ab67616d00001e0247daa44983fa6079910ed295",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27347daa44983fa6079910ed295",
-   "url": "https://open.spotify.com/track/6AioOohg4bQZFA4jIYQQ2r",
-   "album_url": "https://open.spotify.com/album/6yWMN087PgSimbcVmHLEwG",
-   "played_at": "2026-12-31T15:07:55.062Z"
   }
  ],
  "top_artists": [
@@ -572,7 +572,7 @@ window.LISTENING = {
   },
   {
    "name": "Van Halen",
-   "plays": 2071,
+   "plays": 2072,
    "url": "https://open.spotify.com/artist/2cnMpRsOVqtPMfq7YiFE6K",
    "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed"
   },
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7158,
+   "plays": 7159,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29065,
+   "plays": 29066,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33344,
+   "plays": 33345,
    "covers": [
     {
      "name": "Back In Black",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 19002,
+   "plays": 19003,
    "covers": [
     {
      "name": "ERROR",
