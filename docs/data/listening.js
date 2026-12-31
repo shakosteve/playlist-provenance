@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-31T14:10:08Z",
- "synced": "2026-12-31T14:10:01Z",
+ "generated": "2026-12-31T14:40:07Z",
+ "synced": "2026-12-31T14:40:01Z",
  "totals": {
-  "plays": 126799,
-  "hours": 8624.8,
+  "plays": 126801,
+  "hours": 8625.0,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Legendary",
+   "artist": "Bon Jovi",
+   "album": "Legendary",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e02609d2eccae6c68757f77d376",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273609d2eccae6c68757f77d376",
+   "url": "https://open.spotify.com/track/0NJKX45ZZnGWyDcEnoH7C5",
+   "album_url": "https://open.spotify.com/album/4Qp0INJYYCPCOnUpOREZnb",
+   "played_at": "2026-12-31T14:34:34.974Z"
+  },
+  {
+   "name": "Baker Street",
+   "artist": "Gerry Rafferty",
+   "album": "City to City",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e02dc60cf9a010f86354e6735dd",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273dc60cf9a010f86354e6735dd",
+   "url": "https://open.spotify.com/track/5gOd6zDC8vhlYjqbQdJVWP",
+   "album_url": "https://open.spotify.com/album/35yZZTWeSrszSKjRlFETwf",
+   "played_at": "2026-12-31T14:30:28.982Z"
+  },
   {
    "name": "N.I.B.",
    "artist": "Black Sabbath",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1VcLiPmina1L3xlLkJ5OTS",
    "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
    "played_at": "2026-12-29T23:31:24.359Z"
-  },
-  {
-   "name": "Demon Fire",
-   "artist": "AC/DC",
-   "album": "POWER UP",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e026ee202215547101d947d4b9f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736ee202215547101d947d4b9f",
-   "url": "https://open.spotify.com/track/6jtUOVRO4p09Z7E35ERRL7",
-   "album_url": "https://open.spotify.com/album/3bTNxJYk2bwdWBMtrjBxb0",
-   "played_at": "2026-12-29T22:46:40.084Z"
-  },
-  {
-   "name": "Wildfire",
-   "artist": "The Warning",
-   "album": "XXI Century Blood",
-   "year": 2017,
-   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
-   "url": "https://open.spotify.com/track/5z8BrKpxvNqcsSQKzwYODJ",
-   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "played_at": "2026-12-29T22:43:09.240Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29049,
+   "plays": 29050,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18992,
+   "plays": 18993,
    "covers": [
     {
      "name": "ERROR",
