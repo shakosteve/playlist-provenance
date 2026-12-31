@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-31T13:10:08Z",
- "synced": "2026-12-31T13:10:02Z",
+ "generated": "2026-12-31T13:40:09Z",
+ "synced": "2026-12-31T13:40:02Z",
  "totals": {
   "plays": 126798,
   "hours": 8624.7,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "State of repair: our country of the year",
+   "show": "Economist Podcasts",
+   "show_uri": "spotify:show:2ZFDmgDS2Z6xccP51s1zFQ",
+   "release_date": "2026-12-31",
+   "duration_ms": 1613949,
+   "image": "https://i.scdn.co/image/ab67656300005f1f4c79693c8c508102e6cd4a05",
+   "first_seen": "2026-12-31T13:40:02Z",
+   "progress_ms": 521819,
+   "last_seen": "2026-12-31T13:40:02Z",
+   "url": "https://open.spotify.com/episode/6Y6tbGIB2sIs6uV4efVBZN",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f3d63c8a3f5c8f7b8b0c1443b"
+  },
+  {
    "name": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
    "show": "Odd Lots",
    "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-30T05:40:02Z",
    "url": "https://open.spotify.com/episode/5Euck5vXCtAArrZwoyKjjR",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
-  },
-  {
-   "name": "Two-faced Putin apologises for Finnish airspace violation with 'thinly veiled nuclear threat'",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-29",
-   "duration_ms": 3140310,
-   "image": "https://i.scdn.co/image/ab67656300005f1ff3988f124617bb075e537185",
-   "first_seen": "2026-12-30T01:40:02Z",
-   "progress_ms": 3201353,
-   "last_seen": "2026-12-30T03:10:02Z",
-   "url": "https://open.spotify.com/episode/18IMJSSPn0KkF8GhwwQmK1",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   }
  ],
  "top_shows": [
