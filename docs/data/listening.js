@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-31T12:40:10Z",
- "synced": "2026-12-31T12:40:02Z",
+ "generated": "2026-12-31T13:10:08Z",
+ "synced": "2026-12-31T13:10:02Z",
  "totals": {
   "plays": 126798,
   "hours": 8624.7,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
+   "show": "Odd Lots",
+   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
+   "release_date": "2026-12-31",
+   "duration_ms": 3997100,
+   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
+   "first_seen": "2026-12-31T13:10:02Z",
+   "progress_ms": 831626,
+   "last_seen": "2026-12-31T13:10:02Z",
+   "url": "https://open.spotify.com/episode/3XPc22vR7wZCliv2IgXkCr",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
+  },
+  {
    "name": "AI Anxiety, Social Media’s Reckoning & Nvidia Chaos: Tech in 2026 ",
    "show": "On with Kara Swisher",
    "show_uri": "spotify:show:42ntT7XnfdbbYetUQu0vu5",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-30T03:10:02Z",
    "url": "https://open.spotify.com/episode/18IMJSSPn0KkF8GhwwQmK1",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "Wars, AI and the Knicks: Looking Back on 2026",
-   "show": "The Journal.",
-   "show_uri": "spotify:show:0KxdEdeY2Wb3zr28dMlQva",
-   "release_date": "2026-12-29",
-   "duration_ms": 785110,
-   "image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409",
-   "first_seen": "2026-12-29T12:10:02Z",
-   "progress_ms": 762631,
-   "last_seen": "2026-12-29T13:40:03Z",
-   "url": "https://open.spotify.com/episode/6r6vU8welbtmgmRGfHdHJt",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409"
   }
  ],
  "top_shows": [
