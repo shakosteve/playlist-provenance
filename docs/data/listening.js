@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-31T03:10:08Z",
- "synced": "2026-12-31T03:10:02Z",
+ "generated": "2026-12-31T04:10:08Z",
+ "synced": "2026-12-31T04:10:01Z",
  "totals": {
   "plays": 126798,
   "hours": 8624.7,
@@ -1492,6 +1492,45 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "JRE MMA Show #192 - John Danaher & Gordon Ryan",
+   "show": "The Joe Rogan Experience",
+   "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
+   "release_date": "2026-12-30",
+   "duration_ms": 10312296,
+   "image": "https://i.scdn.co/image/ab67656300005f1f8911ac73c3341bbcfcef530d",
+   "first_seen": "2026-12-31T04:10:03Z",
+   "progress_ms": 11335,
+   "last_seen": "2026-12-31T04:10:03Z",
+   "url": "https://open.spotify.com/episode/6GgJ3ZETz7kaWDVSZidHeS",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
+  },
+  {
+   "name": "Chapter 2: The Shadow of the Past",
+   "show": "The Fellowship of the Ring",
+   "show_uri": "spotify:show:5thw29eqjomhIDMY1XKsLk",
+   "release_date": "0000",
+   "duration_ms": 4710870,
+   "image": "https://i.scdn.co/image/ab6766630000db5bba2d92730db3aaa693bb3479",
+   "first_seen": "2026-12-21T04:10:02Z",
+   "progress_ms": 4710870,
+   "last_seen": "2026-12-31T04:10:02Z",
+   "url": "https://open.spotify.com/episode/1q2IJkLA5HoFX2QBHhzNkN",
+   "show_image": "https://i.scdn.co/image/ab6766630000db5bba2d92730db3aaa693bb3479"
+  },
+  {
+   "name": "Russia hits Ukraine with ballistic missiles, traps hundreds of miners underground",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-30",
+   "duration_ms": 3485126,
+   "image": "https://i.scdn.co/image/ab67656300005f1f623afccf512e831a1ff7da0d",
+   "first_seen": "2026-12-31T02:10:02Z",
+   "progress_ms": 3497849,
+   "last_seen": "2026-12-31T04:10:02Z",
+   "url": "https://open.spotify.com/episode/0N9Q0DzAjlBGOt8W9zBZki",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
    "name": "Pro Tips for Surviving New Year's Eve in Times Square",
    "show": "Kennedy Saves the World",
    "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
@@ -1516,19 +1555,6 @@ window.LISTENING = {
    "last_seen": "2026-12-31T02:10:04Z",
    "url": "https://open.spotify.com/episode/4hhbpEt1BhDS7bIfSuCtJE",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "Russia hits Ukraine with ballistic missiles, traps hundreds of miners underground",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-30",
-   "duration_ms": 3485126,
-   "image": "https://i.scdn.co/image/ab67656300005f1f623afccf512e831a1ff7da0d",
-   "first_seen": "2026-12-31T02:10:02Z",
-   "progress_ms": 1220081,
-   "last_seen": "2026-12-31T02:10:02Z",
-   "url": "https://open.spotify.com/episode/0N9Q0DzAjlBGOt8W9zBZki",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   },
   {
    "name": "What’s Your Legacy? | Kennedy on “Timberlake” and the Lives Lost in 2026",
@@ -1620,32 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-29T13:10:02Z",
    "url": "https://open.spotify.com/episode/41BDVDMbZUp3YcLwsohfS7",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f3d63c8a3f5c8f7b8b0c1443b"
-  },
-  {
-   "name": "Best Christmas Music + The High Speed Rail",
-   "show": "Fly on the Wall with Dana Carvey and David Spade",
-   "show_uri": "spotify:show:5mJq4a7j3fkJ6bJEVZL6zk",
-   "release_date": "2026-12-28",
-   "duration_ms": 3150001,
-   "image": "https://i.scdn.co/image/ab67656300005f1fa4e5aa013fad9a3783757038",
-   "first_seen": "2026-12-28T13:10:02Z",
-   "progress_ms": 1046455,
-   "last_seen": "2026-12-29T04:10:02Z",
-   "url": "https://open.spotify.com/episode/0eHCyxV7BSP3iUMRGCo2wk",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fa4e5aa013fad9a3783757038"
-  },
-  {
-   "name": "The U.S. Strikes Cuba",
-   "show": "The Journal.",
-   "show_uri": "spotify:show:0KxdEdeY2Wb3zr28dMlQva",
-   "release_date": "2026-12-28",
-   "duration_ms": 361064,
-   "image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409",
-   "first_seen": "2026-12-29T01:40:02Z",
-   "progress_ms": 361064,
-   "last_seen": "2026-12-29T01:40:02Z",
-   "url": "https://open.spotify.com/episode/5X5SO0ztxNWR5guY7Tu8vm",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409"
   }
  ],
  "top_shows": [
