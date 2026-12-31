@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-31T17:40:09Z",
- "synced": "2026-12-31T17:40:02Z",
+ "generated": "2026-12-31T18:40:08Z",
+ "synced": "2026-12-31T18:40:02Z",
  "totals": {
-  "plays": 126828,
-  "hours": 8627.0,
+  "plays": 126829,
+  "hours": 8627.1,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Fly Like An Eagle - Live",
+   "artist": "Steve Miller Band",
+   "album": "Live! Breaking Ground August 3, 1977",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e02bb8183e59cd224aa51e51b0f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273bb8183e59cd224aa51e51b0f",
+   "url": "https://open.spotify.com/track/5ltZYU8LCCMZVU8CVTY2Jc",
+   "album_url": "https://open.spotify.com/album/1GYpibjfj4EFsTsTI1DDjh",
+   "played_at": "2026-12-31T18:17:20.407Z"
+  },
   {
    "name": "The Power (7\" Version)",
    "artist": "SNAP!",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/3CSLUIrI2KPMulHR5bh17O",
    "album_url": "https://open.spotify.com/album/4kW6CPrK2OPc0OrEcwOFQN",
    "played_at": "2026-12-30T17:06:29.412Z"
-  },
-  {
-   "name": "Dirty Deeds",
-   "artist": "Joan Jett & the Blackhearts",
-   "album": "The Hit List",
-   "year": 1990,
-   "image": "https://i.scdn.co/image/ab67616d00001e024762653c281c71d8837d180b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734762653c281c71d8837d180b",
-   "url": "https://open.spotify.com/track/5EmjBlrR2TzVzyveICMllj",
-   "album_url": "https://open.spotify.com/album/2mIFpqxnoM71gHMBKlzZtM",
-   "played_at": "2026-12-30T17:02:36.363Z"
   }
  ],
  "top_artists": [
@@ -578,7 +578,7 @@ window.LISTENING = {
   },
   {
    "name": "Steve Miller Band",
-   "plays": 1983,
+   "plays": 1984,
    "url": "https://open.spotify.com/artist/6QtGlUje9TIkLrgPZrESuk",
    "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780"
   },
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18997,
+   "plays": 18998,
    "covers": [
     {
      "name": "ERROR",
