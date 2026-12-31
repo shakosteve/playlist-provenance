@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-31T00:10:09Z",
- "synced": "2026-12-31T00:10:02Z",
+ "generated": "2026-12-31T00:40:09Z",
+ "synced": "2026-12-31T00:40:02Z",
  "totals": {
-  "plays": 126795,
-  "hours": 8624.6,
+  "plays": 126797,
+  "hours": 8624.7,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Cocaine",
+   "artist": "Eric Clapton",
+   "album": "Slowhand 35th Anniversary (Super Deluxe)",
+   "year": 1977,
+   "image": "https://i.scdn.co/image/ab67616d00001e026f093a6ae88a5ca8ed53b9f7",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2736f093a6ae88a5ca8ed53b9f7",
+   "url": "https://open.spotify.com/track/3ykSdTGmYPFl8pDBXer1zG",
+   "album_url": "https://open.spotify.com/album/5MAL7e4EnKXW1hFg6NbFqP",
+   "played_at": "2026-12-31T00:14:27.147Z"
+  },
+  {
+   "name": "Good Golly, Miss Molly",
+   "artist": "Little Richard",
+   "album": "Good Golly!",
+   "year": 1969,
+   "image": "https://i.scdn.co/image/ab67616d00001e02cc4c510d6d19a2d03e2fc757",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273cc4c510d6d19a2d03e2fc757",
+   "url": "https://open.spotify.com/track/0ZvgXNstN4o2ZXPomtBYVp",
+   "album_url": "https://open.spotify.com/album/18VnWTsdEcofimkOHcWBAu",
+   "played_at": "2026-12-31T00:10:45.019Z"
+  },
   {
    "name": "Don't Know Why",
    "artist": "Norah Jones",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0eZBeB2xFIS65jQHerispi",
    "album_url": "https://open.spotify.com/album/1ROVEUk4lc2vD4a0IN1TWS",
    "played_at": "2026-12-29T22:35:46.790Z"
-  },
-  {
-   "name": "Whole Lotta Love - 1990 Remaster",
-   "artist": "Led Zeppelin",
-   "album": "Led Zeppelin II (1994 Remaster)",
-   "year": 1969,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fc4f17340773c6c3579fea0d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fc4f17340773c6c3579fea0d",
-   "url": "https://open.spotify.com/track/0hCB0YR03f6AmQaHbwWDe8",
-   "album_url": "https://open.spotify.com/album/70lQYZtypdCALtFVlQAcvx",
-   "played_at": "2026-12-29T22:31:36.576Z"
-  },
-  {
-   "name": "My Generation - Mono Version",
-   "artist": "The Who",
-   "album": "The Who Sings My Generation (U.S. Version)",
-   "year": 1966,
-   "image": "https://i.scdn.co/image/ab67616d00001e02cbee7274742b0471f39bb8c8",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273cbee7274742b0471f39bb8c8",
-   "url": "https://open.spotify.com/track/45s88Xopo6KvHc0PQ05aGg",
-   "album_url": "https://open.spotify.com/album/4upv5ZjkKMIUBjFNthFQih",
-   "played_at": "2026-12-29T22:16:53.722Z"
   }
  ],
  "top_artists": [
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7155,
+   "plays": 7156,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29048,
+   "plays": 29049,
    "covers": [
     {
      "name": "More Than a Feeling",
