@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-31T15:40:08Z",
- "synced": "2026-12-31T15:40:02Z",
+ "generated": "2026-12-31T16:10:09Z",
+ "synced": "2026-12-31T16:10:02Z",
  "totals": {
-  "plays": 126815,
-  "hours": 8626.0,
+  "plays": 126819,
+  "hours": 8626.3,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Save Me Now",
+   "artist": "Billy Idol",
+   "album": "Kings & Queens Of The Underground",
+   "year": 2014,
+   "image": "https://i.scdn.co/image/ab67616d00001e02f21a536f6ae9d324f29917ed",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273f21a536f6ae9d324f29917ed",
+   "url": "https://open.spotify.com/track/2rbH7E6pLeAOsgE5PUIEgT",
+   "album_url": "https://open.spotify.com/album/1WQHG6CYgc5fB9ByTLkskB",
+   "played_at": "2026-12-31T15:55:03.869Z"
+  },
+  {
+   "name": "Fever",
+   "artist": "The Sixsters",
+   "album": "I'm Gonna Be",
+   "year": 2022,
+   "image": "https://i.scdn.co/image/ab67616d00001e020cde6e1513d7528fb789d708",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2730cde6e1513d7528fb789d708",
+   "url": "https://open.spotify.com/track/2UjzN59gFTmybXfT3aeZBh",
+   "album_url": "https://open.spotify.com/album/0Qv3cNebPzkTO8CNcbJLsd",
+   "played_at": "2026-12-31T15:50:31.486Z"
+  },
+  {
+   "name": "Osiris",
+   "artist": "Jaded Truth",
+   "album": "Rx",
+   "year": 2020,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d11211ad6e388a9a028ff55d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d11211ad6e388a9a028ff55d",
+   "url": "https://open.spotify.com/track/2kAXSlmHGIG94NXb8SE4kJ",
+   "album_url": "https://open.spotify.com/album/2F7EGYPCs7N20FZbVeaUR7",
+   "played_at": "2026-12-31T15:47:09.980Z"
+  },
+  {
+   "name": "Hold On",
+   "artist": "Wilson Phillips",
+   "album": "Wilson Phillips",
+   "year": 1990,
+   "image": "https://i.scdn.co/image/ab67616d00001e023168e1f416b81862ccc83594",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733168e1f416b81862ccc83594",
+   "url": "https://open.spotify.com/track/4VZDv8sASBS8UruUBGTFdk",
+   "album_url": "https://open.spotify.com/album/1Xi55xFMaymXdSWshmxhw2",
+   "played_at": "2026-12-31T15:41:31.799Z"
+  },
   {
    "name": "It Takes Two",
    "artist": "Rob Base & DJ EZ Rock",
@@ -493,50 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5qBqBdfTEIWJwAS0Jm2F5R",
    "album_url": "https://open.spotify.com/album/3v0i9qyogPoQEQj2bG6Fmn",
    "played_at": "2026-12-30T15:29:41.329Z"
-  },
-  {
-   "name": "River's Soul - Live Session",
-   "artist": "The Warning",
-   "album": "XXI Century Blood",
-   "year": 2017,
-   "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27304a3dad60eb365aec55022de",
-   "url": "https://open.spotify.com/track/22fM8a5JGcAcMHl82bRZOY",
-   "album_url": "https://open.spotify.com/album/6nEiN0eM1gbvDsijV46XrX",
-   "played_at": "2026-12-30T15:25:51.568Z"
-  },
-  {
-   "name": "Silent Lucidity",
-   "artist": "Queensrÿche",
-   "album": "Empire (20th Anniversary Edition)",
-   "year": 1990,
-   "image": "https://i.scdn.co/image/ab67616d00001e02eeb8caa4fee70e9f8ec15d3b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273eeb8caa4fee70e9f8ec15d3b",
-   "url": "https://open.spotify.com/track/6OSyCAmXT4Gkd3OQ2aPOaF",
-   "album_url": "https://open.spotify.com/album/6jmesEKzKTLAa3oI96jWow",
-   "played_at": "2026-12-30T15:21:36.878Z"
-  },
-  {
-   "name": "Magic Carpet Ride",
-   "artist": "Steppenwolf",
-   "album": "The Second",
-   "year": 1968,
-   "image": "https://i.scdn.co/image/ab67616d00001e02626d1849afa1bc27a8743dfe",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273626d1849afa1bc27a8743dfe",
-   "url": "https://open.spotify.com/track/4c4jJJoaiY21t2TyRZgdWS",
-   "album_url": "https://open.spotify.com/album/2Y5GORWYwVAZ8msuEuh5FN",
-   "played_at": "2026-12-30T15:15:48.462Z"
-  },
-  {
-   "name": "Can I Get It",
-   "artist": "Adele",
-   "album": "30",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c6b577e4c4a6d326354a89f7",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c6b577e4c4a6d326354a89f7",
-   "url": "https://open.spotify.com/track/6w8ZPYdnGajyfPddTWdthN",
-   "album_url": "https://open.spotify.com/album/21jF5jlMtzo94wbxmJ18aa",
-   "played_at": "2026-12-30T15:11:16.478Z"
   }
  ],
  "top_artists": [
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9895,
+   "plays": 9896,
    "covers": [
     {
      "name": "Amazing",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15971,
+   "plays": 15972,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18994,
+   "plays": 18996,
    "covers": [
     {
      "name": "ERROR",
