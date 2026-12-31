@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-30T23:40:08Z",
- "synced": "2026-12-30T23:40:02Z",
+ "generated": "2026-12-31T00:10:09Z",
+ "synced": "2026-12-31T00:10:02Z",
  "totals": {
-  "plays": 126791,
-  "hours": 8624.3,
+  "plays": 126795,
+  "hours": 8624.6,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Don't Know Why",
+   "artist": "Norah Jones",
+   "album": "Come Away With Me (Super Deluxe Edition)",
+   "year": 2002,
+   "image": "https://i.scdn.co/image/ab67616d00001e02c648a42b5dad72c8aafceeec",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273c648a42b5dad72c8aafceeec",
+   "url": "https://open.spotify.com/track/1zNXF2svmdlNxfS5XeNUgr",
+   "album_url": "https://open.spotify.com/album/3ArSFkv4OQOosOvYTrZNIl",
+   "played_at": "2026-12-31T00:08:35.333Z"
+  },
+  {
+   "name": "Happy - From \"Despicable Me 2\"",
+   "artist": "Pharrell Williams",
+   "album": "G I R L",
+   "year": 2014,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e89d2c2a3db129062b3b4e4f",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e89d2c2a3db129062b3b4e4f",
+   "url": "https://open.spotify.com/track/60nZcImufyMA1MKQY3dcCH",
+   "album_url": "https://open.spotify.com/album/0lrmy4pJINsFzycJvttX2W",
+   "played_at": "2026-12-31T00:05:28.617Z"
+  },
+  {
+   "name": "If You Could Read My Mind",
+   "artist": "Gordon Lightfoot",
+   "album": "If You Could Read My Mind",
+   "year": 1970,
+   "image": "https://i.scdn.co/image/ab67616d00001e028fd7eec31ed567629f4ab420",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738fd7eec31ed567629f4ab420",
+   "url": "https://open.spotify.com/track/57ct8jKi6trntXiRV0NnXi",
+   "album_url": "https://open.spotify.com/album/6bzqUICBtzct7TiQC8if9s",
+   "played_at": "2026-12-31T00:01:34.837Z"
+  },
+  {
+   "name": "Take It On the Run",
+   "artist": "REO Speedwagon",
+   "album": "Hi Infidelity (30th Anniversary Edition)",
+   "year": 1980,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d514470784e3d02ee0bcdb80",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d514470784e3d02ee0bcdb80",
+   "url": "https://open.spotify.com/track/5gys5nzVQIYhgHIfiOJYva",
+   "album_url": "https://open.spotify.com/album/0X4ZNTZw7SYgrp5rlBQC3N",
+   "played_at": "2026-12-30T23:57:45.424Z"
+  },
   {
    "name": "American Woman - 2024 Remaster",
    "artist": "The Guess Who",
@@ -493,50 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/45s88Xopo6KvHc0PQ05aGg",
    "album_url": "https://open.spotify.com/album/4upv5ZjkKMIUBjFNthFQih",
    "played_at": "2026-12-29T22:16:53.722Z"
-  },
-  {
-   "name": "Crazy",
-   "artist": "Aerosmith",
-   "album": "Get A Grip",
-   "year": 1993,
-   "image": "https://i.scdn.co/image/ab67616d00001e0291b246743456e285a20a46ed",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27391b246743456e285a20a46ed",
-   "url": "https://open.spotify.com/track/3QxKpdTB8ZSFn8MGeCCpsQ",
-   "album_url": "https://open.spotify.com/album/180jTzor4W2MQ9HW5h5Fh4",
-   "played_at": "2026-12-29T21:04:14.021Z"
-  },
-  {
-   "name": "I'd Do Anything For Love (But I Won't Do That) - Single Edit",
-   "artist": "Meat Loaf",
-   "album": "Bat Out Of Hell II: Back Into Hell",
-   "year": 1993,
-   "image": "https://i.scdn.co/image/ab67616d00001e02577bafd70c666aac2e72f69d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273577bafd70c666aac2e72f69d",
-   "url": "https://open.spotify.com/track/391CwgcBxvUHmEKda2b5In",
-   "album_url": "https://open.spotify.com/album/2frbTcZJoMRuAbeXpuOx0Z",
-   "played_at": "2026-12-29T20:26:30.704Z"
-  },
-  {
-   "name": "Eternal Love",
-   "artist": "The Warning",
-   "album": "ESCAPE THE MIND",
-   "year": 2015,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ebd25082bf514bd05cc4cfd2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
-   "url": "https://open.spotify.com/track/53sRcXJjU8aS7cDoHCu8bv",
-   "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
-   "played_at": "2026-12-29T20:21:13.796Z"
-  },
-  {
-   "name": "Uncle Tom's Cabin",
-   "artist": "Warrant",
-   "album": "Cherry Pie",
-   "year": 1990,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ca00891c544ffcab44bf7a34",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ca00891c544ffcab44bf7a34",
-   "url": "https://open.spotify.com/track/3WW3g2scq0m7ZY5JCxrdWw",
-   "album_url": "https://open.spotify.com/album/4LgsHyufRmmcB1HIqTES19",
-   "played_at": "2026-12-29T20:17:43.738Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29047,
+   "plays": 29048,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33328,
+   "plays": 33329,
    "covers": [
     {
      "name": "Back In Black",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12130,
+   "plays": 12131,
    "covers": [
     {
      "name": "Material Girl",
@@ -1275,7 +1275,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273c648a42b5dad72c8aafceeec",
      "url": "https://open.spotify.com/track/1zNXF2svmdlNxfS5XeNUgr",
      "album_url": "https://open.spotify.com/album/3ArSFkv4OQOosOvYTrZNIl",
-     "plays": 258
+     "plays": 259
     },
     {
      "name": "Superstition - Single Version",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15967,
+   "plays": 15968,
    "covers": [
     {
      "name": "XXI Century Blood",
