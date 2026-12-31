@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-31T00:40:09Z",
- "synced": "2026-12-31T00:40:02Z",
+ "generated": "2026-12-31T02:10:08Z",
+ "synced": "2026-12-31T02:10:02Z",
  "totals": {
-  "plays": 126797,
+  "plays": 126798,
   "hours": 8624.7,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Jack & Diane",
+   "artist": "John Mellencamp",
+   "album": "American Fool",
+   "year": 1982,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b1945b44ce8868740f132f8e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b1945b44ce8868740f132f8e",
+   "url": "https://open.spotify.com/track/43btz2xjMKpcmjkuRsvxyg",
+   "album_url": "https://open.spotify.com/album/4gouGcdQn9OvjX42xnWrF0",
+   "played_at": "2026-12-31T00:15:05.984Z"
+  },
   {
    "name": "Cocaine",
    "artist": "Eric Clapton",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/34K7nU8EWQIRI93RfqhdRJ",
    "album_url": "https://open.spotify.com/album/0aqZJlugIkTUWW1sa4BANp",
    "played_at": "2026-12-29T22:39:36.491Z"
-  },
-  {
-   "name": "The Sound of Silence",
-   "artist": "Disturbed",
-   "album": "Immortalized (Deluxe Edition)",
-   "year": 2015,
-   "image": "https://i.scdn.co/image/ab67616d00001e02a58c62e75b82e9c3b47d9ef3",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273a58c62e75b82e9c3b47d9ef3",
-   "url": "https://open.spotify.com/track/0eZBeB2xFIS65jQHerispi",
-   "album_url": "https://open.spotify.com/album/1ROVEUk4lc2vD4a0IN1TWS",
-   "played_at": "2026-12-29T22:35:46.790Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33329,
+   "plays": 33330,
    "covers": [
     {
      "name": "Back In Black",
@@ -1499,10 +1499,23 @@ window.LISTENING = {
    "duration_ms": 1963180,
    "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
    "first_seen": "2026-12-30T23:40:02Z",
-   "progress_ms": 1480538,
-   "last_seen": "2026-12-30T23:40:02Z",
+   "progress_ms": 1963180,
+   "last_seen": "2026-12-31T02:10:04Z",
    "url": "https://open.spotify.com/episode/4hhbpEt1BhDS7bIfSuCtJE",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
+   "name": "Russia hits Ukraine with ballistic missiles, traps hundreds of miners underground",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-30",
+   "duration_ms": 3485126,
+   "image": "https://i.scdn.co/image/ab67656300005f1f623afccf512e831a1ff7da0d",
+   "first_seen": "2026-12-31T02:10:02Z",
+   "progress_ms": 1220081,
+   "last_seen": "2026-12-31T02:10:02Z",
+   "url": "https://open.spotify.com/episode/0N9Q0DzAjlBGOt8W9zBZki",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   },
   {
    "name": "What’s Your Legacy? | Kennedy on “Timberlake” and the Lives Lost in 2026",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-29T01:10:03Z",
    "url": "https://open.spotify.com/episode/3GvyOpGL3oXtB0MO3vx0fG",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "Cuban ordeals: Trump launches strike",
-   "show": "Economist Podcasts",
-   "show_uri": "spotify:show:2ZFDmgDS2Z6xccP51s1zFQ",
-   "release_date": "2026-12-28",
-   "duration_ms": 1283735,
-   "image": "https://i.scdn.co/image/ab67656300005f1f46fa1dcc3690dc9df3d90818",
-   "first_seen": "2026-12-29T00:40:02Z",
-   "progress_ms": 583640,
-   "last_seen": "2026-12-29T00:40:02Z",
-   "url": "https://open.spotify.com/episode/460ut7d2nqdo2XBRnjoaQT",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f3d63c8a3f5c8f7b8b0c1443b"
   }
  ],
  "top_shows": [
