@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-31T16:10:09Z",
- "synced": "2026-12-31T16:10:02Z",
+ "generated": "2026-12-31T16:40:08Z",
+ "synced": "2026-12-31T16:40:02Z",
  "totals": {
-  "plays": 126819,
-  "hours": 8626.3,
+  "plays": 126822,
+  "hours": 8626.5,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Swingtown",
+   "artist": "Steve Miller Band",
+   "album": "Greatest Hits 1974-78",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273632b907273dba6a6062fb780",
+   "url": "https://open.spotify.com/track/4F01HOLdVKrIfH6LwOi07f",
+   "album_url": "https://open.spotify.com/album/5hLazW5a3Ysgy3dncwGgUn",
+   "played_at": "2026-12-31T16:36:06.390Z"
+  },
+  {
+   "name": "Danger Zone - From \"Top Gun\" Original Soundtrack",
+   "artist": "Kenny Loggins",
+   "album": "Yesterday, Today, Tomorrow - The Greatest Hits Of Kenny Loggins",
+   "year": 1997,
+   "image": "https://i.scdn.co/image/ab67616d00001e0219db9ac54c80a898a179f0f1",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27319db9ac54c80a898a179f0f1",
+   "url": "https://open.spotify.com/track/34x6hEJgGAOQvmlMql5Ige",
+   "album_url": "https://open.spotify.com/album/3uN87hwClF0hult2cxMbAW",
+   "played_at": "2026-12-31T16:32:36.204Z"
+  },
+  {
+   "name": "Pour Some Sugar On Me - Remastered 2017",
+   "artist": "Def Leppard",
+   "album": "Hysteria (Super Deluxe)",
+   "year": 1987,
+   "image": "https://i.scdn.co/image/ab67616d00001e02222cb38afc3b3b47d9df26aa",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
+   "url": "https://open.spotify.com/track/0PdM2a6oIjqepoEfcJo0RO",
+   "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
+   "played_at": "2026-12-31T16:29:00.570Z"
+  },
   {
    "name": "Save Me Now",
    "artist": "Billy Idol",
@@ -504,39 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/1KhLSm4UqVIqxPgja2oX3O",
    "album_url": "https://open.spotify.com/album/27DJov9N9ian0RrcMO1Iak",
    "played_at": "2026-12-30T15:49:04.279Z"
-  },
-  {
-   "name": "Sweet Child O' Mine",
-   "artist": "Guns N' Roses",
-   "album": "Appetite For Destruction",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e0221ebf49b3292c3f0f575f0f5",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27321ebf49b3292c3f0f575f0f5",
-   "url": "https://open.spotify.com/track/7snQQk1zcKl8gZ92AnueZW",
-   "album_url": "https://open.spotify.com/album/28yHV3Gdg30AiB8h8em1eW",
-   "played_at": "2026-12-30T15:42:15.152Z"
-  },
-  {
-   "name": "Rocket - Remastered 2017",
-   "artist": "Def Leppard",
-   "album": "Hysteria (Super Deluxe)",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e02222cb38afc3b3b47d9df26aa",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
-   "url": "https://open.spotify.com/track/1F1ek5FOLawYoPuZI0GITr",
-   "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
-   "played_at": "2026-12-30T15:36:18.584Z"
-  },
-  {
-   "name": "Turn! Turn! Turn! (To Everything There Is a Season)",
-   "artist": "The Byrds",
-   "album": "Turn! Turn! Turn!",
-   "year": 1965,
-   "image": "https://i.scdn.co/image/ab67616d00001e028ebc5d5d4fcf960b083af081",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738ebc5d5d4fcf960b083af081",
-   "url": "https://open.spotify.com/track/5qBqBdfTEIWJwAS0Jm2F5R",
-   "album_url": "https://open.spotify.com/album/3v0i9qyogPoQEQj2bG6Fmn",
-   "played_at": "2026-12-30T15:29:41.329Z"
   }
  ],
  "top_artists": [
@@ -578,7 +578,7 @@ window.LISTENING = {
   },
   {
    "name": "Steve Miller Band",
-   "plays": 1982,
+   "plays": 1983,
    "url": "https://open.spotify.com/artist/6QtGlUje9TIkLrgPZrESuk",
    "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780"
   },
@@ -655,7 +655,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
    "url": "https://open.spotify.com/track/1F1ek5FOLawYoPuZI0GITr",
    "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
-   "plays": 1337
+   "plays": 1338
   },
   {
    "name": "ERROR",
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29053,
+   "plays": 29054,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -993,7 +993,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273632b907273dba6a6062fb780",
      "url": "https://open.spotify.com/track/2zI3bUYn2pcF27of6i2oqK",
      "album_url": "https://open.spotify.com/album/5hLazW5a3Ysgy3dncwGgUn",
-     "plays": 672
+     "plays": 673
     },
     {
      "name": "Take It Easy - 2013 Remaster",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33334,
+   "plays": 33335,
    "covers": [
     {
      "name": "Back In Black",
@@ -1043,7 +1043,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
      "url": "https://open.spotify.com/track/1F1ek5FOLawYoPuZI0GITr",
      "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
-     "plays": 1337
+     "plays": 1338
     },
     {
      "name": "My Kinda Lover - Remastered 2010",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9896,
+   "plays": 9897,
    "covers": [
     {
      "name": "Amazing",
