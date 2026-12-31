@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-31T21:10:08Z",
- "synced": "2026-12-31T21:10:02Z",
+ "generated": "2026-12-31T21:40:08Z",
+ "synced": "2026-12-31T21:40:02Z",
  "totals": {
-  "plays": 126848,
-  "hours": 8628.3,
+  "plays": 126851,
+  "hours": 8628.5,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Nobody's Fault but Mine - Remaster",
+   "artist": "Led Zeppelin",
+   "album": "Presence (Remaster)",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e0227f6c518a8e36d45b5e7d95e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27327f6c518a8e36d45b5e7d95e",
+   "url": "https://open.spotify.com/track/6unmtLYQ2LQ1Cg4IdAiU9g",
+   "album_url": "https://open.spotify.com/album/3uhD8hNpb0m3iIZ18RHH5u",
+   "played_at": "2026-12-31T21:39:09.378Z"
+  },
+  {
+   "name": "Authority Song",
+   "artist": "John Mellencamp",
+   "album": "Uh-HUH!",
+   "year": 1983,
+   "image": "https://i.scdn.co/image/ab67616d00001e02cd949894aa0df080ed50ff9b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273cd949894aa0df080ed50ff9b",
+   "url": "https://open.spotify.com/track/38Lf9Im0jQhAaKx8ehQM1S",
+   "album_url": "https://open.spotify.com/album/1p4YwrjrP7t6Rfb755yoTQ",
+   "played_at": "2026-12-31T21:13:38.739Z"
+  },
   {
    "name": "Train, Train",
    "artist": "Blackfoot",
@@ -19,7 +41,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273b0cb99579af59e4a51f7887d",
    "url": "https://open.spotify.com/track/5bSpsKGoGKXOOfg7F3ZtKz",
    "album_url": "https://open.spotify.com/album/2nI6tciaY3r6CQR8YkXaYM",
-   "played_at": "2026-12-31T20:46:47.604Z"
+   "played_at": "2026-12-31T21:09:48.771Z"
   },
   {
    "name": "Take The Money And Run - Live",
@@ -515,28 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/7i3xpu7SFWvzhGa9AZyySR",
    "album_url": "https://open.spotify.com/album/5XXymqS9NunPlUbovZK8WJ",
    "played_at": "2026-12-31T14:44:11.978Z"
-  },
-  {
-   "name": "Shoot to Thrill",
-   "artist": "AC/DC",
-   "album": "Back In Black",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
-   "url": "https://open.spotify.com/track/0C80GCp0mMuBzLf3EAXqxv",
-   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "played_at": "2026-12-31T14:39:53.779Z"
-  },
-  {
-   "name": "Legendary",
-   "artist": "Bon Jovi",
-   "album": "Legendary",
-   "year": 2024,
-   "image": "https://i.scdn.co/image/ab67616d00001e02609d2eccae6c68757f77d376",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273609d2eccae6c68757f77d376",
-   "url": "https://open.spotify.com/track/0NJKX45ZZnGWyDcEnoH7C5",
-   "album_url": "https://open.spotify.com/album/4Qp0INJYYCPCOnUpOREZnb",
-   "played_at": "2026-12-31T14:34:34.974Z"
   }
  ],
  "top_artists": [
@@ -560,7 +560,7 @@ window.LISTENING = {
   },
   {
    "name": "Led Zeppelin",
-   "plays": 2358,
+   "plays": 2359,
    "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
    "image": "https://i.scdn.co/image/ab67616d00001e02c8a11e48c91a982d086afc69"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29060,
+   "plays": 29062,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33342,
+   "plays": 33343,
    "covers": [
     {
      "name": "Back In Black",
