@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-31T16:40:08Z",
- "synced": "2026-12-31T16:40:02Z",
+ "generated": "2026-12-31T17:10:08Z",
+ "synced": "2026-12-31T17:10:02Z",
  "totals": {
-  "plays": 126822,
-  "hours": 8626.5,
+  "plays": 126827,
+  "hours": 8626.9,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Love In An Elevator - Single Version",
+   "artist": "Aerosmith",
+   "album": "Big Ones",
+   "year": 1994,
+   "image": "https://i.scdn.co/image/ab67616d00001e02d5fdfcb083cb825348505a93",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fdfcb083cb825348505a93",
+   "url": "https://open.spotify.com/track/1l6DV8qhmCdgOKLSAFzPOe",
+   "album_url": "https://open.spotify.com/album/2uT123xlHuqvz14JR0KQSs",
+   "played_at": "2026-12-31T16:57:46.005Z"
+  },
+  {
+   "name": "Time for Me to Fly",
+   "artist": "REO Speedwagon",
+   "album": "You Can Tune a Piano, But You Can't Tuna Fish",
+   "year": 1978,
+   "image": "https://i.scdn.co/image/ab67616d00001e0240c8a6ff21a1d52575185f38",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27340c8a6ff21a1d52575185f38",
+   "url": "https://open.spotify.com/track/0cO7JEo8deKuQMWpDyjenY",
+   "album_url": "https://open.spotify.com/album/3w0BIqN0uMoOT2l2ppKuXx",
+   "played_at": "2026-12-31T16:52:23.705Z"
+  },
+  {
+   "name": "Footloose - From \"Footloose\" Soundtrack",
+   "artist": "Kenny Loggins",
+   "album": "Footloose (15th Anniversary Collectors' Edition)",
+   "year": 1984,
+   "image": "https://i.scdn.co/image/ab67616d00001e023b7492bb678d5d51683444ae",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2733b7492bb678d5d51683444ae",
+   "url": "https://open.spotify.com/track/2vz1CsL5WBsbpBcwgboTAw",
+   "album_url": "https://open.spotify.com/album/4FZ9s0pelFSliPWhVEWRcC",
+   "played_at": "2026-12-31T16:48:41.878Z"
+  },
+  {
+   "name": "All I Know So Far",
+   "artist": "P!nk",
+   "album": "All I Know So Far",
+   "year": 2021,
+   "image": "https://i.scdn.co/image/ab67616d00001e024bbe90f83d8fcf0c88e0b3cc",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2734bbe90f83d8fcf0c88e0b3cc",
+   "url": "https://open.spotify.com/track/4LmN3eU1R1vVEdKuDELpGk",
+   "album_url": "https://open.spotify.com/album/0uVOhoZbkmOIM4kxJFT2IH",
+   "played_at": "2026-12-31T16:44:54.507Z"
+  },
+  {
+   "name": "Don't Stop Believin' (2022 Remaster)",
+   "artist": "Journey",
+   "album": "Escape (2022 Remaster)",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e0223290120a609a65e14cfe018",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27323290120a609a65e14cfe018",
+   "url": "https://open.spotify.com/track/5RKQ5NdjSh2QzD4MaunT91",
+   "album_url": "https://open.spotify.com/album/4guAwaniEAEQSW0NCpo4gm",
+   "played_at": "2026-12-31T16:40:16.568Z"
+  },
   {
    "name": "Swingtown",
    "artist": "Steve Miller Band",
@@ -482,61 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4c9i9qIhwRbajZi1L0rY6a",
    "album_url": "https://open.spotify.com/album/4vRrW6y94BPhKv7PddBJ38",
    "played_at": "2026-12-30T16:59:17.934Z"
-  },
-  {
-   "name": "Mexican Moon",
-   "artist": "Concrete Blonde",
-   "album": "Mexican Moon",
-   "year": 1993,
-   "image": "https://i.scdn.co/image/ab67616d00001e02c787b18e75b8f9cde01b548d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273c787b18e75b8f9cde01b548d",
-   "url": "https://open.spotify.com/track/0wGXmuLI1BxPngWHVGmCaz",
-   "album_url": "https://open.spotify.com/album/1ID2r3PEzWEVGpvqljPtzO",
-   "played_at": "2026-12-30T16:55:54.764Z"
-  },
-  {
-   "name": "Kerosene",
-   "artist": "The Warning",
-   "album": "Kerosene",
-   "year": 2026,
-   "image": "https://i.scdn.co/image/ab67616d00001e026bc799c6c712870ffe1d1546",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2736bc799c6c712870ffe1d1546",
-   "url": "https://open.spotify.com/track/2xixXiLYi3FsNF0m9vEV2G",
-   "album_url": "https://open.spotify.com/album/65GiY2SnJWKtFIGyFDKSDm",
-   "played_at": "2026-12-30T15:59:28.579Z"
-  },
-  {
-   "name": "Venus",
-   "artist": "Bananarama",
-   "album": "True Confessions (Collector's Edition)",
-   "year": 1986,
-   "image": "https://i.scdn.co/image/ab67616d00001e020978395d5800c9e7b6f6ffbd",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2730978395d5800c9e7b6f6ffbd",
-   "url": "https://open.spotify.com/track/4XX1pFUkQOZTYp6Hb6a6Ae",
-   "album_url": "https://open.spotify.com/album/6CVuruIUWoYViZM97wgq9h",
-   "played_at": "2026-12-30T15:56:02.046Z"
-  },
-  {
-   "name": "Jungle Love",
-   "artist": "Steve Miller Band",
-   "album": "Book Of Dreams",
-   "year": 1977,
-   "image": "https://i.scdn.co/image/ab67616d00001e020d9826176c32372e81a8a6cf",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2730d9826176c32372e81a8a6cf",
-   "url": "https://open.spotify.com/track/1EuqRlDP9RuzeCRVcjr1PY",
-   "album_url": "https://open.spotify.com/album/36G9sqbDXXbE7Mv9GTDMXd",
-   "played_at": "2026-12-30T15:52:12.481Z"
-  },
-  {
-   "name": "Nobody's Fault but Mine - Live",
-   "artist": "Jimmy Page, The Black Crowes",
-   "album": "Live at the Greek",
-   "year": 2025,
-   "image": "https://i.scdn.co/image/ab67616d00001e02fa6e624fbe4dbca748770195",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273fa6e624fbe4dbca748770195",
-   "url": "https://open.spotify.com/track/1KhLSm4UqVIqxPgja2oX3O",
-   "album_url": "https://open.spotify.com/album/27DJov9N9ian0RrcMO1Iak",
-   "played_at": "2026-12-30T15:49:04.279Z"
   }
  ],
  "top_artists": [
@@ -554,7 +554,7 @@ window.LISTENING = {
   },
   {
    "name": "Aerosmith",
-   "plays": 2622,
+   "plays": 2623,
    "url": "https://open.spotify.com/artist/7Ey4PD4MYsKc5I2dolUwbH",
    "image": "https://i.scdn.co/image/ab67616d00001e02587b26d49596162397b29ec8"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29054,
+   "plays": 29055,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33335,
+   "plays": 33337,
    "covers": [
     {
      "name": "Back In Black",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9897,
+   "plays": 9898,
    "covers": [
     {
      "name": "Amazing",
@@ -1148,7 +1148,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273d5fdfcb083cb825348505a93",
      "url": "https://open.spotify.com/track/5fMwvrqujbQjUxcNPcYrUF",
      "album_url": "https://open.spotify.com/album/2uT123xlHuqvz14JR0KQSs",
-     "plays": 505
+     "plays": 506
     },
     {
      "name": "Uncle Tom's Cabin",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18996,
+   "plays": 18997,
    "covers": [
     {
      "name": "ERROR",
