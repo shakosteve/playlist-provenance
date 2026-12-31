@@ -1,15 +1,37 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-31T18:40:08Z",
- "synced": "2026-12-31T18:40:02Z",
+ "generated": "2026-12-31T19:10:09Z",
+ "synced": "2026-12-31T19:10:02Z",
  "totals": {
-  "plays": 126829,
-  "hours": 8627.1,
+  "plays": 126831,
+  "hours": 8627.2,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Qué Más Quieres",
+   "artist": "The Warning",
+   "album": "Hell You Call A Dream / Qué Más Quieres",
+   "year": 2024,
+   "image": "https://i.scdn.co/image/ab67616d00001e021de072325338eb79a68f30f5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2731de072325338eb79a68f30f5",
+   "url": "https://open.spotify.com/track/41hP8Zj09hdeQywGGIcXxA",
+   "album_url": "https://open.spotify.com/album/0tkvYVQovNWfCE5tf1Viir",
+   "played_at": "2026-12-31T19:06:30.324Z"
+  },
+  {
+   "name": "For Your Love",
+   "artist": "The Yardbirds, Eric Clapton",
+   "album": "For Your Love",
+   "year": 1965,
+   "image": "https://i.scdn.co/image/ab67616d00001e02437491fd6ff4844eb721010c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273437491fd6ff4844eb721010c",
+   "url": "https://open.spotify.com/track/6o21UfW2RHkzzleZGLfFpK",
+   "album_url": "https://open.spotify.com/album/1NQxkuCbddVP1UgmvRhfXp",
+   "played_at": "2026-12-31T19:03:25.138Z"
+  },
   {
    "name": "Fly Like An Eagle - Live",
    "artist": "Steve Miller Band",
@@ -515,34 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/6kphSiKWhau3ROo1VCfEDy",
    "album_url": "https://open.spotify.com/album/0i1DXTqMnQIB7ejHoCuLFt",
    "played_at": "2026-12-30T17:14:48.083Z"
-  },
-  {
-   "name": "Peace of Mind",
-   "artist": "Boston",
-   "album": "Boston",
-   "year": 1976,
-   "image": "https://i.scdn.co/image/ab67616d00001e028c1fadcc997a65384f34d694",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
-   "url": "https://open.spotify.com/track/1GqlvSEtMx5xbGptxOTTyk",
-   "album_url": "https://open.spotify.com/album/2QLp07RO6anZHmtcKTEvSC",
-   "played_at": "2026-12-30T17:11:33.467Z"
-  },
-  {
-   "name": "Harden My Heart",
-   "artist": "Quarterflash",
-   "album": "Quarterflash",
-   "year": 1981,
-   "image": "https://i.scdn.co/image/ab67616d00001e0247a69991d05f42d80594a61f",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27347a69991d05f42d80594a61f",
-   "url": "https://open.spotify.com/track/3CSLUIrI2KPMulHR5bh17O",
-   "album_url": "https://open.spotify.com/album/4kW6CPrK2OPc0OrEcwOFQN",
-   "played_at": "2026-12-30T17:06:29.412Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10840,
+   "plays": 10841,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -833,7 +833,7 @@ window.LISTENING = {
   },
   {
    "decade": 1960,
-   "plays": 7156,
+   "plays": 7157,
    "covers": [
     {
      "name": "Your Time Is Gonna Come - 1990 Remaster",
@@ -1397,7 +1397,7 @@ window.LISTENING = {
   },
   {
    "decade": 2020,
-   "plays": 18998,
+   "plays": 18999,
    "covers": [
     {
      "name": "ERROR",
