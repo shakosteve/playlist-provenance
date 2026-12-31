@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-31T02:10:08Z",
- "synced": "2026-12-31T02:10:02Z",
+ "generated": "2026-12-31T02:40:10Z",
+ "synced": "2026-12-31T02:40:01Z",
  "totals": {
   "plays": 126798,
   "hours": 8624.7,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Pro Tips for Surviving New Year's Eve in Times Square",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2026-12-30",
+   "duration_ms": 1092496,
+   "image": "https://i.scdn.co/image/ab67656300005f1fc2898ebe1936d2f88d42e260",
+   "first_seen": "2026-12-31T02:40:02Z",
+   "progress_ms": 916111,
+   "last_seen": "2026-12-31T02:40:02Z",
+   "url": "https://open.spotify.com/episode/6rYPdJE3YUzP0vpz8048bu",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
+  {
    "name": "A Democratic Rush to Condemn the Cuba Strike / Trump Says Taiwan is China?",
    "show": "WSJ Opinion: Potomac Watch",
    "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-29T01:40:02Z",
    "url": "https://open.spotify.com/episode/5X5SO0ztxNWR5guY7Tu8vm",
    "show_image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409"
-  },
-  {
-   "name": " What Is Happening In Cuba?",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-12-28",
-   "duration_ms": 704627,
-   "image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be",
-   "first_seen": "2026-12-29T01:10:03Z",
-   "progress_ms": 704627,
-   "last_seen": "2026-12-29T01:10:03Z",
-   "url": "https://open.spotify.com/episode/3GvyOpGL3oXtB0MO3vx0fG",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
   }
  ],
  "top_shows": [
