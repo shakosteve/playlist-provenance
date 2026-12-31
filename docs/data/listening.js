@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2026-12-31T10:40:08Z",
- "synced": "2026-12-31T10:40:02Z",
+ "generated": "2026-12-31T12:10:07Z",
+ "synced": "2026-12-31T12:10:01Z",
  "totals": {
   "plays": 126798,
   "hours": 8624.7,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "AI Anxiety, Social Media’s Reckoning & Nvidia Chaos: Tech in 2026 ",
+   "show": "On with Kara Swisher",
+   "show_uri": "spotify:show:42ntT7XnfdbbYetUQu0vu5",
+   "release_date": "2026-12-31",
+   "duration_ms": 3677448,
+   "image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d",
+   "first_seen": "2026-12-31T12:10:02Z",
+   "progress_ms": 1138251,
+   "last_seen": "2026-12-31T12:10:02Z",
+   "url": "https://open.spotify.com/episode/58JAvkyfw9ubOrg6H17YUK",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d"
+  },
+  {
    "name": "JRE MMA Show #192 - John Danaher & Gordon Ryan",
    "show": "The Joe Rogan Experience",
    "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-29T13:40:03Z",
    "url": "https://open.spotify.com/episode/6r6vU8welbtmgmRGfHdHJt",
    "show_image": "https://i.scdn.co/image/ab67656300005f1ffed98c4fdc504416141e9409"
-  },
-  {
-   "name": "Ironing man: rise of the home robots",
-   "show": "Economist Podcasts",
-   "show_uri": "spotify:show:2ZFDmgDS2Z6xccP51s1zFQ",
-   "release_date": "2026-12-29",
-   "duration_ms": 1472130,
-   "image": "https://i.scdn.co/image/ab67656300005f1f3130734859f2140fa3bc9eb8",
-   "first_seen": "2026-12-29T12:40:02Z",
-   "progress_ms": 1613229,
-   "last_seen": "2026-12-29T13:10:02Z",
-   "url": "https://open.spotify.com/episode/41BDVDMbZUp3YcLwsohfS7",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f3d63c8a3f5c8f7b8b0c1443b"
   }
  ],
  "top_shows": [
