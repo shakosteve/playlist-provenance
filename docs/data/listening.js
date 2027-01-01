@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2027-01-01T15:10:08Z",
- "synced": "2027-01-01T15:10:02Z",
+ "generated": "2027-01-01T16:10:08Z",
+ "synced": "2027-01-01T16:10:02Z",
  "totals": {
   "plays": 126861,
   "hours": 8629.2,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "The Odd Lots 2026 AMA Episode",
+   "show": "Odd Lots",
+   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
+   "release_date": "2027-01-01",
+   "duration_ms": 2780029,
+   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
+   "first_seen": "2027-01-01T16:10:02Z",
+   "progress_ms": 728360,
+   "last_seen": "2027-01-01T16:10:02Z",
+   "url": "https://open.spotify.com/episode/5hTACQaQiXkPaomkgrRWL3",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
+  },
+  {
    "name": "How Ukraine stalled Russia's battlefield advance in 2026",
    "show": "Ukraine: The Latest",
    "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-31T04:10:02Z",
    "url": "https://open.spotify.com/episode/1q2IJkLA5HoFX2QBHhzNkN",
    "show_image": "https://i.scdn.co/image/ab6766630000db5bba2d92730db3aaa693bb3479"
-  },
-  {
-   "name": "Russia hits Ukraine with ballistic missiles, traps hundreds of miners underground",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-30",
-   "duration_ms": 3485126,
-   "image": "https://i.scdn.co/image/ab67656300005f1f623afccf512e831a1ff7da0d",
-   "first_seen": "2026-12-31T02:10:02Z",
-   "progress_ms": 3497849,
-   "last_seen": "2026-12-31T04:10:02Z",
-   "url": "https://open.spotify.com/episode/0N9Q0DzAjlBGOt8W9zBZki",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   }
  ],
  "top_shows": [
