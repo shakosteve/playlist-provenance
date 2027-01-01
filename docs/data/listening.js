@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2027-01-01T22:40:09Z",
- "synced": "2027-01-01T22:40:02Z",
+ "generated": "2027-01-01T23:40:09Z",
+ "synced": "2027-01-01T23:40:02Z",
  "totals": {
   "plays": 126869,
   "hours": 8629.7,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Classic #1699 You're Mr. Cool",
+   "show": "The Adam and Dr. Drew Show",
+   "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
+   "release_date": "2026-12-31",
+   "duration_ms": 2009835,
+   "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
+   "first_seen": "2027-01-01T23:40:02Z",
+   "progress_ms": 1096133,
+   "last_seen": "2027-01-01T23:40:02Z",
+   "url": "https://open.spotify.com/episode/3DOaNlJKjZKWvItcxhdu2v",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
+  },
+  {
    "name": "AI is killing the web. What’s coming next?",
    "show": "Planet Money",
    "show_uri": "spotify:show:4FYpq3lSeQMAhqNI81O0Cn",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2027-01-01T02:40:02Z",
    "url": "https://open.spotify.com/episode/4FisSsnnxphJuetsKJqo4D",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
-  },
-  {
-   "name": "Happy Hour: 2027 Predictions & 2026 Reflections with Guy Benson",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-12-31",
-   "duration_ms": 1421322,
-   "image": "https://i.scdn.co/image/ab67656300005f1f1d3b365b5333e5b87a634769",
-   "first_seen": "2027-01-01T01:40:03Z",
-   "progress_ms": 1421322,
-   "last_seen": "2027-01-01T01:40:03Z",
-   "url": "https://open.spotify.com/episode/0likkfdbqQgsIugUepm2fe",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
   }
  ],
  "top_shows": [
