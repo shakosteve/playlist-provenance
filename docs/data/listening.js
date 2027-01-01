@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2027-01-01T02:40:10Z",
- "synced": "2027-01-01T02:40:02Z",
+ "generated": "2027-01-01T03:10:07Z",
+ "synced": "2027-01-01T03:10:01Z",
  "totals": {
   "plays": 126861,
   "hours": 8629.2,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "A Look Ahead to 2027",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-31",
+   "duration_ms": 2061244,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2027-01-01T01:40:02Z",
+   "progress_ms": 2061244,
+   "last_seen": "2027-01-01T03:10:02Z",
+   "url": "https://open.spotify.com/episode/4zH59kacfoczRQUR3bo5mh",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
+   "name": "30/12/2026 20:06 GMT",
+   "show": "Newshour",
+   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
+   "release_date": "2026-12-30",
+   "duration_ms": 2741237,
+   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
+   "first_seen": "2027-01-01T03:10:02Z",
+   "progress_ms": 429774,
+   "last_seen": "2027-01-01T03:10:02Z",
+   "url": "https://open.spotify.com/episode/0jtQ5OtjWEcpNhLJCqZL6r",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
+  },
+  {
    "name": "How Ukraine stalled Russia's battlefield advance in 2026",
    "show": "Ukraine: The Latest",
    "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
@@ -1516,19 +1542,6 @@ window.LISTENING = {
    "last_seen": "2027-01-01T02:40:02Z",
    "url": "https://open.spotify.com/episode/4FisSsnnxphJuetsKJqo4D",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
-  },
-  {
-   "name": "A Look Ahead to 2027",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-31",
-   "duration_ms": 2061244,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2027-01-01T01:40:02Z",
-   "progress_ms": 1733624,
-   "last_seen": "2027-01-01T02:10:02Z",
-   "url": "https://open.spotify.com/episode/4zH59kacfoczRQUR3bo5mh",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   },
   {
    "name": "Happy Hour: 2027 Predictions & 2026 Reflections with Guy Benson",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-31T03:10:03Z",
    "url": "https://open.spotify.com/episode/6rYPdJE3YUzP0vpz8048bu",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "A Democratic Rush to Condemn the Cuba Strike / Trump Says Taiwan is China?",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-30",
-   "duration_ms": 1963180,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2026-12-30T23:40:02Z",
-   "progress_ms": 1963180,
-   "last_seen": "2026-12-31T02:10:04Z",
-   "url": "https://open.spotify.com/episode/4hhbpEt1BhDS7bIfSuCtJE",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   }
  ],
  "top_shows": [
