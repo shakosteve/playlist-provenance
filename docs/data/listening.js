@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2027-01-01T21:40:08Z",
- "synced": "2027-01-01T21:40:02Z",
+ "generated": "2027-01-01T22:10:08Z",
+ "synced": "2027-01-01T22:10:01Z",
  "totals": {
-  "plays": 126868,
+  "plays": 126869,
   "hours": 8629.7,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Head Games",
+   "artist": "Foreigner",
+   "album": "Head Games",
+   "year": 1979,
+   "image": "https://i.scdn.co/image/ab67616d00001e0230dee159ecb939df715c4237",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27330dee159ecb939df715c4237",
+   "url": "https://open.spotify.com/track/5nk6wxUSFUBxUKxjz0fKD6",
+   "album_url": "https://open.spotify.com/album/05Z3MG7G3Vl5ThsFQkWjiJ",
+   "played_at": "2027-01-01T19:47:27.929Z"
+  },
   {
    "name": "American Woman",
    "artist": "Lenny Kravitz",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/34x6hEJgGAOQvmlMql5Ige",
    "album_url": "https://open.spotify.com/album/3uN87hwClF0hult2cxMbAW",
    "played_at": "2026-12-31T16:32:36.204Z"
-  },
-  {
-   "name": "Pour Some Sugar On Me - Remastered 2017",
-   "artist": "Def Leppard",
-   "album": "Hysteria (Super Deluxe)",
-   "year": 1987,
-   "image": "https://i.scdn.co/image/ab67616d00001e02222cb38afc3b3b47d9df26aa",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273222cb38afc3b3b47d9df26aa",
-   "url": "https://open.spotify.com/track/0PdM2a6oIjqepoEfcJo0RO",
-   "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
-   "played_at": "2026-12-31T16:29:00.570Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29068,
+   "plays": 29069,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "A Kennedy New Year Special!",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2027-01-01",
+   "duration_ms": 346321,
+   "image": "https://i.scdn.co/image/ab67656300005f1f9cfaead6affd9211a9d66e87",
+   "first_seen": "2027-01-01T22:10:02Z",
+   "progress_ms": 20507,
+   "last_seen": "2027-01-01T22:10:02Z",
+   "url": "https://open.spotify.com/episode/6ZmLaa72oc6aNBMgeeTl1I",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
+  {
    "name": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
    "show": "Odd Lots",
    "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-31T15:10:02Z",
    "url": "https://open.spotify.com/episode/58JAvkyfw9ubOrg6H17YUK",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d"
-  },
-  {
-   "name": "State of repair: our country of the year",
-   "show": "Economist Podcasts",
-   "show_uri": "spotify:show:2ZFDmgDS2Z6xccP51s1zFQ",
-   "release_date": "2026-12-31",
-   "duration_ms": 1613949,
-   "image": "https://i.scdn.co/image/ab67656300005f1f4c79693c8c508102e6cd4a05",
-   "first_seen": "2026-12-31T13:40:02Z",
-   "progress_ms": 1282823,
-   "last_seen": "2026-12-31T15:10:02Z",
-   "url": "https://open.spotify.com/episode/6Y6tbGIB2sIs6uV4efVBZN",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f3d63c8a3f5c8f7b8b0c1443b"
   }
  ],
  "top_shows": [
