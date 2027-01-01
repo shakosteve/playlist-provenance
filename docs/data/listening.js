@@ -1,15 +1,26 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2027-01-01T00:10:10Z",
- "synced": "2027-01-01T00:10:02Z",
+ "generated": "2027-01-01T00:40:08Z",
+ "synced": "2027-01-01T00:40:02Z",
  "totals": {
-  "plays": 126860,
+  "plays": 126861,
   "hours": 8629.2,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Believe It or Not (Theme from \"Greatest American Hero\")",
+   "artist": "Joey Scarbury",
+   "album": "America's Greatest Hero",
+   "year": 1981,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b165a48e700759fd7a05b971",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b165a48e700759fd7a05b971",
+   "url": "https://open.spotify.com/track/375ntCG12wzCyfzclwYFwG",
+   "album_url": "https://open.spotify.com/album/5jB7KIzjiExzi01MF8NXCQ",
+   "played_at": "2027-01-01T00:09:02.046Z"
+  },
   {
    "name": "Everybody Wants Some!! - 2015 Remaster",
    "artist": "Van Halen",
@@ -526,17 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/5LkbYOr7GoicN0VEoe8mME",
    "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
    "played_at": "2026-12-31T15:28:32.378Z"
-  },
-  {
-   "name": "Have a Drink on Me",
-   "artist": "AC/DC",
-   "album": "Back In Black",
-   "year": 1980,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
-   "url": "https://open.spotify.com/track/4dDurgTN3eGyU0ghzFJ0T1",
-   "album_url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh",
-   "played_at": "2026-12-31T15:24:18.778Z"
   }
  ],
  "top_artists": [
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33345,
+   "plays": 33346,
    "covers": [
     {
      "name": "Back In Black",
