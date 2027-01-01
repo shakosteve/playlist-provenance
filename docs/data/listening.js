@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2027-01-01T03:40:08Z",
- "synced": "2027-01-01T03:40:02Z",
+ "generated": "2027-01-01T05:10:08Z",
+ "synced": "2027-01-01T05:10:01Z",
  "totals": {
   "plays": 126861,
   "hours": 8629.2,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "How Ukraine stalled Russia's battlefield advance in 2026",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-31",
+   "duration_ms": 3767928,
+   "image": "https://i.scdn.co/image/ab67656300005f1fa0fb08cd04cdcc2fb6ef3464",
+   "first_seen": "2027-01-01T02:40:02Z",
+   "progress_ms": 3767928,
+   "last_seen": "2027-01-01T05:10:02Z",
+   "url": "https://open.spotify.com/episode/6dNhOQRIjRhtK5en6zvrps",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
+   "name": "30/12/2026 20:06 GMT",
+   "show": "Newshour",
+   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
+   "release_date": "2026-12-30",
+   "duration_ms": 2741237,
+   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
+   "first_seen": "2027-01-01T03:10:02Z",
+   "progress_ms": 719797,
+   "last_seen": "2027-01-01T05:10:02Z",
+   "url": "https://open.spotify.com/episode/0jtQ5OtjWEcpNhLJCqZL6r",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
+  },
+  {
    "name": "How Sophie Trains in the WNBA Offseason... (Video on YouTube & Apple Podcasts)",
    "show": "Show Me Something",
    "show_uri": "spotify:show:0wBDPmxsp4ivXog31cGmTX",
@@ -1516,32 +1542,6 @@ window.LISTENING = {
    "last_seen": "2027-01-01T03:10:02Z",
    "url": "https://open.spotify.com/episode/4zH59kacfoczRQUR3bo5mh",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "30/12/2026 20:06 GMT",
-   "show": "Newshour",
-   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
-   "release_date": "2026-12-30",
-   "duration_ms": 2741237,
-   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
-   "first_seen": "2027-01-01T03:10:02Z",
-   "progress_ms": 429774,
-   "last_seen": "2027-01-01T03:10:02Z",
-   "url": "https://open.spotify.com/episode/0jtQ5OtjWEcpNhLJCqZL6r",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
-  },
-  {
-   "name": "How Ukraine stalled Russia's battlefield advance in 2026",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-31",
-   "duration_ms": 3767928,
-   "image": "https://i.scdn.co/image/ab67656300005f1fa0fb08cd04cdcc2fb6ef3464",
-   "first_seen": "2027-01-01T02:40:02Z",
-   "progress_ms": 940482,
-   "last_seen": "2027-01-01T02:40:02Z",
-   "url": "https://open.spotify.com/episode/6dNhOQRIjRhtK5en6zvrps",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   },
   {
    "name": "Che Guevara’s daughter defiant over US attack",
