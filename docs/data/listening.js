@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2027-01-01T22:10:08Z",
- "synced": "2027-01-01T22:10:01Z",
+ "generated": "2027-01-01T22:40:09Z",
+ "synced": "2027-01-01T22:40:02Z",
  "totals": {
   "plays": 126869,
   "hours": 8629.7,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "AI is killing the web. What’s coming next?",
+   "show": "Planet Money",
+   "show_uri": "spotify:show:4FYpq3lSeQMAhqNI81O0Cn",
+   "release_date": "2027-01-01",
+   "duration_ms": 1598432,
+   "image": "https://i.scdn.co/image/ab67656300005f1fe5e83e0845a7c9ed26fa7ecf",
+   "first_seen": "2027-01-01T22:40:02Z",
+   "progress_ms": 925452,
+   "last_seen": "2027-01-01T22:40:03Z",
+   "url": "https://open.spotify.com/episode/0AX7iYRSgT9fnBWhWwZiyZ",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fba50e2aeaa4c75e693ad3617"
+  },
+  {
    "name": "A Kennedy New Year Special!",
    "show": "Kennedy Saves the World",
    "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2027-01-01T01:40:03Z",
    "url": "https://open.spotify.com/episode/0likkfdbqQgsIugUepm2fe",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "AI Anxiety, Social Media’s Reckoning & Nvidia Chaos: Tech in 2026 ",
-   "show": "On with Kara Swisher",
-   "show_uri": "spotify:show:42ntT7XnfdbbYetUQu0vu5",
-   "release_date": "2026-12-31",
-   "duration_ms": 3677448,
-   "image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d",
-   "first_seen": "2026-12-31T12:10:02Z",
-   "progress_ms": 3792898,
-   "last_seen": "2026-12-31T15:10:02Z",
-   "url": "https://open.spotify.com/episode/58JAvkyfw9ubOrg6H17YUK",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d"
   }
  ],
  "top_shows": [
