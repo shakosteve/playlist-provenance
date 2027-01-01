@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2027-01-01T03:10:07Z",
- "synced": "2027-01-01T03:10:01Z",
+ "generated": "2027-01-01T03:40:08Z",
+ "synced": "2027-01-01T03:40:02Z",
  "totals": {
   "plays": 126861,
   "hours": 8629.2,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "How Sophie Trains in the WNBA Offseason... (Video on YouTube & Apple Podcasts)",
+   "show": "Show Me Something",
+   "show_uri": "spotify:show:0wBDPmxsp4ivXog31cGmTX",
+   "release_date": "2026-12-31",
+   "duration_ms": 3089946,
+   "image": "https://i.scdn.co/image/ab67656300005f1ff99bf89eae7b1298d19b4ae2",
+   "first_seen": "2027-01-01T03:40:03Z",
+   "progress_ms": 3089946,
+   "last_seen": "2027-01-01T03:40:03Z",
+   "url": "https://open.spotify.com/episode/2pxJt3Eam8Sdr30Z9CJEeS",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1ff71d281479683178fec972fc"
+  },
+  {
    "name": "A Look Ahead to 2027",
    "show": "WSJ Opinion: Potomac Watch",
    "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-31T04:10:02Z",
    "url": "https://open.spotify.com/episode/0N9Q0DzAjlBGOt8W9zBZki",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "Pro Tips for Surviving New Year's Eve in Times Square",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-12-30",
-   "duration_ms": 1092496,
-   "image": "https://i.scdn.co/image/ab67656300005f1fc2898ebe1936d2f88d42e260",
-   "first_seen": "2026-12-31T02:40:02Z",
-   "progress_ms": 1092496,
-   "last_seen": "2026-12-31T03:10:03Z",
-   "url": "https://open.spotify.com/episode/6rYPdJE3YUzP0vpz8048bu",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
   }
  ],
  "top_shows": [
