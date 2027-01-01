@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2027-01-01T16:40:09Z",
- "synced": "2027-01-01T16:40:02Z",
+ "generated": "2027-01-01T17:40:09Z",
+ "synced": "2027-01-01T17:40:02Z",
  "totals": {
   "plays": 126861,
   "hours": 8629.2,
@@ -1492,6 +1492,45 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "30/12/2026 20:06 GMT",
+   "show": "Newshour",
+   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
+   "release_date": "2026-12-30",
+   "duration_ms": 2741237,
+   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
+   "first_seen": "2027-01-01T03:10:02Z",
+   "progress_ms": 720000,
+   "last_seen": "2027-01-01T17:40:02Z",
+   "url": "https://open.spotify.com/episode/0jtQ5OtjWEcpNhLJCqZL6r",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
+  },
+  {
+   "name": "Future-grazing: our predictions for 2027",
+   "show": "Economist Podcasts",
+   "show_uri": "spotify:show:2ZFDmgDS2Z6xccP51s1zFQ",
+   "release_date": "2027-01-01",
+   "duration_ms": 1555513,
+   "image": "https://i.scdn.co/image/ab67656300005f1fc9443ae7fccc46ae0c912ce7",
+   "first_seen": "2027-01-01T17:40:02Z",
+   "progress_ms": 805982,
+   "last_seen": "2027-01-01T17:40:02Z",
+   "url": "https://open.spotify.com/episode/2NaHFmXORqS3rEatXPmhyj",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f3d63c8a3f5c8f7b8b0c1443b"
+  },
+  {
+   "name": "Lifelong smoking ban for under-18s starts in UK",
+   "show": "Newshour",
+   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
+   "release_date": "2027-01-01",
+   "duration_ms": 2828852,
+   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
+   "first_seen": "2027-01-01T17:40:02Z",
+   "progress_ms": 853528,
+   "last_seen": "2027-01-01T17:40:02Z",
+   "url": "https://open.spotify.com/episode/04A4RXrFzzNEHPtCIBd3TZ",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
+  },
+  {
    "name": "The Odd Lots 2026 AMA Episode",
    "show": "Odd Lots",
    "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
@@ -1516,19 +1555,6 @@ window.LISTENING = {
    "last_seen": "2027-01-01T05:10:02Z",
    "url": "https://open.spotify.com/episode/6dNhOQRIjRhtK5en6zvrps",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "30/12/2026 20:06 GMT",
-   "show": "Newshour",
-   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
-   "release_date": "2026-12-30",
-   "duration_ms": 2741237,
-   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
-   "first_seen": "2027-01-01T03:10:02Z",
-   "progress_ms": 719797,
-   "last_seen": "2027-01-01T05:10:02Z",
-   "url": "https://open.spotify.com/episode/0jtQ5OtjWEcpNhLJCqZL6r",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
   },
   {
    "name": "How Sophie Trains in the WNBA Offseason... (Video on YouTube & Apple Podcasts)",
@@ -1620,32 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-31T15:10:02Z",
    "url": "https://open.spotify.com/episode/6Y6tbGIB2sIs6uV4efVBZN",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f3d63c8a3f5c8f7b8b0c1443b"
-  },
-  {
-   "name": "JRE MMA Show #192 - John Danaher & Gordon Ryan",
-   "show": "The Joe Rogan Experience",
-   "show_uri": "spotify:show:4rOoJ6Egrf8K2IrywzwOMk",
-   "release_date": "2026-12-30",
-   "duration_ms": 10312296,
-   "image": "https://i.scdn.co/image/ab67656300005f1f8911ac73c3341bbcfcef530d",
-   "first_seen": "2026-12-31T04:10:03Z",
-   "progress_ms": 11335,
-   "last_seen": "2026-12-31T04:10:03Z",
-   "url": "https://open.spotify.com/episode/6GgJ3ZETz7kaWDVSZidHeS",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f6f49337404191bf32d60c894"
-  },
-  {
-   "name": "Chapter 2: The Shadow of the Past",
-   "show": "The Fellowship of the Ring",
-   "show_uri": "spotify:show:5thw29eqjomhIDMY1XKsLk",
-   "release_date": "0000",
-   "duration_ms": 4710870,
-   "image": "https://i.scdn.co/image/ab6766630000db5bba2d92730db3aaa693bb3479",
-   "first_seen": "2026-12-21T04:10:02Z",
-   "progress_ms": 4710870,
-   "last_seen": "2026-12-31T04:10:02Z",
-   "url": "https://open.spotify.com/episode/1q2IJkLA5HoFX2QBHhzNkN",
-   "show_image": "https://i.scdn.co/image/ab6766630000db5bba2d92730db3aaa693bb3479"
   }
  ],
  "top_shows": [
