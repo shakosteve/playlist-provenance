@@ -1,15 +1,48 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2027-01-01T17:40:09Z",
- "synced": "2027-01-01T17:40:02Z",
+ "generated": "2027-01-01T18:40:08Z",
+ "synced": "2027-01-01T18:40:02Z",
  "totals": {
-  "plays": 126861,
-  "hours": 8629.2,
+  "plays": 126864,
+  "hours": 8629.4,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Wouldn't It Be Nice - Remastered 1999",
+   "artist": "The Beach Boys",
+   "album": "The Beach Boys Love Songs",
+   "year": 2006,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e53d342c933a9138b2b51f71",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e53d342c933a9138b2b51f71",
+   "url": "https://open.spotify.com/track/0cx32rX0uZvcJUP92Wkj2y",
+   "album_url": "https://open.spotify.com/album/4NnBDxnxiiXiMlssBi9Bsq",
+   "played_at": "2027-01-01T18:36:17.699Z"
+  },
+  {
+   "name": "Forever Young",
+   "artist": "Alphaville",
+   "album": "Forever Young",
+   "year": 1984,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b9c4979446c4d39bc08e9503",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b9c4979446c4d39bc08e9503",
+   "url": "https://open.spotify.com/track/4S1VYqwfkLit9mKVY3MXoo",
+   "album_url": "https://open.spotify.com/album/2256qKBSQdt53T5dz4Kdcs",
+   "played_at": "2027-01-01T18:29:45.356Z"
+  },
+  {
+   "name": "Double Trouble",
+   "artist": "Lynyrd Skynyrd",
+   "album": "Gimme Back My Bullets (Expanded Edition)",
+   "year": 1976,
+   "image": "https://i.scdn.co/image/ab67616d00001e0261b3a3d80e51446fdc4e35b5",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27361b3a3d80e51446fdc4e35b5",
+   "url": "https://open.spotify.com/track/5ftkCxdoFGmkXbm5zgu0lS",
+   "album_url": "https://open.spotify.com/album/7nl7cH6KtKcKU7I2Hj2gAM",
+   "played_at": "2027-01-01T18:25:58.163Z"
+  },
   {
    "name": "Believe It or Not (Theme from \"Greatest American Hero\")",
    "artist": "Joey Scarbury",
@@ -504,39 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/4VZDv8sASBS8UruUBGTFdk",
    "album_url": "https://open.spotify.com/album/1Xi55xFMaymXdSWshmxhw2",
    "played_at": "2026-12-31T15:41:31.799Z"
-  },
-  {
-   "name": "It Takes Two",
-   "artist": "Rob Base & DJ EZ Rock",
-   "album": "It Takes Two",
-   "year": 1988,
-   "image": "https://i.scdn.co/image/ab67616d00001e02503044c032ef206e5fa78b08",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273503044c032ef206e5fa78b08",
-   "url": "https://open.spotify.com/track/0gFB5H3pHN13ERt2FyMuWi",
-   "album_url": "https://open.spotify.com/album/5tocCryeqWvFXn65seo0p6",
-   "played_at": "2026-12-31T15:37:04.390Z"
-  },
-  {
-   "name": "City",
-   "artist": "The Sixsters",
-   "album": "I'm Gonna Be",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e020cde6e1513d7528fb789d708",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2730cde6e1513d7528fb789d708",
-   "url": "https://open.spotify.com/track/6YMqnUJdID0QjUMFpD0yKO",
-   "album_url": "https://open.spotify.com/album/0Qv3cNebPzkTO8CNcbJLsd",
-   "played_at": "2026-12-31T15:32:03.550Z"
-  },
-  {
-   "name": "Escape the Mind Piano Only Bonus",
-   "artist": "The Warning",
-   "album": "ESCAPE THE MIND",
-   "year": 2015,
-   "image": "https://i.scdn.co/image/ab67616d00001e02ebd25082bf514bd05cc4cfd2",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273ebd25082bf514bd05cc4cfd2",
-   "url": "https://open.spotify.com/track/5LkbYOr7GoicN0VEoe8mME",
-   "album_url": "https://open.spotify.com/album/0Zj4AvZpKzStGARIOkoDS5",
-   "played_at": "2026-12-31T15:28:32.378Z"
   }
  ],
  "top_artists": [
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29066,
+   "plays": 29067,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33346,
+   "plays": 33347,
    "covers": [
     {
      "name": "Back In Black",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12131,
+   "plays": 12132,
    "covers": [
     {
      "name": "Material Girl",
@@ -1492,6 +1492,45 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
+   "show": "Odd Lots",
+   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
+   "release_date": "2026-12-31",
+   "duration_ms": 3997100,
+   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
+   "first_seen": "2026-12-31T13:10:02Z",
+   "progress_ms": 2115925,
+   "last_seen": "2027-01-01T18:40:03Z",
+   "url": "https://open.spotify.com/episode/3XPc22vR7wZCliv2IgXkCr",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
+  },
+  {
+   "name": "The Odd Lots 2026 AMA Episode",
+   "show": "Odd Lots",
+   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
+   "release_date": "2027-01-01",
+   "duration_ms": 2780029,
+   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
+   "first_seen": "2027-01-01T16:10:02Z",
+   "progress_ms": 2814668,
+   "last_seen": "2027-01-01T18:40:03Z",
+   "url": "https://open.spotify.com/episode/5hTACQaQiXkPaomkgrRWL3",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
+  },
+  {
+   "name": "Future-grazing: our predictions for 2027",
+   "show": "Economist Podcasts",
+   "show_uri": "spotify:show:2ZFDmgDS2Z6xccP51s1zFQ",
+   "release_date": "2027-01-01",
+   "duration_ms": 1555513,
+   "image": "https://i.scdn.co/image/ab67656300005f1fc9443ae7fccc46ae0c912ce7",
+   "first_seen": "2027-01-01T17:40:02Z",
+   "progress_ms": 1152599,
+   "last_seen": "2027-01-01T18:40:02Z",
+   "url": "https://open.spotify.com/episode/2NaHFmXORqS3rEatXPmhyj",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f3d63c8a3f5c8f7b8b0c1443b"
+  },
+  {
    "name": "30/12/2026 20:06 GMT",
    "show": "Newshour",
    "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
@@ -1505,19 +1544,6 @@ window.LISTENING = {
    "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
   },
   {
-   "name": "Future-grazing: our predictions for 2027",
-   "show": "Economist Podcasts",
-   "show_uri": "spotify:show:2ZFDmgDS2Z6xccP51s1zFQ",
-   "release_date": "2027-01-01",
-   "duration_ms": 1555513,
-   "image": "https://i.scdn.co/image/ab67656300005f1fc9443ae7fccc46ae0c912ce7",
-   "first_seen": "2027-01-01T17:40:02Z",
-   "progress_ms": 805982,
-   "last_seen": "2027-01-01T17:40:02Z",
-   "url": "https://open.spotify.com/episode/2NaHFmXORqS3rEatXPmhyj",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f3d63c8a3f5c8f7b8b0c1443b"
-  },
-  {
    "name": "Lifelong smoking ban for under-18s starts in UK",
    "show": "Newshour",
    "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
@@ -1529,19 +1555,6 @@ window.LISTENING = {
    "last_seen": "2027-01-01T17:40:02Z",
    "url": "https://open.spotify.com/episode/04A4RXrFzzNEHPtCIBd3TZ",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
-  },
-  {
-   "name": "The Odd Lots 2026 AMA Episode",
-   "show": "Odd Lots",
-   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
-   "release_date": "2027-01-01",
-   "duration_ms": 2780029,
-   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
-   "first_seen": "2027-01-01T16:10:02Z",
-   "progress_ms": 2528535,
-   "last_seen": "2027-01-01T16:40:02Z",
-   "url": "https://open.spotify.com/episode/5hTACQaQiXkPaomkgrRWL3",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
   },
   {
    "name": "How Ukraine stalled Russia's battlefield advance in 2026",
@@ -1620,19 +1633,6 @@ window.LISTENING = {
    "last_seen": "2026-12-31T15:10:02Z",
    "url": "https://open.spotify.com/episode/58JAvkyfw9ubOrg6H17YUK",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f092c3d17e355a88a05ccc88d"
-  },
-  {
-   "name": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
-   "show": "Odd Lots",
-   "show_uri": "spotify:show:1te7oSFyRVekxMBJUSethH",
-   "release_date": "2026-12-31",
-   "duration_ms": 3997100,
-   "image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42",
-   "first_seen": "2026-12-31T13:10:02Z",
-   "progress_ms": 2107872,
-   "last_seen": "2026-12-31T15:10:02Z",
-   "url": "https://open.spotify.com/episode/3XPc22vR7wZCliv2IgXkCr",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f77e76ef980ccf6174ff80c42"
   },
   {
    "name": "State of repair: our country of the year",
