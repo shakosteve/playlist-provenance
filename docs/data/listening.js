@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2027-01-01T01:40:08Z",
- "synced": "2027-01-01T01:40:02Z",
+ "generated": "2027-01-01T02:10:08Z",
+ "synced": "2027-01-01T02:10:02Z",
  "totals": {
   "plays": 126861,
   "hours": 8629.2,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "A Look Ahead to 2027",
+   "show": "WSJ Opinion: Potomac Watch",
+   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
+   "release_date": "2026-12-31",
+   "duration_ms": 2061244,
+   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
+   "first_seen": "2027-01-01T01:40:02Z",
+   "progress_ms": 1733624,
+   "last_seen": "2027-01-01T02:10:02Z",
+   "url": "https://open.spotify.com/episode/4zH59kacfoczRQUR3bo5mh",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
+  },
+  {
    "name": "Happy Hour: 2027 Predictions & 2026 Reflections with Guy Benson",
    "show": "Kennedy Saves the World",
    "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2027-01-01T01:40:03Z",
    "url": "https://open.spotify.com/episode/0likkfdbqQgsIugUepm2fe",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "A Look Ahead to 2027",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-31",
-   "duration_ms": 2061244,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2027-01-01T01:40:02Z",
-   "progress_ms": 126844,
-   "last_seen": "2027-01-01T01:40:02Z",
-   "url": "https://open.spotify.com/episode/4zH59kacfoczRQUR3bo5mh",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   },
   {
    "name": "AI Anxiety, Social Media’s Reckoning & Nvidia Chaos: Tech in 2026 ",
