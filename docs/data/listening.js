@@ -1,15 +1,59 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2027-01-01T18:40:08Z",
- "synced": "2027-01-01T18:40:02Z",
+ "generated": "2027-01-01T19:10:08Z",
+ "synced": "2027-01-01T19:10:02Z",
  "totals": {
-  "plays": 126864,
-  "hours": 8629.4,
+  "plays": 126868,
+  "hours": 8629.7,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "American Woman",
+   "artist": "Lenny Kravitz",
+   "album": "5",
+   "year": 1998,
+   "image": "https://i.scdn.co/image/ab67616d00001e02f1157b7dcd21bae0c2c75d89",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273f1157b7dcd21bae0c2c75d89",
+   "url": "https://open.spotify.com/track/3X6iIrFuQoCshIWBseEKPl",
+   "album_url": "https://open.spotify.com/album/6MCNMOCRsh6nxs7PNzc0zN",
+   "played_at": "2027-01-01T18:56:59.809Z"
+  },
+  {
+   "name": "Sundown",
+   "artist": "Gordon Lightfoot",
+   "album": "Sundown",
+   "year": 1974,
+   "image": "https://i.scdn.co/image/ab67616d00001e028f2b3a1c0559ca6188de574b",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2738f2b3a1c0559ca6188de574b",
+   "url": "https://open.spotify.com/track/0SjnBEHZVXgCKvOrpvzL2k",
+   "album_url": "https://open.spotify.com/album/2IPD9EcNjUmsHvqULDMU9Y",
+   "played_at": "2027-01-01T18:52:34.760Z"
+  },
+  {
+   "name": "Panama - 2015 Remaster",
+   "artist": "Van Halen",
+   "album": "1984 (Remastered)",
+   "year": 1984,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b414c63fb435b622238c15ed",
+   "url": "https://open.spotify.com/track/05RgAMGypEvqhNs5hPCbMS",
+   "album_url": "https://open.spotify.com/album/3REUXdj5OPKhuDTrTtCBU0",
+   "played_at": "2027-01-01T18:49:00.807Z"
+  },
+  {
+   "name": "Jack & Diane",
+   "artist": "John Mellencamp",
+   "album": "American Fool",
+   "year": 1982,
+   "image": "https://i.scdn.co/image/ab67616d00001e02b1945b44ce8868740f132f8e",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273b1945b44ce8868740f132f8e",
+   "url": "https://open.spotify.com/track/43btz2xjMKpcmjkuRsvxyg",
+   "album_url": "https://open.spotify.com/album/4gouGcdQn9OvjX42xnWrF0",
+   "played_at": "2027-01-01T18:45:30.088Z"
+  },
   {
    "name": "Wouldn't It Be Nice - Remastered 1999",
    "artist": "The Beach Boys",
@@ -493,50 +537,6 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0PdM2a6oIjqepoEfcJo0RO",
    "album_url": "https://open.spotify.com/album/31oeDyCOLhgeZyktfxo0pE",
    "played_at": "2026-12-31T16:29:00.570Z"
-  },
-  {
-   "name": "Save Me Now",
-   "artist": "Billy Idol",
-   "album": "Kings & Queens Of The Underground",
-   "year": 2014,
-   "image": "https://i.scdn.co/image/ab67616d00001e02f21a536f6ae9d324f29917ed",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273f21a536f6ae9d324f29917ed",
-   "url": "https://open.spotify.com/track/2rbH7E6pLeAOsgE5PUIEgT",
-   "album_url": "https://open.spotify.com/album/1WQHG6CYgc5fB9ByTLkskB",
-   "played_at": "2026-12-31T15:55:03.869Z"
-  },
-  {
-   "name": "Fever",
-   "artist": "The Sixsters",
-   "album": "I'm Gonna Be",
-   "year": 2022,
-   "image": "https://i.scdn.co/image/ab67616d00001e020cde6e1513d7528fb789d708",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2730cde6e1513d7528fb789d708",
-   "url": "https://open.spotify.com/track/2UjzN59gFTmybXfT3aeZBh",
-   "album_url": "https://open.spotify.com/album/0Qv3cNebPzkTO8CNcbJLsd",
-   "played_at": "2026-12-31T15:50:31.486Z"
-  },
-  {
-   "name": "Osiris",
-   "artist": "Jaded Truth",
-   "album": "Rx",
-   "year": 2020,
-   "image": "https://i.scdn.co/image/ab67616d00001e02d11211ad6e388a9a028ff55d",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273d11211ad6e388a9a028ff55d",
-   "url": "https://open.spotify.com/track/2kAXSlmHGIG94NXb8SE4kJ",
-   "album_url": "https://open.spotify.com/album/2F7EGYPCs7N20FZbVeaUR7",
-   "played_at": "2026-12-31T15:47:09.980Z"
-  },
-  {
-   "name": "Hold On",
-   "artist": "Wilson Phillips",
-   "album": "Wilson Phillips",
-   "year": 1990,
-   "image": "https://i.scdn.co/image/ab67616d00001e023168e1f416b81862ccc83594",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733168e1f416b81862ccc83594",
-   "url": "https://open.spotify.com/track/4VZDv8sASBS8UruUBGTFdk",
-   "album_url": "https://open.spotify.com/album/1Xi55xFMaymXdSWshmxhw2",
-   "played_at": "2026-12-31T15:41:31.799Z"
   }
  ],
  "top_artists": [
@@ -572,7 +572,7 @@ window.LISTENING = {
   },
   {
    "name": "Van Halen",
-   "plays": 2072,
+   "plays": 2073,
    "url": "https://open.spotify.com/artist/2cnMpRsOVqtPMfq7YiFE6K",
    "image": "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed"
   },
@@ -927,7 +927,7 @@ window.LISTENING = {
   },
   {
    "decade": 1970,
-   "plays": 29067,
+   "plays": 29068,
    "covers": [
     {
      "name": "More Than a Feeling",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33347,
+   "plays": 33349,
    "covers": [
     {
      "name": "Back In Black",
@@ -1076,7 +1076,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273b414c63fb435b622238c15ed",
      "url": "https://open.spotify.com/track/05RgAMGypEvqhNs5hPCbMS",
      "album_url": "https://open.spotify.com/album/3REUXdj5OPKhuDTrTtCBU0",
-     "plays": 701
+     "plays": 702
     },
     {
      "name": "You Give Love A Bad Name",
@@ -1115,7 +1115,7 @@ window.LISTENING = {
   },
   {
    "decade": 1990,
-   "plays": 9900,
+   "plays": 9901,
    "covers": [
     {
      "name": "Amazing",
@@ -1192,7 +1192,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273f1157b7dcd21bae0c2c75d89",
      "url": "https://open.spotify.com/track/1OxcIUqVmVYxT6427tbhDW",
      "album_url": "https://open.spotify.com/album/6MCNMOCRsh6nxs7PNzc0zN",
-     "plays": 427
+     "plays": 428
     },
     {
      "name": "Death Letter Blues",
