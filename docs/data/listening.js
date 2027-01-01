@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2027-01-01T02:10:08Z",
- "synced": "2027-01-01T02:10:02Z",
+ "generated": "2027-01-01T02:40:10Z",
+ "synced": "2027-01-01T02:40:02Z",
  "totals": {
   "plays": 126861,
   "hours": 8629.2,
@@ -1492,6 +1492,32 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "How Ukraine stalled Russia's battlefield advance in 2026",
+   "show": "Ukraine: The Latest",
+   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
+   "release_date": "2026-12-31",
+   "duration_ms": 3767928,
+   "image": "https://i.scdn.co/image/ab67656300005f1fa0fb08cd04cdcc2fb6ef3464",
+   "first_seen": "2027-01-01T02:40:02Z",
+   "progress_ms": 940482,
+   "last_seen": "2027-01-01T02:40:02Z",
+   "url": "https://open.spotify.com/episode/6dNhOQRIjRhtK5en6zvrps",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
+  },
+  {
+   "name": "Che Guevara’s daughter defiant over US attack",
+   "show": "Newshour",
+   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
+   "release_date": "2026-12-31",
+   "duration_ms": 2905286,
+   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
+   "first_seen": "2027-01-01T02:40:02Z",
+   "progress_ms": 452199,
+   "last_seen": "2027-01-01T02:40:02Z",
+   "url": "https://open.spotify.com/episode/4FisSsnnxphJuetsKJqo4D",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
+  },
+  {
    "name": "A Look Ahead to 2027",
    "show": "WSJ Opinion: Potomac Watch",
    "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
@@ -1620,32 +1646,6 @@ window.LISTENING = {
    "last_seen": "2026-12-31T02:10:04Z",
    "url": "https://open.spotify.com/episode/4hhbpEt1BhDS7bIfSuCtJE",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "What’s Your Legacy? | Kennedy on “Timberlake” and the Lives Lost in 2026",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2026-12-29",
-   "duration_ms": 1119029,
-   "image": "https://i.scdn.co/image/ab67656300005f1fab0d2abd44d0e4cc7c432902",
-   "first_seen": "2026-12-30T14:40:04Z",
-   "progress_ms": 539900,
-   "last_seen": "2026-12-30T14:40:04Z",
-   "url": "https://open.spotify.com/episode/0ZAU2j0nG0auqxeoBHOHnn",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "Island’s in the scheme: what next in Cuba?",
-   "show": "Economist Podcasts",
-   "show_uri": "spotify:show:2ZFDmgDS2Z6xccP51s1zFQ",
-   "release_date": "2026-12-30",
-   "duration_ms": 1480176,
-   "image": "https://i.scdn.co/image/ab67656300005f1fa667286734feb358de543ec6",
-   "first_seen": "2026-12-30T14:10:02Z",
-   "progress_ms": 1226585,
-   "last_seen": "2026-12-30T14:10:02Z",
-   "url": "https://open.spotify.com/episode/5R9VqmlAf9ylte6uFk5lwK",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f3d63c8a3f5c8f7b8b0c1443b"
   }
  ],
  "top_shows": [
