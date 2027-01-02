@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2027-01-02T03:40:09Z",
- "synced": "2027-01-02T03:40:02Z",
+ "generated": "2027-01-02T04:10:08Z",
+ "synced": "2027-01-02T04:10:02Z",
  "totals": {
   "plays": 126869,
   "hours": 8629.7,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "#504 – Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare",
+   "show": "Lex Fridman Podcast",
+   "show_uri": "spotify:show:2MAi0BvDc6GTFvKFPXnkCL",
+   "release_date": "2026-11-11",
+   "duration_ms": 10853547,
+   "image": "https://i.scdn.co/image/ab67656300005f1f563ebb538d297875b10114b7",
+   "first_seen": "2027-01-02T04:10:02Z",
+   "progress_ms": 7023662,
+   "last_seen": "2027-01-02T04:10:02Z",
+   "url": "https://open.spotify.com/episode/7ywcdUyAXA3dNFKU4xjFeY",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f563ebb538d297875b10114b7"
+  },
+  {
    "name": "Classic #1699 You're Mr. Cool",
    "show": "The Adam and Dr. Drew Show",
    "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2027-01-01T03:10:02Z",
    "url": "https://open.spotify.com/episode/4zH59kacfoczRQUR3bo5mh",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
-  },
-  {
-   "name": "Che Guevara’s daughter defiant over US attack",
-   "show": "Newshour",
-   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
-   "release_date": "2026-12-31",
-   "duration_ms": 2905286,
-   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
-   "first_seen": "2027-01-01T02:40:02Z",
-   "progress_ms": 452199,
-   "last_seen": "2027-01-01T02:40:02Z",
-   "url": "https://open.spotify.com/episode/4FisSsnnxphJuetsKJqo4D",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
   }
  ],
  "top_shows": [
