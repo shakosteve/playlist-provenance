@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2027-01-01T23:40:09Z",
- "synced": "2027-01-01T23:40:02Z",
+ "generated": "2027-01-02T00:10:08Z",
+ "synced": "2027-01-02T00:10:02Z",
  "totals": {
   "plays": 126869,
   "hours": 8629.7,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "A Kennedy New Year Special!",
+   "show": "Kennedy Saves the World",
+   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
+   "release_date": "2027-01-01",
+   "duration_ms": 346321,
+   "image": "https://i.scdn.co/image/ab67656300005f1f9cfaead6affd9211a9d66e87",
+   "first_seen": "2027-01-01T22:10:02Z",
+   "progress_ms": 346321,
+   "last_seen": "2027-01-02T00:10:03Z",
+   "url": "https://open.spotify.com/episode/6ZmLaa72oc6aNBMgeeTl1I",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
+  },
+  {
    "name": "Classic #1699 You're Mr. Cool",
    "show": "The Adam and Dr. Drew Show",
    "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
@@ -1516,19 +1529,6 @@ window.LISTENING = {
    "last_seen": "2027-01-01T22:40:03Z",
    "url": "https://open.spotify.com/episode/0AX7iYRSgT9fnBWhWwZiyZ",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fba50e2aeaa4c75e693ad3617"
-  },
-  {
-   "name": "A Kennedy New Year Special!",
-   "show": "Kennedy Saves the World",
-   "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
-   "release_date": "2027-01-01",
-   "duration_ms": 346321,
-   "image": "https://i.scdn.co/image/ab67656300005f1f9cfaead6affd9211a9d66e87",
-   "first_seen": "2027-01-01T22:10:02Z",
-   "progress_ms": 20507,
-   "last_seen": "2027-01-01T22:10:02Z",
-   "url": "https://open.spotify.com/episode/6ZmLaa72oc6aNBMgeeTl1I",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
   },
   {
    "name": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
