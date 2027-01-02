@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2027-01-02T01:40:07Z",
- "synced": "2027-01-02T01:40:02Z",
+ "generated": "2027-01-02T02:10:09Z",
+ "synced": "2027-01-02T02:10:02Z",
  "totals": {
   "plays": 126869,
   "hours": 8629.7,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "Classic #1699 You're Mr. Cool",
+   "show": "The Adam and Dr. Drew Show",
+   "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
+   "release_date": "2026-12-31",
+   "duration_ms": 2009835,
+   "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
+   "first_seen": "2027-01-01T23:40:02Z",
+   "progress_ms": 2040625,
+   "last_seen": "2027-01-02T02:10:03Z",
+   "url": "https://open.spotify.com/episode/3DOaNlJKjZKWvItcxhdu2v",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
+  },
+  {
    "name": "A Kennedy New Year Special!",
    "show": "Kennedy Saves the World",
    "show_uri": "spotify:show:5DEwjZIkxrUhkM1nlqLagd",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2027-01-02T00:10:03Z",
    "url": "https://open.spotify.com/episode/6ZmLaa72oc6aNBMgeeTl1I",
    "show_image": "https://i.scdn.co/image/ab67656300005f1fc306eb9be2f4da68a4f7f2be"
-  },
-  {
-   "name": "Classic #1699 You're Mr. Cool",
-   "show": "The Adam and Dr. Drew Show",
-   "show_uri": "spotify:show:3VN4vP6TztxK3wtT8b9aQL",
-   "release_date": "2026-12-31",
-   "duration_ms": 2009835,
-   "image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b",
-   "first_seen": "2027-01-01T23:40:02Z",
-   "progress_ms": 1096133,
-   "last_seen": "2027-01-01T23:40:02Z",
-   "url": "https://open.spotify.com/episode/3DOaNlJKjZKWvItcxhdu2v",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f57123579cd8f9fcdb667645b"
   },
   {
    "name": "AI is killing the web. What’s coming next?",
