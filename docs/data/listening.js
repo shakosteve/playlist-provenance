@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2027-01-02T15:40:09Z",
- "synced": "2027-01-02T15:40:02Z",
+ "generated": "2027-01-02T16:40:08Z",
+ "synced": "2027-01-02T16:40:02Z",
  "totals": {
   "plays": 126874,
   "hours": 8630.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "US and Israel strike Iran",
+   "show": "Newshour",
+   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
+   "release_date": "2027-01-02",
+   "duration_ms": 2842619,
+   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
+   "first_seen": "2027-01-02T16:40:02Z",
+   "progress_ms": 819073,
+   "last_seen": "2027-01-02T16:40:02Z",
+   "url": "https://open.spotify.com/episode/1pkYLZIHvaIlFQtUxOFNav",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
+  },
+  {
    "name": "59. Talking Tolkien with Renowned Artist Ted Nasmith",
    "show": "Exploring Tolkien",
    "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2027-01-01T17:40:02Z",
    "url": "https://open.spotify.com/episode/04A4RXrFzzNEHPtCIBd3TZ",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
-  },
-  {
-   "name": "How Ukraine stalled Russia's battlefield advance in 2026",
-   "show": "Ukraine: The Latest",
-   "show_uri": "spotify:show:6cnkk1J0I1UqtxTYVUL4Fe",
-   "release_date": "2026-12-31",
-   "duration_ms": 3767928,
-   "image": "https://i.scdn.co/image/ab67656300005f1fa0fb08cd04cdcc2fb6ef3464",
-   "first_seen": "2027-01-01T02:40:02Z",
-   "progress_ms": 3767928,
-   "last_seen": "2027-01-01T05:10:02Z",
-   "url": "https://open.spotify.com/episode/6dNhOQRIjRhtK5en6zvrps",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
   }
  ],
  "top_shows": [
