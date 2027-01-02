@@ -1,15 +1,70 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2027-01-02T14:10:07Z",
- "synced": "2027-01-02T14:10:01Z",
+ "generated": "2027-01-02T15:10:07Z",
+ "synced": "2027-01-02T15:10:02Z",
  "totals": {
-  "plays": 126869,
-  "hours": 8629.7,
+  "plays": 126874,
+  "hours": 8630.1,
   "artists": 706,
   "albums": 1549,
   "first": "2013-05-07T01:40:37Z"
  },
  "recent": [
+  {
+   "name": "Poison",
+   "artist": "Alice Cooper",
+   "album": "Trash",
+   "year": 1989,
+   "image": "https://i.scdn.co/image/ab67616d00001e0234b292a289c635532da02671",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27334b292a289c635532da02671",
+   "url": "https://open.spotify.com/track/5XcZRgJv3zMhTqCyESjQrF",
+   "album_url": "https://open.spotify.com/album/033cvSPAuSU5ArRfIgQSDU",
+   "played_at": "2027-01-02T15:04:02.619Z"
+  },
+  {
+   "name": "The One",
+   "artist": "The Warning",
+   "album": "Queen of the Murder Scene",
+   "year": 2018,
+   "image": "https://i.scdn.co/image/ab67616d00001e02e0871bbaad013df7b7e56c2a",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
+   "url": "https://open.spotify.com/track/62w3LeX5YDzqztqQK2Wel5",
+   "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
+   "played_at": "2027-01-02T14:59:32.518Z"
+  },
+  {
+   "name": "Follow Me",
+   "artist": "Uncle Kracker",
+   "album": "Double Wide",
+   "year": 2000,
+   "image": "https://i.scdn.co/image/ab67616d00001e029bb9d6d8e7b6c83dc435e51c",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b2739bb9d6d8e7b6c83dc435e51c",
+   "url": "https://open.spotify.com/track/4KoecuyOpZaNFZ0UqVsllc",
+   "album_url": "https://open.spotify.com/album/0Fc7RtFLwtDz5pD622l7kQ",
+   "played_at": "2027-01-02T14:55:13.226Z"
+  },
+  {
+   "name": "Second Chances",
+   "artist": "Gregory Alan Isakov",
+   "album": "The Weatherman",
+   "year": 2013,
+   "image": "https://i.scdn.co/image/ab67616d00001e0233ffa5c45ccea4103c917964",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b27333ffa5c45ccea4103c917964",
+   "url": "https://open.spotify.com/track/6Wu19AEKVNs5bJFuhZb4EZ",
+   "album_url": "https://open.spotify.com/album/3IcfYXw7lTtLfG5XWLlSZi",
+   "played_at": "2027-01-02T14:51:34.407Z"
+  },
+  {
+   "name": "I'd Do Anything For Love (But I Won't Do That) - Single Edit",
+   "artist": "Meat Loaf",
+   "album": "Bat Out Of Hell II: Back Into Hell",
+   "year": 1993,
+   "image": "https://i.scdn.co/image/ab67616d00001e02577bafd70c666aac2e72f69d",
+   "image_large": "https://i.scdn.co/image/ab67616d0000b273577bafd70c666aac2e72f69d",
+   "url": "https://open.spotify.com/track/391CwgcBxvUHmEKda2b5In",
+   "album_url": "https://open.spotify.com/album/2frbTcZJoMRuAbeXpuOx0Z",
+   "played_at": "2027-01-02T14:47:44.699Z"
+  },
   {
    "name": "Head Games",
    "artist": "Foreigner",
@@ -482,67 +537,12 @@ window.LISTENING = {
    "url": "https://open.spotify.com/track/0cO7JEo8deKuQMWpDyjenY",
    "album_url": "https://open.spotify.com/album/3w0BIqN0uMoOT2l2ppKuXx",
    "played_at": "2026-12-31T16:52:23.705Z"
-  },
-  {
-   "name": "Footloose - From \"Footloose\" Soundtrack",
-   "artist": "Kenny Loggins",
-   "album": "Footloose (15th Anniversary Collectors' Edition)",
-   "year": 1984,
-   "image": "https://i.scdn.co/image/ab67616d00001e023b7492bb678d5d51683444ae",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2733b7492bb678d5d51683444ae",
-   "url": "https://open.spotify.com/track/2vz1CsL5WBsbpBcwgboTAw",
-   "album_url": "https://open.spotify.com/album/4FZ9s0pelFSliPWhVEWRcC",
-   "played_at": "2026-12-31T16:48:41.878Z"
-  },
-  {
-   "name": "All I Know So Far",
-   "artist": "P!nk",
-   "album": "All I Know So Far",
-   "year": 2021,
-   "image": "https://i.scdn.co/image/ab67616d00001e024bbe90f83d8fcf0c88e0b3cc",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b2734bbe90f83d8fcf0c88e0b3cc",
-   "url": "https://open.spotify.com/track/4LmN3eU1R1vVEdKuDELpGk",
-   "album_url": "https://open.spotify.com/album/0uVOhoZbkmOIM4kxJFT2IH",
-   "played_at": "2026-12-31T16:44:54.507Z"
-  },
-  {
-   "name": "Don't Stop Believin' (2022 Remaster)",
-   "artist": "Journey",
-   "album": "Escape (2022 Remaster)",
-   "year": 1981,
-   "image": "https://i.scdn.co/image/ab67616d00001e0223290120a609a65e14cfe018",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27323290120a609a65e14cfe018",
-   "url": "https://open.spotify.com/track/5RKQ5NdjSh2QzD4MaunT91",
-   "album_url": "https://open.spotify.com/album/4guAwaniEAEQSW0NCpo4gm",
-   "played_at": "2026-12-31T16:40:16.568Z"
-  },
-  {
-   "name": "Swingtown",
-   "artist": "Steve Miller Band",
-   "album": "Greatest Hits 1974-78",
-   "year": 1978,
-   "image": "https://i.scdn.co/image/ab67616d00001e02632b907273dba6a6062fb780",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b273632b907273dba6a6062fb780",
-   "url": "https://open.spotify.com/track/4F01HOLdVKrIfH6LwOi07f",
-   "album_url": "https://open.spotify.com/album/5hLazW5a3Ysgy3dncwGgUn",
-   "played_at": "2026-12-31T16:36:06.390Z"
-  },
-  {
-   "name": "Danger Zone - From \"Top Gun\" Original Soundtrack",
-   "artist": "Kenny Loggins",
-   "album": "Yesterday, Today, Tomorrow - The Greatest Hits Of Kenny Loggins",
-   "year": 1997,
-   "image": "https://i.scdn.co/image/ab67616d00001e0219db9ac54c80a898a179f0f1",
-   "image_large": "https://i.scdn.co/image/ab67616d0000b27319db9ac54c80a898a179f0f1",
-   "url": "https://open.spotify.com/track/34x6hEJgGAOQvmlMql5Ige",
-   "album_url": "https://open.spotify.com/album/3uN87hwClF0hult2cxMbAW",
-   "played_at": "2026-12-31T16:32:36.204Z"
   }
  ],
  "top_artists": [
   {
    "name": "The Warning",
-   "plays": 10844,
+   "plays": 10845,
    "url": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
    "image": "https://i.scdn.co/image/ab67616d00001e0204a3dad60eb365aec55022de"
   },
@@ -622,7 +622,7 @@ window.LISTENING = {
    "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
    "url": "https://open.spotify.com/track/3byoK5Yi2YT9Gcc4xS8qKE",
    "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-   "plays": 1919
+   "plays": 1920
   },
   {
    "name": "Back In Black",
@@ -1021,7 +1021,7 @@ window.LISTENING = {
   },
   {
    "decade": 1980,
-   "plays": 33349,
+   "plays": 33350,
    "covers": [
     {
      "name": "Back In Black",
@@ -1109,13 +1109,13 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b27334b292a289c635532da02671",
      "url": "https://open.spotify.com/track/5XcZRgJv3zMhTqCyESjQrF",
      "album_url": "https://open.spotify.com/album/033cvSPAuSU5ArRfIgQSDU",
-     "plays": 518
+     "plays": 519
     }
    ]
   },
   {
    "decade": 1990,
-   "plays": 9901,
+   "plays": 9902,
    "covers": [
     {
      "name": "Amazing",
@@ -1209,7 +1209,7 @@ window.LISTENING = {
   },
   {
    "decade": 2000,
-   "plays": 12132,
+   "plays": 12133,
    "covers": [
     {
      "name": "Material Girl",
@@ -1303,7 +1303,7 @@ window.LISTENING = {
   },
   {
    "decade": 2010,
-   "plays": 15975,
+   "plays": 15977,
    "covers": [
     {
      "name": "XXI Century Blood",
@@ -1325,7 +1325,7 @@ window.LISTENING = {
      "image_large": "https://i.scdn.co/image/ab67616d0000b273e0871bbaad013df7b7e56c2a",
      "url": "https://open.spotify.com/track/3byoK5Yi2YT9Gcc4xS8qKE",
      "album_url": "https://open.spotify.com/album/2kB1Qqw3YOR9i3nbNxXWRs",
-     "plays": 1919
+     "plays": 1920
     },
     {
      "name": "Rhyme or Reason",
