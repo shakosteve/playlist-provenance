@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2027-01-02T15:10:07Z",
- "synced": "2027-01-02T15:10:02Z",
+ "generated": "2027-01-02T15:40:09Z",
+ "synced": "2027-01-02T15:40:02Z",
  "totals": {
   "plays": 126874,
   "hours": 8630.1,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "59. Talking Tolkien with Renowned Artist Ted Nasmith",
+   "show": "Exploring Tolkien",
+   "show_uri": "spotify:show:053v5PsgtE8TmMiXXAyThG",
+   "release_date": "2023-07-11",
+   "duration_ms": 2862208,
+   "image": "https://i.scdn.co/image/ab67656300005f1fa3f7962b218c504c5602cfc0",
+   "first_seen": "2027-01-02T15:40:02Z",
+   "progress_ms": 1611785,
+   "last_seen": "2027-01-02T15:40:02Z",
+   "url": "https://open.spotify.com/episode/58Zd8K6FKbK6fk6GTyDNd1",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f437d42fd22f6b88af853b190"
+  },
+  {
    "name": "#504 – Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare",
    "show": "Lex Fridman Podcast",
    "show_uri": "spotify:show:2MAi0BvDc6GTFvKFPXnkCL",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2027-01-01T05:10:02Z",
    "url": "https://open.spotify.com/episode/6dNhOQRIjRhtK5en6zvrps",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f78954c21afd24c90334deba4"
-  },
-  {
-   "name": "How Sophie Trains in the WNBA Offseason... (Video on YouTube & Apple Podcasts)",
-   "show": "Show Me Something",
-   "show_uri": "spotify:show:0wBDPmxsp4ivXog31cGmTX",
-   "release_date": "2026-12-31",
-   "duration_ms": 3089946,
-   "image": "https://i.scdn.co/image/ab67656300005f1ff99bf89eae7b1298d19b4ae2",
-   "first_seen": "2027-01-01T03:40:03Z",
-   "progress_ms": 3089946,
-   "last_seen": "2027-01-01T03:40:03Z",
-   "url": "https://open.spotify.com/episode/2pxJt3Eam8Sdr30Z9CJEeS",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1ff71d281479683178fec972fc"
   }
  ],
  "top_shows": [
