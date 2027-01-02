@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2027-01-02T13:10:08Z",
- "synced": "2027-01-02T13:10:02Z",
+ "generated": "2027-01-02T13:40:09Z",
+ "synced": "2027-01-02T13:40:02Z",
  "totals": {
   "plays": 126869,
   "hours": 8629.7,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "At least twenty Palestinians are killed in Israeli attacks in Gaza",
+   "show": "Newshour",
+   "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
+   "release_date": "2027-01-01",
+   "duration_ms": 2851918,
+   "image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46",
+   "first_seen": "2027-01-02T13:40:02Z",
+   "progress_ms": 425036,
+   "last_seen": "2027-01-02T13:40:02Z",
+   "url": "https://open.spotify.com/episode/30AkTizUMWhz23UIENLvSC",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
+  },
+  {
    "name": "#504 – Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare",
    "show": "Lex Fridman Podcast",
    "show_uri": "spotify:show:2MAi0BvDc6GTFvKFPXnkCL",
@@ -1633,19 +1646,6 @@ window.LISTENING = {
    "last_seen": "2027-01-01T03:40:03Z",
    "url": "https://open.spotify.com/episode/2pxJt3Eam8Sdr30Z9CJEeS",
    "show_image": "https://i.scdn.co/image/ab67656300005f1ff71d281479683178fec972fc"
-  },
-  {
-   "name": "A Look Ahead to 2027",
-   "show": "WSJ Opinion: Potomac Watch",
-   "show_uri": "spotify:show:4sMCRFb3B4g9Ax3lDCOOTX",
-   "release_date": "2026-12-31",
-   "duration_ms": 2061244,
-   "image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97",
-   "first_seen": "2027-01-01T01:40:02Z",
-   "progress_ms": 2061244,
-   "last_seen": "2027-01-01T03:10:02Z",
-   "url": "https://open.spotify.com/episode/4zH59kacfoczRQUR3bo5mh",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1fbe53b4cdd29c489500b01d97"
   }
  ],
  "top_shows": [
