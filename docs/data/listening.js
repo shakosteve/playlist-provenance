@@ -1,7 +1,7 @@
 window.LISTENING = {
  "title": "The Listening Booth",
- "generated": "2027-01-02T13:40:09Z",
- "synced": "2027-01-02T13:40:02Z",
+ "generated": "2027-01-02T14:10:07Z",
+ "synced": "2027-01-02T14:10:01Z",
  "totals": {
   "plays": 126869,
   "hours": 8629.7,
@@ -1492,6 +1492,19 @@ window.LISTENING = {
  ],
  "episodes": [
   {
+   "name": "#504 – Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare",
+   "show": "Lex Fridman Podcast",
+   "show_uri": "spotify:show:2MAi0BvDc6GTFvKFPXnkCL",
+   "release_date": "2026-11-11",
+   "duration_ms": 10853547,
+   "image": "https://i.scdn.co/image/ab67656300005f1f563ebb538d297875b10114b7",
+   "first_seen": "2027-01-02T04:10:02Z",
+   "progress_ms": 10825881,
+   "last_seen": "2027-01-02T14:10:02Z",
+   "url": "https://open.spotify.com/episode/7ywcdUyAXA3dNFKU4xjFeY",
+   "show_image": "https://i.scdn.co/image/ab67656300005f1f563ebb538d297875b10114b7"
+  },
+  {
    "name": "At least twenty Palestinians are killed in Israeli attacks in Gaza",
    "show": "Newshour",
    "show_uri": "spotify:show:5qbXje6KaVOHwjsHNTELjA",
@@ -1503,19 +1516,6 @@ window.LISTENING = {
    "last_seen": "2027-01-02T13:40:02Z",
    "url": "https://open.spotify.com/episode/30AkTizUMWhz23UIENLvSC",
    "show_image": "https://i.scdn.co/image/ab67656300005f1f189781a3a30bf2cb76ae0f46"
-  },
-  {
-   "name": "#504 – Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare",
-   "show": "Lex Fridman Podcast",
-   "show_uri": "spotify:show:2MAi0BvDc6GTFvKFPXnkCL",
-   "release_date": "2026-11-11",
-   "duration_ms": 10853547,
-   "image": "https://i.scdn.co/image/ab67656300005f1f563ebb538d297875b10114b7",
-   "first_seen": "2027-01-02T04:10:02Z",
-   "progress_ms": 10588444,
-   "last_seen": "2027-01-02T13:10:02Z",
-   "url": "https://open.spotify.com/episode/7ywcdUyAXA3dNFKU4xjFeY",
-   "show_image": "https://i.scdn.co/image/ab67656300005f1f563ebb538d297875b10114b7"
   },
   {
    "name": "Classic #1699 You're Mr. Cool",
